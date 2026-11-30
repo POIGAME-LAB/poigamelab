@@ -1,0 +1,32 @@
+{
+  "heroStats": [
+    {
+      "label": "期限（インストール日から）",
+      "value": "30日以内"
+    },
+    {
+      "label": "表示合計（iOS／Android）",
+      "value": "420pt／420pt（増額中・終了日記載なし）"
+    },
+    {
+      "label": "課金Step",
+      "value": "なし"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（iOS・174282）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=174282"
+    },
+    {
+      "label": "ワラウの案件ページ（Android・174284）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=174284"
+    }
+  ],
+  "contextLabel": "ワラウの現在の案件ページを見る →",
+  "related": [],
+  "registry": {
+    "label": "31周の進め方を読む →",
+    "description": "ワラウ案件（iOS・Android、30日以内）の全6Stepと増額表示、周回を速くする流れ、攻略を見て3日で届いた例と広告で止めた例、反映の注意をまとめています。"
+  }
+}

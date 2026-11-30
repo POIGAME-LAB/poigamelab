@@ -313,6 +313,20 @@
         "moppy": ["https://pc.moppy.jp/ad/detail.php?s_id=157636"],
         "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=174146", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=174147"]
       }
+    },
+    {
+      "game": "ロードモバイル",
+      "aliases": ["ロードモバイル", "ロードモバイル: オンラインキングダム戦略戦争RPG", "Lords Mobile"],
+      "known_urls_by_source": {
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=209050", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209050&pl=pc_categoryService"]
+      }
+    },
+    {
+      "game": "引っ越しペンギン",
+      "aliases": ["引っ越しペンギン", "引っ越しペンギン-動物育成ゲーム！放置で癒しの飼育ゲーム"],
+      "known_urls_by_source": {
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=174282", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=174284", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=174284&pl=pc_categoryService"]
+      }
     }
   ]
 }

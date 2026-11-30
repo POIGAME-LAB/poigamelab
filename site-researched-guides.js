@@ -166,5 +166,19 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
     links: [
       { label: "60周の進め方を読む →", href: "shukka-buta-guide.html" }
     ]
+  },
+  "ロードモバイル": {
+    title: "ロードモバイル ポイ活攻略",
+    description: "ワラウAndroid案件（30日以内）の全9Stepと課金Stepの内訳、冒険モードのエリート周回、無課金で20人まで届いた例と途中で止めた例、止めどきをまとめています。",
+    links: [
+      { label: "ヒーロー20人までの進め方を読む →", href: "lords-mobile-guide.html" }
+    ]
+  },
+  "引っ越しペンギン": {
+    title: "引っ越しペンギン ポイ活攻略",
+    description: "ワラウ案件（iOS・Android、30日以内）の全6Stepと増額表示、周回を速くする流れ、攻略を見て3日で届いた例と広告で止めた例、反映の注意をまとめています。",
+    links: [
+      { label: "31周の進め方を読む →", href: "moving-penguin-guide.html" }
+    ]
   }
 });
