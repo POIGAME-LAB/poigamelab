@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 1,
+  "slug": "moving-penguin",
+  "site": "warau",
+  "sites": [
+    "warau"
+  ],
+  "checkedAtJst": "2026-11-30T12:12:53+09:00",
+  "checks": [
+    {
+      "pointId": "174284",
+      "offerKey": "warau:174284",
+      "site": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=174284",
+      "retrievedAt": "2026-11-30T03:12:46+00:00",
+      "httpStatus": 200,
+      "responseSha256": "2f5cfc89041a2137b49f55334a767bee6e8bdd444a448ff2cc848c400cd24260",
+      "title": "引っ越しペンギン（StepUp）でポイントを貯める",
+      "live": true,
+      "deadlineIfInstalledToday": "2026年12月29日",
+      "condition": "新規アプリインストール後、インストール日から起算して30日以内にStepUpミッションの各達成条件をクリア",
+      "steps": [
+        {
+          "condition": "南極のリセット数1回(周回数1)クリア",
+          "rewardPt": 75
+        },
+        {
+          "condition": "南極のリセット数3回(周回数3)クリア",
+          "rewardPt": 75
+        },
+        {
+          "condition": "南極のリセット数5回(周回数5)クリア",
+          "rewardPt": 35
+        },
+        {
+          "condition": "南極のリセット数11回(周回数11)クリア",
+          "rewardPt": 35
+        },
+        {
+          "condition": "南極のリセット数21回(周回数21)クリア",
+          "rewardPt": 80
+        },
+        {
+          "condition": "南極のリセット数31回(周回数31)クリア",
+          "rewardPt": 120
+        }
+      ],
+      "totalPt": 420,
+      "stepSum": 420,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": {
+        "regularPt": 265,
+        "increasedPt": 420,
+        "until": null,
+        "endDateStated": false
+      },
+      "os": "Android",
+      "advertiser": "EAGLE, K.K.",
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "判定中の記載なし",
+        "判定期間",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動をしてください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "■あんしん保証制度",
+        "あんしん保証制度",
+        "判定期間保証"
+      ],
+      "reviewIndex": [
+        {
+          "name": "らら",
+          "attribute": "女性・30代",
+          "date": "2026-10-31",
+          "title": "ひたすら広告を見る"
+        },
+        {
+          "name": "巴里の侍",
+          "attribute": "男性・40代",
+          "date": "2026-07-22",
+          "title": "1周目を頑張ればあとは楽かも"
+        },
+        {
+          "name": "わさびまん",
+          "attribute": "男性・30代",
+          "date": "2026-06-08",
+          "title": "かんたん"
+        },
+        {
+          "name": "にくうどん",
+          "attribute": "男性・40代",
+          "date": "2026-05-29",
+          "title": "いつものやつ"
+        },
+        {
+          "name": "にくきゅう",
+          "attribute": "女性・30代",
+          "date": "2026-05-22",
+          "title": "簡単でした"
+        },
+        {
+          "name": "くれは",
+          "attribute": "女性・20代",
+          "date": "2026-05-17",
+          "title": "ゲーム自体も私には合わず進めるのが大変で..."
+        },
+        {
+          "name": "みほ",
+          "attribute": "女性・30代",
+          "date": "2026-05-11",
+          "title": "いつものペンギンに変わったバージョン"
+        },
+        {
+          "name": "もささ",
+          "attribute": "女性・30代",
+          "date": "2026-05-07",
+          "title": "1週目を乗り切れば楽"
+        },
+        {
+          "name": "ちょこら",
+          "attribute": "女性・20代",
+          "date": "2026-04-28",
+          "title": "広告ゲーに耐えれる人なら"
+        },
+        {
+          "name": "のっぽ",
+          "attribute": "男性・20代",
+          "date": "2026-04-26",
+          "title": "周回ごとに楽になります。"
+        },
+        {
+          "name": "そら",
+          "attribute": "女性・10代",
+          "date": "2026-03-22",
+          "title": "まぁたまにあるゲーム。 1周目はめんど..."
+        },
+        {
+          "name": "うし",
+          "attribute": "女性・30代",
+          "date": "2026-02-19",
+          "title": "ひたすら画面をタップしてペンギンを肥やし..."
+        },
+        {
+          "name": "ゆうり",
+          "attribute": "女性・30代",
+          "date": "2026-02-16",
+          "title": "広告、タップ、日に複数ログイン"
+        },
+        {
+          "name": "むむへも",
+          "attribute": "男性・10代",
+          "date": "2026-01-26",
+          "title": "とにかく大変"
+        },
+        {
+          "name": "みこと",
+          "attribute": "女性・30代",
+          "date": "2026-01-08",
+          "title": "最初だけ面倒ですが"
+        },
+        {
+          "name": "やまやま",
+          "attribute": "男性・30代",
+          "date": "2026-01-05",
+          "title": "広告"
+        },
+        {
+          "name": "しゅん",
+          "attribute": "男性・30代",
+          "date": "2025-11-28",
+          "title": "かんたん"
+        },
+        {
+          "name": "かず",
+          "attribute": "男性・40代",
+          "date": "2025-11-25",
+          "title": "情報は古い"
+        },
+        {
+          "name": "ゴーゴー０１１８",
+          "attribute": "女性・60代",
+          "date": "2025-09-16",
+          "title": "ログインでポイント"
+        },
+        {
+          "name": "おきサンポ",
+          "attribute": "男性・40代",
+          "date": "2025-06-07",
+          "title": "放置で楽！！して稼ぐ"
+        }
+      ]
+    },
+    {
+      "pointId": "174282",
+      "offerKey": "warau:174282",
+      "site": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=174282",
+      "retrievedAt": "2026-11-30T03:12:50+00:00",
+      "httpStatus": 200,
+      "responseSha256": "d5f564e47014aa8df49be4f85a9831b42a9882aef98c988f51367ac2262f96c1",
+      "title": "引っ越しペンギン（StepUp）でポイントを貯める",
+      "live": true,
+      "deadlineIfInstalledToday": "2026年12月29日",
+      "condition": "新規アプリインストール後、インストール日から起算して30日以内にStepUpミッションの各達成条件をクリア",
+      "steps": [
+        {
+          "condition": "南極のリセット数1回(周回数1)クリア",
+          "rewardPt": 75
+        },
+        {
+          "condition": "南極のリセット数3回(周回数3)クリア",
+          "rewardPt": 75
+        },
+        {
+          "condition": "南極のリセット数5回(周回数5)クリア",
+          "rewardPt": 35
+        },
+        {
+          "condition": "南極のリセット数11回(周回数11)クリア",
+          "rewardPt": 35
+        },
+        {
+          "condition": "南極のリセット数21回(周回数21)クリア",
+          "rewardPt": 80
+        },
+        {
+          "condition": "南極のリセット数31回(周回数31)クリア",
+          "rewardPt": 120
+        }
+      ],
+      "totalPt": 420,
+      "stepSum": 420,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": {
+        "regularPt": 265,
+        "increasedPt": 420,
+        "until": null,
+        "endDateStated": false
+      },
+      "os": "iOS",
+      "advertiser": "EAGLE, K.K.",
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "判定中の記載なし",
+        "判定期間",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動をしてください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "アプリ起動時に「Appにトラッキングしないように要求」をタップした",
+        "■あんしん保証制度",
+        "あんしん保証制度",
+        "判定期間保証"
+      ],
+      "reviewIndex": [
+        {
+          "name": "らら",
+          "attribute": "女性・30代",
+          "date": "2026-10-31",
+          "title": "ひたすら広告を見る"
+        },
+        {
+          "name": "巴里の侍",
+          "attribute": "男性・40代",
+          "date": "2026-07-22",
+          "title": "1周目を頑張ればあとは楽かも"
+        },
+        {
+          "name": "わさびまん",
+          "attribute": "男性・30代",
+          "date": "2026-06-08",
+          "title": "かんたん"
+        },
+        {
+          "name": "にくうどん",
+          "attribute": "男性・40代",
+          "date": "2026-05-29",
+          "title": "いつものやつ"
+        },
+        {
+          "name": "にくきゅう",
+          "attribute": "女性・30代",
+          "date": "2026-05-22",
+          "title": "簡単でした"
+        },
+        {
+          "name": "くれは",
+          "attribute": "女性・20代",
+          "date": "2026-05-17",
+          "title": "ゲーム自体も私には合わず進めるのが大変で..."
+        },
+        {
+          "name": "みほ",
+          "attribute": "女性・30代",
+          "date": "2026-05-11",
+          "title": "いつものペンギンに変わったバージョン"
+        },
+        {
+          "name": "もささ",
+          "attribute": "女性・30代",
+          "date": "2026-05-07",
+          "title": "1週目を乗り切れば楽"
+        },
+        {
+          "name": "ちょこら",
+          "attribute": "女性・20代",
+          "date": "2026-04-28",
+          "title": "広告ゲーに耐えれる人なら"
+        },
+        {
+          "name": "のっぽ",
+          "attribute": "男性・20代",
+          "date": "2026-04-26",
+          "title": "周回ごとに楽になります。"
+        },
+        {
+          "name": "そら",
+          "attribute": "女性・10代",
+          "date": "2026-03-22",
+          "title": "まぁたまにあるゲーム。 1周目はめんど..."
+        },
+        {
+          "name": "うし",
+          "attribute": "女性・30代",
+          "date": "2026-02-19",
+          "title": "ひたすら画面をタップしてペンギンを肥やし..."
+        },
+        {
+          "name": "ゆうり",
+          "attribute": "女性・30代",
+          "date": "2026-02-16",
+          "title": "広告、タップ、日に複数ログイン"
+        },
+        {
+          "name": "むむへも",
+          "attribute": "男性・10代",
+          "date": "2026-01-26",
+          "title": "とにかく大変"
+        },
+        {
+          "name": "みこと",
+          "attribute": "女性・30代",
+          "date": "2026-01-08",
+          "title": "最初だけ面倒ですが"
+        },
+        {
+          "name": "やまやま",
+          "attribute": "男性・30代",
+          "date": "2026-01-05",
+          "title": "広告"
+        },
+        {
+          "name": "しゅん",
+          "attribute": "男性・30代",
+          "date": "2025-11-28",
+          "title": "かんたん"
+        },
+        {
+          "name": "かず",
+          "attribute": "男性・40代",
+          "date": "2025-11-25",
+          "title": "情報は古い"
+        },
+        {
+          "name": "ゴーゴー０１１８",
+          "attribute": "女性・60代",
+          "date": "2025-09-16",
+          "title": "ログインでポイント"
+        },
+        {
+          "name": "おきサンポ",
+          "attribute": "男性・40代",
+          "date": "2025-06-07",
+          "title": "放置で楽！！して稼ぐ"
+        }
+      ]
+    }
+  ],
+  "yenPerPoint": 1,
+  "yenPerPointSource": "https://www.warau.jp/help/qa/1475/"
+}

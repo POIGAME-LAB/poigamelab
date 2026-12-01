@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "game": "引っ越しペンギン",
+  "updatedAt": "2026-11-30",
+  "title": "実際の到達ペース",
+  "intro": "独立した公開記録の個別実例です。平均や達成保証ではありません。",
+  "notice": "投稿時期の案件条件・OSに差があります。日数は本人の記載どおりで、記載のない日数は推定していません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-11-30。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "completed",
+      "summary": "攻略を見ながら3日で31回達成",
+      "milestones": [
+        {
+          "day": 3,
+          "label": "31回達成（本人記載「攻略見てプレイしたら3日で31回達成」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=174284&pl=pc_categoryService"
+      ],
+      "sourceDetails": [
+        "もささ（ワラウ口コミ・女性・30代）",
+        "2026-05-07",
+        "1週目を乗り切れば楽"
+      ],
+      "postedOn": "2026-05-07",
+      "checkedAt": "2026-11-30",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "1周目はしんどいが周回ごとに楽になる。放置報酬がないため休日に一気に進めるほうがよいと記載。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "completed",
+      "summary": "クリアできた（日数は「10日目？くらい」からの記述）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "クリア（本人記載は「10日目？くらいから」進みが速くなる）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=174284&pl=pc_categoryService"
+      ],
+      "sourceDetails": [
+        "にくきゅう（ワラウ口コミ・女性・30代）",
+        "2026-05-22",
+        "簡単でした"
+      ],
+      "postedOn": "2026-05-22",
+      "checkedAt": "2026-11-30",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "1日1回30分くらいでもクリアできると思う、と記載。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "in_progress",
+      "summary": "22周回目まで進行中",
+      "milestones": [
+        {
+          "day": null,
+          "label": "22周回目（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=174284&pl=pc_categoryService"
+      ],
+      "sourceDetails": [
+        "みほ（ワラウ口コミ・女性・30代）",
+        "2026-05-11",
+        "いつものペンギンに変わったバージョン"
+      ],
+      "postedOn": "2026-05-11",
+      "checkedAt": "2026-11-30",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "金のペンギンを見つけると何もしなくても1周分稼げて楽になる。ゲーム内のポイ活で50円分を得た。"
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "in_progress",
+      "summary": "1周目に「2.3時間くらい」",
+      "milestones": [
+        {
+          "day": null,
+          "label": "1周目（本人記載は「2.3時間くらい」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=174284&pl=pc_categoryService"
+      ],
+      "sourceDetails": [
+        "わさびまん（ワラウ口コミ・男性・30代）",
+        "2026-06-08",
+        "かんたん"
+      ],
+      "postedOn": "2026-06-08",
+      "checkedAt": "2026-11-30",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "段々早くなってきたと記載。"
+    },
+    {
+      "id": "E",
+      "label": "プレイヤーE",
+      "status": "in_progress",
+      "summary": "8周目ぐらいから後半の感覚",
+      "milestones": [
+        {
+          "day": null,
+          "label": "8周目ぐらい（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=174284&pl=pc_categoryService"
+      ],
+      "sourceDetails": [
+        "にくうどん（ワラウ口コミ・男性・40代）",
+        "2026-05-29",
+        "いつものやつ"
+      ],
+      "postedOn": "2026-05-29",
+      "checkedAt": "2026-11-30",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "最初の3周ぐらいまでがしんどく、周回数が増すごとに加速すると記載。"
+    },
+    {
+      "id": "F",
+      "label": "プレイヤーF",
+      "status": "in_progress",
+      "summary": "「1ヶ月かけて」のろのろ進めた",
+      "milestones": [
+        {
+          "day": null,
+          "label": "1ヶ月かけて進行（完了の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=174284&pl=pc_categoryService"
+      ],
+      "sourceDetails": [
+        "らら（ワラウ口コミ・女性・30代）",
+        "2026-10-31",
+        "ひたすら広告を見る"
+      ],
+      "postedOn": "2026-10-31",
+      "checkedAt": "2026-11-30",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "強制ストア画面への移動から戻ると広告視聴が無かったことになることが日に数回あると記載。ゲーム内ポイ活で300円分。"
+    },
+    {
+      "id": "G",
+      "label": "プレイヤーG",
+      "status": "retired",
+      "summary": "ゲームが合わず進めるのが大変だった",
+      "milestones": [
+        {
+          "day": null,
+          "label": "進行の大変さを記載（周回数・日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=174284&pl=pc_categoryService"
+      ],
+      "sourceDetails": [
+        "くれは（ワラウ口コミ・女性・20代）",
+        "2026-05-17",
+        "ゲーム自体も私には合わず進めるのが大変で..."
+      ],
+      "postedOn": "2026-05-17",
+      "checkedAt": "2026-11-30",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "レベル上げの連打がストレスだったと記載。周回が進むと効率が上がるとも記載。"
+    }
+  ]
+}

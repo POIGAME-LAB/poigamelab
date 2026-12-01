@@ -61,6 +61,8 @@ ROOT_FILES = (
     "waterpark-boys-guide.html",
     "panda-parking-guide.html",
     "shukka-buta-guide.html",
+    "lords-mobile-guide.html",
+    "moving-penguin-guide.html",
     "data-status.html",
     "new-game-status.html",
     "existing-game-status.html",

@@ -239,6 +239,16 @@
       "enabled": true,
       "supplementalSources": [],
       "adoptedBy": "GUIDE_2026_11_28"
+    },
+    "ロードモバイル": {
+      "enabled": true,
+      "supplementalSources": [],
+      "adoptedBy": "GUIDE_2026_11_30"
+    },
+    "引っ越しペンギン": {
+      "enabled": true,
+      "supplementalSources": [],
+      "adoptedBy": "GUIDE_2026_11_30"
     }
   },
   "publication": {
