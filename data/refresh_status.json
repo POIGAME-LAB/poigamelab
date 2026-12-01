@@ -1,7 +1,7 @@
 {
   "phase": "DIRECT_COMPARISON_REFRESH_V1",
-  "startedAt": "2026-11-29T22:42:54+00:00",
-  "finishedAt": "2026-11-29T22:42:54+00:00",
+  "startedAt": "2026-12-01T06:58:05+00:00",
+  "finishedAt": "2026-12-01T06:58:05+00:00",
   "enabledGames": [
     "メメントモリ",
     "きのこ伝説",
@@ -53,10 +53,12 @@
     {
       "game": "メメントモリ",
       "returncode": 0,
-      "publishableCount": 4,
-      "collectionComplete": true,
-      "degradedReasons": [],
-      "standardConfirmed": 2,
+      "publishableCount": 2,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
@@ -471,12 +473,12 @@
     {
       "game": "LINE マジマジ：爽快魔法マージパズル",
       "returncode": 0,
-      "publishableCount": 1,
+      "publishableCount": 0,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 1,
+      "standardConfirmed": 0,
       "standardTotal": 10
     },
     {
