@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "game": "ロードモバイル",
+  "updatedAt": "2026-11-30",
+  "title": "実際の到達ペース",
+  "intro": "独立した公開記録の個別実例です。平均や達成保証ではありません。",
+  "notice": "投稿時期の案件条件・OS・課金額に差があります。日数は本人の記載どおりで、記載のない日数は推定していません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-11-30。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "completed",
+      "summary": "無課金4日でヒーロー20人達成",
+      "milestones": [
+        {
+          "day": 4,
+          "label": "ヒーロー20人達成（本人記載「無課金4日」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209050&pl=pc_categoryService"
+      ],
+      "sourceDetails": [
+        "まお（ワラウ口コミ・女性・40代）",
+        "2026-05-11",
+        "無課金4日でヒーロー20人達成。"
+      ],
+      "postedOn": "2026-05-11",
+      "checkedAt": "2026-11-30",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "20人達成時点で城Lv10。勧誘で序盤から薔薇騎士が出たと記載。限定チャレンジはクリアできなかった。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "completed",
+      "summary": "仲間20体まで「4日間くらい」で達成",
+      "milestones": [
+        {
+          "day": null,
+          "label": "仲間20体のミッション達成（本人記載は「4日間くらい」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209050&pl=pc_categoryService"
+      ],
+      "sourceDetails": [
+        "ＴＯＭＩ０８１１（ワラウ口コミ・男性・30代）",
+        "2026-05-20",
+        "簡単"
+      ],
+      "postedOn": "2026-05-20",
+      "checkedAt": "2026-11-30",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "石や加速アイテムを序盤から使ってよいと記載。最後はかなり余らせた。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "completed",
+      "summary": "20体まで3日かからないくらいで達成",
+      "milestones": [
+        {
+          "day": null,
+          "label": "20体のミッション達成（本人記載は「3日かからないくらい」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209050&pl=pc_categoryService"
+      ],
+      "sourceDetails": [
+        "まえだ（ワラウ口コミ・男性・30代）",
+        "2026-06-25",
+        "20体のミッションまでやりました。"
+      ],
+      "postedOn": "2026-06-25",
+      "checkedAt": "2026-11-30",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "無課金で短期間に届くのは20体までが限界と記載。イベントのタイミング次第とも記載。"
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "completed",
+      "summary": "無課金で20体を達成して終了",
+      "milestones": [
+        {
+          "day": null,
+          "label": "20体達成（本人記載は「5〜7日ほど」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209050&pl=pc_categoryService"
+      ],
+      "sourceDetails": [
+        "やま（ワラウ口コミ・男性・20代）",
+        "2026-08-04",
+        "無課金、キャラ20体で終わりました"
+      ],
+      "postedOn": "2026-08-04",
+      "checkedAt": "2026-11-30",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "20体を超える分は課金入手になりそうで諦めたと記載。"
+    },
+    {
+      "id": "E",
+      "label": "プレイヤーE",
+      "status": "completed",
+      "summary": "無課金で20人達成",
+      "milestones": [
+        {
+          "day": null,
+          "label": "20人達成（本人記載は「10日ほど」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209050&pl=pc_categoryService"
+      ],
+      "sourceDetails": [
+        "けいこ（ワラウ口コミ・女性・60代）",
+        "2026-02-03",
+        "無課金でも◯"
+      ],
+      "postedOn": "2026-02-03",
+      "checkedAt": "2026-11-30",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "課金キャラは人数に含まれないので注意と記載。"
+    },
+    {
+      "id": "F",
+      "label": "プレイヤーF",
+      "status": "retired",
+      "summary": "途中で断念",
+      "milestones": [
+        {
+          "day": null,
+          "label": "途中で終了（人数・日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209050&pl=pc_categoryService"
+      ],
+      "sourceDetails": [
+        "ゆう（ワラウ口コミ・男性・20代）",
+        "2026-01-18",
+        "無理、やらない方がいい"
+      ],
+      "postedOn": "2026-01-18",
+      "checkedAt": "2026-11-30",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "イベント以外で手に入るヒーローは半分ほどで、残りはイベント頼みになり難易度が高いと記載。"
+    },
+    {
+      "id": "G",
+      "label": "プレイヤーG",
+      "status": "retired",
+      "summary": "ヒーロー10人の時点でデータ連携の問題で終了",
+      "milestones": [
+        {
+          "day": null,
+          "label": "ヒーロー10人で終了（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209050&pl=pc_categoryService"
+      ],
+      "sourceDetails": [
+        "ななつの（ワラウ口コミ・男性・30代）",
+        "2026-03-29",
+        "連携したら最初からに戻されたので星1評価"
+      ],
+      "postedOn": "2026-03-29",
+      "checkedAt": "2026-11-30",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "データ連携で別アカウントが最初から作られ、連携前のアカウントに戻れず、ミッションも反映されなかったと記載。"
+    }
+  ]
+}

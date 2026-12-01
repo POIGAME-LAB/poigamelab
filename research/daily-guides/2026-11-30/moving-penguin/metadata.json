@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "game": "引っ越しペンギン",
+  "aliases": [
+    "引っ越しペンギン",
+    "引っ越しペンギン-動物育成ゲーム！放置で癒しの飼育ゲーム"
+  ],
+  "slug": "moving-penguin",
+  "title": "引っ越しペンギン ポイ活攻略｜31周の進め方と広告の付き合い方（ワラウ全6Step）",
+  "seoTitle": "引っ越しペンギン ポイ活攻略｜31周の進め方と広告の付き合い方（ワラウ全6Step）",
+  "metaDescription": "引っ越しペンギンのワラウStepUp案件を攻略。南極リセット31回までの全6Step・表示合計420pt（増額中・終了日記載なし）、周回の流れ、広告の負担、3日で届いた例と止めどきを紹介。",
+  "os": [
+    "iOS",
+    "Android"
+  ],
+  "researchDate": "2026-11-30",
+  "inputData": {
+    "candidateOrder": 4
+  },
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "moving-penguin-guide.html",
+  "canonical": "https://poigamelab.com/moving-penguin-guide.html",
+  "identity": {
+    "developer": "EAGLE, K.K.",
+    "appStoreId": "1638043866",
+    "androidPackage": "com.eagle_developers.penguin",
+    "advertiserOnOfferPage": "EAGLE, K.K."
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "pointId": "174282",
+      "offerKey": "warau:174282",
+      "kind": "stepup",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=174282",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 420,
+      "temporaryIncrease": {
+        "regularPt": 265,
+        "increasedPt": 420,
+        "until": null,
+        "endDateStated": false
+      },
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "南極のリセット数1回(周回数1)クリア",
+          "rewardPt": 75,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "南極のリセット数3回(周回数3)クリア",
+          "rewardPt": 75,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "南極のリセット数5回(周回数5)クリア",
+          "rewardPt": 35,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "南極のリセット数11回(周回数11)クリア",
+          "rewardPt": 35,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "南極のリセット数21回(周回数21)クリア",
+          "rewardPt": 80,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "南極のリセット数31回(周回数31)クリア",
+          "rewardPt": 120,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 420,
+      "verifiedAt": "2026-11-30T03:12:50+00:00",
+      "sumIsNotPredictedEarnings": true
+    },
+    {
+      "site": "warau",
+      "pointId": "174284",
+      "offerKey": "warau:174284",
+      "kind": "stepup",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=174284",
+      "os": "Android",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 420,
+      "temporaryIncrease": {
+        "regularPt": 265,
+        "increasedPt": 420,
+        "until": null,
+        "endDateStated": false
+      },
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "南極のリセット数1回(周回数1)クリア",
+          "rewardPt": 75,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "南極のリセット数3回(周回数3)クリア",
+          "rewardPt": 75,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "南極のリセット数5回(周回数5)クリア",
+          "rewardPt": 35,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "南極のリセット数11回(周回数11)クリア",
+          "rewardPt": 35,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "南極のリセット数21回(周回数21)クリア",
+          "rewardPt": 80,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "南極のリセット数31回(周回数31)クリア",
+          "rewardPt": 120,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 420,
+      "verifiedAt": "2026-11-30T03:12:46+00:00",
+      "sumIsNotPredictedEarnings": true
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "増額（265pt→420pt）の終了日は案件ページに記載がない",
+    "ワラウの案件ページにアプリIDの記載はなく、広告主EAGLE, K.K.とストアの提供元の一致で同定した",
+    "ワラウ口コミは投稿時期の案件条件で書かれており、今回の6Stepと条件が異なる可能性がある",
+    "アメフリ・ハピタスなど他サイトの案件は確認していない",
+    "31周到達の日数つき記録は直近1年では1件のみ"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "game": "ロードモバイル",
+  "aliases": [
+    "ロードモバイル",
+    "ロードモバイル: オンラインキングダム戦略戦争RPG",
+    "Lords Mobile"
+  ],
+  "slug": "lords-mobile",
+  "title": "ロードモバイル ポイ活攻略｜ヒーロー20人までの進め方と課金Stepの扱い（ワラウ全9Step）",
+  "seoTitle": "ロードモバイル ポイ活攻略｜ヒーロー20人までの進め方と課金Stepの扱い（ワラウ全9Step）",
+  "metaDescription": "ロードモバイルのワラウStepUp案件を攻略。ヒーロー5〜40人の全9Step・表示合計9,800pt、課金Stepの内訳、冒険モードのエリート周回、無課金20人までの実例と止めどきを紹介。",
+  "os": [
+    "Android"
+  ],
+  "researchDate": "2026-11-30",
+  "inputData": {
+    "candidateOrder": 3
+  },
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "lords-mobile-guide.html",
+  "canonical": "https://poigamelab.com/lords-mobile-guide.html",
+  "identity": {
+    "developer": "IGG SINGAPORE PTE. LTD.（App Store）／IGG.COM（Google Play）",
+    "appStoreId": "1071976327",
+    "androidPackage": "com.igg.android.lordsmobile",
+    "advertiserOnOfferPage": "IGG.COM"
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "pointId": "209050",
+      "offerKey": "warau:209050",
+      "kind": "stepup",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209050",
+      "os": "Android",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 9800,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "「守護騎士」と「デスハンター」とは別に5人のヒーローを入手する",
+          "rewardPt": 60,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "「守護騎士」と「デスハンター」とは別に10人のヒーローを入手する",
+          "rewardPt": 200,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "「守護騎士」と「デスハンター」とは別に14人のヒーローを入手する",
+          "rewardPt": 380,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "一括で任意の4.99USD(800円)のアイテムを購入",
+          "rewardPt": 400,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "「守護騎士」と「デスハンター」とは別に20人のヒーローを入手する",
+          "rewardPt": 660,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "【高難易度】「守護騎士」と「デスハンター」とは別に26人のヒーローを入手する",
+          "rewardPt": 1150,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "一括で任意の19.99USD(3200円)のアイテムを購入",
+          "rewardPt": 1650,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "【高難易度】「守護騎士」と「デスハンター」とは別に32人のヒーローを入手する",
+          "rewardPt": 2100,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "【高難易度】「守護騎士」と「デスハンター」とは別に40人のヒーローを入手する",
+          "rewardPt": 3200,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 7750,
+      "verifiedAt": "2026-11-30T03:12:30+00:00",
+      "sumIsNotPredictedEarnings": true
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "ワラウのiOS案件（208988・208986）は公開ページが表示できず、条件・金額を確認できていない。モッピーのiOS案件はStepUpの内訳が公開されておらず根拠に使っていない",
+    "ワラウ口コミは投稿時期の案件条件で書かれており、今回の9Stepと条件が異なる可能性がある",
+    "ワラウの案件ページにアプリIDの記載はなく、広告主IGG.COMとGoogle Playの提供元の一致で同定した",
+    "達成率・平均日数はワラウ運営側の記事の紹介で、算出方法は確認できていない"
+  ]
+}
