@@ -699,7 +699,13 @@
       .trim();
   }
 
-  async function loadCoverageCandidates() {
+  async function loadCoverageCandidates(options = {}) {
+    // data/comparison_candidate_queue.json is archived in Cloudflare R2 and
+    // intentionally excluded from the public GitHub Pages artifact. Avoid
+    // issuing a guaranteed 404 request on public game pages unless opted in.
+    if (options.enableFetch !== true) {
+      return { available: false, checkedAt: "", items: [] };
+    }
     try {
       const payload = await fetchJson("data/comparison_candidate_queue.json");
       const safeEnvelope = payload?.candidateOnly === true
