@@ -1,7 +1,7 @@
 {
   "phase": "DIRECT_COMPARISON_REFRESH_V1",
-  "startedAt": "2026-12-01T06:58:05+00:00",
-  "finishedAt": "2026-12-01T06:58:05+00:00",
+  "startedAt": "2026-12-01T17:22:11+00:00",
+  "finishedAt": "2026-12-01T17:22:11+00:00",
   "enabledGames": [
     "メメントモリ",
     "きのこ伝説",
@@ -47,7 +47,9 @@
     "プリケツにゃー！放置で育成☆プリケツ猫（IGNITION M）",
     "ウォーターパークボーイズ（WaterPark Boys）",
     "出荷ぶた",
-    "パンダパーキング（Panda Parking）"
+    "パンダパーキング（Panda Parking）",
+    "ロードモバイル",
+    "引っ越しペンギン"
   ],
   "results": [
     {
@@ -519,6 +521,26 @@
         "comparison_sources_below_minimum"
       ],
       "standardConfirmed": 0,
+      "standardTotal": 10
+    },
+    {
+      "game": "ロードモバイル",
+      "returncode": 0,
+      "publishableCount": 0,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 1,
+      "standardTotal": 10
+    },
+    {
+      "game": "引っ越しペンギン",
+      "returncode": 0,
+      "publishableCount": 0,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 4,
       "standardTotal": 10
     }
   ],
