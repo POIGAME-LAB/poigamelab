@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "game": "Sand Loop：砂の仕分けパズル",
+  "aliases": [
+    "Sand Loop",
+    "Sand Loop：砂の仕分けパズル"
+  ],
+  "slug": "sand-loop",
+  "title": "Sand Loop ポイ活攻略｜レベル100・250・500の到達日数と30日の進め方",
+  "seoTitle": "Sand Loop ポイ活攻略｜レベル100・250・500の到達日数と30日の進め方",
+  "metaDescription": "Sand Loop（砂の仕分けパズル）のワラウStepUp案件（iOS・全14Step・8,350pt）を攻略。レベル100に2日で届いた口コミ、250・500の壁、30日でレベル1000が厳しい理由、課金Stepの注意点を紹介。",
+  "os": [
+    "iOS"
+  ],
+  "researchDate": "2026-12-03",
+  "inputData": {
+    "contentQueueCheckedAt": "2026-12-02T22:42:12+00:00",
+    "monitorCheckedAt": "2026-12-02T22:42:12+00:00",
+    "candidateOrder": 6
+  },
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "sand-loop-guide.html",
+  "canonical": "https://poigamelab.com/sand-loop-guide.html",
+  "identity": {
+    "developer": "Voodoo",
+    "appStoreId": "6754363534",
+    "androidPackage": null,
+    "advertiserOnOfferPage": "VOODOO"
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "pointId": "208005",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208005",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 8350,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "レベル5クリア",
+          "rewardPt": 10,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル25クリア",
+          "rewardPt": 20,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル50クリア",
+          "rewardPt": 35,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル100クリア",
+          "rewardPt": 50,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル250クリア",
+          "rewardPt": 120,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル500クリア",
+          "rewardPt": 300,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル750クリア",
+          "rewardPt": 500,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル1000クリア",
+          "rewardPt": 950,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル1250クリア",
+          "rewardPt": 1900,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル1500クリア",
+          "rewardPt": 3000,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "初回課金",
+          "rewardPt": 140,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "3回目課金",
+          "rewardPt": 270,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "5回目課金",
+          "rewardPt": 415,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "「NO ADS BUNDLE」を購入",
+          "rewardPt": 640,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 6885,
+      "verifiedAt": "2026-12-03T03:16:53+00:00",
+      "sumIsNotPredictedEarnings": true
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "課金Stepの購入金額は案件ページに記載がない",
+    "レベル750以上に届いた記録は確認できていない",
+    "案件ページの対象OSはiOS。Android案件は確認していない"
+  ],
+  "offerRecheckedAt": "2026-12-03"
+}

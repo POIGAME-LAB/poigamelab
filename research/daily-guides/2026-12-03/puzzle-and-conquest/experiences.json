@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "game": "パズル＆コンクエスト",
+  "updatedAt": "2026-12-03",
+  "title": "実際の到達ペース",
+  "intro": "独立した公開記録の個別実例です。平均や達成保証ではありません。",
+  "notice": "投稿時期・案件条件・課金額に差があります。日数は本人の記載どおりで、記載のない日数は推定していません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-03。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "completed",
+      "summary": "一週間で城Lv15、城Lv22には1か月手前に到達",
+      "milestones": [
+        {
+          "day": 7,
+          "label": "城Lv15"
+        },
+        {
+          "day": null,
+          "label": "城Lv22（1か月手前と記載）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209213"
+      ],
+      "sourceDetails": [
+        "グリゴリ（ワラウ口コミ・男性30代）",
+        "2026-02-21",
+        "一週間で城Lv15、城Lv22には1か月手前に到達"
+      ],
+      "postedOn": "2026-02-21",
+      "checkedAt": "2026-12-03",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "日数の記載は「1か月手前」のため数値にしていない。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "completed",
+      "summary": "無課金で期限の1日前に城Lv22着工、撤退",
+      "milestones": [
+        {
+          "day": null,
+          "label": "城Lv22着工（期限の1日前と記載）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209213"
+      ],
+      "sourceDetails": [
+        "まお（ワラウ口コミ・女性40代）",
+        "2026-11-17",
+        "無課金で期限の1日前に城Lv22着工、撤退"
+      ],
+      "postedOn": "2026-11-17",
+      "checkedAt": "2026-12-03",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "前提条件は3日ほど前に満たしたが資材（鋼材）が不足したと記載。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "completed",
+      "summary": "無課金で城Lv22まで達成",
+      "milestones": [
+        {
+          "day": null,
+          "label": "城Lv22（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209213"
+      ],
+      "sourceDetails": [
+        "にゃんこくん（ワラウ口コミ・女性30代）",
+        "2026-09-26",
+        "無課金で城Lv22まで達成"
+      ],
+      "postedOn": "2026-09-26",
+      "checkedAt": "2026-12-03",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "資材が足りなくなるため集め、強い同盟に入るとよいと記載。"
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "retired",
+      "summary": "城Lv21まで",
+      "milestones": [
+        {
+          "day": null,
+          "label": "城Lv21（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209213"
+      ],
+      "sourceDetails": [
+        "みほ（ワラウ口コミ・女性30代）",
+        "2026-05-07",
+        "城Lv21まで"
+      ],
+      "postedOn": "2026-05-07",
+      "checkedAt": "2026-12-03",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "活発なクランでデイリーとスタミナ消費をコツコツ行った。クランの追い出しがあったと記載。"
+    },
+    {
+      "id": "E",
+      "label": "プレイヤーE",
+      "status": "completed",
+      "summary": "城Lv23あたりまで",
+      "milestones": [
+        {
+          "day": null,
+          "label": "城Lv23あたり（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209213"
+      ],
+      "sourceDetails": [
+        "りんね（ワラウ口コミ・女性40代）",
+        "2026-01-10",
+        "城Lv23あたりまで"
+      ],
+      "postedOn": "2026-01-10",
+      "checkedAt": "2026-12-03",
+      "platform": null,
+      "paymentStatus": "paid",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ゆっくりのペース。「ルシファー購入」のミッションを把握せず安いものを買ったと記載。"
+    }
+  ]
+}
