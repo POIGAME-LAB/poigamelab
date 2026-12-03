@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "game": "Sand Loop：砂の仕分けパズル",
+  "updatedAt": "2026-12-03",
+  "title": "実際の到達ペース",
+  "intro": "独立した公開記録の個別実例です。平均や達成保証ではありません。",
+  "notice": "投稿時期・課金額に差があります。日数は本人の記載どおりで、記載のない日数は推定していません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-03。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "completed",
+      "summary": "無課金で2日目にLv100達成",
+      "milestones": [
+        {
+          "day": 2,
+          "label": "Lv100"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208005"
+      ],
+      "sourceDetails": [
+        "あか（ワラウ口コミ・女性40代）",
+        "2026-07-05",
+        "無課金で2日目にLv100達成"
+      ],
+      "postedOn": "2026-07-05",
+      "checkedAt": "2026-12-03",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "30日でLv1000は一日中自由な時間がないと無理と記載。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "retired",
+      "summary": "2日目にLv100、5日目にLv187まで進んで撤退",
+      "milestones": [
+        {
+          "day": 2,
+          "label": "Lv100"
+        },
+        {
+          "day": 5,
+          "label": "Lv187"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208005"
+      ],
+      "sourceDetails": [
+        "憂哉（ワラウ口コミ・女性30代）",
+        "2026-07-01",
+        "2日目にLv100、5日目にLv187まで進んで撤退"
+      ],
+      "postedOn": "2026-07-01",
+      "checkedAt": "2026-12-03",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ヘルプアイテムとコインの不足でLv1000は無理と判断。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "in_progress",
+      "summary": "初日にLv80、2日でLv100",
+      "milestones": [
+        {
+          "day": 1,
+          "label": "Lv80"
+        },
+        {
+          "day": 2,
+          "label": "Lv100"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208005"
+      ],
+      "sourceDetails": [
+        "ゆきんこ（ワラウ口コミ・女性40代）",
+        "2026-11-09",
+        "初日にLv80、2日でLv100"
+      ],
+      "postedOn": "2026-11-09",
+      "checkedAt": "2026-12-03",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "できるところまで続けると記載。"
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "completed",
+      "summary": "Lv250まで、合計プレイ時間22時間",
+      "milestones": [
+        {
+          "day": null,
+          "label": "Lv250（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208005"
+      ],
+      "sourceDetails": [
+        "えなり（ワラウ口コミ・女性30代）",
+        "2026-11-03",
+        "Lv250まで、合計プレイ時間22時間"
+      ],
+      "postedOn": "2026-11-03",
+      "checkedAt": "2026-12-03",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "合計プレイ時間は本人が22時間と記載。後半はアイテムを何個も使わないとクリアできない面があった。"
+    },
+    {
+      "id": "E",
+      "label": "プレイヤーE",
+      "status": "completed",
+      "summary": "期限内はLv200あたり",
+      "milestones": [
+        {
+          "day": null,
+          "label": "Lv200あたり（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208005"
+      ],
+      "sourceDetails": [
+        "かかぽ（ワラウ口コミ・女性40代）",
+        "2026-11-10",
+        "期限内はLv200あたり"
+      ],
+      "postedOn": "2026-11-10",
+      "checkedAt": "2026-12-03",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "まったりプレイ。期限後も続けていると記載。"
+    },
+    {
+      "id": "F",
+      "label": "プレイヤーF",
+      "status": "completed",
+      "summary": "Lv500までクリア",
+      "milestones": [
+        {
+          "day": null,
+          "label": "Lv500（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208005"
+      ],
+      "sourceDetails": [
+        "よしゅめ（ワラウ口コミ・女性40代）",
+        "2026-05-26",
+        "Lv500までクリア"
+      ],
+      "postedOn": "2026-05-26",
+      "checkedAt": "2026-12-03",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "難しいレベルは動画を参考にしたと記載。"
+    }
+  ]
+}

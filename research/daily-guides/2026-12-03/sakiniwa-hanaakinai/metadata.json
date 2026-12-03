@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "game": "咲庭 ~ひとりの花商い~",
+  "aliases": [
+    "咲庭～ひとりの花商い～",
+    "咲庭"
+  ],
+  "slug": "sakiniwa-hanaakinai",
+  "title": "咲庭 ひとりの花商い ポイ活攻略｜レベル33・38・42の到達日数と30日の進め方",
+  "seoTitle": "咲庭 ひとりの花商い ポイ活攻略｜レベル33・38・42の到達日数と30日の進め方",
+  "metaDescription": "咲庭 ~ひとりの花商い~のワラウStepUp案件（iOS・全9Step・5,310pt）を攻略。レベル27〜40の到達日数の口コミ、30日期限でレベル42が厳しい理由、注文の稼ぎ方、課金の損得を紹介。",
+  "os": [
+    "iOS"
+  ],
+  "researchDate": "2026-12-03",
+  "inputData": {
+    "contentQueueCheckedAt": "2026-12-02T22:42:12+00:00",
+    "monitorCheckedAt": "2026-12-02T22:42:12+00:00",
+    "candidateOrder": 5
+  },
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "sakiniwa-hanaakinai-guide.html",
+  "canonical": "https://poigamelab.com/sakiniwa-hanaakinai-guide.html",
+  "identity": {
+    "developer": "MODO PTE. LTD.（iOS）／Modo Global（Android）",
+    "appStoreId": "6757412477",
+    "androidPackage": "com.jxhyjp.official",
+    "advertiserOnOfferPage": "Modo Global"
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "pointId": "207683",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207683",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 5310,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "ユーザーレベル17到達",
+          "rewardPt": 10,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ユーザーレベル23到達",
+          "rewardPt": 30,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ゲーム内課金累計180円",
+          "rewardPt": 80,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ユーザーレベル27到達",
+          "rewardPt": 70,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ユーザーレベル30到達",
+          "rewardPt": 150,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ユーザーレベル33到達",
+          "rewardPt": 320,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ゲーム内課金累計3500円",
+          "rewardPt": 1800,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ユーザーレベル38到達",
+          "rewardPt": 650,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ユーザーレベル42到達",
+          "rewardPt": 2200,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 3430,
+      "verifiedAt": "2026-12-03T03:14:47+00:00",
+      "sumIsNotPredictedEarnings": true
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "ワラウ口コミの多くは期限60日・最終レベル45だった時期の投稿で、現在の30日・レベル42の条件とは異なる",
+    "30日以内にレベル38・42へ届いた記録は確認できていない",
+    "案件ページの対象OSはiOS。Android案件は確認していない"
+  ],
+  "offerRecheckedAt": "2026-12-03"
+}
