@@ -1,7 +1,7 @@
 {
   "phase": "DIRECT_COMPARISON_REFRESH_V1",
-  "startedAt": "2026-12-02T22:42:12+00:00",
-  "finishedAt": "2026-12-02T22:42:12+00:00",
+  "startedAt": "2026-12-03T18:16:47+00:00",
+  "finishedAt": "2026-12-03T18:16:47+00:00",
   "enabledGames": [
     "メメントモリ",
     "きのこ伝説",
@@ -403,11 +403,9 @@
       "game": "モーマンタイム",
       "returncode": 0,
       "publishableCount": 2,
-      "collectionComplete": false,
-      "degradedReasons": [
-        "comparison_sources_below_minimum"
-      ],
-      "standardConfirmed": 1,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 2,
       "standardTotal": 10
     },
     {
