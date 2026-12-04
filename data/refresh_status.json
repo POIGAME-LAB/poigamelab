@@ -1,7 +1,7 @@
 {
   "phase": "DIRECT_COMPARISON_REFRESH_V1",
-  "startedAt": "2026-12-03T18:16:47+00:00",
-  "finishedAt": "2026-12-03T18:16:47+00:00",
+  "startedAt": "2026-12-04T23:19:08+00:00",
+  "finishedAt": "2026-12-04T23:19:08+00:00",
   "enabledGames": [
     "メメントモリ",
     "きのこ伝説",
@@ -179,12 +179,12 @@
     {
       "game": "クロンダイクの冒険",
       "returncode": 0,
-      "publishableCount": 2,
+      "publishableCount": 0,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 1,
+      "standardConfirmed": 0,
       "standardTotal": 10
     },
     {
@@ -402,7 +402,7 @@
     {
       "game": "モーマンタイム",
       "returncode": 0,
-      "publishableCount": 2,
+      "publishableCount": 3,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 2,
@@ -451,7 +451,7 @@
     {
       "game": "ラストアサイラム：プレイグ",
       "returncode": 0,
-      "publishableCount": 4,
+      "publishableCount": 3,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 2,
