@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "game": "グルメ・ジャーニー",
+  "updatedAt": "2026-12-07",
+  "title": "実際の到達ペース",
+  "notice": "投稿時期の案件条件・サイト・課金額に差があります。日数は本人の記載どおりで、記載のない日数は推定していません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-07。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "completed",
+      "summary": "9日でレベル40到達",
+      "milestones": [
+        {
+          "day": 9,
+          "label": "Lv40（モッピー経由・20日以内）"
+        }
+      ],
+      "sources": [
+        "https://gmogra.com/entry/2026/07/18/132439"
+      ],
+      "sourceDetails": [
+        "gmogra（ぐもぐら）",
+        "2026-07-18",
+        "9日でレベル40到達"
+      ],
+      "postedOn": "2026-07-18",
+      "checkedAt": "2026-12-07",
+      "platform": null,
+      "paymentStatus": "paid",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "課金あり、金額の記載なし。「全て黒字だったので課金しました」と記載。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "completed",
+      "summary": "17日で全成果地点を達成",
+      "milestones": [
+        {
+          "day": 1,
+          "label": "Lv12"
+        },
+        {
+          "day": 3,
+          "label": "Lv22"
+        },
+        {
+          "day": 17,
+          "label": "全成果地点達成"
+        }
+      ],
+      "sources": [
+        "https://diary.re-search-365.com/gourmet-journey/"
+      ],
+      "sourceDetails": [
+        "みるこ（気ままな40代ひとり暮らし日記）",
+        "2026-05-19",
+        "17日で全成果地点を達成"
+      ],
+      "postedOn": "2026-05-19",
+      "checkedAt": "2026-12-07",
+      "platform": null,
+      "paymentStatus": "paid",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "モッピー経由。課金あり、合計金額の記載なし。更新日は2026-10-04。 実プレイ時間は本人が約48時間と記載。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "completed",
+      "summary": "無課金で16日で達成",
+      "milestones": [
+        {
+          "day": 16,
+          "label": "達成（到達レベルの記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202094"
+      ],
+      "sourceDetails": [
+        "たいゆい（ワラウ口コミ・女性30代）",
+        "2026-11-16",
+        "無課金で16日で達成"
+      ],
+      "postedOn": "2026-11-16",
+      "checkedAt": "2026-12-07",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "見出しは「マージ系が好きな人はぜひ！」。"
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "completed",
+      "summary": "9日でクリア",
+      "milestones": [
+        {
+          "day": 9,
+          "label": "クリア（到達レベルの記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202094"
+      ],
+      "sourceDetails": [
+        "グッシュ（ワラウ口コミ・男性30代）",
+        "2026-11-22",
+        "9日でクリア"
+      ],
+      "postedOn": "2026-11-22",
+      "checkedAt": "2026-12-07",
+      "platform": null,
+      "paymentStatus": "paid",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "800円と1,600円の課金をしたと記載。見出しは「おすすめだけど疲れた」。"
+    },
+    {
+      "id": "E",
+      "label": "プレイヤーE",
+      "status": "completed",
+      "summary": "無課金13日で40レベル",
+      "milestones": [
+        {
+          "day": 13,
+          "label": "Lv40（本人記載）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202094"
+      ],
+      "sourceDetails": [
+        "赤い眼鏡（ワラウ口コミ・女性70代）",
+        "2026-12-01",
+        "無課金13日で40レベル"
+      ],
+      "postedOn": "2026-12-01",
+      "checkedAt": "2026-12-07",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "本文で課金やアイテムの使用にも触れており、金額の記載なし。"
+    },
+    {
+      "id": "F",
+      "label": "プレイヤーF",
+      "status": "retired",
+      "summary": "期限内に目標へ届かず",
+      "milestones": [
+        {
+          "day": null,
+          "label": "期限内に目標へ届かず（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202094"
+      ],
+      "sourceDetails": [
+        "もこたん（ワラウ口コミ・女性20代）",
+        "2026-12-02",
+        "ギリギリ目標まで届かなかった"
+      ],
+      "postedOn": "2026-12-02",
+      "checkedAt": "2026-12-07",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "攻略を見ても「ギリギリ目標まで届きませんでした」と記載。日数・到達レベル・課金の記載なし。"
+    }
+  ],
+  "intro": "独立した公開記録の個別実例です。達成保証ではありません。"
+}

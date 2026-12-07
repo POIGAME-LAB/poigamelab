@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-07",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "ワラウ Android案件202094",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202094",
+      "type": "point_site",
+      "checkedAt": "2026-12-07",
+      "bodyConfirmed": true,
+      "claims": [
+        "全8Step・表示合計9,250pt（通常8,800ptから増額、2026年12月07日まで）、期限はインストール日から20日以内",
+        "課金Step3件（800円以上1,600円未満・1,600円以上3,200円未満・レベル40到達後3,200円以上）",
+        "獲得対象外条件・あんしん保証（インストール日から25日以内）"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-07T03:12:24+00:00",
+      "responseSha256": "03a1f48c72d177f5bd15be2429f349ae18db45078be805014661c8822a960769"
+    },
+    {
+      "id": "M2",
+      "title": "ワラウ iOS案件202093",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202093",
+      "type": "point_site",
+      "checkedAt": "2026-12-07",
+      "bodyConfirmed": true,
+      "claims": [
+        "全8Step・表示合計9,250pt（通常8,800ptから増額、2026年12月07日まで）、期限はインストール日から20日以内",
+        "iOSのトラッキング関連の獲得対象外条件",
+        "広告主Century Games PTE. LTD."
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-07T03:12:37+00:00",
+      "responseSha256": "da5f596a161ca4e9f630b78a9cba9fd5f0ab56e4f0d838049664cbf3975b5a41"
+    },
+    {
+      "id": "M3",
+      "title": "App Store グルメ・ジャーニー（Century Games）",
+      "url": "https://apps.apple.com/jp/app/id6471045672",
+      "type": "official",
+      "checkedAt": "2026-12-07",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名「グルメ・ジャーニー ～マージで見つける秘密のレシピ～」、開発元Century Games Pte. Ltd.、アプリID 6471045672",
+        "同じ食材を重ねて新しい料理に進化させるマージパズル、アプリ内購入あり、年齢制限欄に広告"
+      ]
+    },
+    {
+      "id": "M4",
+      "title": "Google Play グルメ・ジャーニー（Century Games）",
+      "url": "https://play.google.com/store/apps/details?id=com.fatmerge.global",
+      "type": "official",
+      "checkedAt": "2026-12-07",
+      "bodyConfirmed": true,
+      "claims": [
+        "パッケージcom.fatmerge.global、提供元Century Games PTE. LTD.",
+        "「広告が表示されます」「アプリ内購入あり」の表示"
+      ]
+    },
+    {
+      "id": "M5",
+      "title": "ワラウ案件ページの口コミ（複数投稿者）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202094",
+      "type": "player",
+      "checkedAt": "2026-12-07",
+      "bodyConfirmed": true,
+      "claims": [
+        "2026-11-16以降の口コミから採用した投稿（たいゆい・グッシュ・赤い眼鏡・もこたん）"
+      ],
+      "individualSourceDetailsRequired": true,
+      "reviewIndexFile": "research/daily-guides/2026-12-07/evidence/gourmet-journey-offers.json"
+    },
+    {
+      "id": "M6",
+      "title": "gmogra・グルメ・ジャーニー レベル40到達",
+      "url": "https://gmogra.com/entry/2026/07/18/132439",
+      "type": "player",
+      "checkedAt": "2026-12-07",
+      "bodyConfirmed": true,
+      "claims": [
+        "2026-07-18の記事。モッピー経由、20日以内、9日でレベル40到達、課金あり（金額記載なし）",
+        "進行システム（コイン・ツール、建物購入で経験値、宝石ボックス、万能アイテム、後半のスポナー）"
+      ],
+      "publishedOn": "2026-07-18"
+    },
+    {
+      "id": "M7",
+      "title": "気ままな40代ひとり暮らし日記・グルメ・ジャーニー",
+      "url": "https://diary.re-search-365.com/gourmet-journey/",
+      "type": "player",
+      "checkedAt": "2026-12-07",
+      "bodyConfirmed": true,
+      "claims": [
+        "2026-05-19投稿（2026-10-04更新）。モッピー経由、17日で全成果地点達成、実プレイ約48時間、課金あり",
+        "1日目レベル12、3日目レベル22、エナジー2分で1回復・上限100"
+      ],
+      "publishedOn": "2026-05-19"
+    },
+    {
+      "id": "M8",
+      "title": "ワラウポイント換算",
+      "url": "https://www.warau.jp/help/qa/1475/",
+      "type": "official",
+      "checkedAt": "2026-12-07",
+      "bodyConfirmed": true,
+      "claims": [
+        "1pt＝1円"
+      ]
+    }
+  ],
+  "retrievalNote": "案件ページは2026-12-07にscripts/daily_guide_evidence.pyで取得。口コミ本文はリポジトリへ複製せず索引のみ保存。ワラウ案件208435・208436は閲覧不可で根拠にしていない。",
+  "editorialInferences": "編集部の計算・判断は本文で[編集部計算]／[編集部判断]と明示。自己申告の記録とは区別。"
+}

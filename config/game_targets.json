@@ -327,6 +327,13 @@
       "known_urls_by_source": {
         "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=174282", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=174284", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=174284&pl=pc_categoryService"]
       }
+    },
+    {
+      "game": "グルメ・ジャーニー",
+      "aliases": ["グルメ・ジャーニー", "グルメジャーニー", "グルメ・ジャーニー ～マージで見つける秘密のレシピ～"],
+      "known_urls_by_source": {
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=202093", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202094"]
+      }
     }
   ]
 }

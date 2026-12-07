@@ -63,6 +63,7 @@ ROOT_FILES = (
     "shukka-buta-guide.html",
     "lords-mobile-guide.html",
     "moving-penguin-guide.html",
+    "gourmet-journey-guide.html",
     "data-status.html",
     "new-game-status.html",
     "existing-game-status.html",
