@@ -1,0 +1,317 @@
+{
+  "schemaVersion": 1,
+  "productionDate": "2026-12-03",
+  "timezone": "Asia/Tokyo",
+  "inputs": {
+    "monitorCheckedAt": "2026-12-02T22:42:12Z",
+    "checkedDateJst": "2026-12-03",
+    "mainCommit": "see git",
+    "candidatesFile": "research/daily-guides/2026-12-03/candidates.json",
+    "triageFile": "research/daily-guides/2026-12-03/triage.json"
+  },
+  "dedupe": {
+    "openPullRequestsChecked": [
+      "#354",
+      "#351",
+      "#344",
+      "#339",
+      "#289"
+    ],
+    "remoteBranchGuidePagesScanned": true,
+    "notionControlRoomChecked": false
+  },
+  "targetMax": 5,
+  "completedCount": 5,
+  "reviewedCount": 22,
+  "publicationAuthorized": false,
+  "decisions": [
+    {
+      "game": "ハローキティ：マイドリームストア",
+      "decision": "completed",
+      "slug": "hello-kitty-my-dream-store",
+      "reason": "ワラウiOS207560・Android207563（全5Step・1,870pt・30日以内、課金Step1件）を当日取得で確認。直近1年以内の独立したワラウ口コミ6名（17〜22日でLv60、Lv40で断念など）。ストアはACTGames（iOS 6736896540／com.actgames.HelloKittyMDS）。Lv85到達の記録はなく、本文で明記。",
+      "playerSearch": {
+        "queries": [
+          "ハローキティ マイドリームストア ポイ活 達成 日数",
+          "ワラウ口コミ（案件207563・88件）",
+          "ワラウ攻略記事 hello-kitty-60"
+        ],
+        "recordsFound": 6,
+        "independentPlayers": 6,
+        "note": "件数は記事に採用した記録の数（口コミ全体の件数ではない）"
+      }
+    },
+    {
+      "game": "Wood Block Jam",
+      "decision": "completed",
+      "slug": "wood-block-jam",
+      "reason": "ワラウAndroid198443（全6Step・880pt）を当日取得で確認。直近1年以内の独立したワラウ口コミ6名（5日でLv100、Lv500到達3件は日数なし、期間内にLv500届かず1件）。ストアはUNICO STUDIO（iOS 6742648678／net.happywit.wood.block.jam）。アメフリ130844（1000レベル到達）は別案件で同一ゲームのため本記事に含めず。",
+      "playerSearch": {
+        "queries": [
+          "Wood Block Jam ポイ活 案件 達成 レベル 日数",
+          "ワラウ口コミ（案件198443・22件）"
+        ],
+        "recordsFound": 6,
+        "independentPlayers": 6,
+        "note": "件数は記事に採用した記録の数（口コミ全体の件数ではない）"
+      }
+    },
+    {
+      "game": "パズル＆コンクエスト",
+      "decision": "completed",
+      "slug": "puzzle-and-conquest",
+      "reason": "ワラウiOS209213（全15Step・24,460pt）を当日取得で確認。直近1年以内の独立したワラウ口コミ5名（城Lv22まで無課金到達2名ほか、25以上の到達記録なし）。ストアはApp Store「Puzzles & Conquest」（1485209615、説明文に37GAMES記載）。日数つきの記録は城Lv15の1件のみで、本文で明記。",
+      "playerSearch": {
+        "queries": [
+          "パズル＆コンクエスト ポイ活 案件 達成 日数",
+          "ワラウ口コミ（案件209213・60件）"
+        ],
+        "recordsFound": 5,
+        "independentPlayers": 5,
+        "note": "件数は記事に採用した記録の数（口コミ全体の件数ではない）"
+      }
+    },
+    {
+      "game": "咲庭 ~ひとりの花商い~",
+      "decision": "completed",
+      "slug": "sakiniwa-hanaakinai",
+      "reason": "ワラウiOS207683（全9Step・5,310pt・30日以内）を当日取得で確認。直近1年以内の独立したワラウ口コミ6名（Lv27を5〜6日、Lv40を40〜54日など。多くは期限60日・最終Lv45の時期の記録）。ストアはMODO PTE. LTD.（iOS 6757412477）／Modo Global（com.jxhyjp.official）。30日以内のLv38・42到達記録なし、本文で明記。",
+      "playerSearch": {
+        "queries": [
+          "咲庭 ひとりの花商い ポイ活 達成",
+          "咲庭 Modo Global App Store Google Play",
+          "ワラウ口コミ（案件207683・14件）"
+        ],
+        "recordsFound": 6,
+        "independentPlayers": 6,
+        "note": "件数は記事に採用した記録の数（口コミ全体の件数ではない）"
+      }
+    },
+    {
+      "game": "Sand Loop",
+      "decision": "completed",
+      "slug": "sand-loop",
+      "reason": "ワラウiOS208005（全14Step・8,350pt）を当日取得で確認。直近1年以内の独立したワラウ口コミ6名（Lv100まで2日が3件、Lv250・500の記録は日数なし）。ストアはVoodoo（iOS 6754363534）。Lv750以上の記録なし、本文で明記。",
+      "playerSearch": {
+        "queries": [
+          "Sand Loop ポイ活 達成 日数",
+          "ワラウ口コミ（案件208005・35件）"
+        ],
+        "recordsFound": 6,
+        "independentPlayers": 6,
+        "note": "件数は記事に採用した記録の数（口コミ全体の件数ではない）"
+      }
+    },
+    {
+      "game": "Gear Fight!",
+      "decision": "held",
+      "reason": "ワラウ208930の口コミ4名はステージ20での断念・強制広告・データ消失などで、条件到達と日数を書いた記録がない。",
+      "playerSearch": {
+        "queries": [
+          "Gear Fight! ポイ活 案件 達成 日数",
+          "ワラウ口コミ（案件208930・10件）"
+        ],
+        "recordsFound": 4,
+        "independentPlayers": 4
+      }
+    },
+    {
+      "game": "モーリーオンライン",
+      "decision": "held",
+      "reason": "モッピー159009（単一条件）は読めたが、実プレイヤーの到達記録が検索で見つからない（検索1回）。",
+      "playerSearch": {
+        "queries": [
+          "モーリーオンライン ポイ活 達成 日数 口コミ"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "ナムコオンラインクレーン",
+      "decision": "held",
+      "reason": "案件は課金条件が中心で、検索で見つかった口コミは達成日数のない短い感想のみ。到達日数の記録なし。",
+      "playerSearch": {
+        "queries": [
+          "ナムコオンラインクレーン ポイ活 達成 条件 口コミ"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "パラノイズ",
+      "decision": "held",
+      "reason": "モッピー161472の条件は読めたが、実プレイヤーの記録が検索で確認できない（口コミの断片的な「3日目で達成」は出典未確認のため使わない）。",
+      "playerSearch": {
+        "queries": [
+          "パラノイズ ポイ活 達成 日数 モッピー"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "Screw Out 3D",
+      "decision": "held",
+      "reason": "検索で見つかったのは案件ページ（app-liv・ワラウ）の条件のみで、実プレイヤーの記録が確認できない。",
+      "playerSearch": {
+        "queries": [
+          "Screw Out 3D ポイ活 達成 日数"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "Wavehold: Last Stand",
+      "decision": "held",
+      "reason": "COINCOME10880の条件は読めたが、実プレイヤーの記録が検索で見つからない。",
+      "playerSearch": {
+        "queries": [
+          "Wavehold Last Stand ポイ活 達成 日数 COINCOME"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "すみっコぐらし 農園つくるんです",
+      "decision": "held",
+      "reason": "モッピー161927の条件は読めたが、実プレイヤーの個別記録が見つからない（攻略サイトの目安のみ）。",
+      "playerSearch": {
+        "queries": [
+          "すみっコぐらし 農園つくるんです ポイ活 達成 日数"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "リラックマ農園",
+      "decision": "held",
+      "reason": "モッピー161926の条件は読めたが、実プレイヤーの個別記録が見つからない（攻略サイトの目安のみ）。",
+      "playerSearch": {
+        "queries": [
+          "リラックマ農園 ポイ活 達成 日数"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "Falling Match -3D Tidy Master",
+      "decision": "held",
+      "reason": "案件ページの条件のみで、実プレイヤーの記録が見つからない。",
+      "playerSearch": {
+        "queries": [
+          "Falling Match 3D Tidy Master ポイ活 達成 日数"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "超巨大スライム/Super Big Slime",
+      "decision": "held",
+      "reason": "検索で同名の案件・プレイヤー記録が見つからない（別タイトルのみ）。",
+      "playerSearch": {
+        "queries": [
+          "超巨大スライム Super Big Slime ポイ活 達成 日数"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "クイーンズ・キャッスル ~マージと秘密の物語~",
+      "decision": "held",
+      "reason": "検索で実プレイヤーの記録が見つからない。",
+      "playerSearch": {
+        "queries": [
+          "クイーンズ・キャッスル マージと秘密の物語 ポイ活 達成 日数"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "魔王「世界の半分あげるって言っちゃった」",
+      "decision": "held",
+      "reason": "検索で実プレイヤーの記録が見つからない（ゲーム概要のみ）。",
+      "playerSearch": {
+        "queries": [
+          "魔王「世界の半分あげるって言っちゃった」 ポイ活 達成 日数"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "熱血大作戦！- 三国志キングダムRPG",
+      "decision": "held",
+      "reason": "検索で実プレイヤーの記録が見つからない。",
+      "playerSearch": {
+        "queries": [
+          "熱血大作戦 三国志キングダムRPG ポイ活 達成 日数"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "Arrow Junction: Logic Puzzle",
+      "decision": "held",
+      "reason": "検索で同名の実プレイヤー記録が見つからない。",
+      "playerSearch": {
+        "queries": [
+          "Arrow Junction Logic Puzzle ポイ活 達成 日数"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "Onet Master: Puzzle & Art",
+      "decision": "held",
+      "reason": "案件ページの条件のみで、実プレイヤーの記録が見つからない。同名の別アプリ（Onet Master: Tile Match Puzzle）と同一とは扱わない。",
+      "playerSearch": {
+        "queries": [
+          "Onet Master Puzzle & Art ポイ活 達成 日数"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "Serpent Chain Defense",
+      "decision": "held",
+      "reason": "検索で日本のポイントサイトの実プレイヤー記録が見つからない。",
+      "playerSearch": {
+        "queries": [
+          "Serpent Chain Defense ポイ活 達成 日数"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "Necrotide: Ghost Tower Defense",
+      "decision": "held",
+      "reason": "検索で実プレイヤーの記録が見つからない。",
+      "playerSearch": {
+        "queries": [
+          "Necrotide Ghost Tower Defense ポイ活 達成 日数"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "Wood Block Jam（1000レベル到達）",
+      "decision": "excluded",
+      "reason": "同一ゲームの別案件（アメフリ130844）。Wood Block Jamの記事で扱い、サイトごとに別案件として記録するため本記事の表には混ぜていない。"
+    }
+  ],
+  "notResearchedGames": []
+}

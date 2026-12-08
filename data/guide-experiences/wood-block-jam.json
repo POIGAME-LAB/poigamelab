@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "game": "Wood Block Jam",
+  "updatedAt": "2026-12-03",
+  "title": "実際の到達ペース",
+  "intro": "独立した公開記録の個別実例です。平均や達成保証ではありません。",
+  "notice": "投稿時期・案件条件・課金額に差があります。日数は本人の記載どおりで、記載のない日数は推定していません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-03。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "completed",
+      "summary": "5日でLv100",
+      "milestones": [
+        {
+          "day": 5,
+          "label": "Lv100"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198443"
+      ],
+      "sourceDetails": [
+        "猫ペロ（ワラウ口コミ・女性40代）",
+        "2026-03-15",
+        "5日でLv100"
+      ],
+      "postedOn": "2026-03-15",
+      "checkedAt": "2026-12-03",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "他のゲームの体力回復待ちの時間に遊んだと記載。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "retired",
+      "summary": "始めて2週間ちょいでLv250、Lv500は断念",
+      "milestones": [
+        {
+          "day": null,
+          "label": "Lv250（2週間ちょいと記載）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198443"
+      ],
+      "sourceDetails": [
+        "めい（ワラウ口コミ・女性30代）",
+        "2026-03-19",
+        "始めて2週間ちょいでLv250、Lv500は断念"
+      ],
+      "postedOn": "2026-03-19",
+      "checkedAt": "2026-12-03",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "スキップできず、広告が長いことなどから辞めたと記載。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "completed",
+      "summary": "Lv500までクリア。プレイ時間は50時間くらいと記載",
+      "milestones": [
+        {
+          "day": null,
+          "label": "Lv500（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198443"
+      ],
+      "sourceDetails": [
+        "かかか（ワラウ口コミ・女性30代）",
+        "2026-03-23",
+        "Lv500までクリア。プレイ時間は50時間くらいと記載"
+      ],
+      "postedOn": "2026-03-23",
+      "checkedAt": "2026-12-03",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "時間制限が厳しく、後半は任意広告を見まくったと記載。"
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "completed",
+      "summary": "Lv500クリア",
+      "milestones": [
+        {
+          "day": null,
+          "label": "Lv500（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198443"
+      ],
+      "sourceDetails": [
+        "キッシュ（ワラウ口コミ・男性40代）",
+        "2026-03-16",
+        "Lv500クリア"
+      ],
+      "postedOn": "2026-03-16",
+      "checkedAt": "2026-12-03",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "攻略動画のトレースで比較的スムーズに500は可能と記載。"
+    },
+    {
+      "id": "E",
+      "label": "プレイヤーE",
+      "status": "retired",
+      "summary": "Lv500以外を達成、Lv500は期間内に届かず",
+      "milestones": [
+        {
+          "day": null,
+          "label": "Lv250まで達成（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198443"
+      ],
+      "sourceDetails": [
+        "みほみほみほ（ワラウ口コミ・女性40代）",
+        "2026-07-09",
+        "Lv500以外を達成、Lv500は期間内に届かず"
+      ],
+      "postedOn": "2026-07-09",
+      "checkedAt": "2026-12-03",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "難しくなってからはYouTubeを参考にしたと記載。"
+    },
+    {
+      "id": "F",
+      "label": "プレイヤーF",
+      "status": "retired",
+      "summary": "Lv100でリタイア予定。Lv100までは2日と記載",
+      "milestones": [
+        {
+          "day": null,
+          "label": "Lv100（2日と記載）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198443"
+      ],
+      "sourceDetails": [
+        "蒼空（ワラウ口コミ・男性50代）",
+        "2026-03-06",
+        "Lv100でリタイア予定。Lv100までは2日と記載"
+      ],
+      "postedOn": "2026-03-06",
+      "checkedAt": "2026-12-03",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "時間制限が厳しいと記載。"
+    }
+  ]
+}

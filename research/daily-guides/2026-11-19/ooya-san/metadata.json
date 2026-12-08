@@ -1,0 +1,92 @@
+{
+ "schemaVersion": 1,
+ "game": "大家さんになろう！",
+ "aliases": [
+  "大家さんになろう"
+ ],
+ "slug": "ooya-san",
+ "title": "大家さんになろう！ポイ活攻略｜繁栄レベル15の到達日数と10日の進め方",
+ "seoTitle": "大家さんになろう！ポイ活攻略｜繁栄レベル15の到達日数と10日の進め方",
+ "metaDescription": "大家さんになろう！（iOS）のCOINCOME StepUp案件を攻略。全5Stepと10日の期限、繁栄レベル15に6〜7日で届いた実例、資金のため方、初回課金の損得を紹介。",
+ "os": [
+  "iOS"
+ ],
+ "researchDate": "2026-11-19",
+ "inputData": {
+  "candidatesFile": "research/daily-guides/2026-11-19/candidates.json",
+  "candidateOrder": 37
+ },
+ "status": "manuscript_complete",
+ "publicationStatus": "draft_pr_not_published",
+ "proposedPage": "ooya-san-guide.html",
+ "canonical": "https://poigamelab.com/ooya-san-guide.html",
+ "identity": {
+  "developer": "Shimmer Games Co., Ltd.",
+  "appStoreId": "1645844395",
+  "androidPackage": null,
+  "advertiserOnOfferPage": null
+ },
+ "offers": [
+  {
+   "offerKey": "coincome:10936",
+   "site": "coincome",
+   "kind": "stepup",
+   "os": "iOS",
+   "url": "https://cimcome.jp/campaigns/details/10936",
+   "currency": "円",
+   "yenPerPoint": 1,
+   "totalDisplayedPt": 970,
+   "temporaryIncrease": {
+    "regularYen": 580,
+    "increasedYen": 970,
+    "until": null,
+    "endDateStated": false
+   },
+   "deadlineBase": "install_day",
+   "steps": [
+    {
+     "condition": "10日以内に団地繁栄レベル8に到達",
+     "rewardPt": 68,
+     "requiresPayment": false,
+     "deadlineDays": 10
+    },
+    {
+     "condition": "10日以内に団地繁栄レベル10に到達",
+     "rewardPt": 196,
+     "requiresPayment": false,
+     "deadlineDays": 10
+    },
+    {
+     "condition": "10日以内に団地繁栄レベル13に到達",
+     "rewardPt": 300,
+     "requiresPayment": false,
+     "deadlineDays": 10
+    },
+    {
+     "condition": "10日以内に団地繁栄レベル15に到達",
+     "rewardPt": 341,
+     "requiresPayment": false,
+     "deadlineDays": 10
+    },
+    {
+     "condition": "10日以内に初回課金",
+     "rewardPt": 65,
+     "requiresPayment": true,
+     "deadlineDays": 10
+    }
+   ],
+   "sumWithoutPurchaseStepsPt": 905,
+   "verifiedAt": "2026-12-08T14:10:30+00:00",
+   "sumIsNotPredictedEarnings": true
+  }
+ ],
+ "limitations": [
+  "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+  "初回課金の購入額は案件ページに記載がなく未確認",
+  "Android案件は当日確認できていない",
+  "実例の口コミは2026-11-19にワラウ案件209342のページで確認したもの。同案件は2026-12-08に表示されなくなり、COINCOME 10936に差し替えた。口コミのStep構成・反映の様子はCOINCOMEの案件と異なる場合がある",
+  "COINCOMEの案件ページに広告主名の表記はない",
+  "旧ワラウ案件209342は2026-12-08に案件ページが表示されず（掲載終了の案内も出ないため取得ツールは終了理由を判定できない）。証拠ファイルの対象外とし、ここに記録する"
+ ],
+ "previousOffers": []
+}

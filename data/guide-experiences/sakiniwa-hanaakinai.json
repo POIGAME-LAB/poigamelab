@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "game": "咲庭 ~ひとりの花商い~",
+  "updatedAt": "2026-12-03",
+  "title": "実際の到達ペース",
+  "intro": "独立した公開記録の個別実例です。平均や達成保証ではありません。",
+  "notice": "投稿時期の案件条件（期限・最終レベル）・課金額に差があります。日数は本人の記載どおりで、記載のない日数は推定していません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-03。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "retired",
+      "summary": "Lv23は2日目、Lv27は5日目、Lv30は9日目、Lv35は26日目、Lv40は54日目で、Lv45は厳しいと撤退",
+      "milestones": [
+        {
+          "day": 2,
+          "label": "Lv23"
+        },
+        {
+          "day": 5,
+          "label": "Lv27"
+        },
+        {
+          "day": 9,
+          "label": "Lv30"
+        },
+        {
+          "day": 26,
+          "label": "Lv35"
+        },
+        {
+          "day": 54,
+          "label": "Lv40"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207683"
+      ],
+      "sourceDetails": [
+        "憂哉（ワラウ口コミ・女性30代）",
+        "2026-08-24",
+        "Lv23は2日目、Lv27は5日目、Lv30は9日目、Lv35は26日目、Lv40は54日目で、Lv45は厳しいと撤退"
+      ],
+      "postedOn": "2026-08-24",
+      "checkedAt": "2026-12-03",
+      "platform": null,
+      "paymentStatus": "paid",
+      "paidYen": 3000,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "VIP特典（900円）を2回購入、累計課金3000円と本人記載。期限60日・最終Lv45の時期の記録。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "completed",
+      "summary": "40日でLv40",
+      "milestones": [
+        {
+          "day": 40,
+          "label": "Lv40"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207683"
+      ],
+      "sourceDetails": [
+        "ぴーく（ワラウ口コミ・男性30代）",
+        "2026-08-22",
+        "40日でLv40"
+      ],
+      "postedOn": "2026-08-22",
+      "checkedAt": "2026-12-03",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "課金の有無は記載なし。期限60日の時期の記録。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "completed",
+      "summary": "50日でLv40",
+      "milestones": [
+        {
+          "day": 50,
+          "label": "Lv40"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207683"
+      ],
+      "sourceDetails": [
+        "あーる様（ワラウ口コミ・男性60代）",
+        "2026-10-09",
+        "50日でLv40"
+      ],
+      "postedOn": "2026-10-09",
+      "checkedAt": "2026-12-03",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "完全無課金。60日以内・最終Lv45の案件の時期に開始と記載。"
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "completed",
+      "summary": "6日でLv27",
+      "milestones": [
+        {
+          "day": 6,
+          "label": "Lv27"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207683"
+      ],
+      "sourceDetails": [
+        "キッシュ（ワラウ口コミ・男性40代）",
+        "2026-06-16",
+        "6日でLv27"
+      ],
+      "postedOn": "2026-06-16",
+      "checkedAt": "2026-12-03",
+      "platform": null,
+      "paymentStatus": "paid",
+      "paidYen": 180,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "広告免除（180円）を購入。Lv27から28の必要経験値は約71万と記載。"
+    },
+    {
+      "id": "E",
+      "label": "プレイヤーE",
+      "status": "retired",
+      "summary": "丸5日でLv27、撤退",
+      "milestones": [
+        {
+          "day": 5,
+          "label": "Lv27"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207683"
+      ],
+      "sourceDetails": [
+        "こけこっこ（ワラウ口コミ・女性40代）",
+        "2026-06-29",
+        "丸5日でLv27、撤退"
+      ],
+      "postedOn": "2026-06-29",
+      "checkedAt": "2026-12-03",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "無課金。Lv25から経験値がなかなか貯まらないと記載。"
+    },
+    {
+      "id": "F",
+      "label": "プレイヤーF",
+      "status": "completed",
+      "summary": "一週間でLv30",
+      "milestones": [
+        {
+          "day": 7,
+          "label": "Lv30"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207683"
+      ],
+      "sourceDetails": [
+        "クマみみ（ワラウ口コミ・女性30代）",
+        "2026-09-02",
+        "一週間でLv30"
+      ],
+      "postedOn": "2026-09-02",
+      "checkedAt": "2026-12-03",
+      "platform": null,
+      "paymentStatus": "paid",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "広告免除（180円）・VIP・花パス・花魂パスなど複数の課金あり（総額は記載から確定できない）。"
+    }
+  ]
+}
