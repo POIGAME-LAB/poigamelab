@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "game": "パズル＆コンクエスト",
+  "aliases": [
+    "パズル&コンクエスト",
+    "Puzzles & Conquest"
+  ],
+  "slug": "puzzle-and-conquest",
+  "title": "パズル＆コンクエスト ポイ活攻略｜城レベル22・25・30の実例と30日の進め方",
+  "seoTitle": "パズル＆コンクエスト ポイ活攻略｜城レベル22・25・30の実例と30日の進め方",
+  "metaDescription": "パズル＆コンクエストのワラウStepUp案件（iOS・全15Step・24,460pt）を攻略。城レベル22まで無課金で届いた口コミ、資材不足の対策、城レベル25以降の壁、課金Stepの注意点を紹介。",
+  "os": [
+    "iOS"
+  ],
+  "researchDate": "2026-12-03",
+  "inputData": {
+    "contentQueueCheckedAt": "2026-12-02T22:42:12+00:00",
+    "monitorCheckedAt": "2026-12-02T22:42:12+00:00",
+    "candidateOrder": 3
+  },
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "puzzle-and-conquest-guide.html",
+  "canonical": "https://poigamelab.com/puzzle-and-conquest-guide.html",
+  "identity": {
+    "developer": "BUILDING-BLOCKS NETWORK TECHNOLOGY CO.,LIMITED（App Store表記。説明文・案件ページの広告主は37GAMES）",
+    "appStoreId": "1485209615",
+    "androidPackage": null,
+    "advertiserOnOfferPage": "37GAMES"
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "pointId": "209213",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209213",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 24460,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "城レベル7到達",
+          "rewardPt": 60,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "★5英雄「サバンナ」を購入",
+          "rewardPt": 370,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "城レベル10到達",
+          "rewardPt": 140,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "城レベル12到達",
+          "rewardPt": 180,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "「永久建築隊列」を購入",
+          "rewardPt": 520,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "城レベル15到達",
+          "rewardPt": 240,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "城レベル17到達",
+          "rewardPt": 530,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "「成長基金」を購入",
+          "rewardPt": 960,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "城レベル19到達",
+          "rewardPt": 770,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ルシファーギフトを購入",
+          "rewardPt": 1850,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "城レベル22到達",
+          "rewardPt": 1400,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "城レベル25到達",
+          "rewardPt": 2400,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "「ゴールド月パス」を購入",
+          "rewardPt": 4440,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "城レベル27到達",
+          "rewardPt": 3100,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "城レベル30到達",
+          "rewardPt": 7500,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 16320,
+      "verifiedAt": "2026-12-03T03:18:20+00:00",
+      "sumIsNotPredictedEarnings": true
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "課金Stepの購入金額は案件ページに記載がない",
+    "城レベル25以上に届いた記録は確認できていない",
+    "口コミの日数は多くが数値で書かれておらず、日数つきの記録は城レベル15の1件のみ",
+    "案件ページの対象OSはiOS。Android案件は確認していない"
+  ],
+  "offerRecheckedAt": "2026-12-08"
+}

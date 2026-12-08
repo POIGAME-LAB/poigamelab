@@ -329,6 +329,41 @@
       }
     },
     {
+      "game": "ハローキティ：マイドリームストア",
+      "aliases": ["ハローキティ：マイドリームストア", "ハローキティ:マイドリームストア", "Hello Kitty My Dream Store"],
+      "known_urls_by_source": {
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=207560", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207563"]
+      }
+    },
+    {
+      "game": "咲庭 ~ひとりの花商い~",
+      "aliases": ["咲庭 ~ひとりの花商い~", "咲庭～ひとりの花商い～", "咲庭"],
+      "known_urls_by_source": {
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=207683"]
+      }
+    },
+    {
+      "game": "Sand Loop：砂の仕分けパズル",
+      "aliases": ["Sand Loop", "Sand Loop：砂の仕分けパズル"],
+      "known_urls_by_source": {
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=208005"]
+      }
+    },
+    {
+      "game": "パズル＆コンクエスト",
+      "aliases": ["パズル＆コンクエスト", "パズル&コンクエスト", "Puzzles & Conquest"],
+      "known_urls_by_source": {
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=209213"]
+      }
+    },
+    {
+      "game": "Wood Block Jam",
+      "aliases": ["Wood Block Jam"],
+      "known_urls_by_source": {
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=198443"]
+      }
+    },
+    {
       "game": "グルメ・ジャーニー",
       "aliases": ["グルメ・ジャーニー", "グルメジャーニー", "グルメ・ジャーニー ～マージで見つける秘密のレシピ～"],
       "known_urls_by_source": {
