@@ -41,3 +41,10 @@
 ## 10. 次回への注意点
 - 検索語に「日目」「実測」「やってみた」を加え、ブログ名（つきブログ・ポイ活モンスター等）を直接調べると、モッピー単一条件でも記録が見つかる場合がある。
 - 同名の別アプリ・別案件（例：Onet Master: Puzzle & Art）を混同しない。
+
+## 追記：公開前の再確認（2026-12-08 JST）
+
+- mainを取り込み、guides.html・sitemap.xml・site-researched-guides.js・build_public_site.py の衝突は両方の攻略を残して解消（tests/test_daily_guides.py はmain側を採用）。
+- `daily_guide_evidence --recheck` でモッピー161240・161658を再取得（boku-to-wakusei-nouen-offers-recheck-20261208.json）。どちらも掲載中・OSの記載なし・期限は同じ（7日以内／3日以内）。報酬はレベル30到達が400P→200P、レベル14到達が180P→135Pに下がっていたため、記事・表・FAQ・一覧説明を更新。
+- 現行手順に合わせ config/guide_catalog.json に登録し、sync_guide_games.py で games.csv ほかへ反映。
+- テスト：日次テスト339件・関連179件passed。全体pytestは62件失敗（mainの既存失敗と同数、新規失敗なし）。

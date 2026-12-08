@@ -7,29 +7,29 @@
       "title": "モッピー ボクと惑星農園（レベル30到達）",
       "url": "https://pc.moppy.jp/ad/detail.php?s_id=161240",
       "type": "point_site",
-      "checkedAt": "2026-11-22",
+      "checkedAt": "2026-12-08",
       "bodyConfirmed": true,
       "claims": [
-        "400P・広告クリックから7日以内（当日が1日目）・条件到達目安は新規インストール後3日程度・OSの記載なし",
+        "200P・広告クリックから7日以内（当日が1日目）・条件到達目安は新規インストール後3日程度・OSの記載なし",
         "同じアプリでの広告利用は1人1回、判定中が反映されない場合は対象外、初回起動はクリックから1時間以内"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-11-22T02:41:33+00:00",
-      "responseSha256": "4d037cbc39bc8e8fcd8254132caf098b1344f03b5825e7733e08bd9a12e8bb75"
+      "retrievedAt": "2026-12-08T12:24:37+00:00",
+      "responseSha256": "81dd88203ca2a94aa45120fa62c41504235bef3132f6cbd3e555922636b5c8fe"
     },
     {
       "id": "M2",
       "title": "モッピー ボクと惑星農園（レベル14到達）",
       "url": "https://pc.moppy.jp/ad/detail.php?s_id=161658",
       "type": "point_site",
-      "checkedAt": "2026-11-22",
+      "checkedAt": "2026-12-08",
       "bodyConfirmed": true,
       "claims": [
-        "180P・広告クリックから3日以内（当日が1日目）・条件到達目安は新規インストール後1日程度・OSの記載なし"
+        "135P・広告クリックから3日以内（当日が1日目）・条件到達目安は新規インストール後1日程度・OSの記載なし"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-11-22T02:41:35+00:00",
-      "responseSha256": "23d4dbd218e284b978d222a6dd3b65863dba1b0f28b0d3649c27773b30020511"
+      "retrievedAt": "2026-12-08T12:24:40+00:00",
+      "responseSha256": "efceb35a4349d96d41175993e527e1ff04116abe3372c7a9b580699a8256a365"
     },
     {
       "id": "M3",
