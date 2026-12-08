@@ -8,7 +8,7 @@
   "slug": "gourmet-journey",
   "title": "グルメ・ジャーニー ポイ活攻略｜レベル40・20日の実例と課金Stepの判断",
   "seoTitle": "グルメ・ジャーニー ポイ活攻略｜レベル40・20日の実例と課金Stepの判断",
-  "metaDescription": "グルメ・ジャーニーのワラウStepUp案件を攻略。20日以内の全8Step、レベル40に9〜17日で届いた実例、増額の終了日、課金Stepの損得と保証の注意をまとめます。",
+  "metaDescription": "グルメ・ジャーニーのワラウStepUp案件を攻略。20日以内の全8Step、レベル40に9〜17日で届いた実例、増額表示、課金Stepの損得と保証の注意をまとめます。",
   "os": [
     "iOS",
     "Android"
@@ -27,16 +27,17 @@
   "offers": [
     {
       "site": "warau",
-      "pointId": "202093",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202093",
+      "pointId": "201880",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=201880",
       "os": "iOS",
       "currency": "pt",
       "yenPerPoint": 1,
-      "totalDisplayedPt": 9250,
+      "totalDisplayedPt": 8800,
       "temporaryIncrease": {
-        "regularPt": 8800,
-        "increasedPt": 9250,
-        "until": "2026年12月07日"
+        "regularPt": 8000,
+        "increasedPt": 8800,
+        "until": null,
+        "endDateStated": false
       },
       "deadlineBase": "install_day",
       "steps": [
@@ -48,13 +49,13 @@
         },
         {
           "condition": "レベル12に到達",
-          "rewardPt": 45,
+          "rewardPt": 40,
           "requiresPayment": false,
           "deadlineDays": 20
         },
         {
           "condition": "レベル22に到達",
-          "rewardPt": 125,
+          "rewardPt": 120,
           "requiresPayment": false,
           "deadlineDays": 20
         },
@@ -66,7 +67,7 @@
         },
         {
           "condition": "レベル35に到達",
-          "rewardPt": 900,
+          "rewardPt": 810,
           "requiresPayment": false,
           "deadlineDays": 20
         },
@@ -78,34 +79,35 @@
         },
         {
           "condition": "レベル40に到達",
-          "rewardPt": 1900,
+          "rewardPt": 1700,
           "requiresPayment": false,
           "deadlineDays": 20
         },
         {
           "condition": "レベル40に到達後、3,200円以上一括課金",
-          "rewardPt": 3850,
+          "rewardPt": 3700,
           "requiresPayment": true,
           "deadlineDays": 20
         }
       ],
-      "sumWithoutPurchaseStepsPt": 3000,
+      "sumWithoutPurchaseStepsPt": 2700,
       "guaranteeApplicationDays": 25,
-      "verifiedAt": "2026-12-07T03:12:37+00:00",
+      "verifiedAt": "2026-12-08T08:58:50+00:00",
       "sumIsNotPredictedEarnings": true
     },
     {
       "site": "warau",
-      "pointId": "202094",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202094",
+      "pointId": "201881",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=201881",
       "os": "Android",
       "currency": "pt",
       "yenPerPoint": 1,
-      "totalDisplayedPt": 9250,
+      "totalDisplayedPt": 8800,
       "temporaryIncrease": {
-        "regularPt": 8800,
-        "increasedPt": 9250,
-        "until": "2026年12月07日"
+        "regularPt": 8000,
+        "increasedPt": 8800,
+        "until": null,
+        "endDateStated": false
       },
       "deadlineBase": "install_day",
       "steps": [
@@ -117,13 +119,13 @@
         },
         {
           "condition": "レベル12に到達",
-          "rewardPt": 45,
+          "rewardPt": 40,
           "requiresPayment": false,
           "deadlineDays": 20
         },
         {
           "condition": "レベル22に到達",
-          "rewardPt": 125,
+          "rewardPt": 120,
           "requiresPayment": false,
           "deadlineDays": 20
         },
@@ -135,7 +137,7 @@
         },
         {
           "condition": "レベル35に到達",
-          "rewardPt": 900,
+          "rewardPt": 810,
           "requiresPayment": false,
           "deadlineDays": 20
         },
@@ -147,29 +149,60 @@
         },
         {
           "condition": "レベル40に到達",
-          "rewardPt": 1900,
+          "rewardPt": 1700,
           "requiresPayment": false,
           "deadlineDays": 20
         },
         {
           "condition": "レベル40に到達後、3,200円以上一括課金",
-          "rewardPt": 3850,
+          "rewardPt": 3700,
           "requiresPayment": true,
           "deadlineDays": 20
         }
       ],
-      "sumWithoutPurchaseStepsPt": 3000,
+      "sumWithoutPurchaseStepsPt": 2700,
       "guaranteeApplicationDays": 25,
-      "verifiedAt": "2026-12-07T03:12:24+00:00",
+      "verifiedAt": "2026-12-08T08:58:51+00:00",
       "sumIsNotPredictedEarnings": true
     }
   ],
   "limitations": [
     "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
     "課金Stepの商品名と価格の対応は案件ページに記載がなく未確認",
-    "増額は2026年12月07日までと案件ページに表示。終了後の金額は未確認",
     "ワラウ口コミは投稿時期の案件条件で書かれており、当時の報酬額は今回と異なる可能性がある",
-    "ワラウ案件208435・208436は閲覧不可のため根拠にしていない（保留）"
+    "ワラウ案件208435・208436は閲覧不可のため根拠にしていない（保留）",
+    "2026-12-07調査時の案件202093・202094は2026-12-08に掲載終了表示。現行案件201880・201881（通常8,000ptから最大8,800ptに増額、終了日の記載なし）に差し替え。保証日数などStep以外の細目は旧案件の確認内容を引き継いでおり、新案件では未再確認"
   ],
-  "previousOffers": []
+  "previousOffers": [
+    {
+      "site": "warau",
+      "pointId": "202093",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202093",
+      "os": "iOS",
+      "checkedOn": "2026-12-07",
+      "totalDisplayedPt": 9250,
+      "temporaryIncrease": {
+        "regularPt": 8800,
+        "increasedPt": 9250,
+        "until": "2026年12月07日"
+      },
+      "statusOn20261208": "listing_end_notice_shown",
+      "note": "掲載終了の案内。関連サービスとして201880を表示。同じゲームの現行案件はiOS 201880・Android 201881"
+    },
+    {
+      "site": "warau",
+      "pointId": "202094",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202094",
+      "os": "Android",
+      "checkedOn": "2026-12-07",
+      "totalDisplayedPt": 9250,
+      "temporaryIncrease": {
+        "regularPt": 8800,
+        "increasedPt": 9250,
+        "until": "2026年12月07日"
+      },
+      "statusOn20261208": "listing_end_notice_shown",
+      "note": "掲載終了の案内。関連サービスとして201880を表示。同じゲームの現行案件はiOS 201880・Android 201881"
+    }
+  ]
 }

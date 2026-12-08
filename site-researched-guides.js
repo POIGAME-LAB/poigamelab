@@ -183,7 +183,7 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
   },
   "グルメ・ジャーニー": {
     title: "グルメ・ジャーニー ポイ活攻略",
-    description: "ワラウ案件（iOS・Android、20日以内の全8Step）の条件と増額の終了日、レベル40に9〜17日で届いた実例、資源の回し方、課金Stepの損得と保証の注意をまとめています。",
+    description: "ワラウ案件（iOS・Android、20日以内の全8Step）の条件と増額表示、レベル40に9〜17日で届いた実例、資源の回し方、課金Stepの損得と保証の注意をまとめています。",
     links: [
       { label: "レベル40・20日の攻略を読む →", href: "gourmet-journey-guide.html" }
     ]
