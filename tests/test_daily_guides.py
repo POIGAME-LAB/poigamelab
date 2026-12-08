@@ -75,7 +75,9 @@ def test_offer_table_equals_same_day_evidence(batch, slug):
     for o in meta["offers"]:
         c = ev[bdg.offer_key(o)]
         unit = c.get("pointUnit") or "pt"  # the offer site's own unit (Moppy P / Warau pt)
-        assert c["httpStatus"] == 200 and c["live"] and c["stepSumMatchesTotal"]
+        # COINCOME serves a live offer page with HTTP 404 (docs/daily-guide-routine.md 3章); its parser marks it readable
+        ok_status = c["httpStatus"] == 200 or (c.get("site") == "coincome" and c["httpStatus"] == 404 and c.get("state") == "readable")
+        assert ok_status and c["live"] and c["stepSumMatchesTotal"]
         assert [(s["condition"], s["rewardPt"]) for s in o["steps"]] == [(s["condition"], s["rewardPt"]) for s in c["steps"]]
         assert sum(s["rewardPt"] for s in o["steps"]) == o["totalDisplayedPt"] == c["totalPt"]
         assert sum(s["rewardPt"] for s in o["steps"] if not s["requiresPayment"]) == o["sumWithoutPurchaseStepsPt"]

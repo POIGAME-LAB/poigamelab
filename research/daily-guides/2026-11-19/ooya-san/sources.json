@@ -1,0 +1,51 @@
+{
+ "schemaVersion": 1,
+ "checkedAt": "2026-11-19",
+ "sources": [
+  {
+   "id": "M1",
+   "title": "COINCOME iOS案件10936",
+   "url": "https://cimcome.jp/campaigns/details/10936",
+   "type": "point_site",
+   "checkedAt": "2026-12-08",
+   "bodyConfirmed": true,
+   "claims": [
+    "全5Step・表示合計970円（通常580円から増額、終了日の記載なし）、期限はインストール日（当日を1日目）から10日以内",
+    "初回課金Step65円・否認条件・成果調査に必要な情報（15日以内の問い合わせ）",
+    "予定判定約1時間・確定判定は条件達成後1営業日"
+   ],
+   "retrieval": "direct_http_404_with_body",
+   "retrievedAt": "2026-12-08T14:10:30+00:00",
+   "responseSha256": "ab950ff01cd505afda8f8d42f66fbf40010e677cd3c35ff9d97a88fd01508f8d"
+  },
+  {
+   "id": "M2",
+   "title": "App Store 大家さんになろう！",
+   "url": "https://apps.apple.com/jp/app/id1645844395",
+   "type": "official",
+   "checkedAt": "2026-11-19",
+   "bodyConfirmed": true,
+   "claims": [
+    "開発元Shimmer Games Co., Ltd.・アプリID1645844395・無料・iOS 15.0以降・シミュレーション",
+    "放置系の経営シミュレーション（アパート・マンション・ヴィラ・一戸建てなどの部屋を管理）"
+   ]
+  },
+  {
+   "id": "M3",
+   "title": "ワラウ案件ページの口コミ（複数投稿者・2026年11月19日確認）",
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209342&sort=new",
+   "type": "player",
+   "checkedAt": "2026-11-19",
+   "bodyConfirmed": true,
+   "claims": [
+    "口コミ5件（2026-11-06〜2026-11-18）。憂哉・あき・ナナピー・キッシュ・ひまりの5名",
+    "到達日数・起動時間・資金のため方・新マップの記録",
+    "2026-12-08時点で案件209342のページは表示されない"
+   ],
+   "retrieval": "direct_http_200",
+   "individualSourceDetailsRequired": true,
+   "reviewIndexFile": "research/daily-guides/2026-11-19/evidence/ooya-san-offers.json"
+  }
+ ],
+ "retrievalNote": "2026-12-08に --recheck で再取得。ワラウ209342は表示されず、COINCOME 10936（iOS）に差し替え。COINCOMEは掲載中でもHTTP 404で本文が届く（docs/daily-guide-routine.md参照）。"
+}

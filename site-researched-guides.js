@@ -132,6 +132,13 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
       { label: "レベル150・170攻略を読む →", href: "mystery-town-guide.html" }
     ]
   },
+  "大家さんになろう！": {
+    title: "大家さんになろう！ ポイ活攻略",
+    description: "COINCOMEのiOS案件（全5Step・10日以内）の条件と、繁栄レベル15に6〜7日で届いた実例、資金のため方、初回課金の損得をまとめています。",
+    links: [
+      { label: "繁栄レベル15の攻略を読む →", href: "ooya-san-guide.html" }
+    ]
+  },
   "ボクと惑星農園": {
     title: "ボクと惑星農園 ポイ活攻略",
     description: "モッピーのレベル30（200P・7日以内）とレベル14（135P・3日以内）の条件、6〜7日でレベル30に届いた実例、広告バフと開発の回し方、ポイント反映の注意をまとめています。",
