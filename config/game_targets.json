@@ -384,6 +384,28 @@
         "coincome": ["https://cimcome.jp/campaigns/details/10936"],
         "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=209342&sort=new"]
       }
+    },
+    {
+      "game": "ザ・グランドマフィア",
+      "aliases": ["ザ・グランドマフィア", "グランドマフィア", "The Grand Mafia"],
+      "known_urls_by_source": {
+        "amefuri": ["https://www.amefri.net/detail/id/137656"],
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=206954&pl=pc_categoryService"]
+      }
+    },
+    {
+      "game": "Bingo Blitz",
+      "aliases": ["Bingo Blitz", "ビンゴブリッツ", "Bingo Blitz - ビンゴゲーム"],
+      "known_urls_by_source": {
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=202850", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202849"]
+      }
+    },
+    {
+      "game": "Heroes vs Crazy Wiggler",
+      "aliases": ["Heroes vs Crazy Wiggler"],
+      "known_urls_by_source": {
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=205754&pl=pc_categoryService"]
+      }
     }
   ]
 }

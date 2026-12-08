@@ -69,3 +69,11 @@ python -m pytest -q tests/test_work_three_guides.py
 - T4（グランドマフィア）の両Step付与の実運用、Bingo Blitz現行最終都市・Heroesヘル70の完走実例、赤いダイヤの現在価格、Bingo BlitzのPLUS条件。
 - Bingo Blitzの増額表示は **2026年10月31日まで**。公開が11月以降になる場合は、金額（27,770／17,770）を再取得して更新するか注記を見直すこと。
 - ワラウ「判定中」記帳・購入証明など実際の付与は実機で確認していない。
+
+## 2026-12-08 公開前の再確認（運営者承認のうえマージ準備）
+
+- mainを取り込み（guides.html・sitemap.xml・site-researched-guides.js・build_public_site.py は両方の攻略を残して解消）。
+- 案件の再取得：Heroes（ワラウ205754）は全12Stepの金額が記事と一致。グランドマフィア（アメフリ137656・ワラウ206954）は合計と各Stepの金額が一致（アメフリは取得ツールが期限の書き方を判定できず `condition_or_deadline_missing`）。
+- Bingo Blitz：207591・207589は掲載終了。同じワラウに、都市・期限・課金の条件がすべて同じ現行コース（Android 202850：21,600pt、iOS 202849：15,200pt、増額表示なし）がある。運営者決定（AGENTS.md 5章「報酬額だけの変更は同じ記事で金額を直す」）に従い、`build_specs.py` の `RECHECK` で金額・表・案件リンク・出典（B9・B10を追加、B2・B3は掲載終了と明記）を更新。
+- 運営者決定（2026-11-24）に従い3ゲームを `config/guide_catalog.json` に登録し、`sync_guide_games.py` で games.csv ほかへ反映。ゲーム一覧の掲載ではBingo Blitzの終了済み案件URLを除外。
+- テスト：`test_work_three_guides.py` のBingo金額と games.csv 非掲載の確認を現行ルールに更新、`test_editorial_pipeline.py` の候補数を4→3（グランドマフィア掲載のため）。全体pytestは62件失敗（mainの既存失敗と同数）。

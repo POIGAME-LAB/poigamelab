@@ -78,9 +78,11 @@ def test_existing_game_exclusion():
     ]
     s = p.select(ROOT, regs)
     assert "tenchi" not in {r["slug"] for r in s["candidates"]}
-    # mafia-city has since been published, so only four remain candidates.
+    # mafia-city and grand-mafia (2026-12-08, now in games.csv) have since been
+    # published, so only three remain candidates.
     assert "mafia-city" not in {r["slug"] for r in s["candidates"]}
-    assert len(s["candidates"]) == 4
+    assert "grand-mafia" not in {r["slug"] for r in s["candidates"]}
+    assert len(s["candidates"]) == 3
     assert s["unresolved"]  # Unknown identity does not silently become a game.
 
 

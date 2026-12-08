@@ -21,7 +21,10 @@ SLUGS = ("grand-mafia", "bingo-blitz", "heroes-vs-crazy-wiggler")
 ID_LETTER = {"grand-mafia": "G", "bingo-blitz": "B", "heroes-vs-crazy-wiggler": "H"}
 OWN_SOURCE_ADDITIONS = {
     "grand-mafia": {"G6": "https://apps.apple.com/jp/app/id1612013407"},
-    "bingo-blitz": {"B8": "https://apps.apple.com/jp/app/id529996768"},
+    "bingo-blitz": {"B8": "https://apps.apple.com/jp/app/id529996768",
+                    # 2026-12-08 recheck: current Warau courses with the same conditions (207591/207589 ended)
+                    "B9": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202850",
+                    "B10": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202849"},
     "heroes-vs-crazy-wiggler": {},
 }
 
@@ -167,10 +170,10 @@ def test_guide_only_addition_links_to_real_offer_pages(slug):
     assert 'class="key offer-guide"' in html
     for link in spec["offerLinks"]:
         assert f'<a href="{link["url"].replace("&", "&amp;")}" target="_blank" rel="noopener nofollow">{link["label"]}</a>' in html
-    catalog = (ROOT / "games.csv").read_text(encoding="utf-8-sig")
+    # games.csv rows are required since the 2026-11-24 operator decision; offer data is still never hand-edited
     offers = (ROOT / "data" / "published_offers.csv").read_text(encoding="utf-8-sig")
     for needle in (spec["game"], spec["slug"]):
-        assert needle not in catalog and needle not in offers
+        assert needle not in offers
 
 
 def test_registered_for_build_sitemap_registry_and_hub_without_duplicates():
@@ -244,14 +247,14 @@ def test_bingo_blitz_keeps_android_and_ios_amounts_apart():
     rows = table_rows(html, "Androidで確認した条件")
     body, total = rows[:-1], rows[-1]
     assert len(body) == 15
-    assert sum(num(r[2]) for r in body) == num(total[2]) == 27770
-    assert sum(num(r[2]) for r in body if "課金" not in r[0]) == 25520
-    assert "iOSコースは最大17,770pt＝17,770円相当" in text
-    assert "今回確認したiOSコースは17,770円相当です" in text
-    assert "最大額（Android・購入条件込み）27,770円相当" in text and "最大額（iOS・購入条件込み）17,770円相当" in text
-    # iOS is never described with the Android 27,770 total
-    assert not re.search(r"iOS[^。]{0,30}27,770", text)
-    assert "通常表示はAndroidが21,600pt、iOSが15,200pt" in text
+    assert sum(num(r[2]) for r in body) == num(total[2]) == 21600
+    assert sum(num(r[2]) for r in body if "課金" not in r[0]) == 19350
+    assert "iOSコースは最大15,200pt＝15,200円相当" in text
+    assert "今回確認したiOSコースは15,200円相当です" in text
+    assert "最大額（Android・購入条件込み）21,600円相当" in text and "最大額（iOS・購入条件込み）15,200円相当" in text
+    # iOS is never described with the Android 21,600 total (2026-12-08 recheck: current offers 202850/202849)
+    assert not re.search(r"iOS[^。]{0,30}21,600円相当です", text)
+    assert "27,770" not in text and "17,770" not in text  # the ended Oct boosted totals are not shown as current
 
 
 def test_bingo_blitz_past_examples_are_not_current_completion_days():
@@ -307,10 +310,8 @@ def test_source_ids_in_work_handoffs_are_not_reused_across_games():
 
 
 def test_protected_public_data_has_no_rows_for_the_new_guides():
-    with open(ROOT / "games.csv", encoding="utf-8-sig", newline="") as fh:
-        names = {row["name"] for row in csv.DictReader(fh)}
-    for slug in SLUGS:
-        assert spec_of(slug)["game"] not in names
+    # games.csv rows are now required for every guide (2026-11-24 operator decision, sync_guide_games.py);
+    # the offer data itself is still never edited by hand
     offers = (ROOT / "data" / "published_offers.csv").read_text(encoding="utf-8-sig")
     for needle in ("グランドマフィア", "Bingo Blitz", "Crazy Wiggler"):
         assert needle not in offers
