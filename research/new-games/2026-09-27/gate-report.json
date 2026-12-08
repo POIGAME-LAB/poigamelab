@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-09-26T22:41:48.005698+00:00",
+  "checkedAt": "2026-09-26T18:00:00+00:00",
   "publicationWrites": 0,
   "externalAiCalls": 0,
   "results": [
@@ -25,11 +25,11 @@
       "publicationAuthorized": false,
       "contentDigest": "3ab405dc88323e2226f210967ceeb0e458ddeb93fcb973042b563fdc865af4d9",
       "priority": {
-        "score": 90.47,
+        "score": 94.47,
         "components": {
           "verifiedReward": 28.47,
           "independentPace": 40,
-          "listingBreadthProxy": 12,
+          "listingBreadthProxy": 16,
           "currentTerms": 10
         },
         "searchDemand": "not_measured",
@@ -57,47 +57,11 @@
       "publicationAuthorized": false,
       "contentDigest": "45a6fe2d148356e0a689e705d4098801918b0650684ce82b782f41a144dc7756",
       "priority": {
-        "score": 87.23,
+        "score": 83.23,
         "components": {
           "verifiedReward": 25.23,
           "independentPace": 40,
-          "listingBreadthProxy": 12,
-          "currentTerms": 10
-        },
-        "searchDemand": "not_measured",
-        "scope": "reviewed_identities_only"
-      }
-    },
-    {
-      "slug": "mafia-city",
-      "name": "マフィア・シティ-極道風雲",
-      "status": "review_required",
-      "issues": [
-        "editorial_signoff_required"
-      ],
-      "currentMaxObservedYen": 91828,
-      "verifiedOfferCount": 4,
-      "verifiedOfferDigests": [
-        "3b415f6604aad9822be2b4aab809b74acbcbded6971236d8758183dd61e15c37",
-        "35215c936ba044082324b3c263e9d9db3d2fbff4dfd3c7deff3feb7488449c27",
-        "2aacd8d2a1251d14a2ea297be6ed6ac46747090e9cb366183f523f53756d1217",
-        "8259c0354b72334db1c713dabab93a3875bddafbf983a4a04d97a289bfed0b9c"
-      ],
-      "verifiedProgressDigests": [
-        "d3cc1258310478119d6ceea47aabc0409b354ea85cf46d0ed01d7e4e26d91d74",
-        "9d5ba78d6bb052ca436db7e31f293a07c3300e2a5d827a251ebf9ec4211d9bff",
-        "3726f8aa6b5e210b2ca7b6ce611fa2a1c81a4ac9e02f4c4cdde715572c517a4e"
-      ],
-      "independentPlayerCount": 3,
-      "editorialCharacters": 2063,
-      "publicationAuthorized": false,
-      "contentDigest": "7f1129d3a8a941594e9b0fed3fbc9c177679ec20b8b0122518d6289507c3fe1c",
-      "priority": {
-        "score": 83.78,
-        "components": {
-          "verifiedReward": 29.78,
-          "independentPace": 40,
-          "listingBreadthProxy": 4,
+          "listingBreadthProxy": 8,
           "currentTerms": 10
         },
         "searchDemand": "not_measured",

@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "game": "ハローキティ：マイドリームストア",
+  "aliases": [
+    "ハローキティ:マイドリームストア",
+    "Hello Kitty My Dream Store"
+  ],
+  "slug": "hello-kitty-my-dream-store",
+  "title": "ハローキティ マイドリームストア ポイ活攻略｜レベル60・85の到達日数と進め方",
+  "seoTitle": "ハローキティ マイドリームストア ポイ活攻略｜レベル60・85の到達日数と進め方",
+  "metaDescription": "ハローキティ：マイドリームストアのワラウStepUp案件（全5Step・1,870pt）を攻略。レベル60に17〜22日で届いた口コミ、レベル85の難しさ、スタミナとダイヤの使い方、課金の損得を紹介。",
+  "os": [
+    "iOS",
+    "Android"
+  ],
+  "researchDate": "2026-12-03",
+  "inputData": {
+    "contentQueueCheckedAt": "2026-12-02T22:42:12+00:00",
+    "monitorCheckedAt": "2026-12-02T22:42:12+00:00",
+    "candidateOrder": 1
+  },
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "hello-kitty-my-dream-store-guide.html",
+  "canonical": "https://poigamelab.com/hello-kitty-my-dream-store-guide.html",
+  "identity": {
+    "developer": "ACTGames Co., Ltd.",
+    "appStoreId": "6736896540",
+    "androidPackage": "com.actgames.HelloKittyMDS",
+    "advertiserOnOfferPage": "ACTGames Co., Ltd."
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "pointId": "207560",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207560",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 1870,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "レベル30到達",
+          "rewardPt": 100,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル40到達",
+          "rewardPt": 200,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "初回課金",
+          "rewardPt": 120,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル60到達",
+          "rewardPt": 600,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル85到達",
+          "rewardPt": 850,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 1750,
+      "verifiedAt": "2026-12-03T03:11:25+00:00",
+      "sumIsNotPredictedEarnings": true
+    },
+    {
+      "site": "warau",
+      "pointId": "207563",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207563",
+      "os": "Android",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 1870,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "レベル30到達",
+          "rewardPt": 100,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル40到達",
+          "rewardPt": 200,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "初回課金",
+          "rewardPt": 120,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル60到達",
+          "rewardPt": 600,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル85到達",
+          "rewardPt": 850,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 1750,
+      "verifiedAt": "2026-12-03T03:11:10+00:00",
+      "sumIsNotPredictedEarnings": true
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "初回課金の金額は案件ページに記載がない",
+    "レベル85到達の記録は確認できていない",
+    "ワラウ口コミの多くは最後の条件がレベル60だった時期の投稿で、当時の報酬額は今回と異なる"
+  ],
+  "offerRecheckedAt": "2026-12-08"
+}

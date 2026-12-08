@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 2,
+  "slug": "boku-to-wakusei-nouen",
+  "site": "moppy",
+  "sites": [
+    "moppy"
+  ],
+  "checkedAtJst": "2026-12-08T21:24:40+09:00",
+  "checks": [
+    {
+      "schemaVersion": 2,
+      "offerKey": "moppy:161240",
+      "site": "moppy",
+      "siteLabel": "モッピー",
+      "offerId": "161240",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161240",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "ボクと惑星農園（レベル30到達）",
+      "gameName": "ボクと惑星農園",
+      "os": null,
+      "osSource": null,
+      "kind": "single",
+      "pointUnit": "P",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "新規インストール後、レベル30到達でポイント獲得",
+      "deadlineDays": 7,
+      "deadlineBasis": "click",
+      "steps": [
+        {
+          "condition": "新規インストール後、レベル30到達でポイント獲得",
+          "rewardPt": 200,
+          "rewardYen": 200,
+          "deadlineDays": 7
+        }
+      ],
+      "totalPt": 200,
+      "totalYen": 200,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "reviewCount": 0,
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-08T12:24:37+00:00",
+      "responseSha256": "81dd88203ca2a94aa45120fa62c41504235bef3132f6cbd3e555922636b5c8fe"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "moppy:161658",
+      "site": "moppy",
+      "siteLabel": "モッピー",
+      "offerId": "161658",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161658",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "ボクと惑星農園（レベル14到達）",
+      "gameName": "ボクと惑星農園",
+      "os": null,
+      "osSource": null,
+      "kind": "single",
+      "pointUnit": "P",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "新規インストール後、レベル14到達でポイント獲得",
+      "deadlineDays": 3,
+      "deadlineBasis": "click",
+      "steps": [
+        {
+          "condition": "新規インストール後、レベル14到達でポイント獲得",
+          "rewardPt": 135,
+          "rewardYen": 135,
+          "deadlineDays": 3
+        }
+      ],
+      "totalPt": 135,
+      "totalYen": 135,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "reviewCount": 0,
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-08T12:24:40+00:00",
+      "responseSha256": "efceb35a4349d96d41175993e527e1ff04116abe3372c7a9b580699a8256a365"
+    }
+  ]
+}

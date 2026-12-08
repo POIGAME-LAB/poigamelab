@@ -139,6 +139,13 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
       { label: "繁栄レベル15の攻略を読む →", href: "ooya-san-guide.html" }
     ]
   },
+  "ボクと惑星農園": {
+    title: "ボクと惑星農園 ポイ活攻略",
+    description: "モッピーのレベル30（200P・7日以内）とレベル14（135P・3日以内）の条件、6〜7日でレベル30に届いた実例、広告バフと開発の回し方、ポイント反映の注意をまとめています。",
+    links: [
+      { label: "レベル30の進め方を読む →", href: "boku-to-wakusei-nouen-guide.html" }
+    ]
+  },
   "LINE マジマジ：爽快魔法マージパズル": {
     title: "LINE マジマジ：爽快魔法マージパズル ポイ活攻略",
     description: "ワラウ案件（iOS、30日以内の全3Step）と、レベル25まで2〜3日で届いた実例・レベル35の壁、体力とダイヤの使い方、撤退の目安をまとめています。",
@@ -186,6 +193,41 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
     description: "ワラウ案件（iOS・Android、30日以内）の全6Stepと増額表示、周回を速くする流れ、攻略を見て3日で届いた例と広告で止めた例、反映の注意をまとめています。",
     links: [
       { label: "31周の進め方を読む →", href: "moving-penguin-guide.html" }
+    ]
+  },
+  "ハローキティ：マイドリームストア": {
+    title: "ハローキティ：マイドリームストア ポイ活攻略",
+    description: "ワラウ案件（iOS・Android、30日以内・全5Step・1,870pt）の条件と、レベル60に17〜22日で届いた口コミ、レベル85に届いた記録がない点、スタミナとダイヤの使い方、初回課金の損得をまとめています。",
+    links: [
+      { label: "レベル60・85攻略を読む →", href: "hello-kitty-my-dream-store-guide.html" }
+    ]
+  },
+  "パズル＆コンクエスト": {
+    title: "パズル＆コンクエスト ポイ活攻略",
+    description: "ワラウ案件（iOS、30日以内・全15Step・24,460pt）の条件と、城レベル22まで無課金で届いた口コミ、資材不足の対策、城レベル25以降に届いた記録がない点、課金Stepの注意点をまとめています。",
+    links: [
+      { label: "城レベル22・25・30攻略を読む →", href: "puzzle-and-conquest-guide.html" }
+    ]
+  },
+  "咲庭 ~ひとりの花商い~": {
+    title: "咲庭 ~ひとりの花商い~ ポイ活攻略",
+    description: "ワラウ案件（iOS、30日以内・全9Step・5,310pt）の条件と、レベル27〜40の到達日数の口コミ、30日でレベル42に届いた記録がない点、注文の稼ぎ方、課金Stepの損得をまとめています。",
+    links: [
+      { label: "レベル33・38・42攻略を読む →", href: "sakiniwa-hanaakinai-guide.html" }
+    ]
+  },
+  "Sand Loop：砂の仕分けパズル": {
+    title: "Sand Loop：砂の仕分けパズル ポイ活攻略",
+    description: "ワラウ案件（iOS、30日以内・全14Step・8,350pt）の条件と、レベル100に2日で届いた口コミ、レベル250・500の壁、後半の条件に届いた記録がない点、課金Stepの注意点をまとめています。",
+    links: [
+      { label: "レベル100・250・500攻略を読む →", href: "sand-loop-guide.html" }
+    ]
+  },
+  "Wood Block Jam": {
+    title: "Wood Block Jam ポイ活攻略",
+    description: "ワラウ案件（Android、30日以内・全6Step・880pt）の条件と、レベル100に5日・250に約2週間の口コミ、制限時間つきの難しさ、レベル500の壁、攻略動画の使い方をまとめています。",
+    links: [
+      { label: "レベル100・250・500攻略を読む →", href: "wood-block-jam-guide.html" }
     ]
   },
   "グルメ・ジャーニー": {
