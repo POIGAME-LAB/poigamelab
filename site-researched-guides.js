@@ -138,5 +138,61 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
     links: [
       { label: "レベル30の進め方を読む →", href: "boku-to-wakusei-nouen-guide.html" }
     ]
+  },
+  "LINE マジマジ：爽快魔法マージパズル": {
+    title: "LINE マジマジ：爽快魔法マージパズル ポイ活攻略",
+    description: "ワラウ案件（iOS、30日以内の全3Step）と、レベル25まで2〜3日で届いた実例・レベル35の壁、体力とダイヤの使い方、撤退の目安をまとめています。",
+    links: [
+      { label: "レベル25・35攻略を読む →", href: "line-magimagi-guide.html" }
+    ]
+  },
+  "プリケツにゃー！放置で育成☆プリケツ猫（IGNITION M）": {
+    title: "プリケツにゃー！放置で育成☆プリケツ猫（IGNITION M） ポイ活攻略",
+    description: "ワラウ案件（iOS・Android、60日以内の4Step、増額表示あり）の全報酬と、レベル400に30〜40日で届いた実例・レベル300まで進んだ例、転生・秘宝・広告視聴の進め方をまとめています。",
+    links: [
+      { label: "レベル400攻略を読む →", href: "purikets-nyaa-guide.html" }
+    ]
+  },
+  "ウォーターパークボーイズ（WaterPark Boys）": {
+    title: "ウォーターパークボーイズ（WaterPark Boys） ポイ活攻略",
+    description: "モッピーの単一条件案件（iOS・Android、各210P・クリック日から7日以内）の条件と、約2時間でStage2に届いた公開記録、広告の扱い、反映の注意をまとめています。",
+    links: [
+      { label: "Stage2 Open攻略を読む →", href: "waterpark-boys-guide.html" }
+    ]
+  },
+  "パンダパーキング（Panda Parking）": {
+    title: "パンダパーキング（Panda Parking） ポイ活攻略",
+    description: "モッピー・アメフリ・ワラウのレベル500クリア案件（期限14日）の条件と金額をサイト別に整理し、1日〜11日でクリアした実例、広告スキップの扱い、反映の注意をまとめています。",
+    links: [
+      { label: "レベル500クリア攻略を読む →", href: "panda-parking-guide.html" }
+    ]
+  },
+  "出荷ぶた": {
+    title: "出荷ぶた ポイ活攻略",
+    description: "ワラウ案件（iOS・Android、30日以内）の全14Stepと課金Stepの内訳、投資を使った周回の流れ、1週間位で終えた例と途中で止めた例、反映の注意をまとめています。",
+    links: [
+      { label: "60周の進め方を読む →", href: "shukka-buta-guide.html" }
+    ]
+  },
+  "ロードモバイル": {
+    title: "ロードモバイル ポイ活攻略",
+    description: "ワラウAndroid案件（30日以内）の全9Stepと課金Stepの内訳、冒険モードのエリート周回、無課金で20人まで届いた例と途中で止めた例、止めどきをまとめています。",
+    links: [
+      { label: "ヒーロー20人までの進め方を読む →", href: "lords-mobile-guide.html" }
+    ]
+  },
+  "引っ越しペンギン": {
+    title: "引っ越しペンギン ポイ活攻略",
+    description: "ワラウ案件（iOS・Android、30日以内）の全6Stepと増額表示、周回を速くする流れ、攻略を見て3日で届いた例と広告で止めた例、反映の注意をまとめています。",
+    links: [
+      { label: "31周の進め方を読む →", href: "moving-penguin-guide.html" }
+    ]
+  },
+  "グルメ・ジャーニー": {
+    title: "グルメ・ジャーニー ポイ活攻略",
+    description: "ワラウ案件（iOS・Android、20日以内の全8Step）の条件と増額表示、レベル40に9〜17日で届いた実例、資源の回し方、課金Stepの損得と保証の注意をまとめています。",
+    links: [
+      { label: "レベル40・20日の攻略を読む →", href: "gourmet-journey-guide.html" }
+    ]
   }
 });

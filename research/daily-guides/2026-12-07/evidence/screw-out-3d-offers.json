@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 2,
+  "slug": "screw-out-3d",
+  "site": "multi",
+  "sites": [
+    "amefuri",
+    "moppy"
+  ],
+  "checkedAtJst": "2026-12-07T12:13:04+09:00",
+  "checks": [
+    {
+      "schemaVersion": 2,
+      "offerKey": "moppy:162245",
+      "site": "moppy",
+      "siteLabel": "モッピー",
+      "offerId": "162245",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162245",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "Screw Out 3D（レベル500到達）",
+      "gameName": "Screw Out 3D",
+      "os": null,
+      "osSource": null,
+      "kind": "single",
+      "pointUnit": "P",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "新規インストール後、レベル500到達でポイント獲得",
+      "deadlineDays": 30,
+      "deadlineBasis": "click",
+      "steps": [
+        {
+          "condition": "新規インストール後、レベル500到達でポイント獲得",
+          "rewardPt": 1300,
+          "rewardYen": 1300,
+          "deadlineDays": 30
+        }
+      ],
+      "totalPt": 1300,
+      "totalYen": 1300,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "reviewCount": 0,
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-07T03:13:01+00:00",
+      "responseSha256": "fe7913fe4ba52c9c294fa6fe6301fac6a71607204e05761babddbd723535808b"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "amefuri:141169",
+      "site": "amefuri",
+      "siteLabel": "アメフリ",
+      "offerId": "141169",
+      "url": "https://www.amefri.net/detail/id/141169",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "Screw Out 3D（レベル500到達）（iOS）",
+      "gameName": "Screw Out 3D",
+      "os": "iOS",
+      "osSource": "page",
+      "kind": "single",
+      "pointUnit": "pt",
+      "yenPerPoint": 0.1,
+      "rateVerified": true,
+      "conditionText": "レベル500到達",
+      "deadlineDays": 30,
+      "deadlineBasis": "click",
+      "steps": [
+        {
+          "condition": "レベル500到達",
+          "rewardPt": 10660,
+          "rewardYen": 1066,
+          "deadlineDays": 30
+        }
+      ],
+      "totalPt": 10660,
+      "totalYen": 1066,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": {
+        "regularYen": 650,
+        "increasedYen": 1066,
+        "until": null,
+        "endDateStated": false
+      },
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-07T03:13:04+00:00",
+      "responseSha256": "2f93a69b26ebd2afc2f5db59f85ef6649bf3ebb99e0acee28d7de858734637ae"
+    }
+  ]
+}

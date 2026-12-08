@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-11-30",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "ワラウ Android案件209050",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209050",
+      "type": "point_site",
+      "checkedAt": "2026-11-30",
+      "bodyConfirmed": true,
+      "claims": [
+        "全9Step・表示合計9,800pt（増額表示なし）、期限はインストール日から30日以内、課金Step2件（4.99USD／19.99USD）",
+        "獲得対象外条件・あんしん保証・広告主IGG.COM"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-11-30T03:12:30+00:00",
+      "responseSha256": "c81d511f7de439e7a0f17dccff138148f318b7f9b4d99b0b630cc65bb17746b5"
+    },
+    {
+      "id": "M2",
+      "title": "App Store ロードモバイル（IGG SINGAPORE PTE. LTD.）",
+      "url": "https://apps.apple.com/jp/app/id1071976327",
+      "type": "official",
+      "checkedAt": "2026-11-30",
+      "bodyConfirmed": true,
+      "claims": [
+        "App Store ID 1071976327、提供元IGG SINGAPORE PTE. LTD.、アプリ内課金あり"
+      ]
+    },
+    {
+      "id": "M3",
+      "title": "Google Play ロードモバイル（IGG.COM）",
+      "url": "https://play.google.com/store/apps/details?id=com.igg.android.lordsmobile&hl=ja",
+      "type": "official",
+      "checkedAt": "2026-11-30",
+      "bodyConfirmed": true,
+      "claims": [
+        "パッケージcom.igg.android.lordsmobile、提供元IGG.COM"
+      ]
+    },
+    {
+      "id": "M4",
+      "title": "ワラウ案件ページの口コミ（複数投稿者）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209050&pl=pc_categoryService",
+      "type": "player",
+      "checkedAt": "2026-11-30",
+      "bodyConfirmed": true,
+      "claims": [
+        "口コミ（案件ページの確認できた投稿60件の索引）。直近1年以内の投稿者7名を実例に採用"
+      ],
+      "retrieval": "direct_http_200",
+      "individualSourceDetailsRequired": true,
+      "reviewIndexFile": "research/daily-guides/2026-11-30/evidence/lords-mobile-offers.json"
+    },
+    {
+      "id": "M5",
+      "title": "ワラウ ロードモバイルのポイ活攻略（2026年7月21日公開）",
+      "url": "https://www.warau.jp/style/?p=20441",
+      "type": "guide",
+      "checkedAt": "2026-11-30",
+      "bodyConfirmed": true,
+      "claims": [
+        "冒険モード（ノーマル・エリート）でのヒーロー集め、勲章10個で勧誘、達成率データの紹介（ポイントサイト運営側の記事。個人のプレイ記録としては数えない）"
+      ]
+    },
+    {
+      "id": "M6",
+      "title": "Gamerch ロードモバイルのポイ活攻略（2025年10月時点の情報）",
+      "url": "https://gamerch.com/pikatsu/937284",
+      "type": "guide",
+      "checkedAt": "2026-11-30",
+      "bodyConfirmed": true,
+      "claims": [
+        "序盤〜終盤の進め方、20人までは無課金可能・26人以降は課金推奨（編集記事。個人のプレイ記録としては数えない）"
+      ]
+    }
+  ]
+}

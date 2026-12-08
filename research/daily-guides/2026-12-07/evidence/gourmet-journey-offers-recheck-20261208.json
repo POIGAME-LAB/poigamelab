@@ -1,0 +1,545 @@
+{
+  "schemaVersion": 1,
+  "slug": "gourmet-journey",
+  "site": "warau",
+  "sites": [
+    "warau"
+  ],
+  "checkedAtJst": "2026-12-08T17:58:51+09:00",
+  "checks": [
+    {
+      "pointId": "202093",
+      "offerKey": "warau:202093",
+      "site": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202093",
+      "retrievedAt": "2026-12-08T08:58:47+00:00",
+      "httpStatus": 200,
+      "responseSha256": "98368dd749b557b6a2964458a04d047b1f351687342bc52d250af9788b89ec4d",
+      "title": "掲載終了のご案内",
+      "live": false,
+      "unavailableReason": "listing_end_notice_shown",
+      "relatedPointIds": [
+        "201880"
+      ],
+      "deadlineIfInstalledToday": null,
+      "condition": null,
+      "steps": [],
+      "totalPt": null,
+      "stepSum": 0,
+      "stepSumMatchesTotal": false,
+      "temporaryIncrease": null,
+      "os": null,
+      "advertiser": null,
+      "termNotes": [
+        "あんしん保証"
+      ],
+      "reviewIndex": []
+    },
+    {
+      "pointId": "202094",
+      "offerKey": "warau:202094",
+      "site": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202094",
+      "retrievedAt": "2026-12-08T08:58:48+00:00",
+      "httpStatus": 200,
+      "responseSha256": "285da05c81fa70380318c2903987099676a6c017cee881098c3d3cc5911fd9fc",
+      "title": "掲載終了のご案内",
+      "live": false,
+      "unavailableReason": "listing_end_notice_shown",
+      "relatedPointIds": [
+        "201880"
+      ],
+      "deadlineIfInstalledToday": null,
+      "condition": null,
+      "steps": [],
+      "totalPt": null,
+      "stepSum": 0,
+      "stepSumMatchesTotal": false,
+      "temporaryIncrease": null,
+      "os": null,
+      "advertiser": null,
+      "termNotes": [
+        "あんしん保証"
+      ],
+      "reviewIndex": []
+    },
+    {
+      "pointId": "201880",
+      "offerKey": "warau:201880",
+      "site": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=201880",
+      "retrievedAt": "2026-12-08T08:58:50+00:00",
+      "httpStatus": 200,
+      "responseSha256": "37862656dbb36a0b001b1fe578961e373b020b774093fa36a2e6df6c0d4164d8",
+      "title": "グルメ・ジャーニー（StepUp）でポイントを貯める",
+      "live": true,
+      "deadlineIfInstalledToday": "2026年12月27日",
+      "condition": "新規アプリインストール後、インストール日から起算して20日以内にStepUpミッションの各達成条件をクリア",
+      "steps": [
+        {
+          "condition": "レベル5に到達",
+          "rewardPt": 30
+        },
+        {
+          "condition": "レベル12に到達",
+          "rewardPt": 40
+        },
+        {
+          "condition": "レベル22に到達",
+          "rewardPt": 120
+        },
+        {
+          "condition": "800円以上1,600円未満の一括課金",
+          "rewardPt": 800
+        },
+        {
+          "condition": "レベル35に到達",
+          "rewardPt": 810
+        },
+        {
+          "condition": "1,600円以上3,200円未満の一括課金",
+          "rewardPt": 1600
+        },
+        {
+          "condition": "レベル40に到達",
+          "rewardPt": 1700
+        },
+        {
+          "condition": "レベル40に到達後、3,200円以上一括課金",
+          "rewardPt": 3700
+        }
+      ],
+      "totalPt": 8800,
+      "stepSum": 8800,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": {
+        "regularPt": 8000,
+        "increasedPt": 8800,
+        "until": null,
+        "endDateStated": false
+      },
+      "os": "iOS",
+      "advertiser": "Century Games PTE. LTD.",
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "800円以上1,600円未満の一括課金",
+        "1,600円以上3,200円未満の一括課金",
+        "レベル40に到達後、3,200円以上一括課金",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動してください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "アプリ起動時に「Appにトラッキングしないように要求」をタップした",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証",
+        "アプリ起動→ホーム画面左上の歯車マークをタップ→プロフィール編集画面に表示されるユーザーID"
+      ],
+      "reviewIndex": [
+        {
+          "name": "ゆゆゆ",
+          "attribute": "女性・40代",
+          "date": "2026-12-07",
+          "title": "超簡単"
+        },
+        {
+          "name": "そうすけ",
+          "attribute": "男性・30代",
+          "date": "2026-12-05",
+          "title": "割りと簡単です"
+        },
+        {
+          "name": "ぽむち",
+          "attribute": "女性・40代",
+          "date": "2026-12-03",
+          "title": "単純に面白かった！"
+        },
+        {
+          "name": "もこたん",
+          "attribute": "女性・20代",
+          "date": "2026-12-02",
+          "title": "おすすめですが…"
+        },
+        {
+          "name": "赤い眼鏡",
+          "attribute": "女性・70代",
+          "date": "2026-12-01",
+          "title": "楽しく達成できました！"
+        },
+        {
+          "name": "しじみ４４３",
+          "attribute": "女性・30代",
+          "date": "2026-12-01",
+          "title": "簡単"
+        },
+        {
+          "name": "ゆみちゃん",
+          "attribute": "女性・50代",
+          "date": "2026-11-29",
+          "title": "最初はいいけど"
+        },
+        {
+          "name": "リン",
+          "attribute": "女性・50代",
+          "date": "2026-11-28",
+          "title": "結構すきかも"
+        },
+        {
+          "name": "しゃん",
+          "attribute": "女性・30代",
+          "date": "2026-11-28",
+          "title": "無課金ミッションだけやりました！マージゲ..."
+        },
+        {
+          "name": "雄太",
+          "attribute": "男性・30代",
+          "date": "2026-11-26",
+          "title": "自分の場合は宝石の裏メニュー王冠3つが最..."
+        },
+        {
+          "name": "グッシュ",
+          "attribute": "男性・30代",
+          "date": "2026-11-22",
+          "title": "おすすめだけど疲れた"
+        },
+        {
+          "name": "ノイン",
+          "attribute": "女性・40代",
+          "date": "2026-11-17",
+          "title": "広告とは違う"
+        },
+        {
+          "name": "たいゆい",
+          "attribute": "女性・30代",
+          "date": "2026-11-16",
+          "title": "マージ系が好きな人はぜひ！"
+        },
+        {
+          "name": "こめびつ",
+          "attribute": "女性・50代",
+          "date": "2026-11-13",
+          "title": "人生初ポイ活ゲーム"
+        },
+        {
+          "name": "ミック",
+          "attribute": "男性・40代",
+          "date": "2026-11-08",
+          "title": "攻略通りにやればあまり考えずにできます。"
+        },
+        {
+          "name": "横",
+          "attribute": "女性・20代",
+          "date": "2026-11-08",
+          "title": "普通に楽しい"
+        },
+        {
+          "name": "ヒロコ",
+          "attribute": "女性・50代",
+          "date": "2026-10-31",
+          "title": "のめり込みます"
+        },
+        {
+          "name": "あるい",
+          "attribute": "男性・50代",
+          "date": "2026-10-20",
+          "title": "マージ系好きな人は楽だと思います！ 2..."
+        },
+        {
+          "name": "ももんがもも",
+          "attribute": "女性・40代",
+          "date": "2026-10-19",
+          "title": "１９日で完了しました"
+        },
+        {
+          "name": "にやたか",
+          "attribute": "女性・20代",
+          "date": "2026-10-19",
+          "title": "多忙じゃなければいけます。"
+        },
+        {
+          "name": "えむ",
+          "attribute": "女性・30代",
+          "date": "2026-10-05",
+          "title": "王道のマージ系"
+        },
+        {
+          "name": "ネガイミズ",
+          "attribute": "男性・50代",
+          "date": "2026-10-04",
+          "title": "マージ入門編"
+        },
+        {
+          "name": "みなちー",
+          "attribute": "女性・30代",
+          "date": "2026-10-02",
+          "title": "楽しかったです。"
+        },
+        {
+          "name": "ハルル",
+          "attribute": "女性・40代",
+          "date": "2026-09-28",
+          "title": "忙しい"
+        },
+        {
+          "name": "ちょび",
+          "attribute": "女性・30代",
+          "date": "2026-09-17",
+          "title": "無課金 期日3日前に達成"
+        },
+        {
+          "name": "かず",
+          "attribute": "男性・50代",
+          "date": "2026-09-11",
+          "title": "後半からが勝負"
+        }
+      ]
+    },
+    {
+      "pointId": "201881",
+      "offerKey": "warau:201881",
+      "site": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=201881",
+      "retrievedAt": "2026-12-08T08:58:51+00:00",
+      "httpStatus": 200,
+      "responseSha256": "15e04ef0c664bfdb03e20214b00296afea89561e59d7d6ded0e58f113813a231",
+      "title": "グルメ・ジャーニー（StepUp）でポイントを貯める",
+      "live": true,
+      "deadlineIfInstalledToday": "2026年12月27日",
+      "condition": "新規アプリインストール後、インストール日から起算して20日以内にStepUpミッションの各達成条件をクリア",
+      "steps": [
+        {
+          "condition": "レベル5に到達",
+          "rewardPt": 30
+        },
+        {
+          "condition": "レベル12に到達",
+          "rewardPt": 40
+        },
+        {
+          "condition": "レベル22に到達",
+          "rewardPt": 120
+        },
+        {
+          "condition": "800円以上1,600円未満の一括課金",
+          "rewardPt": 800
+        },
+        {
+          "condition": "レベル35に到達",
+          "rewardPt": 810
+        },
+        {
+          "condition": "1,600円以上3,200円未満の一括課金",
+          "rewardPt": 1600
+        },
+        {
+          "condition": "レベル40に到達",
+          "rewardPt": 1700
+        },
+        {
+          "condition": "レベル40に到達後、3,200円以上一括課金",
+          "rewardPt": 3700
+        }
+      ],
+      "totalPt": 8800,
+      "stepSum": 8800,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": {
+        "regularPt": 8000,
+        "increasedPt": 8800,
+        "until": null,
+        "endDateStated": false
+      },
+      "os": "Android",
+      "advertiser": "Century Games PTE. LTD.",
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "800円以上1,600円未満の一括課金",
+        "1,600円以上3,200円未満の一括課金",
+        "レベル40に到達後、3,200円以上一括課金",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動してください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証",
+        "アプリ起動→ホーム画面左上の歯車マークをタップ→プロフィール編集画面に表示されるユーザーID",
+        "アプリ起動→ホーム画面左上の歯車マークをタップ→プロフィール編集画面"
+      ],
+      "reviewIndex": [
+        {
+          "name": "ゆゆゆ",
+          "attribute": "女性・40代",
+          "date": "2026-12-07",
+          "title": "超簡単"
+        },
+        {
+          "name": "そうすけ",
+          "attribute": "男性・30代",
+          "date": "2026-12-05",
+          "title": "割りと簡単です"
+        },
+        {
+          "name": "ぽむち",
+          "attribute": "女性・40代",
+          "date": "2026-12-03",
+          "title": "単純に面白かった！"
+        },
+        {
+          "name": "もこたん",
+          "attribute": "女性・20代",
+          "date": "2026-12-02",
+          "title": "おすすめですが…"
+        },
+        {
+          "name": "赤い眼鏡",
+          "attribute": "女性・70代",
+          "date": "2026-12-01",
+          "title": "楽しく達成できました！"
+        },
+        {
+          "name": "しじみ４４３",
+          "attribute": "女性・30代",
+          "date": "2026-12-01",
+          "title": "簡単"
+        },
+        {
+          "name": "ゆみちゃん",
+          "attribute": "女性・50代",
+          "date": "2026-11-29",
+          "title": "最初はいいけど"
+        },
+        {
+          "name": "リン",
+          "attribute": "女性・50代",
+          "date": "2026-11-28",
+          "title": "結構すきかも"
+        },
+        {
+          "name": "しゃん",
+          "attribute": "女性・30代",
+          "date": "2026-11-28",
+          "title": "無課金ミッションだけやりました！マージゲ..."
+        },
+        {
+          "name": "雄太",
+          "attribute": "男性・30代",
+          "date": "2026-11-26",
+          "title": "自分の場合は宝石の裏メニュー王冠3つが最..."
+        },
+        {
+          "name": "グッシュ",
+          "attribute": "男性・30代",
+          "date": "2026-11-22",
+          "title": "おすすめだけど疲れた"
+        },
+        {
+          "name": "ノイン",
+          "attribute": "女性・40代",
+          "date": "2026-11-17",
+          "title": "広告とは違う"
+        },
+        {
+          "name": "たいゆい",
+          "attribute": "女性・30代",
+          "date": "2026-11-16",
+          "title": "マージ系が好きな人はぜひ！"
+        },
+        {
+          "name": "こめびつ",
+          "attribute": "女性・50代",
+          "date": "2026-11-13",
+          "title": "人生初ポイ活ゲーム"
+        },
+        {
+          "name": "ミック",
+          "attribute": "男性・40代",
+          "date": "2026-11-08",
+          "title": "攻略通りにやればあまり考えずにできます。"
+        },
+        {
+          "name": "横",
+          "attribute": "女性・20代",
+          "date": "2026-11-08",
+          "title": "普通に楽しい"
+        },
+        {
+          "name": "ヒロコ",
+          "attribute": "女性・50代",
+          "date": "2026-10-31",
+          "title": "のめり込みます"
+        },
+        {
+          "name": "あるい",
+          "attribute": "男性・50代",
+          "date": "2026-10-20",
+          "title": "マージ系好きな人は楽だと思います！ 2..."
+        },
+        {
+          "name": "ももんがもも",
+          "attribute": "女性・40代",
+          "date": "2026-10-19",
+          "title": "１９日で完了しました"
+        },
+        {
+          "name": "にやたか",
+          "attribute": "女性・20代",
+          "date": "2026-10-19",
+          "title": "多忙じゃなければいけます。"
+        },
+        {
+          "name": "えむ",
+          "attribute": "女性・30代",
+          "date": "2026-10-05",
+          "title": "王道のマージ系"
+        },
+        {
+          "name": "ネガイミズ",
+          "attribute": "男性・50代",
+          "date": "2026-10-04",
+          "title": "マージ入門編"
+        },
+        {
+          "name": "みなちー",
+          "attribute": "女性・30代",
+          "date": "2026-10-02",
+          "title": "楽しかったです。"
+        },
+        {
+          "name": "ハルル",
+          "attribute": "女性・40代",
+          "date": "2026-09-28",
+          "title": "忙しい"
+        },
+        {
+          "name": "ちょび",
+          "attribute": "女性・30代",
+          "date": "2026-09-17",
+          "title": "無課金 期日3日前に達成"
+        },
+        {
+          "name": "かず",
+          "attribute": "男性・50代",
+          "date": "2026-09-11",
+          "title": "後半からが勝負"
+        }
+      ]
+    }
+  ],
+  "yenPerPoint": 1,
+  "yenPerPointSource": "https://www.warau.jp/help/qa/1475/"
+}

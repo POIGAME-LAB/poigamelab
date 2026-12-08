@@ -1,0 +1,28 @@
+{
+  "heroStats": [
+    {
+      "label": "期限（インストール日から）",
+      "value": "30日以内"
+    },
+    {
+      "label": "表示合計（Android）",
+      "value": "9,800pt"
+    },
+    {
+      "label": "課金Step2件を除く合計",
+      "value": "7,750pt"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（Android・209050）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209050"
+    }
+  ],
+  "contextLabel": "ワラウの現在の案件ページを見る →",
+  "related": [],
+  "registry": {
+    "label": "ヒーロー20人までの進め方を読む →",
+    "description": "ワラウAndroid案件（30日以内）の全9Stepと課金Stepの内訳、冒険モードのエリート周回、無課金で20人まで届いた例と途中で止めた例、止めどきをまとめています。"
+  }
+}

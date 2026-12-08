@@ -74,7 +74,7 @@ def test_offer_table_equals_same_day_evidence(batch, slug):
     text = _text((ROOT / meta["proposedPage"]).read_text(encoding="utf-8"))
     for o in meta["offers"]:
         c = ev[bdg.offer_key(o)]
-        unit = c.get("pointUnit") or "pt"  # Moppy "P" / Amefuri "pt" / Warau "pt": the offer site's own unit
+        unit = c.get("pointUnit") or "pt"  # the offer site's own unit (Moppy P / Warau pt)
         assert c["httpStatus"] == 200 and c["live"] and c["stepSumMatchesTotal"]
         assert [(s["condition"], s["rewardPt"]) for s in o["steps"]] == [(s["condition"], s["rewardPt"]) for s in c["steps"]]
         assert sum(s["rewardPt"] for s in o["steps"]) == o["totalDisplayedPt"] == c["totalPt"]
@@ -83,12 +83,29 @@ def test_offer_table_equals_same_day_evidence(batch, slug):
         for s in o["steps"]:
             assert f"{s['rewardPt']:,}{unit}" in text
         if c.get("temporaryIncrease"):
-            assert c["temporaryIncrease"]["until"] in text  # a boosted amount is always disclosed as temporary
+            inc = c["temporaryIncrease"]
+            if inc.get("until"):
+                assert inc["until"] in text  # a boosted amount is always disclosed as temporary
+            else:  # no end date printed on the page: say it is an increase and that the end date is not stated
+                assert "増額" in text and "終了日" in text and inc.get("endDateStated") is False
+            assert o["temporaryIncrease"] == inc  # the metadata row states the same increase the page shows
     for prev in meta.get("previousOffers", []):
         c = ev[bdg.offer_key(prev)]
         assert c["live"] is False and c["unavailableReason"]  # shown as no longer available on the latest check
         assert bdg.offer_key(prev) not in {bdg.offer_key(o) for o in meta["offers"]}
         assert f"{prev['totalDisplayedPt']:,}pt" not in text  # an old amount is never presented as current
+
+
+@pytest.mark.parametrize("batch,slug", ARTICLES, ids=IDS)
+def test_guide_list_text_equals_the_manuscripts_registry_text(batch, slug):
+    """The 攻略一覧 entry is written once at registration and is never refreshed by a rebuild, so a manuscript fix that
+    forgets it leaves the list describing facts the article no longer states (PR #353: "30〜46日でレベル400")."""
+    reg = _j(batch / slug / "page.json")["registry"]
+    js = (ROOT / "site-researched-guides.js").read_text(encoding="utf-8")
+    guides = (ROOT / "guides.html").read_text(encoding="utf-8")
+    assert js.count(reg["description"]) == 1, "site-researched-guides.js differs from page.json registry.description"
+    assert guides.count(reg["description"]) == 1, "guides.html differs from page.json registry.description"
+    assert reg["label"] in js
 
 
 @pytest.mark.parametrize("batch,slug", ARTICLES, ids=IDS)
@@ -154,6 +171,7 @@ def test_registered_guide_only_without_catalog_or_offer_rows():
     with open(ROOT / "games.csv", encoding="utf-8-sig", newline="") as fh:
         catalog = {cand.norm_key(r["name"]) for r in csv.DictReader(fh)}
     published = (ROOT / "data" / "published_offers.csv").read_text(encoding="utf-8-sig")
+    guide_catalog = {e["game"] for e in json.loads((ROOT / "config" / "guide_catalog.json").read_text(encoding="utf-8"))["games"]}
     for batch, slug in ARTICLES:
         meta = _j(batch / slug / "metadata.json")
         f = meta["proposedPage"]
@@ -161,7 +179,9 @@ def test_registered_guide_only_without_catalog_or_offer_rows():
         assert sitemap.count(f"<loc>https://poigamelab.com/{f}</loc>") == 1
         assert registry.count(f'href: "{f}"') == 1
         assert hub.count(f'href="{f}"') == 1
-        assert cand.norm_key(meta["game"]) not in catalog
+        assert cand.norm_key(meta["game"]) not in catalog or meta["game"] in guide_catalog  # 2026-11-24: guide games may join the catalog only via config/guide_catalog.json
+        if meta["game"] in guide_catalog:
+            continue  # 2026-11-28: catalog guide games (#368) are listed in the game list, so their live offers may appear in published_offers.csv
         for o in meta["offers"]:
             assert o["url"] not in published
 
@@ -189,6 +209,53 @@ def _edit(path, fn):
     data = _j(path)
     fn(data)
     path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+
+
+@pytest.fixture
+def batch_1120(tmp_path):
+    src = DAILY / "2026-11-20"
+    if not (src / "line-magimagi").is_dir():
+        pytest.skip("2026-11-20 batch not present")
+    dst = tmp_path / "2026-11-20"
+    shutil.copytree(src, dst)
+    return dst, "line-magimagi"
+
+
+@pytest.mark.parametrize("label", ["Lv35超（1週間ちょっと）", "Lv25（2〜3日と記載）", "Lv400（30日前後）", "Lv150（57日目くらい）", "Lv35（3.4日）"])
+def test_gate_refuses_an_approximate_poster_wording_stored_as_an_exact_day(batch_1120, label):
+    """PR #353 audit: "1週間ちょっと" had been saved as day 7. What a poster wrote loosely stays day=null."""
+    b, slug = batch_1120
+    assert bdg.gate(b, slug) == []
+
+    def tamper(e):
+        f = next(p for p in e["players"] if p["id"] == "F")
+        f["milestones"] = [{"day": 7, "label": label}]
+    _edit(b / slug / "experiences.json", tamper)
+    assert "player_day_is_approximate_but_stored_exact:F" in bdg.gate(b, slug)
+
+
+def test_gate_accepts_an_exact_stated_day_and_an_approximate_wording_with_null_day(batch_1120):
+    b, slug = batch_1120
+
+    def edit(e):
+        f = next(p for p in e["players"] if p["id"] == "F")
+        f["milestones"] = [{"day": None, "label": "Lv35超（1週間ちょっと。正確な日数は不明）"}, {"day": 4, "label": "Lv25"}]
+    _edit(b / slug / "experiences.json", edit)
+    assert "player_day_is_approximate_but_stored_exact:F" not in bdg.gate(b, slug)
+
+
+def test_line_magimagi_review_counts_and_level25_range_match_the_recorded_posts():
+    """PR #353 audit: Lv25 is "2〜3日" (the "1日で達成" post names no level), and the 10 posts on the page are not the 7 adopted examples."""
+    d = DAILY / "2026-11-20" / "line-magimagi"
+    if not d.is_dir():
+        pytest.skip("2026-11-20 batch not present")
+    art = (d / "article.md").read_text(encoding="utf-8")
+    assert "1〜3日" not in art and "到達記録は9件" not in art
+    assert "レベル25までは本当に2〜3日で届きますか" in art
+    assert "11月21日時点の口コミ10件のうち、実例として採用したのは独立した投稿者7名" in art
+    players = _j(d / "experiences.json")["players"]
+    lv25_days = sorted(m["day"] for p in players for m in p["milestones"] if m["label"] == "Lv25" and m["day"] is not None)
+    assert lv25_days == [2, 2, 3] and len(players) == 7  # only the three posts that state both the level and an exact day
 
 
 def test_gate_rejects_reward_not_matching_evidence(tmp_batch):
@@ -234,7 +301,20 @@ def test_gate_rejects_day_zero_old_records_and_too_few_players(tmp_batch):
     _edit(b / slug / "experiences.json", tamper)
     errs = bdg.gate(b, slug)
     assert any(e.startswith("player_day_zero") for e in errs)
-    assert any(e.startswith("player_record_older_than_365_days") for e in errs)
+    # Older than a year (but within 5 years) is usable only with the condition it reached.
+    assert any(e.startswith("old_player_record_needs_recordCondition") for e in errs)
+    assert "needs_2_independent_current_players" in errs
+
+
+def test_gate_rejects_records_older_than_five_years(tmp_batch):
+    b, slug = tmp_batch
+
+    def tamper(x):
+        for p in x["players"]:
+            p["postedOn"] = "2021-11-01"
+    _edit(b / slug / "experiences.json", tamper)
+    errs = bdg.gate(b, slug)
+    assert any(e.startswith("player_record_older_than_5_years") for e in errs)
     assert "needs_2_independent_current_players" in errs
 
 

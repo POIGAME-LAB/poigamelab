@@ -49,7 +49,31 @@ RECORDS_ID, RECORDS_H2 = "records", "到達記録の比較表"
 MIN_ARTICLE_CHARS = 3000
 MAX_ARTICLES_PER_DAY = 5
 MIN_INDEPENDENT_PLAYERS = 2
-MAX_PLAYER_RECORD_AGE_DAYS = 365
+# Operator decision 2026-11-26: player records up to 5 years old may be used, but a record older
+# than one year counts only when the condition it reached is still today's offer condition
+# (offers often keep the same condition for years; a changed condition makes the record misleading).
+CURRENT_PLAYER_RECORD_DAYS = 365
+MAX_PLAYER_RECORD_AGE_DAYS = 365 * 5
+
+
+def _cond_key(text: str) -> str:
+    """Compare condition wording ignoring width, case, spaces and punctuation."""
+    t = unicodedata.normalize("NFKC", str(text or "")).lower()
+    return re.sub(r"[\s、。,.・:：/／()（）「」『』【】\[\]!！?？~〜ー-]", "", t)
+
+
+def older_record_condition_errors(player: dict, current_conditions: list[str]) -> list[str]:
+    """A record older than a year needs the condition it reached, and that condition must be in today's offer."""
+    pid = player.get("id")
+    stated = str(player.get("recordCondition") or "").strip()
+    if not stated:
+        return [f"old_player_record_needs_recordCondition:{pid}"]
+    if player.get("conditionUnchanged") is not True:
+        return [f"old_player_record_needs_conditionUnchanged:{pid}"]
+    key = _cond_key(stated)
+    if len(key) < 4 or not any(key in _cond_key(c) for c in current_conditions):
+        return [f"old_player_record_condition_differs_from_current_offer:{pid}"]
+    return []
 # The site has not played these games itself; promising wording is never allowed (AGENTS.md §5).
 FORBIDDEN_CLAIMS = (
     "編集部がプレイ", "編集部のプレイ", "当サイトがプレイ", "当サイトのプレイ", "筆者がプレイ", "私がプレイ", "実際に遊んでみた",
@@ -135,6 +159,12 @@ def parse_article(text: str) -> dict:
                 cur["blocks"].append({"t": "p", "x": s})
         i += 1
     return {"title": title, "intro": intro, "toc": toc, "sections": sections, "sources": sources, "sourceNote": source_note}
+
+
+# wording that makes a poster's day count approximate; a milestone label containing it must carry day=null
+# batches before this date were published/produced earlier and are not re-judged by the rule (reported separately, not edited here)
+APPROXIMATE_DAY_RULE_FROM = "2026-11-20"
+APPROXIMATE_DAY_WORDS = re.compile(r"ちょっと|前後|約|ほど|くらい|ぐらい|程度|[〜～~]|\d\.\d日")
 
 
 def offer_key(item: dict) -> str | None:
@@ -300,6 +330,10 @@ def offer_table_errors(meta: dict, page: dict, ev: dict, article: str, cited_url
             if "10pt" not in article_nfkc or "1円" not in article_nfkc:
                 errs.append(f"point_rate_not_disclosed:{pid}")
         inc = c.get("temporaryIncrease")
+        # the metadata row must state the same increase the page shows (regular amount, current amount, end date or "not stated")
+        keys = ("regularPt", "increasedPt", "regularYen", "increasedYen", "until")
+        if bool(inc) != bool(o.get("temporaryIncrease")) or (inc and {k: inc.get(k) for k in keys} != {k: o["temporaryIncrease"].get(k) for k in keys}):
+            errs.append(f"temporary_increase_differs_from_evidence:{pid}")
         if inc:
             if inc.get("until"):
                 if inc["until"] not in article:
@@ -385,10 +419,16 @@ def gate(batch: Path, slug: str) -> list[str]:
     if len(players) < 3:
         errs.append("experience_needs_3_players")
     authors, today = set(), Date.fromisoformat(batch_date)
+    current_conditions = [str(step.get("condition") or "") for c in ev.get("checks", []) if c.get("state") == "readable"
+                          for step in (c.get("steps") or [])]
+    current_conditions += [str(c.get("conditionText") or "") for c in ev.get("checks", []) if c.get("state") == "readable"]
     for p in players:
         for m in p.get("milestones", []):
             if m.get("day") == 0:
                 errs.append(f"player_day_zero:{p.get('id')}")
+            if batch_date >= APPROXIMATE_DAY_RULE_FROM and m.get("day") is not None and APPROXIMATE_DAY_WORDS.search(str(m.get("label", ""))):
+                # "1週間ちょっと" / "2〜3日" / "30日前後" is what the poster wrote, not a day count: it is never stored as an exact day
+                errs.append(f"player_day_is_approximate_but_stored_exact:{p.get('id')}")
         for u in p.get("sources", []):
             if u not in {s["url"] for s in src_by_id.values()}:
                 errs.append(f"player_source_not_in_sources:{p.get('id')}")
@@ -401,8 +441,13 @@ def gate(batch: Path, slug: str) -> list[str]:
         y, mth, *rest = (int(x) for x in re.match(r"(\d{4})-(\d{2})(?:-(\d{2}))?", posted).groups() if x)
         age = (today - Date(y, mth, rest[0] if rest else 1)).days
         if age > MAX_PLAYER_RECORD_AGE_DAYS:
-            errs.append(f"player_record_older_than_365_days:{p.get('id')}")
+            errs.append(f"player_record_older_than_5_years:{p.get('id')}")
             continue
+        if age > CURRENT_PLAYER_RECORD_DAYS:
+            old_errs = older_record_condition_errors(p, current_conditions)
+            if old_errs:
+                errs += old_errs
+                continue
         detail = p.get("sourceDetails") or []
         authors.add((detail[0] if detail else p.get("id"), tuple(p.get("sources", []))))
     if len({a for a, _ in authors}) < MIN_INDEPENDENT_PLAYERS:
