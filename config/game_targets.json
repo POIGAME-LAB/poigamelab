@@ -376,6 +376,14 @@
       "known_urls_by_source": {
         "moppy": ["https://pc.moppy.jp/ad/detail.php?s_id=161240", "https://pc.moppy.jp/ad/detail.php?s_id=161658"]
       }
+    },
+    {
+      "game": "大家さんになろう！",
+      "aliases": ["大家さんになろう！", "大家さんになろう", "大家さんになろう！『StepUp』"],
+      "known_urls_by_source": {
+        "coincome": ["https://cimcome.jp/campaigns/details/10936"],
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=209342&sort=new"]
+      }
     }
   ]
 }

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 2,
+  "slug": "ooya-san",
+  "site": "coincome",
+  "sites": [
+    "coincome"
+  ],
+  "checkedAtJst": "2026-12-08T23:10:30+09:00",
+  "checks": [
+    {
+      "schemaVersion": 2,
+      "offerKey": "coincome:10936",
+      "site": "coincome",
+      "siteLabel": "COINCOME",
+      "offerId": "10936",
+      "url": "https://cimcome.jp/campaigns/details/10936",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "iOS_大家さんになろう！『StepUp』",
+      "gameName": "大家さんになろう！",
+      "os": "iOS",
+      "osSource": "title",
+      "kind": "stepup",
+      "pointUnit": "円",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": null,
+      "deadlineDays": 10,
+      "deadlineBasis": null,
+      "steps": [
+        {
+          "condition": "10日以内に団地繁栄レベル8に到達",
+          "rewardPt": 68,
+          "rewardYen": 68,
+          "deadlineDays": 10
+        },
+        {
+          "condition": "10日以内に団地繁栄レベル10に到達",
+          "rewardPt": 196,
+          "rewardYen": 196,
+          "deadlineDays": 10
+        },
+        {
+          "condition": "10日以内に団地繁栄レベル13に到達",
+          "rewardPt": 300,
+          "rewardYen": 300,
+          "deadlineDays": 10
+        },
+        {
+          "condition": "10日以内に団地繁栄レベル15に到達",
+          "rewardPt": 341,
+          "rewardYen": 341,
+          "deadlineDays": 10
+        },
+        {
+          "condition": "10日以内に初回課金",
+          "rewardPt": 65,
+          "rewardYen": 65,
+          "deadlineDays": 10
+        }
+      ],
+      "totalPt": 970,
+      "totalYen": 970,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": {
+        "regularYen": 580,
+        "increasedYen": 970,
+        "until": null,
+        "endDateStated": false
+      },
+      "httpStatus": 404,
+      "retrievedAt": "2026-12-08T14:10:30+00:00",
+      "responseSha256": "ab950ff01cd505afda8f8d42f66fbf40010e677cd3c35ff9d97a88fd01508f8d"
+    }
+  ]
+}

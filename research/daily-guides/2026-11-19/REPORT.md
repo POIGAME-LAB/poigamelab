@@ -10,3 +10,13 @@
 8. **テスト・CI**：最終メッセージ参照。
 9. **未確認事項**：実機プレイ・ポイント付与・ログイン後表示・初回課金の購入額・Android案件・iPhone Safari実機。口コミ投稿時のStep構成（レベル6など）が今回（レベル3）と異なる。他ブランチの未マージ攻略は浅いcloneのため未走査（open PRの変更ファイルで確認）。
 10. **次回への注意点**：ワラウSKYFLAG案件は大半が表示不可。コインカム案件（Onet Master StepUp等）は今回未取得で、evidenceスクリプトはワラウ専用。Notion現在地の更新が必要。
+
+## 追記：公開前の再確認と案件の差し替え（2026-12-08 JST）
+
+- mainを取り込み（guides.html・sitemap.xml・site-researched-guides.js・build_public_site.py は両方の攻略を残して解消）。
+- ワラウ209342を再取得したところ、案件ページが表示されなくなっていた（掲載終了の案内も出ないため、取得ツールは終了理由を判定できない）。記事の現行案件から外し、metadata.limitations に記録。
+- 同じゲームの現行案件として COINCOME 10936（iOS）を `--recheck --url` で取得：全5Step・合計970円（通常580円から増額、終了日の記載なし）、インストール日から10日以内。運営者の判断で、この案件に記事を書き直した（条件表・報酬額・反映と成果調査の注意・FAQ・出典M1）。ワラウポイント換算（旧M4）は削除。
+- 実例の口コミは11/19にワラウ209342のページで確認したもので、記事にその旨を明記。
+- tests/test_daily_guides.py：COINCOMEは掲載中でもHTTP 404で本文が届く（3章の既知仕様・ゲートも同じ扱い）ため、COINCOMEで state=readable の場合だけ404を許可。他サイトの判定は変更なし。
+- config/guide_catalog.json に登録し sync_guide_games.py で反映。日次テスト369件passed、全体pytestは62件失敗（mainの既存失敗と同数）。
+- 未確認：Android案件、COINCOMEでの実際の反映の様子、初回課金の購入額。
