@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-11-30",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "ワラウ Android案件174284",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=174284",
+      "type": "point_site",
+      "checkedAt": "2026-11-30",
+      "bodyConfirmed": true,
+      "claims": [
+        "全6Step・表示合計420pt（265pt→420ptの増額表示・終了日の記載なし）、期限はインストール日から30日以内、課金Stepなし",
+        "獲得対象外条件・あんしん保証・広告主EAGLE, K.K."
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-11-30T03:12:46+00:00",
+      "responseSha256": "2f5cfc89041a2137b49f55334a767bee6e8bdd444a448ff2cc848c400cd24260"
+    },
+    {
+      "id": "M2",
+      "title": "ワラウ iOS案件174282",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=174282",
+      "type": "point_site",
+      "checkedAt": "2026-11-30",
+      "bodyConfirmed": true,
+      "claims": [
+        "Androidと同じ全6Step・表示合計420pt"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-11-30T03:12:50+00:00",
+      "responseSha256": "d5f564e47014aa8df49be4f85a9831b42a9882aef98c988f51367ac2262f96c1"
+    },
+    {
+      "id": "M3",
+      "title": "App Store EAGLE, K.K.版（引っ越しペンギン）",
+      "url": "https://apps.apple.com/jp/app/id1638043866",
+      "type": "official",
+      "checkedAt": "2026-11-30",
+      "bodyConfirmed": true,
+      "claims": [
+        "App Store ID 1638043866、提供元EAGLE, K.K.、ゲーム紹介（エサ・交配は1日1回・外敵・40種類以上のペンギン）、アプリ内課金あり"
+      ]
+    },
+    {
+      "id": "M4",
+      "title": "Google Play EAGLE, K.K.版（引っ越しペンギン）",
+      "url": "https://play.google.com/store/apps/details?id=com.eagle_developers.penguin&hl=ja",
+      "type": "official",
+      "checkedAt": "2026-11-30",
+      "bodyConfirmed": true,
+      "claims": [
+        "パッケージcom.eagle_developers.penguin、提供元EAGLE, K.K."
+      ]
+    },
+    {
+      "id": "M5",
+      "title": "ワラウ案件ページの口コミ（複数投稿者）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=174284&pl=pc_categoryService",
+      "type": "player",
+      "checkedAt": "2026-11-30",
+      "bodyConfirmed": true,
+      "claims": [
+        "口コミ（確認できた投稿20件の索引）。直近1年以内の投稿者7名を実例に採用"
+      ],
+      "retrieval": "direct_http_200",
+      "individualSourceDetailsRequired": true,
+      "reviewIndexFile": "research/daily-guides/2026-11-30/evidence/moving-penguin-offers.json"
+    },
+    {
+      "id": "M6",
+      "title": "スマホゲームNavi 引っ越しペンギンの攻略（2024年9月公開）",
+      "url": "https://games.appmatch.jp/1638043866-3/",
+      "type": "guide",
+      "checkedAt": "2026-11-30",
+      "bodyConfirmed": true,
+      "claims": [
+        "攻略のポイント5点（エサのグレードアップ・交配・アザラシ・南極船への送り出し・レア広告）（編集記事。個人のプレイ記録としては数えない）"
+      ]
+    }
+  ]
+}

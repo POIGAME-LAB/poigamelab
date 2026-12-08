@@ -2,12 +2,76 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "game": "Disney Solitaire - ディズニー ソリティア",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:32413",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/32413",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "Disney Solitaire - ディズニー ソリティア",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:32416",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/32416",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "Disney Solitaire - ディズニー ソリティア",
+      "source": "warau",
+      "identity": "warau:point_id:199824",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=199824&pl=pc_categoryService",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "Disney Solitaire - ディズニー ソリティア",
+      "source": "warau",
+      "identity": "warau:point_id:206033",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206033&pl=pc_categoryService",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "LINE マジマジ：爽快魔法マージパズル",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:36765",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/36765",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-11-29T22:42:54+00:00"
+    },
+    {
+      "game": "LINE マジマジ：爽快魔法マージパズル",
+      "source": "warau",
+      "identity": "warau:point_id:209605",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209605&pl=pc_categoryService",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-11-29T22:42:54+00:00"
+    },
+    {
+      "game": "Merge Help: ホームデザインパズル",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:35348",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/35348",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "Merge Help: ホームデザインパズル",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:35349",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/35349",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
       "game": "Merge Help: ホームデザインパズル",
       "source": "warau",
       "identity": "warau:point_id:207041",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207041",
       "firstVerifiedAt": "2026-09-30T20:51:00+00:00",
-      "lastVerifiedAt": "2026-10-29T21:12:38+00:00"
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
     },
     {
       "game": "Merge Help: ホームデザインパズル",
@@ -15,23 +79,135 @@
       "identity": "warau:point_id:207045",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207045&pl=pc_categoryService",
       "firstVerifiedAt": "2026-09-30T20:51:00+00:00",
-      "lastVerifiedAt": "2026-10-29T21:12:38+00:00"
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "Sea Block 1010",
+      "source": "amefuri",
+      "identity": "amefuri:pathid:124013",
+      "url": "https://www.amefri.net/detail/id/124013",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "Sea Block 1010",
+      "source": "amefuri",
+      "identity": "amefuri:pathid:129577",
+      "url": "https://www.amefri.net/detail/id/129577",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "Sea Block 1010",
+      "source": "amefuri",
+      "identity": "amefuri:pathid:129592",
+      "url": "https://www.amefri.net/detail/id/129592",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "Sea Block 1010",
+      "source": "ec_navi",
+      "identity": "ec_navi:pathid:10712865",
+      "url": "https://ecnavi.jp/ad/10712865/show/?frame=category",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "Sea Block 1010",
+      "source": "hapitas",
+      "identity": "hapitas:pathid:91053",
+      "url": "https://hapitas.jp/item/detail/itemid/91053/apn/navigation_category",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "Sea Block 1010",
+      "source": "powl",
+      "identity": "powl:pathid:15738",
+      "url": "https://web.powl.jp/reward/15738",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "Sea Block 1010",
+      "source": "powl",
+      "identity": "powl:pathid:23984",
+      "url": "https://web.powl.jp/reward/23984",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "Sea Block 1010",
+      "source": "warau",
+      "identity": "warau:point_id:189761",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=189761&pl=pc_categoryService",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "Slot Mate（スロットメイト）- ベガススロットカジノ",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:36397",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/36397",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "Slot Mate（スロットメイト）- ベガススロットカジノ",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:36499",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/36499",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "Township",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:35387",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/35387",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "Township",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:35388",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/35388",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
     },
     {
       "game": "Township",
       "source": "warau",
-      "identity": "warau:point_id:208129",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208129&pl=pc_categoryService",
-      "firstVerifiedAt": "2026-10-22T20:11:29+00:00",
-      "lastVerifiedAt": "2026-10-29T21:12:38+00:00"
+      "identity": "warau:point_id:208171",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208171&pl=pc_categoryService",
+      "firstVerifiedAt": "2026-10-31T20:01:49+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
     },
     {
       "game": "Township",
       "source": "warau",
-      "identity": "warau:point_id:208197",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208197&pl=pc_categoryService",
-      "firstVerifiedAt": "2026-10-22T20:11:29+00:00",
-      "lastVerifiedAt": "2026-10-29T21:12:38+00:00"
+      "identity": "warau:point_id:208205",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208205&pl=pc_categoryService",
+      "firstVerifiedAt": "2026-10-31T20:01:49+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "Wild Survival",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:34646",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/34646",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "Wild Survival",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:34647",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/34647",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
     },
     {
       "game": "Wild Survival",
@@ -39,7 +215,7 @@
       "identity": "warau:point_id:205785",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205785",
       "firstVerifiedAt": "2026-09-30T20:51:00+00:00",
-      "lastVerifiedAt": "2026-10-29T21:12:38+00:00"
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
     },
     {
       "game": "Wild Survival",
@@ -47,7 +223,103 @@
       "identity": "warau:point_id:205786",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205786",
       "firstVerifiedAt": "2026-09-30T20:51:00+00:00",
-      "lastVerifiedAt": "2026-10-29T21:12:38+00:00"
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "きのこ伝説",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:35330",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/35330",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "きのこ伝説",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:35331",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/35331",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "きのこ伝説",
+      "source": "powl",
+      "identity": "powl:pathid:43852",
+      "url": "https://web.powl.jp/reward/43852",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-11-25T00:50:25+00:00"
+    },
+    {
+      "game": "きのこ伝説",
+      "source": "powl",
+      "identity": "powl:pathid:46185",
+      "url": "https://web.powl.jp/reward/46185",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-11-25T00:50:25+00:00"
+    },
+    {
+      "game": "さる山温泉旅館",
+      "source": "powl",
+      "identity": "powl:pathid:34305",
+      "url": "https://web.powl.jp/reward/34305",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "さる山温泉旅館",
+      "source": "powl",
+      "identity": "powl:pathid:34314",
+      "url": "https://web.powl.jp/reward/34314",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "インポッシブルカート",
+      "source": "amefuri",
+      "identity": "amefuri:pathid:119135",
+      "url": "https://www.amefri.net/detail/id/119135",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "インポッシブルカート",
+      "source": "hapitas",
+      "identity": "hapitas:pathid:87262",
+      "url": "https://hapitas.jp/item/detail/itemid/87262/apn/navigation_category",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "エバーテイル",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:22432",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/22432",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "エバーテイル",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:22433",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/22433",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "エバーテイル",
+      "source": "powl",
+      "identity": "powl:pathid:16431",
+      "url": "https://web.powl.jp/reward/16431",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "エバーテイル",
+      "source": "trima",
+      "identity": "trima:pathuuid:36abc44b-2719-4dc6-a9f1-062795b4b0bf",
+      "url": "https://web.trip-mile.com/ad/36abc44b-2719-4dc6-a9f1-062795b4b0bf",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
     },
     {
       "game": "キングショット",
@@ -55,79 +327,223 @@
       "identity": "coincome:pathid:10267",
       "url": "https://cimcome.jp/campaigns/details/10267",
       "firstVerifiedAt": "2026-09-30T20:51:00+00:00",
-      "lastVerifiedAt": "2026-10-29T21:12:38+00:00"
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
     },
     {
       "game": "キングショット",
-      "source": "warau",
-      "identity": "warau:point_id:206609",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206609&pl=pc_categoryService",
-      "firstVerifiedAt": "2026-09-30T20:51:00+00:00",
-      "lastVerifiedAt": "2026-10-28T21:09:03+00:00",
-      "unavailableStreak": 1,
-      "lastUnavailableAt": "2026-10-29T21:12:38+00:00"
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:36149",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/36149",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
     },
     {
       "game": "キングショット",
-      "source": "warau",
-      "identity": "warau:point_id:206610",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206610&pl=pc_categoryService",
-      "firstVerifiedAt": "2026-09-30T20:51:00+00:00",
-      "lastVerifiedAt": "2026-10-28T21:09:03+00:00",
-      "unavailableStreak": 1,
-      "lastUnavailableAt": "2026-10-29T21:12:38+00:00"
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:36150",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/36150",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
     },
     {
       "game": "キングショット",
-      "source": "warau",
-      "identity": "warau:point_id:208446",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208446&pl=pc_categoryService",
-      "firstVerifiedAt": "2026-10-29T21:12:38+00:00",
-      "lastVerifiedAt": "2026-10-29T21:12:38+00:00"
+      "source": "moppy",
+      "identity": "moppy:site_id:161854",
+      "url": "https://pc.moppy.jp/ad/detail.php?site_id=161854",
+      "firstVerifiedAt": "2026-11-24T02:53:04+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
     },
     {
       "game": "キングショット",
-      "source": "warau",
-      "identity": "warau:point_id:208447",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208447&pl=pc_categoryService",
-      "firstVerifiedAt": "2026-10-29T21:12:38+00:00",
-      "lastVerifiedAt": "2026-10-29T21:12:38+00:00"
+      "source": "moppy",
+      "identity": "moppy:site_id:161855",
+      "url": "https://pc.moppy.jp/ad/detail.php?site_id=161855",
+      "firstVerifiedAt": "2026-11-24T02:53:04+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "キングショット",
+      "source": "powl",
+      "identity": "powl:pathid:40806",
+      "url": "https://web.powl.jp/reward/40806",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "キングショット",
+      "source": "powl",
+      "identity": "powl:pathid:40819",
+      "url": "https://web.powl.jp/reward/40819",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "クロンダイクの冒険",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:36170",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/36170",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-03T18:16:47+00:00"
+    },
+    {
+      "game": "クロンダイクの冒険",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:36171",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/36171",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-03T18:16:47+00:00"
     },
     {
       "game": "クロンダイクの冒険",
       "source": "warau",
-      "identity": "warau:point_id:207829",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207829&pl=pc_categoryService",
-      "firstVerifiedAt": "2026-10-18T18:40:57+00:00",
-      "lastVerifiedAt": "2026-10-28T21:09:03+00:00",
-      "unavailableStreak": 1,
-      "lastUnavailableAt": "2026-10-29T21:12:38+00:00"
+      "identity": "warau:point_id:209601",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209601&pl=pc_categoryService",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-03T18:16:47+00:00"
     },
     {
       "game": "クロンダイクの冒険",
       "source": "warau",
-      "identity": "warau:point_id:207832",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207832&pl=pc_categoryService",
-      "firstVerifiedAt": "2026-10-18T18:40:57+00:00",
-      "lastVerifiedAt": "2026-10-28T21:09:03+00:00",
-      "unavailableStreak": 1,
-      "lastUnavailableAt": "2026-10-29T21:12:38+00:00"
+      "identity": "warau:point_id:209602",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209602&pl=pc_categoryService",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-03T18:16:47+00:00"
     },
     {
-      "game": "クロンダイクの冒険",
-      "source": "warau",
-      "identity": "warau:point_id:208522",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208522&pl=pc_categoryService",
-      "firstVerifiedAt": "2026-10-29T21:12:38+00:00",
-      "lastVerifiedAt": "2026-10-29T21:12:38+00:00"
+      "game": "ザ・アンツ",
+      "source": "amefuri",
+      "identity": "amefuri:pathid:138239",
+      "url": "https://www.amefri.net/detail/id/138239",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
     },
     {
-      "game": "クロンダイクの冒険",
+      "game": "ザ・アンツ",
+      "source": "moppy",
+      "identity": "moppy:site_id:157863",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=157863&track_ref=category",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "ザ・アンツ",
       "source": "warau",
-      "identity": "warau:point_id:208525",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208525&pl=pc_categoryService",
-      "firstVerifiedAt": "2026-10-29T21:12:38+00:00",
-      "lastVerifiedAt": "2026-10-29T21:12:38+00:00"
+      "identity": "warau:point_id:200470",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200470&pl=pc_categoryService",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "ザ・アンツ",
+      "source": "warau",
+      "identity": "warau:point_id:202284",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202284&pl=pc_categoryService",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "ゾンビ・パニック",
+      "source": "amefuri",
+      "identity": "amefuri:pathid:124042",
+      "url": "https://www.amefri.net/detail/id/124042",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "ゾンビ・パニック",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:36734",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/36734",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "ゾンビ・パニック",
+      "source": "powl",
+      "identity": "powl:pathid:15802",
+      "url": "https://web.powl.jp/reward/15802",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "ゾンビ・パニック",
+      "source": "warau",
+      "identity": "warau:point_id:181455",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=181455",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "ゾンビ・パニック",
+      "source": "warau",
+      "identity": "warau:point_id:181456",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=181456",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "トップウォー",
+      "source": "warau",
+      "identity": "warau:point_id:206031",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206031",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "トップウォー",
+      "source": "warau",
+      "identity": "warau:point_id:209711",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209711&pl=pc_categoryService",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "ドゥームズデイ：ラストサバイバー",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:36370",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/36370",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "ドゥームズデイ：ラストサバイバー",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:36373",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/36373",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "ドゥームズデイ：ラストサバイバー",
+      "source": "powl",
+      "identity": "powl:pathid:47415",
+      "url": "https://web.powl.jp/reward/47415",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "パズル＆サバイバル",
+      "source": "amefuri",
+      "identity": "amefuri:pathid:123648",
+      "url": "https://www.amefri.net/detail/id/123648",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "パズル＆サバイバル",
+      "source": "amefuri",
+      "identity": "amefuri:pathid:133243",
+      "url": "https://www.amefri.net/detail/id/133243",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "パズル＆サバイバル",
+      "source": "amefuri",
+      "identity": "amefuri:pathid:133282",
+      "url": "https://www.amefri.net/detail/id/133282",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
     },
     {
       "game": "パズル＆サバイバル",
@@ -135,15 +551,71 @@
       "identity": "ec_navi:pathid:10712650",
       "url": "https://ecnavi.jp/ad/10712650/show/?frame=category",
       "firstVerifiedAt": "2026-09-30T20:51:00+00:00",
-      "lastVerifiedAt": "2026-10-29T21:12:38+00:00"
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
     },
     {
       "game": "パズル＆サバイバル",
-      "source": "warau",
-      "identity": "warau:point_id:205361",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205361",
-      "firstVerifiedAt": "2026-09-30T20:51:00+00:00",
-      "lastVerifiedAt": "2026-10-29T21:12:38+00:00"
+      "source": "hapitas",
+      "identity": "hapitas:pathid:90903",
+      "url": "https://hapitas.jp/item/detail/itemid/90903/apn/navigation_category",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "パズル＆サバイバル",
+      "source": "hapitas",
+      "identity": "hapitas:pathid:90904",
+      "url": "https://hapitas.jp/item/detail/itemid/90904/apn/navigation_category",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "パズル＆サバイバル",
+      "source": "hapitas",
+      "identity": "hapitas:pathid:99158",
+      "url": "https://hapitas.jp/item/detail/itemid/99158",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "パズル＆サバイバル",
+      "source": "powl",
+      "identity": "powl:pathid:15449",
+      "url": "https://web.powl.jp/reward/15449",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "パズル＆サバイバル",
+      "source": "powl",
+      "identity": "powl:pathid:15450",
+      "url": "https://web.powl.jp/reward/15450",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "パズル＆サバイバル",
+      "source": "powl",
+      "identity": "powl:pathid:30115",
+      "url": "https://web.powl.jp/reward/30115",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "パズル＆サバイバル",
+      "source": "powl",
+      "identity": "powl:pathid:30125",
+      "url": "https://web.powl.jp/reward/30125",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "パズル＆サバイバル",
+      "source": "trima",
+      "identity": "trima:pathuuid:f596a71c-85fd-43fe-b1e7-0db9c784651a",
+      "url": "https://web.trip-mile.com/ad/f596a71c-85fd-43fe-b1e7-0db9c784651a",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
     },
     {
       "game": "パズル＆サバイバル",
@@ -151,7 +623,23 @@
       "identity": "warau:point_id:207160",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207160&pl=pc_categoryService",
       "firstVerifiedAt": "2026-09-30T20:51:00+00:00",
-      "lastVerifiedAt": "2026-10-29T21:12:38+00:00"
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "ヒーローウォーズ：アライアンス",
+      "source": "coincome",
+      "identity": "coincome:pathid:10965",
+      "url": "https://cimcome.jp/campaigns/details/10965",
+      "firstVerifiedAt": "2026-12-02T13:56:43+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "ファミリーファームの冒険",
+      "source": "amefuri",
+      "identity": "amefuri:pathid:136398",
+      "url": "https://www.amefri.net/detail/id/136398",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
     },
     {
       "game": "ファミリーファームの冒険",
@@ -159,7 +647,87 @@
       "identity": "ec_navi:pathid:10720018",
       "url": "https://ecnavi.jp/ad/10720018/show/?frame=category",
       "firstVerifiedAt": "2026-09-30T20:51:00+00:00",
-      "lastVerifiedAt": "2026-10-29T21:12:38+00:00"
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "ファミリーファームの冒険",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:34857",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/34857",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "ファミリーファームの冒険",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:34858",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/34858",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "プリケツにゃー！放置で育成☆プリケツ猫（IGNITION M）",
+      "source": "amefuri",
+      "identity": "amefuri:pathid:124017",
+      "url": "https://www.amefri.net/detail/id/124017",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "プリケツにゃー！放置で育成☆プリケツ猫（IGNITION M）",
+      "source": "powl",
+      "identity": "powl:pathid:15256",
+      "url": "https://web.powl.jp/reward/15256",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "プリケツにゃー！放置で育成☆プリケツ猫（IGNITION M）",
+      "source": "powl",
+      "identity": "powl:pathid:15763",
+      "url": "https://web.powl.jp/reward/15763",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "プリケツにゃー！放置で育成☆プリケツ猫（IGNITION M）",
+      "source": "powl",
+      "identity": "powl:pathid:15767",
+      "url": "https://web.powl.jp/reward/15767",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "プリケツにゃー！放置で育成☆プリケツ猫（IGNITION M）",
+      "source": "warau",
+      "identity": "warau:point_id:178209",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=178209",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "プリケツにゃー！放置で育成☆プリケツ猫（IGNITION M）",
+      "source": "warau",
+      "identity": "warau:point_id:178210",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=178210",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "ホワイトアウト・サバイバル",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:34501",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/34501",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "ホワイトアウト・サバイバル",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:34502",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/34502",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
     },
     {
       "game": "ホワイトアウト・サバイバル",
@@ -167,7 +735,7 @@
       "identity": "warau:point_id:201862",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=201862",
       "firstVerifiedAt": "2026-10-26T21:03:41+00:00",
-      "lastVerifiedAt": "2026-10-29T21:12:38+00:00"
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
     },
     {
       "game": "ホワイトアウト・サバイバル",
@@ -175,7 +743,39 @@
       "identity": "warau:point_id:201872",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=201872&pl=pc_categoryService",
       "firstVerifiedAt": "2026-10-26T21:03:41+00:00",
-      "lastVerifiedAt": "2026-10-29T21:12:38+00:00"
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "マフィア・シティ-極道風雲",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:27809",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/27809",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-11-25T00:50:25+00:00"
+    },
+    {
+      "game": "マフィア・シティ-極道風雲",
+      "source": "powl",
+      "identity": "powl:pathid:19311",
+      "url": "https://web.powl.jp/reward/19311",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "マフィア・シティ-極道風雲",
+      "source": "powl",
+      "identity": "powl:pathid:45730",
+      "url": "https://web.powl.jp/reward/45730",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-11-25T00:50:25+00:00"
+    },
+    {
+      "game": "マフィア・シティ-極道風雲",
+      "source": "powl",
+      "identity": "powl:pathid:45760",
+      "url": "https://web.powl.jp/reward/45760",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-11-25T00:50:25+00:00"
     },
     {
       "game": "マフィア・シティ-極道風雲",
@@ -183,7 +783,7 @@
       "identity": "warau:point_id:198935",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198935",
       "firstVerifiedAt": "2026-09-30T20:51:00+00:00",
-      "lastVerifiedAt": "2026-10-29T21:12:38+00:00"
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
     },
     {
       "game": "マフィア・シティ-極道風雲",
@@ -191,7 +791,151 @@
       "identity": "warau:point_id:198936",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198936",
       "firstVerifiedAt": "2026-09-30T20:51:00+00:00",
-      "lastVerifiedAt": "2026-10-29T21:12:38+00:00"
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "ミステリータウン：マージゲーム（Mystery Town）",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:33113",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/33113",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "メメントモリ",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:34744",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/34744",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "メメントモリ",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:34747",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/34747",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "メメントモリ",
+      "source": "powl",
+      "identity": "powl:pathid:40752",
+      "url": "https://web.powl.jp/reward/40752",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "メメントモリ",
+      "source": "powl",
+      "identity": "powl:pathid:40759",
+      "url": "https://web.powl.jp/reward/40759",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "メメントモリ",
+      "source": "warau",
+      "identity": "warau:point_id:205982",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205982",
+      "firstVerifiedAt": "2026-10-31T20:01:49+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "メメントモリ",
+      "source": "warau",
+      "identity": "warau:point_id:206037",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206037",
+      "firstVerifiedAt": "2026-10-31T20:01:49+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "モーマンタイム",
+      "source": "coincome",
+      "identity": "coincome:pathid:10626",
+      "url": "https://cimcome.jp/campaigns/details/10626",
+      "firstVerifiedAt": "2026-12-03T18:16:47+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "モーマンタイム",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:36267",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/36267",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "モーマンタイム",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:36268",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/36268",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "モーマンタイム",
+      "source": "warau",
+      "identity": "warau:point_id:205072",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205072",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "モーマンタイム",
+      "source": "warau",
+      "identity": "warau:point_id:208861",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208861&pl=pc_categoryService",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "ラストアサイラム：プレイグ",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:36601",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/36601",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "ラストアサイラム：プレイグ",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:36602",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/36602",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "ラストアサイラム：プレイグ",
+      "source": "powl",
+      "identity": "powl:pathid:44623",
+      "url": "https://web.powl.jp/reward/44623",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "ラストアサイラム：プレイグ",
+      "source": "powl",
+      "identity": "powl:pathid:44649",
+      "url": "https://web.powl.jp/reward/44649",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "ラストアサイラム：プレイグ",
+      "source": "warau",
+      "identity": "warau:point_id:209374",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209374&pl=pc_categoryService",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "ラストアサイラム：プレイグ",
+      "source": "warau",
+      "identity": "warau:point_id:210005",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210005&pl=pc_categoryService",
+      "firstVerifiedAt": "2026-12-04T23:19:08+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
     },
     {
       "game": "ロックンキャッシュカジノ-スロットゲーム",
@@ -200,6 +944,334 @@
       "url": "https://cimcome.jp/campaigns/details/9782",
       "firstVerifiedAt": "2026-10-01T21:04:14+00:00",
       "lastVerifiedAt": "2026-10-14T20:13:55+00:00"
+    },
+    {
+      "game": "ロックンキャッシュカジノ-スロットゲーム",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:35842",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/35842",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "ロックンキャッシュカジノ-スロットゲーム",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:35845",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/35845",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "ロードモバイル",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:36435",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/36435",
+      "firstVerifiedAt": "2026-12-01T17:22:11+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "ロードモバイル",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:36436",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/36436",
+      "firstVerifiedAt": "2026-12-01T17:22:11+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "ロードモバイル",
+      "source": "warau",
+      "identity": "warau:point_id:209050",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209050",
+      "firstVerifiedAt": "2026-12-01T17:22:11+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "ワーキングヒーロー",
+      "source": "coincome",
+      "identity": "coincome:pathid:10983",
+      "url": "https://cimcome.jp/campaigns/details/10983",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "三國志 真戦",
+      "source": "warau",
+      "identity": "warau:point_id:209495",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209495&pl=pc_categoryService",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "三國志 真戦",
+      "source": "warau",
+      "identity": "warau:point_id:209496",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209496&pl=pc_categoryService",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "出荷ぶた",
+      "source": "amefuri",
+      "identity": "amefuri:pathid:128382",
+      "url": "https://www.amefri.net/detail/id/128382",
+      "firstVerifiedAt": "2026-11-28T22:30:14+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "出荷ぶた",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:36199",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/36199",
+      "firstVerifiedAt": "2026-11-28T22:30:14+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "出荷ぶた",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:36200",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/36200",
+      "firstVerifiedAt": "2026-11-28T22:30:14+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "出荷ぶた",
+      "source": "powl",
+      "identity": "powl:pathid:21228",
+      "url": "https://web.powl.jp/reward/21228",
+      "firstVerifiedAt": "2026-11-28T22:30:14+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "出荷ぶた",
+      "source": "warau",
+      "identity": "warau:point_id:186242",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=186242",
+      "firstVerifiedAt": "2026-11-28T22:30:14+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "出荷ぶた",
+      "source": "warau",
+      "identity": "warau:point_id:186251",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=186251",
+      "firstVerifiedAt": "2026-11-28T22:30:14+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "商人放浪記",
+      "source": "warau",
+      "identity": "warau:point_id:201877",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=201877",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "商人放浪記",
+      "source": "warau",
+      "identity": "warau:point_id:202518",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202518&pl=pc_categoryService",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "天地英雄伝",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:35086",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/35086",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "天地英雄伝",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:35087",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/35087",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "天地英雄伝",
+      "source": "warau",
+      "identity": "warau:point_id:206554",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206554&pl=pc_categoryService",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "天地英雄伝",
+      "source": "warau",
+      "identity": "warau:point_id:206561",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206561&pl=pc_categoryService",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "引っ越しペンギン",
+      "source": "amefuri",
+      "identity": "amefuri:pathid:117584",
+      "url": "https://www.amefri.net/detail/id/117584",
+      "firstVerifiedAt": "2026-12-01T17:22:11+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "引っ越しペンギン",
+      "source": "amefuri",
+      "identity": "amefuri:pathid:119783",
+      "url": "https://www.amefri.net/detail/id/119783",
+      "firstVerifiedAt": "2026-12-01T17:22:11+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "引っ越しペンギン",
+      "source": "hapitas",
+      "identity": "hapitas:pathid:85914",
+      "url": "https://hapitas.jp/item/detail/itemid/85914/apn/navigation_category",
+      "firstVerifiedAt": "2026-12-01T17:22:11+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "引っ越しペンギン",
+      "source": "hapitas",
+      "identity": "hapitas:pathid:85915",
+      "url": "https://hapitas.jp/item/detail/itemid/85915/apn/navigation_category",
+      "firstVerifiedAt": "2026-12-01T17:22:11+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "引っ越しペンギン",
+      "source": "powl",
+      "identity": "powl:pathid:47658",
+      "url": "https://web.powl.jp/reward/47658",
+      "firstVerifiedAt": "2026-12-01T17:22:11+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "引っ越しペンギン",
+      "source": "powl",
+      "identity": "powl:pathid:47664",
+      "url": "https://web.powl.jp/reward/47664",
+      "firstVerifiedAt": "2026-12-01T17:22:11+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "引っ越しペンギン",
+      "source": "warau",
+      "identity": "warau:point_id:174282",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=174282",
+      "firstVerifiedAt": "2026-12-01T17:22:11+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "引っ越しペンギン",
+      "source": "warau",
+      "identity": "warau:point_id:174284",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=174284",
+      "firstVerifiedAt": "2026-12-01T17:22:11+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "戦国布武：我が天下戦国編",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:36372",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/36372",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "戦国布武：我が天下戦国編",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:36374",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/36374",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "戦国布武：我が天下戦国編",
+      "source": "powl",
+      "identity": "powl:pathid:40141",
+      "url": "https://web.powl.jp/reward/40141",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "戦国布武：我が天下戦国編",
+      "source": "warau",
+      "identity": "warau:point_id:208937",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208937&pl=pc_categoryService",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "戦国布武：我が天下戦国編",
+      "source": "warau",
+      "identity": "warau:point_id:208941",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208941&pl=pc_categoryService",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "放置少女",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:22710",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/22710",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "放置少女",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:35485",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/35485",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "杖と剣の伝説",
+      "source": "powl",
+      "identity": "powl:pathid:43955",
+      "url": "https://web.powl.jp/reward/43955",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "杖と剣の伝説",
+      "source": "powl",
+      "identity": "powl:pathid:43966",
+      "url": "https://web.powl.jp/reward/43966",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "東京ディバンカー",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:22383",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/22383",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "東京ディバンカー",
+      "source": "mikoshi",
+      "identity": "mikoshi:pathid:22431",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/22431",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "東京ディバンカー",
+      "source": "powl",
+      "identity": "powl:pathid:16322",
+      "url": "https://web.powl.jp/reward/16322",
+      "firstVerifiedAt": "2026-11-25T00:50:25+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
+    },
+    {
+      "game": "東京ディバンカー",
+      "source": "trima",
+      "identity": "trima:pathuuid:0bb06c4f-d519-4d9e-b01e-4117e1716645",
+      "url": "https://web.trip-mile.com/ad/0bb06c4f-d519-4d9e-b01e-4117e1716645",
+      "firstVerifiedAt": "2026-11-27T22:18:51+00:00",
+      "lastVerifiedAt": "2026-12-08T05:07:16+00:00"
     }
   ]
 }

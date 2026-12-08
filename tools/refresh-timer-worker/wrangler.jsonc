@@ -1,0 +1,11 @@
+{
+  "name": "poigamelab-refresh-timer",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": false,
+  "triggers": {
+    // 16:17 UTC = 01:17 JST. 16:47 UTC (01:47 JST) is a retry; it does nothing if a run already exists today.
+    "crons": ["17 16 * * *", "47 16 * * *"]
+  },
+  "observability": { "enabled": true }
+}

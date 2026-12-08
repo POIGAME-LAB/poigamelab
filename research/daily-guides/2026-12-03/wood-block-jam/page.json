@@ -1,0 +1,28 @@
+{
+  "heroStats": [
+    {
+      "label": "期限（インストール日から）",
+      "value": "30日"
+    },
+    {
+      "label": "表示合計（Android）",
+      "value": "880pt"
+    },
+    {
+      "label": "レベル条件のみ",
+      "value": "750pt"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（Android・198443）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198443"
+    }
+  ],
+  "contextLabel": "ワラウの現在の案件ページを見る →",
+  "related": [],
+  "registry": {
+    "label": "レベル100・250・500攻略を読む →",
+    "description": "ワラウ案件（Android、30日以内・全6Step・880pt）の条件と、レベル100に5日・250に約2週間の口コミ、制限時間つきの難しさ、レベル500の壁、攻略動画の使い方をまとめています。"
+  }
+}

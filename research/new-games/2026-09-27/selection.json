@@ -2,112 +2,6 @@
   "schemaVersion": 1,
   "candidates": [
     {
-      "slug": "mafia-city",
-      "name": "マフィア・シティ-極道風雲",
-      "aliases": [
-        "マフィア・シティ - 極道風雲",
-        "マフィア・シティ"
-      ],
-      "gameId": "com.yottagames.mafiawar",
-      "selectionReason": "課金あり・無課金・撤退の比較が可能。高額表示と現実的な別荘目標を分ける価値が高い。",
-      "offers": [
-        {
-          "source": "warau",
-          "sourceLabel": "ワラウ",
-          "titleHint": "【SKYFLAG】マフィア・シティ-極道風雲（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 44,830 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG Android",
-          "firstPartyCandidateUrl": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202183&pl=pc_categoryService",
-          "offerIdentity": "warau:point_id:202183",
-          "discoveryEvidence": "first_party_listing",
-          "discoveryScope": "paginated_first_party_game_listing",
-          "fullCatalogObserved": false,
-          "candidateOnly": true,
-          "firstPartyVerificationRequired": true,
-          "autoCreateAuthorized": false,
-          "publicationAuthorized": false,
-          "checkedAt": "2026-09-10T19:08:53+00:00",
-          "classification": "review",
-          "classificationScore": 0,
-          "classificationReasons": [],
-          "classificationReviewOnly": true,
-          "classificationAuthorized": false,
-          "firstSeen": "2026-09-09T17:19:24+00:00",
-          "isNewToday": false,
-          "inputFile": "data/new_game_candidate_queue.json"
-        },
-        {
-          "source": "warau",
-          "sourceLabel": "ワラウ",
-          "titleHint": "マフィア・シティ - 極道風雲（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 17,150 pt 3.7 （ 25件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 Android",
-          "firstPartyCandidateUrl": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198936&pl=pc_categoryService",
-          "offerIdentity": "warau:point_id:198936",
-          "discoveryEvidence": "first_party_listing",
-          "discoveryScope": "paginated_first_party_game_listing",
-          "fullCatalogObserved": false,
-          "candidateOnly": true,
-          "firstPartyVerificationRequired": true,
-          "autoCreateAuthorized": false,
-          "publicationAuthorized": false,
-          "checkedAt": "2026-09-10T19:08:53+00:00",
-          "classification": "review",
-          "classificationScore": 0,
-          "classificationReasons": [],
-          "classificationReviewOnly": true,
-          "classificationAuthorized": false,
-          "firstSeen": "2026-09-09T17:19:24+00:00",
-          "isNewToday": false,
-          "inputFile": "data/new_game_candidate_queue.json"
-        },
-        {
-          "source": "warau",
-          "sourceLabel": "ワラウ",
-          "titleHint": "マフィア・シティ - 極道風雲（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 17,150 pt 3.7 （ 25件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 iOS",
-          "firstPartyCandidateUrl": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198935&pl=pc_categoryService",
-          "offerIdentity": "warau:point_id:198935",
-          "discoveryEvidence": "first_party_listing",
-          "discoveryScope": "paginated_first_party_game_listing",
-          "fullCatalogObserved": false,
-          "candidateOnly": true,
-          "firstPartyVerificationRequired": true,
-          "autoCreateAuthorized": false,
-          "publicationAuthorized": false,
-          "checkedAt": "2026-09-10T19:08:53+00:00",
-          "classification": "review",
-          "classificationScore": 0,
-          "classificationReasons": [],
-          "classificationReviewOnly": true,
-          "classificationAuthorized": false,
-          "firstSeen": "2026-09-09T17:19:24+00:00",
-          "isNewToday": false,
-          "inputFile": "data/new_game_candidate_queue.json"
-        },
-        {
-          "source": "warau",
-          "sourceLabel": "ワラウ",
-          "titleHint": "【SKYFLAG】マフィア・シティ-極道風雲（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 40,114 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG iOS",
-          "firstPartyCandidateUrl": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=192965&pl=pc_categoryService",
-          "offerIdentity": "warau:point_id:192965",
-          "discoveryEvidence": "first_party_listing",
-          "discoveryScope": "paginated_first_party_game_listing",
-          "fullCatalogObserved": false,
-          "candidateOnly": true,
-          "firstPartyVerificationRequired": true,
-          "autoCreateAuthorized": false,
-          "publicationAuthorized": false,
-          "checkedAt": "2026-09-10T19:08:53+00:00",
-          "classification": "review",
-          "classificationScore": 0,
-          "classificationReasons": [],
-          "classificationReviewOnly": true,
-          "classificationAuthorized": false,
-          "firstSeen": "2026-09-09T17:19:24+00:00",
-          "isNewToday": false,
-          "inputFile": "data/new_game_candidate_queue.json"
-        }
-      ],
-      "listingSourceCount": 1,
-      "status": "research_required"
-    },
-    {
       "slug": "grand-mafia",
       "name": "ザ・グランドマフィア",
       "aliases": [],
@@ -207,29 +101,51 @@
           "inputFile": "data/new_game_candidate_queue.json"
         },
         {
+          "titleHint": "【SmaAD】ザ・グランドマフィア（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 59,445 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SmaAD iOS",
+          "source": "warau",
+          "classification": "likely_game",
+          "discoveryScope": "paginated_first_party_game_listing",
+          "firstSeen": "2026-12-08T05:07:16+00:00",
+          "isNewToday": true,
+          "firstPartyCandidateUrl": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210035&pl=pc_categoryService",
+          "checkedAt": "2026-12-08T05:07:16+00:00",
+          "inputFile": "data/new_game_monitor.json"
+        },
+        {
+          "titleHint": "ザ・グランドマフィア（多段階）（iOS）",
+          "source": "kurashiru_reward",
+          "classification": "review",
+          "discoveryScope": "full_current_paginated_game_and_app_category",
+          "firstSeen": "2026-12-08T05:07:16+00:00",
+          "isNewToday": true,
+          "firstPartyCandidateUrl": "https://www.rewards.kurashiru.com/ads/20672",
+          "checkedAt": "2026-12-08T05:07:16+00:00",
+          "inputFile": "data/new_game_monitor.json"
+        },
+        {
           "titleHint": "ザ・グランドマフィア_iOS（StepUp） 新規アプリインストール後、各ミッションクリア 80,389P",
           "source": "moppy",
           "classification": "likely_game",
           "discoveryScope": "paginated_first_party_ajax_app_listing",
-          "firstSeen": "2026-09-23T17:05:35+00:00",
+          "firstSeen": "2026-11-25T00:50:25+00:00",
           "isNewToday": false,
           "firstPartyCandidateUrl": "https://pc.moppy.jp/ad/detail.php?s_id=157476&track_ref=category",
-          "checkedAt": "2026-09-26T19:14:48+00:00",
+          "checkedAt": "2026-12-08T05:07:16+00:00",
           "inputFile": "data/new_game_monitor.json"
         },
         {
-          "titleHint": "ザ・グランドマフィア_iOS（StepUp） 新規アプリインストール後、60日以内に各成果地点到達でクリア 88,622P",
+          "titleHint": "ザ・グランドマフィア_iOS（StepUp） 新規アプリインストール後、各ミッションクリア 112,906P",
           "source": "moppy",
           "classification": "likely_game",
           "discoveryScope": "paginated_first_party_ajax_app_listing",
-          "firstSeen": "2026-09-23T17:05:35+00:00",
+          "firstSeen": "2026-11-25T00:50:25+00:00",
           "isNewToday": false,
           "firstPartyCandidateUrl": "https://pc.moppy.jp/ad/detail.php?s_id=161772&track_ref=category",
-          "checkedAt": "2026-09-26T19:14:48+00:00",
+          "checkedAt": "2026-12-08T05:07:16+00:00",
           "inputFile": "data/new_game_monitor.json"
         }
       ],
-      "listingSourceCount": 3,
+      "listingSourceCount": 4,
       "status": "research_required"
     },
     {
@@ -346,20 +262,9 @@
           "firstSeen": "2026-09-09T17:19:24+00:00",
           "isNewToday": false,
           "inputFile": "data/new_game_candidate_queue.json"
-        },
-        {
-          "titleHint": "パズル＆カオス（StepUp）_iOS 新規アプリインストール後、各ミッションクリア 19,894P",
-          "source": "moppy",
-          "classification": "likely_game",
-          "discoveryScope": "paginated_first_party_ajax_app_listing",
-          "firstSeen": "2026-09-23T17:05:35+00:00",
-          "isNewToday": false,
-          "firstPartyCandidateUrl": "https://pc.moppy.jp/ad/detail.php?s_id=159716&track_ref=category",
-          "checkedAt": "2026-09-26T19:14:48+00:00",
-          "inputFile": "data/new_game_monitor.json"
         }
       ],
-      "listingSourceCount": 3,
+      "listingSourceCount": 2,
       "status": "research_required"
     },
     {
@@ -470,6 +375,30 @@
   ],
   "excluded": [
     {
+      "title": "アローズ - パズルエスケープ (Arrows)（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 15,210 pt 3.6 （ 71件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "アローズ - パズルエスケープ (Arrows)（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 15,200 pt 3.6 （ 71件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "ラストアサイラム：プレイグ（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 13,140 pt 3.3 （ 30件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "ラストアサイラム：プレイグ（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 9,820 pt 3.3 （ 30件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】ラストアサイラム：プレイグ（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 9,307 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】ラストアサイラム：プレイグ（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 16,954 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG iOS",
+      "reason": "already_published"
+    },
+    {
       "title": "【SKYFLAG】天地英雄伝（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 311,688 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG iOS",
       "reason": "already_published"
     },
@@ -486,11 +415,31 @@
       "reason": "already_published"
     },
     {
+      "title": "【SKYFLAG】ゾンビ・パニック（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 16,080 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "パズル＆コンクエスト（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 10,700 pt 3.7 （ 72件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "パズル＆コンクエスト（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 14,600 pt 3.7 （ 72件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 iOS",
+      "reason": "already_published"
+    },
+    {
       "title": "【SKYFLAG】マジックジグソーパズル（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 1,837 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG Android",
       "reason": "already_published"
     },
     {
       "title": "【SKYFLAG】マジックジグソーパズル（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 1,837 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】パズル＆コンクエスト（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 21,844 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】パズル＆コンクエスト（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 22,070 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG Android",
       "reason": "already_published"
     },
     {
@@ -506,7 +455,63 @@
       "reason": "already_published"
     },
     {
+      "title": "戦国布武：我が天下戦国編（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 11,640 pt 3.5 （ 66件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "戦国布武：我が天下戦国編（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 11,640 pt 3.5 （ 66件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】ハローキティ：マイドリームストア（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 1,694 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】ハローキティ：マイドリームストア（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 1,694 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "トップウォー（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 17,430 pt 3.8 （ 29件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "Disney Solitaire - ディズニー ソリティア（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 8,000 pt 2.8 （ 52件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 iOS",
+      "reason": "already_published"
+    },
+    {
       "title": "【SKYFLAG】Merge Help: ホームデザインパズル（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 2,818 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "Wild Survival（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 31,000 pt 3.0 （ 1件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "Wild Survival（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 31,000 pt 3.0 （ 1件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】Wild Survival（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 65,439 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】出荷ぶた（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 2,583 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】出荷ぶた（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 2,583 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "杖と剣の伝説（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 6,500 pt 4.6 （ 162件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "杖と剣の伝説（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 6,500 pt 4.6 （ 162件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】Slot Mate（スロットメイト）- ベガススロットカジノ（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 78,286 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG Android",
       "reason": "already_published"
     },
     {
@@ -518,11 +523,115 @@
       "reason": "already_published"
     },
     {
+      "title": "モーマンタイム（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 11,200 pt 3.9 （ 23件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "モーマンタイム（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 11,200 pt 3.9 （ 23件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】ロックンキャッシュカジノ-スロットゲーム（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 118,117 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】ロックンキャッシュカジノ-スロットゲーム（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 86,906 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】三國志 真戦（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 3,050 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】三國志 真戦（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 4,034 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "トップウォー（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 14,930 pt 3.8 （ 29件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】トップウォー（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 37,721 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】咲庭 ~ひとりの花商い~（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 6,887 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "咲庭 ~ひとりの花商い~（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 6,920 pt 3.5 （ 11件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】モーマンタイム（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 13,672 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】モーマンタイム（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 15,265 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "ザ・アンツ（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 9,900 pt 4.0 （ 342件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】商人放浪記（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 14,833 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】商人放浪記（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 16,459 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "グルメ・ジャーニー（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 8,000pt → 最大 8,800 pt 4.3 （ 448件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "グルメ・ジャーニー（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 8,000pt → 最大 8,800 pt 4.3 （ 448件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】戦国布武：我が天下戦国編（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 8,503 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】戦国布武：我が天下戦国編（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 8,503 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】ミステリータウン：マージゲーム (Mystery Town)（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 10,980 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "Dice Dreams（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 9,240 pt 3.8 （ 762件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "Dice Dreams（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 6,670 pt 3.8 （ 762件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "Disney Solitaire - ディズニー ソリティア（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 7,730 pt 2.8 （ 52件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】Dice Dreams（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 6,781 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】Dice Dreams（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 9,365 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG Android",
+      "reason": "already_published"
+    },
+    {
       "title": "【SmaAD】さる山温泉旅館（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 1,256 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SmaAD iOS",
       "reason": "already_published"
     },
     {
       "title": "【SmaAD】さる山温泉旅館（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 1,256 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SmaAD Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "ザ・アンツ（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 10,100 pt 4.0 （ 342件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 iOS",
       "reason": "already_published"
     },
     {
@@ -534,11 +643,107 @@
       "reason": "already_published"
     },
     {
+      "title": "ロードモバイル（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 7,800 pt 3.8 （ 170件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "ロードモバイル（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 10,440 pt 3.8 （ 170件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】ロードモバイル（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 7,250 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】ロードモバイル（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 7,748 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】マフィア・シティ-極道風雲（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 44,830 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】Disney Solitaire ディズニー ソリティア（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 7,841 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】グルメ・ジャーニー（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 3,192 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】Disney Solitaire ディズニー ソリティア（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 7,841 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "ハローキティ：マイドリームストア（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 2,250 pt 4.6 （ 352件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "ハローキティ：マイドリームストア（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 2,250 pt 4.6 （ 352件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "Wood Block Jam（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 860 pt 3.2 （ 21件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "マフィア・シティ - 極道風雲（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 17,150 pt 3.7 （ 25件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "マフィア・シティ - 極道風雲（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 17,150 pt 3.7 （ 25件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】Wood Block Jam（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 907 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】Wood Block Jam（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 885 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "Wood Block Jam（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 880 pt 3.2 （ 21件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 Android",
+      "reason": "already_published"
+    },
+    {
       "title": "ファミリーファームの冒険（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 8,200 pt 3.9 （ 187件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 iOS",
       "reason": "already_published"
     },
     {
       "title": "ファミリーファームの冒険（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 8,200 pt 3.9 （ 187件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】ドゥームズデイ：ラストサバイバー（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 12,941 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "Domino Dreams（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 9,500 pt 2.9 （ 149件 ） 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "引っ越しペンギン（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 265pt → 最大 420 pt 4.1 （ 94件 ） 通帳記載 判定中の記載なし 判定期間 条件達成後、24時間以内 Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】ドゥームズデイ：ラストサバイバー（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 9,288 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】ザ・アンツ（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 6,647 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】ザ・アンツ（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 8,545 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】グルメ・ジャーニー（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 1,547 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SKYFLAG】Domino Dreams（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 7,067 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG iOS",
       "reason": "already_published"
     },
     {
@@ -550,6 +755,10 @@
       "reason": "already_published"
     },
     {
+      "title": "【SKYFLAG】マフィア・シティ-極道風雲（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 40,114 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG iOS",
+      "reason": "already_published"
+    },
+    {
       "title": "【SmaAD】Sea Block 1010（レベル10到達） レベル10到達 259 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SmaAD iOS",
       "reason": "already_published"
     },
@@ -558,7 +767,87 @@
       "reason": "already_published"
     },
     {
+      "title": "【SmaAD】Wood Block Jam（レベル500到達） レベル500到達 729 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SmaAD iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SmaAD】Wood Block Jam（レベル500到達） レベル500到達 729 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SmaAD Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "出荷ぶた（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 10,670 pt 4.2 （ 39件 ） 通帳記載 判定中の記載なし 判定期間 条件達成後、24時間以内 iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "出荷ぶた（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 10,670 pt 4.2 （ 39件 ） 通帳記載 判定中の記載なし 判定期間 条件達成後、24時間以内 Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SmaAD】出荷ぶた（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 10,290 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SmaAD iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SmaAD】出荷ぶた（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 10,290 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SmaAD Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "ゾンビ・パニック（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 3,000pt → 最大 3,370 pt 3.3 （ 43件 ） 通帳記載 判定中の記載なし 判定期間 条件達成後、24時間以内 iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "ゾンビ・パニック（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 3,000pt → 最大 3,370 pt 3.3 （ 43件 ） 通帳記載 判定中の記載なし 判定期間 条件達成後、24時間以内 Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SmaAD】ゾンビ・パニック（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 3,502 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SmaAD Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SmaAD】ゾンビ・パニック（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 3,502 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SmaAD iOS",
+      "reason": "already_published"
+    },
+    {
       "title": "【SmaAD】Sea Block 1010（レベル15到達） レベル15到達 648 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SmaAD iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "引っ越しペンギン（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 265pt → 最大 420 pt 4.1 （ 94件 ） 通帳記載 判定中の記載なし 判定期間 条件達成後、24時間以内 iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SmaAD】引っ越しペンギン（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 415 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SmaAD iOS",
+      "reason": "already_published"
+    },
+    {
+      "title": "【SmaAD】引っ越しペンギン（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 415 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SmaAD Android",
+      "reason": "already_published"
+    },
+    {
+      "title": "【M】【頂天武将1体の同じ色の突破内容を3つ解放】戦国布武：我が天下戦国編_iOS_260826 リピート不可 10,000pt以上 Ptアップ 多段階 iOS 成果条件 条件達成 認証済 87,620 pt 140,200 pt",
+      "reason": "already_published"
+    },
+    {
+      "title": "出荷ぶた（ギフトリンク/牧場のレベルアップ1周目到達） 審査中保証 リピート不可 無料 Ptアップ iOS android 成果条件 牧場のレベルアップ1周目到達 認証済 450 pt 730 pt",
+      "reason": "already_published"
+    },
+    {
+      "title": "ゾンビ・パニック（多段階）（iOS） リピート不可 無料 10,000pt以上 Ptアップ 多段階 iOS 成果条件 条件達成 認証済 21,620 pt 35,460 pt",
+      "reason": "already_published"
+    },
+    {
+      "title": "【M】【妖霊の葉書 購入】杖と剣の伝説_iOS_2608 リピート不可 10,000pt以上 Ptアップ 多段階 iOS 成果条件 条件達成 認証済 39,050 pt 62,480 pt",
+      "reason": "already_published"
+    },
+    {
+      "title": "【M】【レベル60到達】ハローキティ：マイドリームストア_iOS リピート不可 10,000pt以上 Ptアップ 多段階 iOS 成果条件 条件達成 認証済 13,300 pt 21,280 pt",
+      "reason": "already_published"
+    },
+    {
+      "title": "ザ・アンツ（多段階）（iOS） リピート不可 無料 10,000pt以上 Ptアップ 多段階 iOS 成果条件 条件達成 認証済 31,750 pt 52,070 pt",
+      "reason": "already_published"
+    },
+    {
+      "title": "出荷ぶた（多段階）（iOS） リピート不可 無料 10,000pt以上 Ptアップ 多段階 iOS 成果条件 条件達成 認証済 63,550 pt 104,170 pt",
       "reason": "already_published"
     },
     {
@@ -570,6 +859,10 @@
       "reason": "already_published"
     },
     {
+      "title": "Wood Block Jam（レベル500到達）（iOS） リピート不可 無料 Ptアップ iOS 成果条件 レベル500到達 認証済 4,500 pt 7,380 pt",
+      "reason": "already_published"
+    },
+    {
       "title": "Sea Block 1010（レベル10到達）（iOS） リピート不可 無料 Ptアップ iOS 成果条件 レベル10到達 認証済 1,600 pt 2,620 pt",
       "reason": "already_published"
     },
@@ -578,11 +871,39 @@
       "reason": "already_published"
     },
     {
+      "title": "引っ越しペンギン（多段階）（iOS） リピート不可 無料 Ptアップ 多段階 iOS 成果条件 条件達成 認証済 2,580 pt 4,190 pt",
+      "reason": "already_published"
+    },
+    {
+      "title": "引っ越しペンギン（iOS） リピート不可 無料 Ptアップ iOS 成果条件 南極のリセット31回完了(周回数31)で成果 認証済 1,850 pt 3,030 pt",
+      "reason": "already_published"
+    },
+    {
       "title": "ファミリーファームの冒険（レベル30到達）（iOS） アプリDL後の起動 9 , 000",
       "reason": "already_published"
     },
     {
       "title": "Sea Block 1010（レベル15到達）（iOS） アプリDL後の起動 2 , 400",
+      "reason": "already_published"
+    },
+    {
+      "title": "グルメ・ジャーニー（iOS）マルチミッション 新規アプリインストール後、各ミッションクリア 82,100pt",
+      "reason": "already_published"
+    },
+    {
+      "title": "グルメ・ジャーニー（Android）マルチミッション 新規アプリインストール後、各ミッションクリア 82,100pt",
+      "reason": "already_published"
+    },
+    {
+      "title": "戦国布武：我が天下戦国編（iOS）マルチミッション 新規アプリインストール後、30日以内に各ミッションクリア 141,000pt",
+      "reason": "already_published"
+    },
+    {
+      "title": "戦国布武：我が天下戦国編（Android）マルチミッション 新規アプリインストール後、30日以内に各ミッションクリア 141,000pt",
+      "reason": "already_published"
+    },
+    {
+      "title": "三國志 真戦（iOS）- 勢力15,000到達 新規アプリインストール後、1ヶ月以内に「シーズン1」で勢力15000到達 50,000pt",
       "reason": "already_published"
     }
   ],
@@ -678,33 +999,9 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "アローズ - パズルエスケープ (Arrows)",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206651&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "アローズ - パズルエスケープ (Arrows)",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206650&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "我が天下",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206648&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ラストアサイラム：プレイグ",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206644&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ラストアサイラム：プレイグ",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206643&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -774,21 +1071,9 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "ラストアサイラム：プレイグ",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206581&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "Tile Tap Master : 娘と旅する家づくり",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206580&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ラストアサイラム：プレイグ",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206582&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -873,12 +1158,6 @@
       "nameHint": "バスゲーム：カーパーキング・バスゲーム",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206509&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ゾンビ・パニック",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206458&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -1170,18 +1449,6 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "パズル＆コンクエスト",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206368&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "パズル＆コンクエスト",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206366&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "ラグナロク：アドベンチャーズ（ストア事前登録完了） ストア事前登録完了 34 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG iOS",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206303&pl=pc_categoryService",
@@ -1224,12 +1491,6 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "パズル＆コンクエスト",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206274&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "恋するコーデ「ペアリウム」アバター着せ替え・結婚できるゲーム（Step…",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206226&pl=pc_categoryService",
@@ -1239,12 +1500,6 @@
       "nameHint": "恋するコーデ「ペアリウム」アバター着せ替え・結婚できるゲーム（Step…",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206227&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "パズル＆コンクエスト",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206275&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -1500,18 +1755,6 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "戦国布武：我が天下戦国編",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206085&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "戦国布武：我が天下戦国編",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206086&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "Tidy Match 3D-Puzzle Game",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206077&pl=pc_categoryService",
@@ -1524,12 +1767,6 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "ハローキティ：マイドリームストア",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206103&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "Goods Match 3D - Shelf Cleaner",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206079&pl=pc_categoryService",
@@ -1539,12 +1776,6 @@
       "nameHint": "ヒーローウォーズアライアンス -- 放置系ロールプレイング",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206156&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ハローキティ：マイドリームストア",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206102&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -1575,12 +1806,6 @@
       "nameHint": "Number Match-Fun Puzzle Game",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206078&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "トップウォー",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206031&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -1635,12 +1860,6 @@
       "nameHint": "クラシックソリティア",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206040&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Disney Solitaire - ディズニー ソリティア",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206033&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -1866,18 +2085,6 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "Wild Survival",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205785&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Wild Survival",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205786&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "Heroes vs Crazy Wiggler",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205731&pl=pc_categoryService",
@@ -1887,12 +2094,6 @@
       "nameHint": "Wild Survival - 野蛮な生存者：最後の戦い",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205761&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Wild Survival",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205760&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -1995,18 +2196,6 @@
       "nameHint": "Crystalix Match Clash",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205654&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "出荷ぶた",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205656&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "出荷ぶた",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205655&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -2310,18 +2499,6 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "杖と剣の伝説",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205415&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "杖と剣の伝説",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205413&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "Island Haven - Farm Adventure",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205416&pl=pc_categoryService",
@@ -2451,12 +2628,6 @@
       "nameHint": "ベガス クレイズ カジノ",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205175&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Slot Mate（スロットメイト）- ベガススロットカジノ",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205176&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -2595,18 +2766,6 @@
       "nameHint": "Sort N Loop: Flow Puzzle",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205060&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "モーマンタイム",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205072&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "モーマンタイム",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205071&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -3204,18 +3363,6 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "ロックンキャッシュカジノ-スロットゲーム",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204347&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ロックンキャッシュカジノ-スロットゲーム",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204346&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "ゴールデンホイヤー",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205226&pl=pc_categoryService",
@@ -3246,12 +3393,6 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "三國志 真戦",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204288&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "Paint Loop",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204303&pl=pc_categoryService",
@@ -3261,12 +3402,6 @@
       "nameHint": "Yarnation",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204306&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "三國志 真戦",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204287&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -3546,12 +3681,6 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "トップウォー",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202672&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "Sky 星を紡ぐ子どもたち",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202743&pl=pc_categoryService",
@@ -3567,12 +3696,6 @@
       "nameHint": "Voxel Blast Jam",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202642&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "トップウォー",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202652&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -3615,18 +3738,6 @@
       "nameHint": "Pop Block Puzzle: Match 3 Game",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202549&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "咲庭 ~ひとりの花商い~",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202538&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "咲庭 ~ひとりの花商い~",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202570&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -3690,12 +3801,6 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "モーマンタイム",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202455&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "Farm Craze",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=199075&pl=pc_categoryService",
@@ -3711,12 +3816,6 @@
       "nameHint": "Heroes Survival Battle",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202474&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "モーマンタイム",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202453&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -3771,12 +3870,6 @@
       "nameHint": "GOGO!ソリティア（金のチケット50枚獲得完了） 金のチケット50枚獲得完了 81 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SmaAD iOS",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202275&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ザ・アンツ",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202284&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -3882,33 +3975,9 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "商人放浪記",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=201864&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "商人放浪記",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=201865&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "商人放浪記：あきんどの成り上がり道",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=201877&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "グルメ・ジャーニー",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=201881&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "グルメ・ジャーニー",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=201880&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -3996,18 +4065,6 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "戦国布武：我が天下戦国編",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=201727&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "戦国布武：我が天下戦国編",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=201726&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "Merge Cooking®",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=201736&pl=pc_categoryService",
@@ -4077,12 +4134,6 @@
       "nameHint": "Mystery Town:Merge Games",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=201526&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ミステリータウン：マージゲーム (Mystery Town)",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=201496&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -4170,24 +4221,6 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "Dice Dreams",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200960&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Dice Dreams",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200961&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Disney Solitaire - ディズニー ソリティア",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=199824&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "パラノイズ（初心者限定ルーレット(無料)を10回受け取る）",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200228&pl=pc_categoryService",
@@ -4257,18 +4290,6 @@
       "nameHint": "Merge Number Hexa block",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205249&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Dice Dreams",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200926&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Dice Dreams",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200925&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -4446,12 +4467,6 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "ザ・アンツ",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200470&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "クラウドキャッチャー",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200364&pl=pc_categoryService",
@@ -4461,18 +4476,6 @@
       "nameHint": "クラウドキャッチャー",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200363&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ロードモバイル",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200451&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ロードモバイル",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200454&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -4491,18 +4494,6 @@
       "nameHint": "えみぅ 歩いて育ててポイ活アプリ",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205263&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ロードモバイル",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200376&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ロードモバイル",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200375&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -4704,24 +4695,6 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "Disney Solitaire ディズニー ソリティア",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=199793&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "グルメ・ジャーニー",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=199794&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Disney Solitaire ディズニー ソリティア",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=199792&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "ドゥームズデイ：ラストサバイバー（本部レベル14到達）",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=199690&pl=pc_categoryService",
@@ -4782,18 +4755,6 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "ハローキティ：マイドリームストア",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=199357&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ハローキティ：マイドリームストア",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=199356&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "ゼニあつめ",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=199195&pl=pc_categoryService",
@@ -4803,12 +4764,6 @@
       "nameHint": "ゼニあつめ",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=199197&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Wood Block Jam",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=199105&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -4923,24 +4878,6 @@
       "nameHint": "フルーツバブルポップ（最高点数5,000点以上到達） 最高点数5,000点以上到達 113 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SmaAD Android",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198671&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Wood Block Jam",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198413&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Wood Block Jam",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198415&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Wood Block Jam",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198443&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -5097,18 +5034,6 @@
       "nameHint": "Screw Puzzle：Wood Escape",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=197980&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ドゥームズデイ：ラストサバイバー",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=197970&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Domino Dreams",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=192689&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -5394,12 +5319,6 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "引っ越しペンギン",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=174284&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "Backpack Rush: Bag Merge（チャプター25をクリア） チャプター25をクリア 307 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SmaAD Android",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=196504&pl=pc_categoryService",
@@ -5451,12 +5370,6 @@
       "nameHint": "マージーコンビニ : ヒーリングマージゲーム",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=196328&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ドゥームズデイ：ラストサバイバー",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=196257&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -5574,18 +5487,6 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "ザ・アンツ",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198180&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ザ・アンツ",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198181&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "神剣マージ・ディフェンス - Sword Defense",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=195168&pl=pc_categoryService",
@@ -5655,12 +5556,6 @@
       "nameHint": "Goods Triple 3D-Sorting Puzzle",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=194075&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "グルメ・ジャーニー",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=193949&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -5871,12 +5766,6 @@
       "nameHint": "ソリティアランド",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=190706&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Domino Dreams",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=192698&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -6300,18 +6189,6 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "Wood Block Jam",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=188481&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Wood Block Jam",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=188480&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "ネコティア 癒し系ねこソリティアゲーム",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=188410&pl=pc_categoryService",
@@ -6648,18 +6525,6 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "出荷ぶた",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=186242&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "出荷ぶた",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=186251&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "クラウドキャッチャー（チャージ完了） チャージ完了 445 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SmaAD iOS",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=163523&pl=pc_categoryService",
@@ -6765,18 +6630,6 @@
       "nameHint": "出荷ぶた -冬ver-",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=186212&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "出荷ぶた",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=186164&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "出荷ぶた",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=186163&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -7260,18 +7113,6 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "ゾンビ・パニック",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=181455&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ゾンビ・パニック",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=181456&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "Sliding Match Puzzle Game（チャレンジ20クリア） チャレンジ20クリア 486 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SmaAD Android",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=182842&pl=pc_categoryService",
@@ -7578,12 +7419,6 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "ゾンビ・パニック",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=177108&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "金とゴブリンの採掘（鉱山40到達） 鉱山40到達 1,539 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SmaAD Android",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=177014&pl=pc_categoryService",
@@ -7629,12 +7464,6 @@
       "nameHint": "異世界派遣の係長（ワールド9-3クリア） ワールド9-3クリア 105 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SmaAD iOS",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=176567&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ゾンビ・パニック",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=176415&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -7707,12 +7536,6 @@
       "nameHint": "Number Match: Ten Crush Puzzl",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=175191&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "引っ越しペンギン",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=174282&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -7989,18 +7812,6 @@
       "nameHint": "派遣モンスター",
       "source": "warau",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=166851&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "引っ越しペンギン",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=166848&pl=pc_categoryService",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "引っ越しペンギン",
-      "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=166847&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
@@ -8484,12 +8295,6 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "戦国布武：我が天下戦国編",
-      "source": "amefuri",
-      "url": "https://www.amefri.net/detail/id/139743",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "Falling Match -3D Tidy Master",
       "source": "amefuri",
       "url": "https://www.amefri.net/detail/id/139442",
@@ -8574,12 +8379,6 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "出荷ぶた",
-      "source": "amefuri",
-      "url": "https://www.amefri.net/detail/id/128485",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "Merge Town",
       "source": "amefuri",
       "url": "https://www.amefri.net/detail/id/128167",
@@ -8589,12 +8388,6 @@
       "nameHint": "マージ デザイナー（Merge Designer）",
       "source": "amefuri",
       "url": "https://www.amefri.net/detail/id/127118",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ゾンビ・パニック",
-      "source": "amefuri",
-      "url": "https://www.amefri.net/detail/id/124042",
       "status": "identity_review_required"
     },
     {
@@ -8730,12 +8523,6 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "杖と剣の伝説",
-      "source": "amefuri",
-      "url": "https://www.amefri.net/detail/id/139291",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "Arrow Fever",
       "source": "amefuri",
       "url": "https://www.amefri.net/detail/id/138301",
@@ -8781,12 +8568,6 @@
       "nameHint": "【シーズン1で累計戦功5万に達成する】信長の野望 真戦",
       "source": "amefuri",
       "url": "https://www.amefri.net/detail/id/136152",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ハローキティ：マイドリームストア",
-      "source": "amefuri",
-      "url": "https://www.amefri.net/detail/id/136051",
       "status": "identity_review_required"
     },
     {
@@ -8871,12 +8652,6 @@
       "nameHint": "Ball Sort Puzzle：ボールソーティングパズル（プレイヤーレベル301到達）",
       "source": "amefuri",
       "url": "https://www.amefri.net/detail/id/138793",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ザ・アンツ",
-      "source": "amefuri",
-      "url": "https://www.amefri.net/detail/id/138239",
       "status": "identity_review_required"
     },
     {
@@ -8985,12 +8760,6 @@
       "nameHint": "Purify the World（ワールド1のミッションをすべてクリア）",
       "source": "amefuri",
       "url": "https://www.amefri.net/detail/id/129913",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "出荷ぶた",
-      "source": "amefuri",
-      "url": "https://www.amefri.net/detail/id/128382",
       "status": "identity_review_required"
     },
     {
@@ -9720,12 +9489,6 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "Wood Block Jam",
-      "source": "amefuri",
-      "url": "https://www.amefri.net/detail/id/130826",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "ねこのナンプレ広場",
       "source": "amefuri",
       "url": "https://www.amefri.net/detail/id/130336",
@@ -9942,12 +9705,6 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "引っ越しペンギン",
-      "source": "amefuri",
-      "url": "https://www.amefri.net/detail/id/119783",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "派遣モンスター",
       "source": "amefuri",
       "url": "https://www.amefri.net/detail/id/119780",
@@ -9999,12 +9756,6 @@
       "nameHint": "勇者「入部させてください…」",
       "source": "amefuri",
       "url": "https://www.amefri.net/detail/id/118175",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "引っ越しペンギン",
-      "source": "amefuri",
-      "url": "https://www.amefri.net/detail/id/117584",
       "status": "identity_review_required"
     },
     {
@@ -10596,18 +10347,6 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "グルメ・ジャーニー",
-      "source": "powl",
-      "url": "https://web.powl.jp/reward/34896",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "グルメ・ジャーニー",
-      "source": "powl",
-      "url": "https://web.powl.jp/reward/34905",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "ホットペッパービューティー_美容院予約完了後、予約店舗に来訪 美容院予約完了後、予約店舗に来訪 35,000pt",
       "source": "powl",
       "url": "https://web.powl.jp/reward/36576",
@@ -10641,18 +10380,6 @@
       "nameHint": "オリパなら 日本トレカセンター公式 オリパ・トレカ アプリ",
       "source": "powl",
       "url": "https://web.powl.jp/reward/40125",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "戦国布武：我が天下戦国編",
-      "source": "powl",
-      "url": "https://web.powl.jp/reward/40141",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "戦国布武：我が天下戦国編",
-      "source": "powl",
-      "url": "https://web.powl.jp/reward/40149",
       "status": "identity_review_required"
     },
     {
@@ -10776,12 +10503,6 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "三國志 真戦",
-      "source": "powl",
-      "url": "https://web.powl.jp/reward/12668",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "クラウドキャッチャー",
       "source": "powl",
       "url": "https://web.powl.jp/reward/12882",
@@ -10824,135 +10545,327 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "ちいかわぽけっと",
+      "nameHint": "ゴシップハーバー：マージ & ストーリー レベル40クリア 1,900P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161417&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162519&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "※本日限定※ちいかわぽけっと(初回起動)",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162227&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ちいかわぽけっと（新規インストール後、起動）",
+      "nameHint": "Sushi Spin: Triple Match",
       "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207194&pl=pc_categoryService",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210049&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "ちいかわぽけっと（初回起動）",
+      "nameHint": "Starlight Sort",
       "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207157&pl=pc_categoryService",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210047&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "モンスターハンターNOW",
+      "nameHint": "Gear Fight!",
       "source": "warau",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207170&pl=pc_categoryService",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210046&pl=pc_categoryService",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "Diner Merge - Dish Dash",
+      "nameHint": "Gear Fight!",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210048&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "バス クレイズ - 渋滞パズル",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210045&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "ターミナルマスター - Terminal Master（ステージ4到達）",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210041&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Merge Meow - マージだにゃん",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210011&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Figure Rush: Arrow Crush",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210040&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Goods Factory Sorting-Match",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210019&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Goods Factory Sorting-Match",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210018&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Daily Mahjong Slide - 禅パズル",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210038&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "デザートショップ：マッチ3ラッシュ",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210003&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "デザートショップ：マッチ3ラッシュ",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209987&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Sushi Spin: Triple Match",
       "source": "coincome",
-      "url": "https://cimcome.jp/campaigns/details/10345",
+      "url": "https://cimcome.jp/campaigns/details/11157",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "Vポイント×Shufoo!アプリ",
+      "nameHint": "Gear Fight!",
+      "source": "coincome",
+      "url": "https://cimcome.jp/campaigns/details/11151",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Figure Rush: Arrow Crush「StepUp」",
+      "source": "coincome",
+      "url": "https://cimcome.jp/campaigns/details/11145",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "ペタペタペンギン団〈StepUp〉",
+      "source": "coincome",
+      "url": "https://cimcome.jp/campaigns/details/11142",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "ナンプレ, なんぷれ - 頭の体操（易しいモードで200回クリア）",
+      "source": "coincome",
+      "url": "https://cimcome.jp/campaigns/details/11127",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Worms Incoming［StepUp］",
+      "source": "coincome",
+      "url": "https://cimcome.jp/campaigns/details/11123",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Goods Factory Sorting-Match「StepUp」",
+      "source": "coincome",
+      "url": "https://cimcome.jp/campaigns/details/11107",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Bingo Blitz - ビンゴゲーム",
+      "source": "coincome",
+      "url": "https://cimcome.jp/campaigns/details/11138",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "聖霊伝説：最強への道「StepUp」",
+      "source": "coincome",
+      "url": "https://cimcome.jp/campaigns/details/11102",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Goods Factory Sorting-Match",
       "source": "mikoshi",
-      "url": "https://web.mikoshi.jp/v2/skyflag/ads/15663",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/37013",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "TikTok",
+      "nameHint": "AEON Pay",
       "source": "mikoshi",
-      "url": "https://web.mikoshi.jp/v2/skyflag/ads/35438",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/37019",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "Vポイント×Shufoo!アプリ",
+      "nameHint": "Daily Mahjong Slide - 禅パズル",
       "source": "mikoshi",
-      "url": "https://web.mikoshi.jp/v2/skyflag/ads/15665",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/37027",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "モンスターハンターNOW",
+      "nameHint": "Gear Fight!",
       "source": "mikoshi",
-      "url": "https://web.mikoshi.jp/v2/skyflag/ads/35501",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/37035",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "NEW ちいかわぽけっと 268pt",
+      "nameHint": "Starlight Sort",
+      "source": "mikoshi",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/37038",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Goods Factory Sorting-Match",
+      "source": "mikoshi",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/37012",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "AEON Pay",
+      "source": "mikoshi",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/37018",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Sushi Spin: Triple Match",
+      "source": "mikoshi",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/37025",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Figure Rush: Arrow Crush",
+      "source": "mikoshi",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/37029",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Gear Fight!",
+      "source": "mikoshi",
+      "url": "https://web.mikoshi.jp/v2/skyflag/ads/37034",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "NEW Sushi Spin: Triple Match 25,675pt ステージ10クリア すぐP",
       "source": "gendama",
-      "url": "https://www.gendama.jp/sp/client_detail?cd_client=1585783&rt=s",
+      "url": "https://www.gendama.jp/sp/client_detail?cd_client=1603323&rt=s",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "NEW ちいかわぽけっと 185pt インストール後起動 a s すぐP",
+      "nameHint": "NEW Gear Fight! 41,080pt 30日以内に1個目のミッションをクリア すぐP",
       "source": "gendama",
-      "url": "https://www.gendama.jp/sp/client_detail?cd_client=1585781&rt=s",
+      "url": "https://www.gendama.jp/sp/client_detail?cd_client=1603317&rt=s",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "NEW iOS_ちいかわぽけっと ※9/27まで 450pt 初回起動（新規アプリインストール後） すぐP",
+      "nameHint": "NEW Figure Rush: Arrow Crush 41,080pt レベル5クリア すぐP",
       "source": "gendama",
-      "url": "https://www.gendama.jp/sp/client_detail?cd_client=1585585&rt=s",
+      "url": "https://www.gendama.jp/sp/client_detail?cd_client=1603154&rt=s",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "モンスターループ：獣神転生",
+      "nameHint": "NEW DMM英会話 5,100pt 無料会員登録後の30日以内の有料会員登録完了 d a s ポイント保証 すぐP",
+      "source": "gendama",
+      "url": "https://www.gendama.jp/sp/client_detail?cd_client=1603094&rt=s",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "NEW Goods Factory Sorting-Match 4,056pt 30日以内にレベル10をクリアする すぐP",
+      "source": "gendama",
+      "url": "https://www.gendama.jp/sp/client_detail?cd_client=1603070&rt=s",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "NEW AEON Pay 936pt 7日以内に会員登録完了 すぐP",
+      "source": "gendama",
+      "url": "https://www.gendama.jp/sp/client_detail?cd_client=1603128&rt=s",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "NEW 海外eSIMアプリはトリファ：WiFi不要で海外もつながる 購入金額の0.28％ 初回購入完了 d a s",
+      "source": "gendama",
+      "url": "https://www.gendama.jp/sp/client_detail?cd_client=1603110&rt=s",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "NEW [還元UP中]iOS_Palmu(パルム)ライブ配信！生放送やライブを楽しむアプリ 3,900pt 初心者限定！初心者ミッション全クリア後にコインをすべて受け取る すぐP",
+      "source": "gendama",
+      "url": "https://www.gendama.jp/sp/client_detail?cd_client=1603068&rt=s",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "スキンケアから健康食品までまとめて揃う！",
+      "source": "hapitas",
+      "url": "https://hapitas.jp/item/detail/itemid/69141/apn/attention_word",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Gear Fight!",
       "source": "kurashiru_reward",
-      "url": "https://www.rewards.kurashiru.com/ads/19203",
+      "url": "https://www.rewards.kurashiru.com/ads/20686",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "【初回起動】モンスターループ：獣神転生",
+      "nameHint": "マナドロー",
       "source": "kurashiru_reward",
-      "url": "https://www.rewards.kurashiru.com/ads/19202",
+      "url": "https://www.rewards.kurashiru.com/ads/20684",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "モンスターハンターNOW",
+      "nameHint": "Figure Rush: Arrow Crush",
       "source": "kurashiru_reward",
-      "url": "https://www.rewards.kurashiru.com/ads/19196",
+      "url": "https://www.rewards.kurashiru.com/ads/20681",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "【初回起動】ちいかわぽけっと",
+      "nameHint": "Smash Block(スマッシュブロック)",
+      "source": "kurashiru_reward",
+      "url": "https://www.rewards.kurashiru.com/ads/20673",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "ベガス クレイズ カジノ",
+      "source": "kurashiru_reward",
+      "url": "https://www.rewards.kurashiru.com/ads/20671",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "里山さがし！かくれた生き物を見つけよう",
+      "source": "kurashiru_reward",
+      "url": "https://www.rewards.kurashiru.com/ads/20669",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Goods Factory Sorting-Match",
+      "source": "kurashiru_reward",
+      "url": "https://www.rewards.kurashiru.com/ads/20666",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "ステッカータウン: シールパズル",
+      "source": "trima",
+      "url": "https://web.trip-mile.com/ad/1a07abe2-64c6-4790-a2c3-9ea96ae38d70",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "マナドロー",
       "source": "amefuri",
-      "url": "https://www.amefri.net/detail/id/141029",
+      "url": "https://www.amefri.net/detail/id/143250",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "ちいかわぽけっと",
-      "source": "amefuri",
-      "url": "https://www.amefri.net/detail/id/141027",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ハムハム商店街: かわいい放置タイクーンゲーム（コーヒー店をアンロックする）",
+      "nameHint": "Ghost Run(ゴーストラン) ステージ24クリア 960",
       "source": "ec_navi",
-      "url": "https://ecnavi.jp/ad/10722011/show/?frame=category",
+      "url": "https://ecnavi.jp/ad/10722939/show/?frame=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "ピクセルブレイブ：伝説の勇者たち",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162199&track_ref=category",
+      "nameHint": "TIPSTAR（ティップスター）",
+      "source": "ec_navi",
+      "url": "https://ecnavi.jp/ad/10719514/show/?frame=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "モンスターループ：獣神転生(初回起動)",
+      "nameHint": "※神還元本日まで※WINTICKET/ウィンチケット(初回投票)",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162228&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Wick まんが×SNS（まんがWick）",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160830&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=149647&track_ref=category",
       "status": "identity_review_required"
     },
     {
@@ -10962,39 +10875,33 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "※還元UP中!!※IRIAM(チュートリアル全突破)",
+      "nameHint": "※還元UP※スマートニュース（8日目起動）",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=156389&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161662&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "JALマイレージバンクアプリ",
+      "nameHint": "SubRest（サブレスト）[インストール＆ログイン]",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162189&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162406&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "歩数計あるくん〜シンプルなウォーキングアプリ（メールアドレス登録完了）",
+      "nameHint": "【注意事項必読】ぐっすリン-快眠音でリラックス！癒しの音で自然な睡眠- アプリ起動後、表示される広告をタップしメールアドレス登録完了 50P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162061&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162477&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "ラグナロク：アドベンチャーズ(ストア事前登録)",
+      "nameHint": "ターミナルマスター /Terminal Master (ステージ7到達/シカゴ空港オープン)",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162079&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160300&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "Offly（オフリー）[インストール後1時間以内にサインイン]",
+      "nameHint": "CHARGESPOT（チャージスポット）",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161995&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "※超還元※Pococha(チュートリアルミッション全クリア後にコインをすべて受け取る)",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161940&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162513&track_ref=category",
       "status": "identity_review_required"
     },
     {
@@ -11004,297 +10911,33 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "キャラフル カード発行後の利用 80P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160969&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "【無料即550P】DMM TV（無料トライアル） DMMプレミアム会員の新規お試し無料登録 ★ 4.9 207 550P",
+      "nameHint": "【無料即605P】DMM TV（無料トライアル） DMMプレミアム会員の新規お試し無料登録 ★ 4.9 388 605P",
       "source": "moppy",
       "url": "https://pc.moppy.jp/ad/detail.php?s_id=154516&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "スカイアイランド：マージ＆ストーリー プレイヤーレベル23達成 798P",
+      "nameHint": "Pococha(チュートリアルミッション全クリア後にコインをすべて受け取る)",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162215&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161940&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "Double Number Merging",
+      "nameHint": "オリパワン -トレカのオリパ- 初回一括3000円(税込)以上課金 4,750P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160524&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162086&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "skyticket（iOS/スカイチケット） インストール後起動 25P",
+      "nameHint": "楽天マガジン-15,000冊雑誌読み放題！マンガも読める コミックタブ(R-TOON)にて3日連続マンガ1話読了 228P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=133769&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162503&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "Travel Town - マージアドベンチャーアプリ レベル30到達 1,900P",
+      "nameHint": "ホットペッパービューティー 美容院予約完了後、予約店舗に来訪 3,056P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161786&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "※週末還元UP※WaterPark Boys（ウォーターパークボーイズ）",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160639&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "外貨積立（らくつむ）ios用",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159367&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "日本トレカセンター(初回起動)",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162070&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Water Sort Puzzle - ソートパズルゲーム（300ステージ到達） 【▼ポイント獲得条件】記載の条件を達成 700P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160798&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ぐっすリン-快眠音でリラックス！癒しの音で自然な睡眠-（メールアドレス登録完了） 【▼ポイント獲得条件】記載の条件を達成 160P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161797&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Shufoo!シュフー 無料会員登録 50P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=157209&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "※週末還元UP※ターミナルマスター /Terminal Master (ステージ7到達/シカゴ空港オープン)",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160300&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Ball Sort Puzzle：ボールソーティングパズル",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161455&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "AEON Pay 会員登録 70P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161478&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ハムハム商店街: かわいい放置タイクーンゲーム（コーヒー店をアンロックする） 【▼ポイント獲得条件】記載の条件を達成 700P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162226&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "イケメン戦国 時をかける恋-永縁- 12話読了 427P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162195&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "スマートニュース（8日目起動）",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161662&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "イケメンヴィラン 14話読了 427P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162192&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "家計簿マネーフォワード ME（会員登録後、24時間以内に3口座連携完了） 【▼ポイント獲得条件】記載の条件を達成 500P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161964&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "TIPSTAR(100円以上チャージ)",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161071&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "BIGO LIVE 8分以上のライブ視聴したうえで、3日連続ログイン 332P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=148782&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "【無料即P】投資アンケート（年収500万以上） 初回アンケート回答 500P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=140734&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "【無料】Momentia（モーメンティア） 会員登録 新規会員登録 ★ 4.9 103 40P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160845&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "au Wi-Fiアクセス 【新規登録限定】au IDでログインし、利用規約に同意 120P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=158910&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "TikTok（10分間動画視聴完了） 初回インストール起動後、10分間動画視聴完了 1,400P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=153214&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Arrow Away : Tap Maze",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162167&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "イケメン王子 14話読了 427P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=152624&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "京急プレミアポイント（新規会員登録専用フォーム） 新規会員登録（登録時PASMO番号入力必須） ★ 4.8 52 500P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161941&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Freecash 遊びながらポイント獲得 累計100000コインを換金 22,800P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161931&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "女王の城 マージ＆ストーリー レベル20到達 1,480P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161308&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Tinder 無料会員登録完了 325P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159161&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "※8/27まで爆還元※信長の野望 真戦（部将lv7）",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161201&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "パクパクフィッシュ-Fish Eat Fish.io（魚を18種類アンロック） 【▼ポイント獲得条件】記載の条件を達成 280P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162072&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "マビノギモバイル(ストア事前登録)",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162168&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ColorSing 1人のライバーに対して1K推しポイント獲得 760P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160001&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Travel Wallet（トラベルウォレット）",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161992&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Onet Master: Tile Match Puzzle レベル1000をクリア 3,800P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162069&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "三國志 真戦",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=158739&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Screw Out Factory Puzzle 3D",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162001&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ナンプレ - クラシック数字パズル（勝利200到達（難易度：易しい）） 【▼ポイント獲得条件】記載の条件を達成 495P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160540&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ソリティア無限にやれる「そるティア」（勝利数10回クリア） 【▼ポイント獲得条件】記載の条件を達成 48P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159409&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "モンスターループ：獣神転生",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162144&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "XP Hero (Gargoyle Bossクリア)",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161672&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Bounce Bliss/バウンスブリス(広告視聴30回)",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161122&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Family Island: Farming Game レベル25到達 2,470P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162198&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "数学パズルゲーム - クロスマス（勝利400到達（難易度：簡単）） 【▼ポイント獲得条件】記載の条件を達成 400P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160804&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Snake Clash/スネーククラッシュ (ステージ8 オープン)",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160269&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "楽天家計簿 初めてのアプリインストール後、口座を1つ以上連携 100P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159550&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159093&track_ref=category",
       "status": "identity_review_required"
     },
     {
@@ -11304,153 +10947,105 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "ボクと惑星農園",
+      "nameHint": "IRIAM チュートリアル全突破 1,543P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162102&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=156389&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "隠しオブジェクトゲーム：探してみよう",
+      "nameHint": "Arrow Turns: Puzzle Tap Out",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161880&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162429&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "LINE：ジグソーパズル 7日以内にパズルを問わず全てのピース数を1度以上クリア 120P",
+      "nameHint": "Ball Sort Puzzle：ボールソーティングパズル（プレイヤーレベル301到達） 【▼ポイント獲得条件】記載の条件を達成 800P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=158209&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161865&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "Merge Restyle レベル40クリア 1,900P",
+      "nameHint": "勇者サバイバー: お姫様を守り抜け！（ノーマルのステージ40クリア） 【▼ポイント獲得条件】記載の条件を達成 400P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162050&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162425&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "MIKOSHI/ミコシ",
+      "nameHint": "【無料】Momentia（モーメンティア） 会員登録 新規会員登録 ★ 5.0 44 40P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161802&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160845&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "LINE ポコポコ 30日以内にステージ100クリア 285P",
+      "nameHint": "Screw Out Factory Puzzle 3D",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=149734&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162001&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "ハッピーメール（女性用）",
+      "nameHint": "Freecash 遊びながらポイント獲得 50000コインゲット 4,940P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160892&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161931&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "Color Sort Water Purrfect Puzzle（Challenge 7クリア） 【▼ポイント獲得条件】記載の条件を達成 288P",
+      "nameHint": "Screw Out 3D",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159740&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162245&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "Tile Triple Match: 3D puzzle レベル1100を完成 2,375P",
+      "nameHint": "Merge Restaurant - Makeover レベル25クリア 2,565P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160625&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161835&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "クラウドキャッチャー",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159443&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Arrow Fever",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161782&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Impossible Kart",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159942&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Block Puzzle - Gems Adventure",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159253&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "プリケツにゃー（プリケツレベル400到達）",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159535&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "【120％還元】ビクトレ（IOS用）",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162024&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "パラノイズ 7日以内に初心者限定ルーレット(無料)を10回受け取る 100P",
+      "nameHint": "パラノイズ 7日以内に初心者限定ルーレット(無料)を10回受け取る 228P",
       "source": "moppy",
       "url": "https://pc.moppy.jp/ad/detail.php?s_id=161472&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "ノリオカート FINALステージクリア 285P",
+      "nameHint": "クイーンズ・キャッスル ～マージと秘密の物語～ レベル20到達 1,368P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159933&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162421&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "マイコンビニ コンビニ 経営 シミュレーション ゲーム（プレイヤーレベル20到達） 【▼ポイント獲得条件】記載の条件を達成 310P",
+      "nameHint": "外貨積立（らくつむ）ios用",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160765&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159367&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "Hexa Garden Stack",
+      "nameHint": "skyticket 初回起動完了 16P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160308&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=133769&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "カプコンネットキャッチャー カプとれ",
+      "nameHint": "TikTok 初回起動日から連続7日間起動 4,560P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=155462&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=142835&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "タイルマッチ3D：トリプルマスター",
+      "nameHint": "Merge: Dream Home レベル21達成 798P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161999&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162371&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "ザ・アンツ：アンダーグラウンド キングダム 女王アリをLv.20にUP 6,650P",
+      "nameHint": "イケメン王子 14話読了 427P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161977&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=152624&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "Coincheck/コインチェック(初回購入)",
+      "nameHint": "商人サーガ 「魔王城でお店開けって言われた」（フロア550階クリア） 【▼ポイント獲得条件】記載の条件を達成 1,100P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162176&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Backpack Rush: Bag Merge（チャプター25をクリア） 【▼ポイント獲得条件】記載の条件を達成 400P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159607&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "リラックマ農園",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161926&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=158596&track_ref=category",
       "status": "identity_review_required"
     },
     {
@@ -11460,21 +11055,141 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "Mr.Shipping（ステージ2のタスク「トータル売り上げ4,500,000ドル」をクリア） 【▼ポイント獲得条件】記載の条件を達成 100P",
+      "nameHint": "ナンプレ - クラシック数字パズル（勝利200到達（難易度：易しい）） 【▼ポイント獲得条件】記載の条件を達成 460P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159179&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160540&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "Block Joy（Journeyモードでレベル50クリア）",
+      "nameHint": "※高還元※Travel Wallet（トラベルウォレット）",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159218&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161992&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "Cat Drop: Cute Slide & Match/キャットドロップ",
+      "nameHint": "Shufoo!シュフー 無料会員登録 92P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162166&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=157209&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Water Sort Puzzle - ソートパズルゲーム（300ステージ到達） 【▼ポイント獲得条件】記載の条件を達成 700P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160798&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "エクストレカ - オンラインオリパ・トレカ 会員登録後、一括1000円以上課金 1,440P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162041&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "【注意事項必読】家計簿マネーフォワード ME（会員登録後、24時間以内に3口座連携完了） 【▼ポイント獲得条件】記載の条件を達成 560P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162413&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "TIPSTAR(100円以上チャージ)",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161071&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "ColorSing 1人のライバーに対して1K推しポイント獲得 800P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160001&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "イケメン戦国 時をかける恋-永縁- 12話読了 427P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162195&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Quack Bag: Duck Mafia（第50章クリア） 【▼ポイント獲得条件】記載の条件を達成 450P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162488&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "パクパクフィッシュ-Fish Eat Fish.io（魚を18種類アンロック） 【▼ポイント獲得条件】記載の条件を達成 280P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162072&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "信長の野望 真戦（部将lv7）",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161201&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "ソリティア無限にやれる「そるティア」（勝利数10回クリア） 【▼ポイント獲得条件】記載の条件を達成 48P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159409&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "クラウドキャッチャー",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159443&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "LINE：ナンプレ 7日以内にコインを2000枚以上獲得 114P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=158364&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "XP Hero (Gargoyle Bossクリア)",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161672&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "アイドル ウェポン ショップ（工業遺跡（3_7）をアンロック） 【▼ポイント獲得条件】記載の条件を達成 700P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161411&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "イケメンヴィラン 14話読了 427P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162192&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Dinosaur Universe（ロストシティ到達） 【▼ポイント獲得条件】記載の条件を達成 350P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161760&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "【無料即P】投資アンケート（年収500万以上） 初回アンケート回答 300P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=140734&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Rise of Kingdoms ―万国覚醒― 任意のレベルIV部隊をアンロック 14,250P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162444&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Goods Makeover: Shelf Tycoon",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162465&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "※還元アップ※楽天家計簿 初めてのアプリインストール後、口座を1つ以上連携 200P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159550&track_ref=category",
       "status": "identity_review_required"
     },
     {
@@ -11484,21 +11199,57 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "ソリティア",
+      "nameHint": "数学パズルゲーム - クロスマス（勝利400到達（難易度：簡単）） 【▼ポイント獲得条件】記載の条件を達成 380P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=148655&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160804&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "ハコハコ！商店街（Rank Legend Lv1到達（佐渡島解放）） 【▼ポイント獲得条件】記載の条件を達成 200P",
+      "nameHint": "Tinder 無料会員登録完了 325P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=158904&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159161&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "Word Search Sea: Finding Words（Blue Whaleに到達） 【▼ポイント獲得条件】記載の条件を達成 1,600P",
+      "nameHint": "Idle Food Bar（マップ3アンロック） 【▼ポイント獲得条件】記載の条件を達成 240P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160568&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=158774&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Block Joy（Journeyモードでレベル50クリア）",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159218&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "マイコンビニ コンビニ 経営 シミュレーション ゲーム（プレイヤーレベル20到達） 【▼ポイント獲得条件】記載の条件を達成 310P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160765&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Mr.Shipping（ステージ2のタスク「トータル売り上げ4,500,000ドル」をクリア） 【▼ポイント獲得条件】記載の条件を達成 100P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159179&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "LINE：ジグソーパズル 7日以内にパズルを問わず全てのピース数を1度以上クリア 120P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=158209&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "ブレードウォー三国 火炉レベル25達成 5,225P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162427&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "GameTalkTalk（Welcom Bounusを受け取る） 【▼ポイント獲得条件】記載の条件を達成 190P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162373&track_ref=category",
       "status": "identity_review_required"
     },
     {
@@ -11508,21 +11259,9 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "IDARE（イデア）【iOS】",
+      "nameHint": "Block Puzzle - Gems Adventure",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=156587&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "サバイバルアイランド――放置型ストラテジーゲーム（凍てつく島の船LV.9到達） 【▼ポイント獲得条件】記載の条件を達成 585P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=157966&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "猫猫カフェ：ネコちゃんレストランタイクーン(エリア4ファミリーレストラン到達) 【▼ポイント獲得条件】記載の条件を達成 420P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161431&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159253&track_ref=category",
       "status": "identity_review_required"
     },
     {
@@ -11532,33 +11271,87 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "すみっコぐらし 農園つくるんです",
+      "nameHint": "メルペイ（初回決済） メルペイ初回決済 500P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161927&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162303&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "Okiki Friends お友達21人獲得 489P",
+      "nameHint": "カプコンネットキャッチャー カプとれ",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161799&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=155462&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "もふもふ！お弁当パズル おかずのプロフィールNo1～81まで獲得 420P",
+      "nameHint": "Hexa Garden Stack",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=147186&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160308&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "ポイ壁",
+      "nameHint": "MIKOSHI/ミコシ",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161659&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161802&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "ソリティアランド",
+      "nameHint": "タイルマッチ3D：トリプルマスター",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160364&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161999&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Arrow Fever",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161782&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "ハコハコ！商店街（Rank Legend Lv1到達（佐渡島解放）） 【▼ポイント獲得条件】記載の条件を達成 200P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=158904&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "楽天ミュージック 新規30日無料申し込み＋アプリインストール後ログイン＋申し込み後45日間継続利用 ★ 4.7 11 800P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=158679&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "ネコティア 癒し系ねこソリティアゲーム",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159742&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "LUCK ROCK オンラインクレーンゲーム（ラックロック）",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=156511&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "勇者「剣投げるしかねーか」（ステージ8-3クリア） 【▼ポイント獲得条件】記載の条件を達成 370P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159633&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "異世界派遣の係長（ワールド9-3クリア） 【▼ポイント獲得条件】記載の条件を達成 180P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=158131&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Leminoプレミアム（レミノ）【初月無料お試し】 新規契約完了後、32日間継続契約 ★ 5.0 1 900P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=156123&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "【120％還元】ビクトレ（1,000円以上の初回購入）",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162402&track_ref=category",
       "status": "identity_review_required"
     },
     {
@@ -11568,15 +11361,39 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "Woody Block Color Blast",
+      "nameHint": "Arrow Away : Tap Maze",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159840&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162167&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "Brain Test 2: Tricky Stories",
+      "nameHint": "Cargo Run ステージ24クリア 285P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=158946&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162285&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "ソリティア無限にやれる「そるティア」(勝利数50回クリア) 【▼ポイント獲得条件】記載の条件を達成 115P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159988&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "モーリーオンライン",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159009&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Backpack Rush: Bag Merge（チャプター25をクリア） 【▼ポイント獲得条件】記載の条件を達成 400P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159607&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "仕事サボる！ -暇つぶし 簡単謎解き脱出ゲーム（ランダムモード120ステージクリア） 【▼ポイント獲得条件】記載の条件を達成 100P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159174&track_ref=category",
       "status": "identity_review_required"
     },
     {
@@ -11586,27 +11403,81 @@
       "status": "identity_review_required"
     },
     {
+      "nameHint": "BINGO BLITZ™️ - ビンゴゲーム",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162259&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "洋菓子店ローズ パンもはじめました（レシピ1,600個作成） 【▼ポイント獲得条件】記載の条件を達成 315P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159435&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "リラックマ農園",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161926&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "アートパズル：ジグソーピクチャーArt Of Puzzles（パズル501アンロック） 【▼ポイント獲得条件】記載の条件を達成 450P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=157826&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Cat Drop: Cute Slide & Match",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162381&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "ナムコオンラインクレーン",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=157514&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "BIGO LIVE 8分以上のライブ視聴したうえで、3日連続ログイン 332P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=148782&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
       "nameHint": "健康管理アプリ「パシャっとカルテ」",
       "source": "moppy",
       "url": "https://pc.moppy.jp/ad/detail.php?s_id=161621&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "Pizza Ready（Stage5 (5つ目の店舗）オープン） 【▼ポイント獲得条件】記載の条件を達成 180P",
+      "nameHint": "サバイバルアイランド――放置型ストラテジーゲーム（凍てつく島の船LV.9到達） 【▼ポイント獲得条件】記載の条件を達成 585P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161580&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=157966&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "放課後！サバ部 アクティビティ7クリア 137P",
+      "nameHint": "若手ハイエンド特化の転職サイト『ASSIGN（アサイン）』 新規会員登録 270P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=155459&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=157175&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "アイドル ウェポン ショップ（工業遺跡（3_7）をアンロック） 【▼ポイント獲得条件】記載の条件を達成 495P",
+      "nameHint": "ボクと惑星農園",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161411&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161658&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "マジックスクール（3つ目の地図の7番目の教室に到達） 【▼ポイント獲得条件】記載の条件を達成 680P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161108&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Otaku Onet: Anime & Manga ステージ400クリア 1,615P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161875&track_ref=category",
       "status": "identity_review_required"
     },
     {
@@ -11616,15 +11487,51 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "ミリオン コインX（銀コイン所持枚数10万枚達成） 【▼ポイント獲得条件】記載の条件を達成 160P",
+      "nameHint": "【120％還元】ビクトレ(500円以上の初回購入)_IOS用",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=156313&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162024&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "ザ・グランドマフィア 別荘をLV.25までLVUP 7,125P",
+      "nameHint": "Brain Test 2: Tricky Stories",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161811&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=158946&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Onet Master: Tile Match Puzzle レベル1000をクリア 3,800P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162069&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "バンドルカード",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=157773&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Draw Bridge - Puzzle Game",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159627&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Hide My Test!（ランダムモード100ステージクリア） 【▼ポイント獲得条件】記載の条件を達成 100P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159175&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "トリファ",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/shopping/detail.php?site_id=6611&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "魔王「世界の半分あげるって言っちゃった」 第14の城【天象儀と魔術の城】クリア 1,068P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=147016&track_ref=category",
       "status": "identity_review_required"
     },
     {
@@ -11640,33 +11547,15 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "魔王「世界の半分あげるって言っちゃった」 第13の城【近未来と標的の城】クリア 900P",
+      "nameHint": "すみっコぐらし 農園つくるんです",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=147016&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161927&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "LINE：ナンプレ 7日以内にコインを2000枚以上獲得 114P",
+      "nameHint": "Tile Triple Match: 3D puzzle レベル1100を完成 2,375P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=158364&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "若手ハイエンド特化の転職サイト『ASSIGN（アサイン）』 新規会員登録 270P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=157175&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Goods Triple 3D-Sorting Puzzle",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162179&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "LUCK ROCK オンラインクレーンゲーム（ラックロック）",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=156511&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160625&track_ref=category",
       "status": "identity_review_required"
     },
     {
@@ -11676,15 +11565,9 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "異世界派遣の係長 -ドットとリアルが融合！？異世界RPG ワールド9-3クリア 145P",
+      "nameHint": "ポイ壁",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159927&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "楽天ミュージック 新規30日無料申し込み＋アプリインストール後ログイン＋申し込み後45日間継続利用 ★ 4.7 11 800P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=158679&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161659&track_ref=category",
       "status": "identity_review_required"
     },
     {
@@ -11694,69 +11577,9 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "商人サーガ 「魔王城でお店開けって言われた」（フロア550階クリア） 【▼ポイント獲得条件】記載の条件を達成 864P",
+      "nameHint": "Berry Factory Tycoon（jelly concern (ゼリー工場複合施設)に到達） 【▼ポイント獲得条件】記載の条件を達成 180P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=158596&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Color Bolts Sort Puzzle",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159846&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ネコティア 癒し系ねこソリティアゲーム",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159742&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ソリティア無限にやれる「そるティア」(勝利数50回クリア) 【▼ポイント獲得条件】記載の条件を達成 115P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159988&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "エクストレカ - オンラインオリパ・トレカ 会員登録後、一括1000円以上課金 1,140P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162041&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Dinosaur Universe（ロストシティ到達） 【▼ポイント獲得条件】記載の条件を達成 350P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161760&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Delta Force 30日以内に「ウォーフェア」モードで戦場レベル35到達 502P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159745&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Leminoプレミアム（レミノ）【初月無料お試し】 新規契約完了後、32日間継続契約 ★ 5.0 1 900P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=156123&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Super Dog Run ステージ24クリア 285P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159931&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Cat Run! ステージ6−4クリア 145P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159941&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "秘密のメッセージはじめました シーズン１とシーズン２をコンプリート 113P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=147035&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160670&track_ref=category",
       "status": "identity_review_required"
     },
     {
@@ -11766,135 +11589,15 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "ポケットアクアリウム（拡張タブ「最後の守護神」出現） 【▼ポイント獲得条件】記載の条件を達成 198P",
+      "nameHint": "実りの地",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=156112&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159414&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "Hide My Test!（ランダムモード100ステージクリア） 【▼ポイント獲得条件】記載の条件を達成 100P",
+      "nameHint": "Trump's Empire: idle game（Build Colony on Mars） 【▼ポイント獲得条件】記載の条件を達成 100P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159175&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Idle Food Bar（マップ3アンロック） 【▼ポイント獲得条件】記載の条件を達成 133P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=158774&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "トリファ",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/shopping/detail.php?site_id=6611&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "モーリーオンライン",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159009&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "たい焼きタイクーン（ワールド5ステージ1到達） 【▼ポイント獲得条件】記載の条件を達成 350P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161561&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Falling Match -3D Tidy Master",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162012&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ドゥームズデイ：ラストサバイバー（本部レベル14到達） 【▼ポイント獲得条件】記載の条件を達成 945P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159739&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "洋菓子店ローズ パンもはじめました（レシピ1,600個作成） 【▼ポイント獲得条件】記載の条件を達成 324P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159435&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "仕事サボる！ -暇つぶし 簡単謎解き脱出ゲーム（ランダムモード120ステージクリア） 【▼ポイント獲得条件】記載の条件を達成 100P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159174&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "アイドルマイニングファクトリータイクーン（深水鉱坑をアンロック） 【▼ポイント獲得条件】記載の条件を達成 207P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159549&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Otaku Onet: Anime & Manga ステージ400クリア 1,615P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161875&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ペアケア プレミアム1ヶ月プランの登録 224P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160013&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Coin sort & Merge Master（ターゲット150クリア） 【▼ポイント獲得条件】記載の条件を達成 300P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161578&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ボクと惑星農園",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161658&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Screw Match：Nuts & Bolts Jam レベル320をクリア 260P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=158744&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "アートパズル：ジグソーピクチャーArt Of Puzzles（パズル501アンロック） 【▼ポイント獲得条件】記載の条件を達成 450P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=157826&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "カーネクスト公式アプリ【ダウンロード&無料査定完了】iOS",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160379&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "バンドルカード",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=157773&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "勇者「剣投げるしかねーか」（ステージ8-3クリア） 【▼ポイント獲得条件】記載の条件を達成 270P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159633&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Sliding Match Puzzle Game（チャレンジ20クリア） 【▼ポイント獲得条件】記載の条件を達成 540P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159211&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Hero Castle Wars（40,000コイン獲得） 【▼ポイント獲得条件】記載の条件を達成 270P",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159325&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=155454&track_ref=category",
       "status": "identity_review_required"
     },
     {
@@ -11904,21 +11607,21 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "異世界派遣の係長（ワールド9-3クリア） 【▼ポイント獲得条件】記載の条件を達成 91P",
+      "nameHint": "Triple Tile/トリプルタイル",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=158131&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=158443&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "Mistplay/ミストプレイ",
+      "nameHint": "※還元UP※TikTok Lite",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161935&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=158232&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "Triple card：Solitaire match レベル400を達成 350P",
+      "nameHint": "フルハウスカジノ",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160649&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162509&track_ref=category",
       "status": "identity_review_required"
     },
     {
@@ -11928,15 +11631,27 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "隠しオブジェクトゲーム：探してみよう",
+      "nameHint": "ベガス クレイズ カジノ",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161508&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162494&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "アローズ – パズルエスケープ (Arrows)",
+      "nameHint": "NAVITIME dバリューパス【32日契約継続（月額550円/税込）】 dバリューパスの新規無料お試し登録または契約後、「旅するクイズ」サービスTOPへの遷移をし、32日間の契約継続 1,300P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161438&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161279&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Arrows – Puzzle Escape",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162473&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Pococha",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162446&track_ref=category",
       "status": "identity_review_required"
     },
     {
@@ -11946,117 +11661,57 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "杖と剣の伝説",
+      "nameHint": "TikTok",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161460&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162315&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "ナムコオンラインクレーン",
+      "nameHint": "フェイトウォー",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=157514&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162251&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "ザ・アンツ",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=157863&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "TikTok Lite",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=158232&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Disney Solitaire ディズニー ソリティア",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160685&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Uqey（ユーキ―）",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162023&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ハイローラー ベガス",
+      "nameHint": "ハイローラー ベガス : カジノゲーム",
       "source": "moppy",
       "url": "https://pc.moppy.jp/ad/detail.php?s_id=161125&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "商人放浪記",
+      "nameHint": "マビノギモバイル",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=158948&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162168&track_ref=category",
       "status": "identity_review_required"
     },
     {
-      "nameHint": "Domino Dreams/ドミノドリームズ",
+      "nameHint": "RAVIO（ラビオ）[500円(税込)以上の課金]",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=157465&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ゾンビ・パニック",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160362&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Seekers Notes: Hidden Objects",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161853&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ロイヤルキングダム (Royal Kingdom)",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161985&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "モーマンタイム",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159912&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Coin Master - Board Adventure",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161557&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "グルメ・ジャーニー(Tasty Travels)",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160727&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "Freecash",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161900&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "キャッシュクラブ",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161881&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ジャックポットワールド - カジノ&スロット",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160980&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162178&track_ref=category",
       "status": "identity_review_required"
     },
     {
       "nameHint": "オリくじ 超還元トレカのオリパ・オンラインオリパ",
       "source": "moppy",
       "url": "https://pc.moppy.jp/ad/detail.php?s_id=161869&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Bingo Blitz/ビンゴブリッツ",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161025&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Goods Triple 3D-Sorting Puzzle",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162179&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Uqey（ユーキ―）",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162023&track_ref=category",
       "status": "identity_review_required"
     },
     {
@@ -12084,9 +11739,15 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "ハローキティ：マイドリームストア［StepUp]",
+      "nameHint": "秘密のメッセージはじめました シーズン１とシーズン２をコンプリート 113P",
       "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161766&track_ref=category",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=147035&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "IDARE（イデア）【iOS】",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=156587&track_ref=category",
       "status": "identity_review_required"
     },
     {
@@ -12102,21 +11763,291 @@
       "status": "identity_review_required"
     },
     {
-      "nameHint": "Toon Blast（トゥーンブラスト）[StepUp]",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=158442&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
-      "nameHint": "ミラクルハウス",
-      "source": "moppy",
-      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161555&track_ref=category",
-      "status": "identity_review_required"
-    },
-    {
       "nameHint": "婚活アプリyoubride（ユーブライド）",
       "source": "moppy",
       "url": "https://pc.moppy.jp/ad/detail.php?s_id=161568&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "怖い学校鬼ごっこ新規アプリインストール＋広告利用",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161493&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Triple Sort 3D - Matching Tidy レベル350をクリア 156P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=156317&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "カーネクスト公式アプリ【ダウンロード&無料査定完了】iOS",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=160379&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "実りの地",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=157109&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "キャットポップンマッチ（Cat Pop'n Match)（ステージ150クリア） 【▼ポイント獲得条件】記載の条件を達成 70P",
+      "source": "moppy",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159878&track_ref=category",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "クラウドキャッチャー",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200364&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "プランツ・オン・ファイア",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210002&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Unblock Jam - Car Parking Game",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209986&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "里山さがし！かくれた生き物を見つけよう",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209981&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "里山さがし！かくれた生き物を見つけよう",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209980&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Onet Master: Puzzle & Art",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209978&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "ツリーオブセイヴァー：ネバーランド",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209965&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Tile Triple Match: 3D puzzle",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209975&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "ツリーオブセイヴァー：ネバーランド",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209964&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Sushi Spin: Triple Match",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209966&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Crazy Screw: Hole n' Nail",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209968&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Bus Buddies",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209967&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Taylor's Secret: マージゲーム",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210010&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Tile Bunch: Category Sort",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209934&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Tile Joy：マッチ＆コネクト",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209939&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Cute Kitty Meow:ネコ育成パズル",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209969&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Yarn Fever! Unravel Puzzle",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209963&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Yarn Fever! Unravel Puzzle",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209917&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "トレジャーマインスイーパー",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209944&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "トレジャーマインスイーパー",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209945&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Cute Kitty Meow:ネコ育成パズル",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209899&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "フィッシュダム(Fishdom)",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209932&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "ラグナロク：アドベンチャーズ（ストア事前登録完了） ストア事前登録完了 34 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SKYFLAG iOS",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206303&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "フィッシュダム(Fishdom)",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209933&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Pick & Match 3D: Sort Tidy",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209937&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "バスラッシュ - パーク＆マッチクエスト",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209912&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Golden Solitaire Master",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209888&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Travel Town - Merge Adventure",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209918&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Piupiu Heroes Team",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209891&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "リヴリーアイランド",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209893&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "リヴリーアイランド",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209892&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "ソウルシフト RE:BORN",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209863&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "ソウルシフト RE:BORN",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209862&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Quack Bag: Duck Mafia（第50章クリア） 第50章クリア 364 pt 通帳記載 起動後、最短30分 判定期間 条件達成後、24時間以内 SmaAD iOS",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209820&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "リヴリーアイランド",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209850&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "リヴリーアイランド",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209851&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Fusion Blocks - パズルゲーム",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209832&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Tatem Blast: Color Pop",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209831&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Tatem Blast: Color Pop",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209830&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "Solitaire Kingdom: Card Rush",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209828&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "ボクと惑星農園",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209751&pl=pc_categoryService",
+      "status": "identity_review_required"
+    },
+    {
+      "nameHint": "ボクと惑星農園",
+      "source": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209752&pl=pc_categoryService",
       "status": "identity_review_required"
     }
   ],

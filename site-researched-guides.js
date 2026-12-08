@@ -62,6 +62,27 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
       { label: "Lv30・37攻略を読む →", href: "shounin-hourouki-guide.html" }
     ]
   },
+  "Domino Dreams": {
+    title: "Domino Dreams ポイ活攻略",
+    description: "ワラウiOS案件（60日・CHAPTER30まで）の全Stepと、CHAPTERとLEVELの違い、コイン回収・救済・倍率の判断、23日でCHAPTER8を終えた記録などの実例と撤退ラインをまとめています。",
+    links: [
+      { label: "CHAPTER攻略を読む →", href: "domino-dreams-guide.html" }
+    ]
+  },
+  "アローズ：パズルエスケープ（Arrows）": {
+    title: "アローズ：パズルエスケープ（Arrows） ポイ活攻略",
+    description: "ワラウiOS案件（7・15・25・60日の期限別・計11Step）の条件と、レベル20000を59日でクリアした例・約10日で撤退した例、1日あたりの必要面数の計算、盤面の読み方をまとめています。",
+    links: [
+      { label: "レベル5309・20000攻略を読む →", href: "arrows-guide.html" }
+    ]
+  },
+  "戦国布武：我が天下戦国編": {
+    title: "戦国布武：我が天下戦国編 ポイ活攻略",
+    description: "ワラウ案件（iOS・Android共通、30日）の全Stepと、侍大将・少史・頂天武将の条件の違い、初心者配布が対象外になる点、操作時間の異なる実例、小判チャージと撤退判断をまとめています。",
+    links: [
+      { label: "侍大将・少史攻略を読む →", href: "sengoku-fubu-guide.html" }
+    ]
+  },
   "モーマンタイム": {
     title: "モーマンタイム ポイ活攻略",
     description: "ワラウStepUp（25日以内・Lv159まで）の条件と、Lv94に13〜23日で届いた実例、ワラウの達成率データ、土地と人口の集め方、同盟、課金ステップの収支をまとめています。",
@@ -123,6 +144,118 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
     description: "ワラウiOSのノーマル・ハード・ヘルの条件、ノーマル10までの実例と撤退例、広告とダイヤの注意点、赤いダイヤ購入条件をまとめています。",
     links: [
       { label: "ノーマル・ヘル条件の攻略を読む →", href: "heroes-vs-crazy-wiggler-guide.html" }
+    ]
+  },
+  "ミステリータウン：マージゲーム（Mystery Town）": {
+    title: "ミステリータウン：マージゲーム（Mystery Town） ポイ活攻略",
+    description: "ワラウ案件（iOS・Android、30日・60日の2段階）の全Stepと、30日でLv90前後から60日でLv150に届いた実例・途中で撤退した例、エネルギーと素材の回し方、課金Stepの損得をまとめています。",
+    links: [
+      { label: "レベル150・170攻略を読む →", href: "mystery-town-guide.html" }
+    ]
+  },
+  "大家さんになろう！": {
+    title: "大家さんになろう！ ポイ活攻略",
+    description: "COINCOMEのiOS案件（全5Step・10日以内）の条件と、繁栄レベル15に6〜7日で届いた実例、資金のため方、初回課金の損得をまとめています。",
+    links: [
+      { label: "繁栄レベル15の攻略を読む →", href: "ooya-san-guide.html" }
+    ]
+  },
+  "ボクと惑星農園": {
+    title: "ボクと惑星農園 ポイ活攻略",
+    description: "モッピーのレベル30（200P・7日以内）とレベル14（135P・3日以内）の条件、6〜7日でレベル30に届いた実例、広告バフと開発の回し方、ポイント反映の注意をまとめています。",
+    links: [
+      { label: "レベル30の進め方を読む →", href: "boku-to-wakusei-nouen-guide.html" }
+    ]
+  },
+  "LINE マジマジ：爽快魔法マージパズル": {
+    title: "LINE マジマジ：爽快魔法マージパズル ポイ活攻略",
+    description: "ワラウ案件（iOS、30日以内の全3Step）と、レベル25まで2〜3日で届いた実例・レベル35の壁、体力とダイヤの使い方、撤退の目安をまとめています。",
+    links: [
+      { label: "レベル25・35攻略を読む →", href: "line-magimagi-guide.html" }
+    ]
+  },
+  "プリケツにゃー！放置で育成☆プリケツ猫（IGNITION M）": {
+    title: "プリケツにゃー！放置で育成☆プリケツ猫（IGNITION M） ポイ活攻略",
+    description: "ワラウ案件（iOS・Android、60日以内の4Step、増額表示あり）の全報酬と、レベル400に30〜40日で届いた実例・レベル300まで進んだ例、転生・秘宝・広告視聴の進め方をまとめています。",
+    links: [
+      { label: "レベル400攻略を読む →", href: "purikets-nyaa-guide.html" }
+    ]
+  },
+  "ウォーターパークボーイズ（WaterPark Boys）": {
+    title: "ウォーターパークボーイズ（WaterPark Boys） ポイ活攻略",
+    description: "モッピーの単一条件案件（iOS・Android、各210P・クリック日から7日以内）の条件と、約2時間でStage2に届いた公開記録、広告の扱い、反映の注意をまとめています。",
+    links: [
+      { label: "Stage2 Open攻略を読む →", href: "waterpark-boys-guide.html" }
+    ]
+  },
+  "パンダパーキング（Panda Parking）": {
+    title: "パンダパーキング（Panda Parking） ポイ活攻略",
+    description: "モッピー・アメフリ・ワラウのレベル500クリア案件（期限14日）の条件と金額をサイト別に整理し、1日〜11日でクリアした実例、広告スキップの扱い、反映の注意をまとめています。",
+    links: [
+      { label: "レベル500クリア攻略を読む →", href: "panda-parking-guide.html" }
+    ]
+  },
+  "出荷ぶた": {
+    title: "出荷ぶた ポイ活攻略",
+    description: "ワラウ案件（iOS・Android、30日以内）の全14Stepと課金Stepの内訳、投資を使った周回の流れ、1週間位で終えた例と途中で止めた例、反映の注意をまとめています。",
+    links: [
+      { label: "60周の進め方を読む →", href: "shukka-buta-guide.html" }
+    ]
+  },
+  "ロードモバイル": {
+    title: "ロードモバイル ポイ活攻略",
+    description: "ワラウAndroid案件（30日以内）の全9Stepと課金Stepの内訳、冒険モードのエリート周回、無課金で20人まで届いた例と途中で止めた例、止めどきをまとめています。",
+    links: [
+      { label: "ヒーロー20人までの進め方を読む →", href: "lords-mobile-guide.html" }
+    ]
+  },
+  "引っ越しペンギン": {
+    title: "引っ越しペンギン ポイ活攻略",
+    description: "ワラウ案件（iOS・Android、30日以内）の全6Stepと増額表示、周回を速くする流れ、攻略を見て3日で届いた例と広告で止めた例、反映の注意をまとめています。",
+    links: [
+      { label: "31周の進め方を読む →", href: "moving-penguin-guide.html" }
+    ]
+  },
+  "ハローキティ：マイドリームストア": {
+    title: "ハローキティ：マイドリームストア ポイ活攻略",
+    description: "ワラウ案件（iOS・Android、30日以内・全5Step・1,870pt）の条件と、レベル60に17〜22日で届いた口コミ、レベル85に届いた記録がない点、スタミナとダイヤの使い方、初回課金の損得をまとめています。",
+    links: [
+      { label: "レベル60・85攻略を読む →", href: "hello-kitty-my-dream-store-guide.html" }
+    ]
+  },
+  "パズル＆コンクエスト": {
+    title: "パズル＆コンクエスト ポイ活攻略",
+    description: "ワラウ案件（iOS、30日以内・全15Step・24,460pt）の条件と、城レベル22まで無課金で届いた口コミ、資材不足の対策、城レベル25以降に届いた記録がない点、課金Stepの注意点をまとめています。",
+    links: [
+      { label: "城レベル22・25・30攻略を読む →", href: "puzzle-and-conquest-guide.html" }
+    ]
+  },
+  "咲庭 ~ひとりの花商い~": {
+    title: "咲庭 ~ひとりの花商い~ ポイ活攻略",
+    description: "ワラウ案件（iOS、30日以内・全9Step・5,310pt）の条件と、レベル27〜40の到達日数の口コミ、30日でレベル42に届いた記録がない点、注文の稼ぎ方、課金Stepの損得をまとめています。",
+    links: [
+      { label: "レベル33・38・42攻略を読む →", href: "sakiniwa-hanaakinai-guide.html" }
+    ]
+  },
+  "Sand Loop：砂の仕分けパズル": {
+    title: "Sand Loop：砂の仕分けパズル ポイ活攻略",
+    description: "ワラウ案件（iOS、30日以内・全14Step・8,350pt）の条件と、レベル100に2日で届いた口コミ、レベル250・500の壁、後半の条件に届いた記録がない点、課金Stepの注意点をまとめています。",
+    links: [
+      { label: "レベル100・250・500攻略を読む →", href: "sand-loop-guide.html" }
+    ]
+  },
+  "Wood Block Jam": {
+    title: "Wood Block Jam ポイ活攻略",
+    description: "ワラウ案件（Android、30日以内・全6Step・880pt）の条件と、レベル100に5日・250に約2週間の口コミ、制限時間つきの難しさ、レベル500の壁、攻略動画の使い方をまとめています。",
+    links: [
+      { label: "レベル100・250・500攻略を読む →", href: "wood-block-jam-guide.html" }
+    ]
+  },
+  "グルメ・ジャーニー": {
+    title: "グルメ・ジャーニー ポイ活攻略",
+    description: "ワラウ案件（iOS・Android、20日以内の全8Step）の条件と増額表示、レベル40に9〜17日で届いた実例、資源の回し方、課金Stepの損得と保証の注意をまとめています。",
+    links: [
+      { label: "レベル40・20日の攻略を読む →", href: "gourmet-journey-guide.html" }
     ]
   }
 });

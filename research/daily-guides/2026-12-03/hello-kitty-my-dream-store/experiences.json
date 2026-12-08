@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "game": "ハローキティ：マイドリームストア",
+  "updatedAt": "2026-12-03",
+  "title": "実際の到達ペース",
+  "intro": "独立した公開記録の個別実例です。平均や達成保証ではありません。",
+  "notice": "投稿時期の案件条件・課金額に差があります。日数は本人の記載どおりで、記載のない日数は推定していません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-03。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "retired",
+      "summary": "19日目にLv60到達、Lv85は無理と判断して撤退",
+      "milestones": [
+        {
+          "day": 19,
+          "label": "Lv60"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207563"
+      ],
+      "sourceDetails": [
+        "そうすけ（ワラウ口コミ・男性30代）",
+        "2026-11-16",
+        "19日目にLv60到達、Lv85は無理と判断して撤退"
+      ],
+      "postedOn": "2026-11-16",
+      "checkedAt": "2026-12-03",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "無課金。残り11日でLvを25上げるのは不可能と判断。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "completed",
+      "summary": "無課金で19日目にLv60達成",
+      "milestones": [
+        {
+          "day": 19,
+          "label": "Lv60"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207563"
+      ],
+      "sourceDetails": [
+        "トントンとんかつ（ワラウ口コミ・男性30代）",
+        "2026-09-27",
+        "無課金で19日目にLv60達成"
+      ],
+      "postedOn": "2026-09-27",
+      "checkedAt": "2026-12-03",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "最後がLv60だった時期の投稿。広告でのエネルギー回復が多く面倒と記載。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "completed",
+      "summary": "22日でLv60達成",
+      "milestones": [
+        {
+          "day": 22,
+          "label": "Lv60"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207563"
+      ],
+      "sourceDetails": [
+        "なかとつさん（ワラウ口コミ・女性40代）",
+        "2026-09-21",
+        "22日でLv60達成"
+      ],
+      "postedOn": "2026-09-21",
+      "checkedAt": "2026-12-03",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "最後がLv60だった時期の投稿。ダイヤは毎日使い切り、終盤に89個余ったと記載。"
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "completed",
+      "summary": "17日でLv60クリア",
+      "milestones": [
+        {
+          "day": 17,
+          "label": "Lv60"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207563"
+      ],
+      "sourceDetails": [
+        "ふくよかマン（ワラウ口コミ・男性70代）",
+        "2026-09-06",
+        "17日でLv60クリア"
+      ],
+      "postedOn": "2026-09-06",
+      "checkedAt": "2026-12-03",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "最後がLv60だった時期の投稿。総プレイ時間は本人が「38時間位」と記載（放置時間を含む可能性あり）。"
+    },
+    {
+      "id": "E",
+      "label": "プレイヤーE",
+      "status": "completed",
+      "summary": "21日で達成",
+      "milestones": [
+        {
+          "day": 21,
+          "label": "達成（Lvは記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207563"
+      ],
+      "sourceDetails": [
+        "ムーン（ワラウ口コミ・女性30代）",
+        "2026-09-11",
+        "21日で達成"
+      ],
+      "postedOn": "2026-09-11",
+      "checkedAt": "2026-12-03",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ゆっくり遊んで21日。Lv30のポイントが反映されず問い合わせで承認。"
+    },
+    {
+      "id": "F",
+      "label": "プレイヤーF",
+      "status": "retired",
+      "summary": "Lv40まで5日、Lv40で断念",
+      "milestones": [
+        {
+          "day": 5,
+          "label": "Lv40"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207563"
+      ],
+      "sourceDetails": [
+        "しーざー（ワラウ口コミ・男性30代）",
+        "2026-10-31",
+        "Lv40まで5日、Lv40で断念"
+      ],
+      "postedOn": "2026-10-31",
+      "checkedAt": "2026-12-03",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "必要経験値が増えるためLv40で断念。古い条件の口コミは今より簡単で合計も多かったと注意書き。"
+    }
+  ]
+}

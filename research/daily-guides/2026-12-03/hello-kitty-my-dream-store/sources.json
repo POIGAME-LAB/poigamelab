@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-03",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "ワラウ iOS案件207560",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207560",
+      "type": "point_site",
+      "checkedAt": "2026-12-08",
+      "bodyConfirmed": true,
+      "claims": [
+        "全5Step・表示合計1,870pt（増額表示なし）、期限はインストール日起算30日以内",
+        "課金Step1件（初回課金120pt、金額の記載なし）",
+        "獲得対象外条件（判定中の表示なし・再インストール）"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-08T10:13:38+00:00",
+      "responseSha256": "e9d37b714d039513559187395b1ab6439a11033992601eaadb84a3edd2c97a5f"
+    },
+    {
+      "id": "M2",
+      "title": "ワラウ Android案件207563",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207563",
+      "type": "point_site",
+      "checkedAt": "2026-12-08",
+      "bodyConfirmed": true,
+      "claims": [
+        "全5Step・表示合計1,870pt（増額表示なし）、iOSと同じ条件"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-08T10:13:40+00:00",
+      "responseSha256": "366472a6a11beecad8d2e03c9ad6a182ac6acf9cfd2aba321ecd4a773600517f"
+    },
+    {
+      "id": "M3",
+      "title": "App Store ACTGames版",
+      "url": "https://apps.apple.com/jp/app/id6736896540",
+      "type": "official",
+      "checkedAt": "2026-12-03",
+      "bodyConfirmed": true,
+      "claims": [
+        "開発元ACTGames Co., Ltd.、サンリオのパズルをマージしてショッピングタウンを修理・拡張",
+        "500種類以上のデコ、30種類以上のキャラクター"
+      ]
+    },
+    {
+      "id": "M4",
+      "title": "Google Play ACTGames版",
+      "url": "https://play.google.com/store/apps/details?id=com.actgames.HelloKittyMDS",
+      "type": "official",
+      "checkedAt": "2026-12-03",
+      "bodyConfirmed": true,
+      "claims": [
+        "Androidパッケージcom.actgames.HelloKittyMDS（ページがHTTP 200で表示されることを確認）"
+      ]
+    },
+    {
+      "id": "M5",
+      "title": "ワラウ案件ページの口コミ（複数投稿者）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207563",
+      "type": "player",
+      "checkedAt": "2026-12-03",
+      "bodyConfirmed": true,
+      "claims": [
+        "口コミ88件（評価4.5）。採用した6名の本文を2026-12-03に確認"
+      ],
+      "retrieval": "direct_http_200",
+      "individualSourceDetailsRequired": true,
+      "reviewIndexFile": "research/daily-guides/2026-12-03/evidence/hello-kitty-my-dream-store-offers.json"
+    },
+    {
+      "id": "M6",
+      "title": "ワラウ攻略記事（ハローキティ マイドリームストア）",
+      "url": "https://www.warau.jp/style/article/hello-kitty-60/",
+      "type": "player",
+      "checkedAt": "2026-12-03",
+      "bodyConfirmed": true,
+      "claims": [
+        "2026-07-15公開。星・隠しオーダー・ダイヤ・マージスター、約370件のレベル別達成データ（Lv60は達成率50%・中央値20日）、課金ミッション110〜150円程度"
+      ],
+      "publishedOn": "2026-07-15"
+    },
+    {
+      "id": "M7",
+      "title": "ワラウポイント換算",
+      "url": "https://www.warau.jp/help/qa/1475/",
+      "type": "official",
+      "checkedAt": "2026-12-03",
+      "bodyConfirmed": true,
+      "claims": [
+        "1pt＝1円"
+      ]
+    }
+  ],
+  "retrievalNote": "案件ページは2026-12-03にscripts/daily_guide_evidence.pyで取得。口コミ本文はリポジトリへ複製せず索引のみ保存。 案件ページは公開前に2026-12-08へ取り直し（evidence/hello-kitty-my-dream-store-offers-recheck-20261208.json）。Step・報酬・合計は同じ。",
+  "editorialInferences": "編集部の計算・判断は本文で[編集部計算]／[編集部判断]と明示。自己申告の記録とは区別。"
+}
