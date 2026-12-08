@@ -369,6 +369,13 @@
       "known_urls_by_source": {
         "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=201880", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=201881"]
       }
+    },
+    {
+      "game": "ボクと惑星農園",
+      "aliases": ["ボクと惑星農園", "ボクと惑星農園-のんびり育ててポイントゲット", "ボク惑"],
+      "known_urls_by_source": {
+        "moppy": ["https://pc.moppy.jp/ad/detail.php?s_id=161240", "https://pc.moppy.jp/ad/detail.php?s_id=161658"]
+      }
     }
   ]
 }
