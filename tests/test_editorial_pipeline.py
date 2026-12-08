@@ -78,9 +78,11 @@ def test_existing_game_exclusion():
     ]
     s = p.select(ROOT, regs)
     assert "tenchi" not in {r["slug"] for r in s["candidates"]}
-    # mafia-city has since been published, so only four remain candidates.
+    # mafia-city and grand-mafia (2026-12-08, now in games.csv) have since been
+    # published, so only three remain candidates.
     assert "mafia-city" not in {r["slug"] for r in s["candidates"]}
-    assert len(s["candidates"]) == 4
+    assert "grand-mafia" not in {r["slug"] for r in s["candidates"]}
+    assert len(s["candidates"]) == 3
     assert s["unresolved"]  # Unknown identity does not silently become a game.
 
 
@@ -189,12 +191,15 @@ def test_research_never_enters_public_artifact(tmp_path):
         # mafia-city-guide.html is the separately reviewed live page, not a
         # research preview, so it is intentionally allowed here.
         for g in (
-            "grand-mafia",
             "viking-rise",
             "puzzles-chaos",
             "royal-match",
         )
     )
+    # grand-mafia-guide.html is now a reviewed live page (2026-10-28 guide-only
+    # addition). Only the root page may ship; the research preview must not.
+    assert "grand-mafia-guide.html" in copied
+    assert not any(x.endswith("/grand-mafia-guide.html") for x in copied)
 
 
 def test_priority_is_explicitly_not_measured_search_demand():

@@ -344,6 +344,39 @@
       "difficulty": "普通",
       "overview": "アパートや店舗を経営して家賃収入を増やし、団地の繁栄レベルを上げる放置寄りの経営シミュレーション。ポイ活ではCOINCOMEにiOSのStepUp案件。",
       "tips": "起動したままの放置と「富豪の贈与」の動画で資金をためる。繁栄レベル13の新マップでは必要な施設だけに資金を使う。"
+    },
+    {
+      "game": "ザ・グランドマフィア",
+      "guide": "grand-mafia-guide.html",
+      "addedDate": "2026-12-08",
+      "aliases": ["ザ・グランドマフィア", "グランドマフィア", "The Grand Mafia"],
+      "condition": "別荘・監禁所・投資センターのレベル到達とTier隊員アンロック（全12条件、期限は条件ごと）",
+      "days": "無課金6日で別荘17・Tier3に届いた実例あり",
+      "difficulty": "高難度（監禁所25・Tier4は要判断）",
+      "overview": "マフィアの組織を育てる戦略ゲーム。ポイ活ではアメフリiOSとワラウAndroidに、期限と配分の違う別コースのStepUp案件。",
+      "tips": "Tier4の30日・60日の2条件は同じ到達目標で、両方の報酬が付くとは限らない。短い個別期限から計画する。"
+    },
+    {
+      "game": "Bingo Blitz",
+      "guide": "bingo-blitz-guide.html",
+      "addedDate": "2026-12-08",
+      "aliases": ["Bingo Blitz", "ビンゴブリッツ", "Bingo Blitz - ビンゴゲーム"],
+      "condition": "指定都市のクリアと課金条件（全15条件、都市ごとに5〜85日以内）",
+      "days": "過去条件でマイアミ3日の実例あり（現行の最終都市までの日数ではない）",
+      "difficulty": "高難度（後半の都市は長期）",
+      "overview": "ビンゴとコレクションを進めながら都市を巡るゲーム。ポイ活ではワラウにAndroidとiOSで別コースのStepUp案件。",
+      "tips": "AndroidとiOSで短期限や最終都市が違う。足りない写真の集め方とクレジットの管理が重要。公式は21歳以上向け。"
+    },
+    {
+      "game": "Heroes vs Crazy Wiggler",
+      "guide": "heroes-vs-crazy-wiggler-guide.html",
+      "addedDate": "2026-12-08",
+      "aliases": ["Heroes vs Crazy Wiggler"],
+      "condition": "ノーマル・ハード・ヘルの難易度クリアと赤いダイヤ購入（全12条件、30日以内）",
+      "days": "ノーマル10まで2日の実例あり（ヘル70は未確認）",
+      "difficulty": "高難度（ヘル70）",
+      "overview": "難易度別のバトルを進めるゲーム。ポイ活ではワラウiOSに30日以内の段階報酬案件。",
+      "tips": "報酬は後半に偏り、ノーマル2・6・10の合計は50円相当。購入条件は赤いダイヤの一括購入で、青いダイヤは対象外。"
     }
   ]
 }
