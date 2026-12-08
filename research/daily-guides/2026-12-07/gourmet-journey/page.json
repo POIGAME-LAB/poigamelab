@@ -1,0 +1,45 @@
+{
+  "heroStats": [
+    {
+      "label": "期限（インストール日から）",
+      "value": "20日"
+    },
+    {
+      "label": "表示合計（増額中・終了日記載なし）",
+      "value": "8,800pt"
+    },
+    {
+      "label": "レベル条件のみ",
+      "value": "2,700pt"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（iOS・201880）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=201880"
+    },
+    {
+      "label": "ワラウの案件ページ（Android・201881）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=201881"
+    }
+  ],
+  "contextLabel": "ワラウの現在の案件ページを見る →",
+  "related": [
+    {
+      "label": "ミステリータウン ポイ活攻略",
+      "href": "mystery-town-guide.html"
+    },
+    {
+      "label": "Merge Help ポイ活攻略",
+      "href": "merge-help-guide.html"
+    },
+    {
+      "label": "ファミリーファームの冒険 ポイ活攻略",
+      "href": "family-farm-adventure-guide.html"
+    }
+  ],
+  "registry": {
+    "label": "レベル40・20日の攻略を読む →",
+    "description": "ワラウ案件（iOS・Android、20日以内の全8Step）の条件と増額表示、レベル40に9〜17日で届いた実例、資源の回し方、課金Stepの損得と保証の注意をまとめています。"
+  }
+}

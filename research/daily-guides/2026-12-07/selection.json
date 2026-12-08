@@ -1,0 +1,267 @@
+{
+ "schemaVersion": 1,
+ "productionDate": "2026-12-07",
+ "timezone": "Asia/Tokyo",
+ "inputs": {
+  "checkedDateJst": "2026-12-07",
+  "mainCommit": "71ea35b",
+  "candidatesFile": "research/daily-guides/2026-12-07/candidates.json",
+  "triageFile": "research/daily-guides/2026-12-07/triage.json"
+ },
+ "dedupe": {
+  "openPullRequestsChecked": [
+   "#381",
+   "#354",
+   "#351",
+   "#344",
+   "#339",
+   "#289"
+  ],
+  "remoteBranchGuidePagesScanned": true,
+  "notionControlRoomChecked": true
+ },
+ "targetMax": 5,
+ "completedCount": 1,
+ "reviewedCount": 18,
+ "publicationAuthorized": false,
+ "decisions": [
+  {
+   "game": "グルメ・ジャーニー",
+   "decision": "completed",
+   "slug": "gourmet-journey",
+   "reason": "ワラウiOS202093・Android202094（全8Step・9,250pt＝通常8,800pt→増額、増額は2026-12-07まで、20日以内、課金Step3件）を当日取得で確認。ワラウ208435・208436は閲覧不可で根拠にしない。直近1年以内の独立6名（個人ブログ2名・ワラウ口コミ4名）を採用。ストアはApp Store 6471045672／Google Play com.fatmerge.global（Century Games）、ワラウ広告主と一致。",
+   "playerSearch": {
+    "queries": [
+     "グルメ・ジャーニー ポイ活",
+     "グルメジャーニー ポイ活 レベル40 体験 ブログ 達成しました",
+     "ワラウ口コミ（案件202094・84件の索引）"
+    ],
+    "recordsFound": 13,
+    "independentPlayers": 6
+   }
+  },
+  {
+   "game": "Screw Out 3D",
+   "decision": "held",
+   "reason": "モッピー162245（レベル500到達・1,300P）・アメフリ141169（1,066円）は読めるが、今日の条件「レベル500到達」と同じ記録は1人（2026-01-11）のみ。他は1年超かつ条件の表現が不一致、または日数制限が不明。基準を満たさず保留。",
+   "playerSearch": {
+    "queries": [
+     "Screw Out 3D Nut Sort Jam ポイ活 案件 達成",
+     "Screw Out 3D ポイ活 レベル500 達成 ブログ"
+    ],
+    "recordsFound": 5,
+    "independentPlayers": 1
+   }
+  },
+  {
+   "game": "我が天下",
+   "decision": "held",
+   "reason": "ワラウで読めるが、条件が確認できる5年以内の独立記録は2名（2024-02・2026-05）で3件に届かない。2021-05の記録は5年超。",
+   "playerSearch": {
+    "queries": [
+     "我が天下 ポイ活 案件 達成",
+     "我が天下 ポイ活 やってみた 感想 ブログ"
+    ],
+    "recordsFound": 3,
+    "independentPlayers": 2
+   }
+  },
+  {
+   "game": "神々のふんわり育成日誌 放置で楽しむ癒しの育成rpgゲーム～",
+   "decision": "held",
+   "reason": "個人記録は1名のみ。COINCOMEは parse_failed。",
+   "playerSearch": {
+    "queries": [
+     "神々のふんわり育成日誌 ポイ活",
+     "神々のふんわり育成日誌 案件 達成 ブログ"
+    ],
+    "recordsFound": 1,
+    "independentPlayers": 1
+   }
+  },
+  {
+   "game": "Figure Rush: Arrow Crush",
+   "decision": "held",
+   "reason": "個人の実プレイヤー記録が検索で見つからず（0件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "Figure Rush Arrow Crush ポイ活"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "すみっコぐらし 農園つくるんです",
+   "decision": "held",
+   "reason": "個人の実プレイヤー記録が検索で見つからず（0件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "すみっコぐらし 農園つくるんです ポイ活 ブログ 体験"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "リラックマ農園",
+   "decision": "held",
+   "reason": "個人の実プレイヤー記録が検索で見つからず（0件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "リラックマ農園 ポイ活 ブログ 体験談"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "超巨大スライム/Super Big Slime",
+   "decision": "held",
+   "reason": "個人の実プレイヤー記録が検索で見つからず（0件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "超巨大スライム ポイ活 案件 達成"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "クイーンズ・キャッスル ~マージと秘密の物語~",
+   "decision": "held",
+   "reason": "個人の実プレイヤー記録が検索で見つからず（0件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "クイーンズキャッスル マージ ポイ活 やってみた ブログ"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Falling Match -3D Tidy Master",
+   "decision": "held",
+   "reason": "個人の実プレイヤー記録が検索で見つからず（0件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "Falling Match -3D Tidy Master ポイ活",
+     "Falling Match 3D Tidy Master 案件 達成 ブログ"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "魔王「世界の半分あげるって言っちゃった」",
+   "decision": "held",
+   "reason": "個人の実プレイヤー記録が検索で見つからず（0件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "魔王「世界の半分あげるって言っちゃった」 ポイ活"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Arrow Junction: Logic Puzzle",
+   "decision": "held",
+   "reason": "個人の実プレイヤー記録が検索で見つからず（0件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "Arrow Junction Logic Puzzle ポイ活"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Tile Triple Match: 3D puzzle",
+   "decision": "held",
+   "reason": "個人の実プレイヤー記録が検索で見つからず（0件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "Tile Triple Match 3D puzzle ポイ活"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Wavehold: Last Stand",
+   "decision": "held",
+   "reason": "個人の実プレイヤー記録が検索で見つからず（0件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "Wavehold Last Stand ポイ活"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Serpent Chain Defense",
+   "decision": "held",
+   "reason": "個人の実プレイヤー記録が検索で見つからず（0件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "Serpent Chain Defense ポイ活 案件 達成"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Block Joy",
+   "decision": "held",
+   "reason": "個人の実プレイヤー記録が検索で見つからず（0件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "Block Joy ポイ活 案件 達成"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "モーリーオンライン",
+   "decision": "held",
+   "reason": "個人の実プレイヤー記録が検索で見つからず（0件）。オンラインクレーン（サービス色が強く初回課金条件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "モーリーオンライン ポイ活 案件"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "ナムコオンラインクレーン",
+   "decision": "held",
+   "reason": "個人の実プレイヤー記録が検索で見つからず（0件）。オンラインクレーン（サービス色が強く初回課金条件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "ナムコオンラインクレーン ポイ活 案件 達成"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "decision": "excluded",
+   "games": [
+    "Bingo Blitz/ビンゴブリッツ",
+    "Heroes vs Crazy Wiggler"
+   ],
+   "reason": "open PR #344（Draft：ザ・グランドマフィア／Bingo Blitz／Heroes vs Crazy Wiggler）で攻略制作中のため重複を避けて除外。"
+  },
+  {
+   "decision": "excluded",
+   "games": [
+    "Pococha"
+   ],
+   "reason": "ライブ配信サービスで単体ゲームではない。"
+  }
+ ]
+}
