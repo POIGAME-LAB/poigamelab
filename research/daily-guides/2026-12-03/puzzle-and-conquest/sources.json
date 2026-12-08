@@ -7,15 +7,15 @@
       "title": "ワラウ iOS案件209213",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209213",
       "type": "point_site",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-08",
       "bodyConfirmed": true,
       "claims": [
         "全15Step・表示合計24,460pt（増額表示なし）、期限はインストール日起算30日以内、課金Step5件",
         "広告主37GAMES、獲得対象外条件"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-12-03T03:18:20+00:00",
-      "responseSha256": "d2d0be828861bac247d40035de1070e83042323b1a966ee3d7ef9e91245f20ea"
+      "retrievedAt": "2026-12-08T10:13:44+00:00",
+      "responseSha256": "30396310149e6cbda4b27044f40adfc0cb56e18f2e3f0f6bf5cb623ee8e5aa0e"
     },
     {
       "id": "M2",
@@ -55,6 +55,6 @@
       ]
     }
   ],
-  "retrievalNote": "案件ページは2026-12-03にscripts/daily_guide_evidence.pyで取得。口コミ本文はリポジトリへ複製せず索引のみ保存。",
+  "retrievalNote": "案件ページは2026-12-03にscripts/daily_guide_evidence.pyで取得。口コミ本文はリポジトリへ複製せず索引のみ保存。 案件ページは公開前に2026-12-08へ取り直し（evidence/puzzle-and-conquest-offers-recheck-20261208.json）。Step・報酬・合計は同じ。",
   "editorialInferences": "編集部の計算・判断は本文で[編集部計算]／[編集部判断]と明示。自己申告の記録とは区別。"
 }

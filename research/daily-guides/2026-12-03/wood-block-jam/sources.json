@@ -7,15 +7,15 @@
       "title": "ワラウ Android案件198443",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198443",
       "type": "point_site",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-08",
       "bodyConfirmed": true,
       "claims": [
         "全6Step・表示合計880pt（増額表示なし）、期限はインストール日起算30日以内、課金Step1件（初回課金130pt、金額の記載なし）",
         "広告主Unico Studio、獲得対象外条件"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-12-03T03:18:33+00:00",
-      "responseSha256": "cfec8b866ea3336832ffef3c316685c9e208279aa71382bfcbbaac5b135dbb05"
+      "retrievedAt": "2026-12-08T10:13:42+00:00",
+      "responseSha256": "4752086af61338ac0aebbfc8515ef5265328759bbbd31f57a40c9aba5369de1a"
     },
     {
       "id": "M2",
@@ -65,6 +65,6 @@
       ]
     }
   ],
-  "retrievalNote": "案件ページは2026-12-03にscripts/daily_guide_evidence.pyで取得。口コミ本文はリポジトリへ複製せず索引のみ保存。",
+  "retrievalNote": "案件ページは2026-12-03にscripts/daily_guide_evidence.pyで取得。口コミ本文はリポジトリへ複製せず索引のみ保存。 案件ページは公開前に2026-12-08へ取り直し（evidence/wood-block-jam-offers-recheck-20261208.json）。Step・報酬・合計は同じ。",
   "editorialInferences": "編集部の計算・判断は本文で[編集部計算]／[編集部判断]と明示。自己申告の記録とは区別。"
 }

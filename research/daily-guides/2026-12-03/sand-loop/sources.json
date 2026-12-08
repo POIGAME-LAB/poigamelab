@@ -7,15 +7,15 @@
       "title": "ワラウ iOS案件208005",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208005",
       "type": "point_site",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-08",
       "bodyConfirmed": true,
       "claims": [
         "全14Step・表示合計8,350pt（増額表示なし）、期限はインストール日起算30日以内、課金Step4件",
         "広告主VOODOO、獲得対象外条件"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-12-03T03:16:53+00:00",
-      "responseSha256": "95ac2457ca7316cbd7d6c637006827f79c6c31dd9dc9add703939b01875b2d68"
+      "retrievedAt": "2026-12-08T10:13:47+00:00",
+      "responseSha256": "a0ce2d3150d390c0c48cae7d6fff3b2fc2f7cf1247eb55bfe0610b4dbba3a2df"
     },
     {
       "id": "M2",
@@ -54,6 +54,6 @@
       ]
     }
   ],
-  "retrievalNote": "案件ページは2026-12-03にscripts/daily_guide_evidence.pyで取得。口コミ本文はリポジトリへ複製せず索引のみ保存。",
+  "retrievalNote": "案件ページは2026-12-03にscripts/daily_guide_evidence.pyで取得。口コミ本文はリポジトリへ複製せず索引のみ保存。 案件ページは公開前に2026-12-08へ取り直し（evidence/sand-loop-offers-recheck-20261208.json）。Step・報酬・合計は同じ。",
   "editorialInferences": "編集部の計算・判断は本文で[編集部計算]／[編集部判断]と明示。自己申告の記録とは区別。"
 }

@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "slug": "sand-loop",
+  "site": "warau",
+  "sites": [
+    "warau"
+  ],
+  "checkedAtJst": "2026-12-08T19:13:47+09:00",
+  "checks": [
+    {
+      "pointId": "208005",
+      "offerKey": "warau:208005",
+      "site": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208005",
+      "retrievedAt": "2026-12-08T10:13:47+00:00",
+      "httpStatus": 200,
+      "responseSha256": "a0ce2d3150d390c0c48cae7d6fff3b2fc2f7cf1247eb55bfe0610b4dbba3a2df",
+      "title": "Sand Loop（StepUp）でポイントを貯める",
+      "live": true,
+      "deadlineIfInstalledToday": "2027年1月6日",
+      "condition": "新規アプリインストール後、インストール日から起算して30日以内にStepUpミッションの各達成条件をクリア",
+      "steps": [
+        {
+          "condition": "レベル5クリア",
+          "rewardPt": 10
+        },
+        {
+          "condition": "レベル25クリア",
+          "rewardPt": 20
+        },
+        {
+          "condition": "レベル50クリア",
+          "rewardPt": 35
+        },
+        {
+          "condition": "レベル100クリア",
+          "rewardPt": 50
+        },
+        {
+          "condition": "レベル250クリア",
+          "rewardPt": 120
+        },
+        {
+          "condition": "レベル500クリア",
+          "rewardPt": 300
+        },
+        {
+          "condition": "レベル750クリア",
+          "rewardPt": 500
+        },
+        {
+          "condition": "レベル1000クリア",
+          "rewardPt": 950
+        },
+        {
+          "condition": "レベル1250クリア",
+          "rewardPt": 1900
+        },
+        {
+          "condition": "レベル1500クリア",
+          "rewardPt": 3000
+        },
+        {
+          "condition": "初回課金",
+          "rewardPt": 140
+        },
+        {
+          "condition": "3回目課金",
+          "rewardPt": 270
+        },
+        {
+          "condition": "5回目課金",
+          "rewardPt": 415
+        },
+        {
+          "condition": "「NO ADS BUNDLE」を購入",
+          "rewardPt": 640
+        }
+      ],
+      "totalPt": 8350,
+      "stepSum": 8350,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "os": "iOS",
+      "advertiser": "VOODOO",
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "初回課金",
+        "3回目課金",
+        "5回目課金",
+        "「NO ADS BUNDLE」を購入",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動をしてください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "【初回課金・〇回目課金】について",
+        "以下アイテムの購入は課金回数のカウント対象外となります。",
+        "【「NO ADS BUNDLE」を購入】について",
+        "先に「NO ADS」を購入されますと、その後「NO ADS BUNDLE」が購入できなくなってしまいますのでご注意ください。",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "アプリ起動時に「Appにトラッキングしないように要求」をタップした"
+      ],
+      "reviewIndex": [
+        {
+          "name": "スパイク",
+          "attribute": "男性・40代",
+          "date": "2026-12-07",
+          "title": "最初はどうすれば良いかわからないがやって..."
+        },
+        {
+          "name": "きなこもち",
+          "attribute": "女性・20代",
+          "date": "2026-12-07",
+          "title": "楽しい"
+        },
+        {
+          "name": "しゅうママ",
+          "attribute": "女性・30代",
+          "date": "2026-12-01",
+          "title": "砂がサラサラと流れていくのが気持ちよくて..."
+        },
+        {
+          "name": "べち",
+          "attribute": "男性・40代",
+          "date": "2026-11-30",
+          "title": "難しい"
+        },
+        {
+          "name": "京子",
+          "attribute": "女性・40代",
+          "date": "2026-11-28",
+          "title": "難しくて断念しました。 コンベアの上に..."
+        },
+        {
+          "name": "茶子",
+          "attribute": "女性・40代",
+          "date": "2026-11-27",
+          "title": "なかなか難しい"
+        },
+        {
+          "name": "かいくん",
+          "attribute": "男性・50代",
+          "date": "2026-11-24",
+          "title": "面白い"
+        },
+        {
+          "name": "さんふきん",
+          "attribute": "男性・50代",
+          "date": "2026-11-24",
+          "title": "むずい"
+        },
+        {
+          "name": "ムッピー",
+          "attribute": "男性・40代",
+          "date": "2026-11-23",
+          "title": "ポイ活じゃなくても面白い"
+        },
+        {
+          "name": "ナミちゃんちゃん",
+          "attribute": "女性・50代",
+          "date": "2026-11-20",
+          "title": "砂バージョン"
+        },
+        {
+          "name": "しゅんぬー",
+          "attribute": "男性・20代",
+          "date": "2026-11-19",
+          "title": "パズル系"
+        },
+        {
+          "name": "プリン",
+          "attribute": "女性・20代",
+          "date": "2026-11-16",
+          "title": "意外に難しい"
+        },
+        {
+          "name": "まーと",
+          "attribute": "男性・40代",
+          "date": "2026-11-15",
+          "title": "最初のSTEPのみ。ポイントも少ないし時..."
+        },
+        {
+          "name": "やま",
+          "attribute": "女性・40代",
+          "date": "2026-11-15",
+          "title": "面白い"
+        },
+        {
+          "name": "かかぽ",
+          "attribute": "女性・40代",
+          "date": "2026-11-10",
+          "title": "普通に楽しみました"
+        },
+        {
+          "name": "ゆきんこ",
+          "attribute": "女性・40代",
+          "date": "2026-11-09",
+          "title": "レベル100までなら"
+        },
+        {
+          "name": "えなり",
+          "attribute": "女性・30代",
+          "date": "2026-11-03",
+          "title": "低レベルはさくさく楽しい"
+        },
+        {
+          "name": "あか",
+          "attribute": "女性・40代",
+          "date": "2026-07-05",
+          "title": "面白かった"
+        },
+        {
+          "name": "憂哉",
+          "attribute": "女性・30代",
+          "date": "2026-07-01",
+          "title": "100で撤退。1000までは苦行かと…"
+        },
+        {
+          "name": "よしゅめ",
+          "attribute": "女性・40代",
+          "date": "2026-05-26",
+          "title": "楽しい難しい"
+        }
+      ]
+    }
+  ],
+  "yenPerPoint": 1,
+  "yenPerPointSource": "https://www.warau.jp/help/qa/1475/"
+}

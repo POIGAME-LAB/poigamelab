@@ -1,18 +1,17 @@
 {
   "phase": "PHASE3_RESEARCH_BRIDGE_V43",
-  "runAt": "2026-09-01T02:36:27+00:00",
+  "runAt": "2026-12-08T10:15:26+00:00",
   "maxGames": 1,
   "selected": 1,
   "results": [
     {
-      "game": "ホワイトアウト・サバイバル",
+      "game": "A",
       "returncode": 0,
       "resultSaved": true,
-      "publishableCount": 3,
+      "publishableCount": 0,
       "collectionComplete": false,
       "degradedReasons": [
-        "chobirich:search_failed",
-        "coincome:search_failed"
+        "test"
       ]
     }
   ],

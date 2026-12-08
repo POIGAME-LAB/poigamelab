@@ -7,15 +7,15 @@
       "title": "ワラウ iOS案件207683",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207683",
       "type": "point_site",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-08",
       "bodyConfirmed": true,
       "claims": [
         "全9Step・表示合計5,310pt（増額表示なし）、期限はインストール日起算30日以内、課金Step2件",
         "獲得対象外条件、ログインしてから案件に移動しないとポイントが付与されない旨"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-12-03T03:14:47+00:00",
-      "responseSha256": "a2fac0407a82772296279832c0be0a19c1406c469acf0346736e235a88df0cac"
+      "retrievedAt": "2026-12-08T10:13:45+00:00",
+      "responseSha256": "6d0ab376d2ee7efce6a1f324fd9fc6ac5acd73a349d93c81eaa540e45e2b03c7"
     },
     {
       "id": "M2",
@@ -65,6 +65,6 @@
       ]
     }
   ],
-  "retrievalNote": "案件ページは2026-12-03にscripts/daily_guide_evidence.pyで取得。口コミ本文はリポジトリへ複製せず索引のみ保存。",
+  "retrievalNote": "案件ページは2026-12-03にscripts/daily_guide_evidence.pyで取得。口コミ本文はリポジトリへ複製せず索引のみ保存。 案件ページは公開前に2026-12-08へ取り直し（evidence/sakiniwa-hanaakinai-offers-recheck-20261208.json）。Step・報酬・合計は同じ。",
   "editorialInferences": "編集部の計算・判断は本文で[編集部計算]／[編集部判断]と明示。自己申告の記録とは区別。"
 }

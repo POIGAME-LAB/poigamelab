@@ -7,7 +7,7 @@
       "title": "ワラウ iOS案件207560",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207560",
       "type": "point_site",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-08",
       "bodyConfirmed": true,
       "claims": [
         "全5Step・表示合計1,870pt（増額表示なし）、期限はインストール日起算30日以内",
@@ -15,22 +15,22 @@
         "獲得対象外条件（判定中の表示なし・再インストール）"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-12-03T03:11:25+00:00",
-      "responseSha256": "a7e6ae88b699dae55335c4ddd4743a028abfaa576678d66f1a4d2fc3a1db629a"
+      "retrievedAt": "2026-12-08T10:13:38+00:00",
+      "responseSha256": "e9d37b714d039513559187395b1ab6439a11033992601eaadb84a3edd2c97a5f"
     },
     {
       "id": "M2",
       "title": "ワラウ Android案件207563",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207563",
       "type": "point_site",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-08",
       "bodyConfirmed": true,
       "claims": [
         "全5Step・表示合計1,870pt（増額表示なし）、iOSと同じ条件"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-12-03T03:11:10+00:00",
-      "responseSha256": "d3f93e755775b6d6d176ab5eb9cbb1f225a84c47a3b781bb87a7df6cf2ee7ce9"
+      "retrievedAt": "2026-12-08T10:13:40+00:00",
+      "responseSha256": "366472a6a11beecad8d2e03c9ad6a182ac6acf9cfd2aba321ecd4a773600517f"
     },
     {
       "id": "M3",
@@ -93,6 +93,6 @@
       ]
     }
   ],
-  "retrievalNote": "案件ページは2026-12-03にscripts/daily_guide_evidence.pyで取得。口コミ本文はリポジトリへ複製せず索引のみ保存。",
+  "retrievalNote": "案件ページは2026-12-03にscripts/daily_guide_evidence.pyで取得。口コミ本文はリポジトリへ複製せず索引のみ保存。 案件ページは公開前に2026-12-08へ取り直し（evidence/hello-kitty-my-dream-store-offers-recheck-20261208.json）。Step・報酬・合計は同じ。",
   "editorialInferences": "編集部の計算・判断は本文で[編集部計算]／[編集部判断]と明示。自己申告の記録とは区別。"
 }
