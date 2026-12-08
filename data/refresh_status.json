@@ -1,7 +1,7 @@
 {
   "phase": "DIRECT_COMPARISON_REFRESH_V1",
-  "startedAt": "2026-11-18T22:57:45+00:00",
-  "finishedAt": "2026-11-18T22:57:45+00:00",
+  "startedAt": "2026-12-08T05:07:16+00:00",
+  "finishedAt": "2026-12-08T05:07:16+00:00",
   "enabledGames": [
     "メメントモリ",
     "きのこ伝説",
@@ -21,18 +21,44 @@
     "マフィア・シティ-極道風雲",
     "ロックンキャッシュカジノ-スロットゲーム",
     "Slot Mate（スロットメイト）- ベガススロットカジノ",
-    "Wild Survival"
+    "Wild Survival",
+    "Sea Block 1010",
+    "さる山温泉旅館",
+    "インポッシブルカート",
+    "天地英雄伝",
+    "High Roller Vegas",
+    "Dice Dreams",
+    "Disney Solitaire - ディズニー ソリティア",
+    "トップウォー",
+    "ドゥームズデイ：ラストサバイバー",
+    "三國志 真戦",
+    "商人放浪記",
+    "Domino Dreams",
+    "アローズ：パズルエスケープ（Arrows）",
+    "戦国布武：我が天下戦国編",
+    "モーマンタイム",
+    "ヒーローウォーズ：アライアンス",
+    "ゾンビ・パニック",
+    "ザ・アンツ",
+    "杖と剣の伝説",
+    "ラストアサイラム：プレイグ",
+    "ミステリータウン：マージゲーム（Mystery Town）",
+    "LINE マジマジ：爽快魔法マージパズル",
+    "プリケツにゃー！放置で育成☆プリケツ猫（IGNITION M）",
+    "ウォーターパークボーイズ（WaterPark Boys）",
+    "出荷ぶた",
+    "パンダパーキング（Panda Parking）",
+    "ロードモバイル",
+    "引っ越しペンギン"
   ],
   "results": [
     {
       "game": "メメントモリ",
       "returncode": 0,
-      "publishableCount": 2,
-      "collectionComplete": false,
-      "degradedReasons": [
-        "comparison_sources_below_minimum"
-      ],
-      "standardConfirmed": 1,
+      "publishableCount": 4,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 2,
       "standardTotal": 10
     },
     {
@@ -60,12 +86,12 @@
     {
       "game": "ワーキングヒーロー",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 1,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 0,
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
@@ -82,32 +108,30 @@
     {
       "game": "東京ディバンカー",
       "returncode": 0,
-      "publishableCount": 0,
-      "collectionComplete": false,
-      "degradedReasons": [
-        "comparison_sources_below_minimum"
-      ],
-      "standardConfirmed": 0,
-      "standardTotal": 10
-    },
-    {
-      "game": "パズル＆サバイバル",
-      "returncode": 0,
-      "publishableCount": 3,
-      "collectionComplete": true,
-      "degradedReasons": [],
-      "standardConfirmed": 2,
-      "standardTotal": 10
-    },
-    {
-      "game": "キングショット",
-      "returncode": 0,
       "publishableCount": 1,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
       "standardConfirmed": 1,
+      "standardTotal": 10
+    },
+    {
+      "game": "パズル＆サバイバル",
+      "returncode": 0,
+      "publishableCount": 12,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 5,
+      "standardTotal": 10
+    },
+    {
+      "game": "キングショット",
+      "returncode": 0,
+      "publishableCount": 5,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 3,
       "standardTotal": 10
     },
     {
@@ -124,12 +148,12 @@
     {
       "game": "エバーテイル",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 1,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 0,
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
@@ -146,23 +170,21 @@
     {
       "game": "ファミリーファームの冒険",
       "returncode": 0,
-      "publishableCount": 1,
-      "collectionComplete": false,
-      "degradedReasons": [
-        "comparison_sources_below_minimum"
-      ],
-      "standardConfirmed": 1,
+      "publishableCount": 2,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 2,
       "standardTotal": 10
     },
     {
       "game": "クロンダイクの冒険",
       "returncode": 0,
-      "publishableCount": 4,
+      "publishableCount": 0,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 1,
+      "standardConfirmed": 0,
       "standardTotal": 10
     },
     {
@@ -190,12 +212,10 @@
     {
       "game": "マフィア・シティ-極道風雲",
       "returncode": 0,
-      "publishableCount": 2,
-      "collectionComplete": false,
-      "degradedReasons": [
-        "comparison_sources_below_minimum"
-      ],
-      "standardConfirmed": 1,
+      "publishableCount": 3,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 2,
       "standardTotal": 10
     },
     {
@@ -229,6 +249,294 @@
         "comparison_sources_below_minimum"
       ],
       "standardConfirmed": 1,
+      "standardTotal": 10
+    },
+    {
+      "game": "Sea Block 1010",
+      "returncode": 0,
+      "publishableCount": 8,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 5,
+      "standardTotal": 10
+    },
+    {
+      "game": "さる山温泉旅館",
+      "returncode": 0,
+      "publishableCount": 2,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 1,
+      "standardTotal": 10
+    },
+    {
+      "game": "インポッシブルカート",
+      "returncode": 0,
+      "publishableCount": 2,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 2,
+      "standardTotal": 10
+    },
+    {
+      "game": "天地英雄伝",
+      "returncode": 0,
+      "publishableCount": 2,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 1,
+      "standardTotal": 10
+    },
+    {
+      "game": "High Roller Vegas",
+      "returncode": 0,
+      "publishableCount": 0,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 0,
+      "standardTotal": 10
+    },
+    {
+      "game": "Dice Dreams",
+      "returncode": 0,
+      "publishableCount": 0,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 0,
+      "standardTotal": 10
+    },
+    {
+      "game": "Disney Solitaire - ディズニー ソリティア",
+      "returncode": 0,
+      "publishableCount": 2,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 1,
+      "standardTotal": 10
+    },
+    {
+      "game": "トップウォー",
+      "returncode": 0,
+      "publishableCount": 2,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 1,
+      "standardTotal": 10
+    },
+    {
+      "game": "ドゥームズデイ：ラストサバイバー",
+      "returncode": 0,
+      "publishableCount": 1,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 1,
+      "standardTotal": 10
+    },
+    {
+      "game": "三國志 真戦",
+      "returncode": 0,
+      "publishableCount": 2,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 1,
+      "standardTotal": 10
+    },
+    {
+      "game": "商人放浪記",
+      "returncode": 0,
+      "publishableCount": 2,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 1,
+      "standardTotal": 10
+    },
+    {
+      "game": "Domino Dreams",
+      "returncode": 0,
+      "publishableCount": 0,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 0,
+      "standardTotal": 10
+    },
+    {
+      "game": "アローズ：パズルエスケープ（Arrows）",
+      "returncode": 0,
+      "publishableCount": 0,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 0,
+      "standardTotal": 10
+    },
+    {
+      "game": "戦国布武：我が天下戦国編",
+      "returncode": 0,
+      "publishableCount": 3,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 2,
+      "standardTotal": 10
+    },
+    {
+      "game": "モーマンタイム",
+      "returncode": 0,
+      "publishableCount": 3,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 2,
+      "standardTotal": 10
+    },
+    {
+      "game": "ヒーローウォーズ：アライアンス",
+      "returncode": 0,
+      "publishableCount": 1,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 1,
+      "standardTotal": 10
+    },
+    {
+      "game": "ゾンビ・パニック",
+      "returncode": 0,
+      "publishableCount": 4,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 3,
+      "standardTotal": 10
+    },
+    {
+      "game": "ザ・アンツ",
+      "returncode": 0,
+      "publishableCount": 4,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 3,
+      "standardTotal": 10
+    },
+    {
+      "game": "杖と剣の伝説",
+      "returncode": 0,
+      "publishableCount": 2,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 1,
+      "standardTotal": 10
+    },
+    {
+      "game": "ラストアサイラム：プレイグ",
+      "returncode": 0,
+      "publishableCount": 4,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 2,
+      "standardTotal": 10
+    },
+    {
+      "game": "ミステリータウン：マージゲーム（Mystery Town）",
+      "returncode": 0,
+      "publishableCount": 0,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 0,
+      "standardTotal": 10
+    },
+    {
+      "game": "LINE マジマジ：爽快魔法マージパズル",
+      "returncode": 0,
+      "publishableCount": 0,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 0,
+      "standardTotal": 10
+    },
+    {
+      "game": "プリケツにゃー！放置で育成☆プリケツ猫（IGNITION M）",
+      "returncode": 0,
+      "publishableCount": 6,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 3,
+      "standardTotal": 10
+    },
+    {
+      "game": "ウォーターパークボーイズ（WaterPark Boys）",
+      "returncode": 0,
+      "publishableCount": 0,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 0,
+      "standardTotal": 10
+    },
+    {
+      "game": "出荷ぶた",
+      "returncode": 0,
+      "publishableCount": 4,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 3,
+      "standardTotal": 10
+    },
+    {
+      "game": "パンダパーキング（Panda Parking）",
+      "returncode": 0,
+      "publishableCount": 0,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 0,
+      "standardTotal": 10
+    },
+    {
+      "game": "ロードモバイル",
+      "returncode": 0,
+      "publishableCount": 1,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 1,
+      "standardTotal": 10
+    },
+    {
+      "game": "引っ越しペンギン",
+      "returncode": 0,
+      "publishableCount": 8,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 4,
       "standardTotal": 10
     }
   ],

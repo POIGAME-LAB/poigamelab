@@ -9,7 +9,10 @@ Each completed article folder holds the editorial package written by the daily r
     experiences.json  experience-panel data (players with sources, unknown days stay null)
     page.json         page furniture only: heroStats, offerLinks, related, registry
 
-and ``evidence/<slug>-offers.json`` written by ``scripts/daily_guide_evidence.py`` the same day. A later
+and ``evidence/<slug>-offers.json`` written by ``scripts/daily_guide_evidence.py`` the same day. Offers may come from
+Warau (StepUp tables, ``pointId``), or from Amefuri / COINCOME / Moppy / Warau via ``--url`` (``offerKey`` =
+"<site>:<id>", see ``scripts/guide_offer_sources.py``), and an offer is either ``stepup`` (every Step) or ``single``
+(one achievement condition, one reward). Units are per site (``pointUnit`` / ``yenPerPoint``) and are never mixed. A later
 pre-publication re-check (``evidence/<slug>-offers-recheck-YYYYMMDD.json``, ``--recheck``) supersedes it: the
 offer table must then equal the *latest* first-party evidence, and offers recorded in ``metadata.previousOffers``
 must be shown as no longer available there (an old point_id is never presented as the current offer).
@@ -29,6 +32,7 @@ import json
 import re
 import subprocess
 import sys
+import unicodedata
 from datetime import date as Date
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -45,7 +49,31 @@ RECORDS_ID, RECORDS_H2 = "records", "到達記録の比較表"
 MIN_ARTICLE_CHARS = 3000
 MAX_ARTICLES_PER_DAY = 5
 MIN_INDEPENDENT_PLAYERS = 2
-MAX_PLAYER_RECORD_AGE_DAYS = 365
+# Operator decision 2026-11-26: player records up to 5 years old may be used, but a record older
+# than one year counts only when the condition it reached is still today's offer condition
+# (offers often keep the same condition for years; a changed condition makes the record misleading).
+CURRENT_PLAYER_RECORD_DAYS = 365
+MAX_PLAYER_RECORD_AGE_DAYS = 365 * 5
+
+
+def _cond_key(text: str) -> str:
+    """Compare condition wording ignoring width, case, spaces and punctuation."""
+    t = unicodedata.normalize("NFKC", str(text or "")).lower()
+    return re.sub(r"[\s、。,.・:：/／()（）「」『』【】\[\]!！?？~〜ー-]", "", t)
+
+
+def older_record_condition_errors(player: dict, current_conditions: list[str]) -> list[str]:
+    """A record older than a year needs the condition it reached, and that condition must be in today's offer."""
+    pid = player.get("id")
+    stated = str(player.get("recordCondition") or "").strip()
+    if not stated:
+        return [f"old_player_record_needs_recordCondition:{pid}"]
+    if player.get("conditionUnchanged") is not True:
+        return [f"old_player_record_needs_conditionUnchanged:{pid}"]
+    key = _cond_key(stated)
+    if len(key) < 4 or not any(key in _cond_key(c) for c in current_conditions):
+        return [f"old_player_record_condition_differs_from_current_offer:{pid}"]
+    return []
 # The site has not played these games itself; promising wording is never allowed (AGENTS.md §5).
 FORBIDDEN_CLAIMS = (
     "編集部がプレイ", "編集部のプレイ", "当サイトがプレイ", "当サイトのプレイ", "筆者がプレイ", "私がプレイ", "実際に遊んでみた",
@@ -133,6 +161,30 @@ def parse_article(text: str) -> dict:
     return {"title": title, "intro": intro, "toc": toc, "sections": sections, "sources": sources, "sourceNote": source_note}
 
 
+# wording that makes a poster's day count approximate; a milestone label containing it must carry day=null
+# batches before this date were published/produced earlier and are not re-judged by the rule (reported separately, not edited here)
+APPROXIMATE_DAY_RULE_FROM = "2026-11-20"
+APPROXIMATE_DAY_WORDS = re.compile(r"ちょっと|前後|約|ほど|くらい|ぐらい|程度|[〜～~]|\d\.\d日")
+
+
+def offer_key(item: dict) -> str | None:
+    """Stable key of an offer/evidence entry: "<site>:<id>" (legacy Warau entries carry only ``pointId``)."""
+    if item.get("offerKey"):
+        return str(item["offerKey"])
+    if item.get("pointId") is not None:
+        return f"warau:{item['pointId']}"
+    return None
+
+
+def offer_label(item: dict) -> str:
+    """Id used in error messages: the Warau point_id for legacy entries, else the offer key."""
+    return str(item["pointId"]) if item.get("pointId") is not None else str(offer_key(item))
+
+
+def _amount(value: int, unit: str) -> str:
+    return f"{value:,}{unit}"
+
+
 def evidence_path(batch: Path, slug: str) -> Path:
     """Latest offer evidence: the newest pre-publication re-check if any, else the production-day file."""
     rechecks = sorted((batch / "evidence").glob(f"{slug}-offers-recheck-*.json"))
@@ -162,8 +214,10 @@ def build_spec(batch: Path, slug: str) -> dict:
         toc.append(t)
         if t["id"] == "pace":
             toc.append({"id": RECORDS_ID, "label": RECORDS_H2})
+    kinds = {c.get("kind", "stepup") for c in ev.get("checks", []) if c.get("live")}
+    what = "条件・報酬・期限" if kinds == {"single"} else "全Stepの条件・個別報酬・合計"
     note = (
-        f"{_jp_date(ev['checkedAtJst'])}（日本時間）に上表の案件ページを直接取得し、全Stepの条件・個別報酬・合計が上表と同じであることを確認しました。"
+        f"{_jp_date(ev['checkedAtJst'])}（日本時間）に上表の案件ページを直接取得し、{what}が上表と同じであることを確認しました。"
         "参加時の画面に表示される条件が優先されます。"
     )
     cond = next(s for s in sections if s["id"] == "condition")
@@ -194,6 +248,101 @@ def build_spec(batch: Path, slug: str) -> dict:
 # ---------------------------------------------------------------- daily quality gate
 def _plain(text: str) -> str:
     return re.sub(r"\s+", "", re.sub(r"\[[^\]]*\]|\*\*|<[^>]+>|\|", "", text))
+
+
+def offer_table_errors(meta: dict, page: dict, ev: dict, article: str, cited_urls: set, batch_date: str, ev_date: str,
+                       is_recheck: bool) -> list[str]:
+    """Offer table vs same-day first-party evidence: Warau StepUp, or Amefuri / COINCOME / Moppy / Warau via ``--url``;
+    StepUp or single-condition offers; units per site and never mixed."""
+    errs: list[str] = []
+    checks = {offer_key(c): c for c in ev.get("checks", [])}
+    if (not is_recheck and ev_date != batch_date) or (is_recheck and ev_date < batch_date):
+        errs.append("offer_evidence_not_from_batch_date")
+    current_keys = {offer_key(o) for o in meta.get("offers") or []}
+    for prev in meta.get("previousOffers") or []:
+        pid = offer_label(prev)
+        c = checks.get(offer_key(prev))
+        if offer_key(prev) in current_keys:
+            errs.append(f"previous_offer_listed_as_current:{pid}")
+        if not c or c.get("live"):
+            errs.append(f"previous_offer_not_shown_unavailable_in_latest_evidence:{pid}")
+        if prev.get("url") in {l.get("url") for l in page.get("offerLinks", [])}:
+            errs.append(f"previous_offer_linked_as_current:{pid}")
+    offers = meta.get("offers") or []
+    if not offers:
+        errs.append("metadata_offers_required")
+    offer_urls = {o.get("url") for o in offers}
+    for link in page.get("offerLinks", []):
+        if link.get("url") not in offer_urls:
+            errs.append(f"offer_link_not_in_metadata:{link.get('url')}")
+    article_nfkc = unicodedata.normalize("NFKC", article)
+    for o in offers:
+        pid = offer_label(o)
+        c = checks.get(offer_key(o))
+        if not c or not c.get("live") or c.get("state", "readable") != "readable":
+            errs.append(f"offer_not_live_in_evidence:{pid}")
+            continue
+        unit = c.get("pointUnit") or "pt"
+        kind = c.get("kind", "stepup")
+        if o.get("kind", "stepup") != kind:
+            errs.append(f"offer_kind_mismatch:{pid}")
+        if o.get("os") != c.get("os"):
+            errs.append(f"offer_os_mismatch:{pid}")
+        if c.get("os") is None and "OSの記載" not in article:
+            errs.append(f"os_not_stated_on_page_but_not_disclosed:{pid}")
+        if o.get("url") not in cited_urls:
+            errs.append(f"offer_url_not_cited:{pid}")
+        steps = o.get("steps") or []
+        if kind == "single" and len(steps) != 1:
+            errs.append(f"single_offer_must_have_exactly_one_condition:{pid}")
+        if [(s["condition"], s["rewardPt"]) for s in steps] != [(s["condition"], s["rewardPt"]) for s in c.get("steps", [])]:
+            errs.append(f"offer_steps_differ_from_evidence:{pid}")
+        total = sum(s["rewardPt"] for s in steps)
+        if total != o.get("totalDisplayedPt") or total != c.get("totalPt"):
+            errs.append(f"offer_total_mismatch:{pid}")
+        if sum(s["rewardPt"] for s in steps if not s.get("requiresPayment")) != o.get("sumWithoutPurchaseStepsPt"):
+            errs.append(f"offer_free_sum_mismatch:{pid}")
+        ev_steps = c.get("steps", [])
+        for i, s in enumerate(steps):
+            if not isinstance(s.get("deadlineDays"), int) or s["deadlineDays"] <= 0:
+                errs.append(f"step_deadline_missing:{pid}:{s.get('condition')}")
+            elif c.get("site") not in (None, "warau"):
+                # the page's own number for this very step wins; the offer-level number only applies when the step has none
+                ev_step = ev_steps[i] if i < len(ev_steps) else {}
+                expected = ev_step.get("deadlineDays") or c.get("deadlineDays")
+                if expected is None or s["deadlineDays"] != expected:
+                    errs.append(f"step_deadline_differs_from_evidence:{pid}:{s.get('condition')}")
+            if not isinstance(s.get("requiresPayment"), bool):
+                errs.append(f"step_payment_flag_missing:{pid}:{s.get('condition')}")
+            if re.search(r"購入|課金|パック|パス", s["condition"]) and not s.get("requiresPayment"):
+                errs.append(f"purchase_step_not_flagged:{pid}:{s['condition']}")
+            if _amount(s["rewardPt"], unit) not in article:
+                errs.append(f"step_reward_not_in_article:{pid}:{s['rewardPt']}")
+        if _amount(total, unit) not in article:
+            errs.append(f"offer_total_not_in_article:{pid}")
+        rate = c.get("yenPerPoint")
+        if c.get("site") not in (None, "warau") and not c.get("rateVerified"):
+            errs.append(f"point_rate_not_verified_on_page:{pid}")
+        if rate is not None and rate != 1:
+            # e.g. Amefuri 10pt = 1 yen: the yen equivalent and the rate must be written next to the points
+            if c.get("totalYen") is None or _amount(c["totalYen"], "円") not in article:
+                errs.append(f"yen_equivalent_not_in_article:{pid}")
+            if "10pt" not in article_nfkc or "1円" not in article_nfkc:
+                errs.append(f"point_rate_not_disclosed:{pid}")
+        inc = c.get("temporaryIncrease")
+        # the metadata row must state the same increase the page shows (regular amount, current amount, end date or "not stated")
+        keys = ("regularPt", "increasedPt", "regularYen", "increasedYen", "until")
+        if bool(inc) != bool(o.get("temporaryIncrease")) or (inc and {k: inc.get(k) for k in keys} != {k: o["temporaryIncrease"].get(k) for k in keys}):
+            errs.append(f"temporary_increase_differs_from_evidence:{pid}")
+        if inc:
+            if inc.get("until"):
+                if inc["until"] not in article:
+                    errs.append(f"temporary_increase_not_disclosed:{pid}")
+            elif "増額" not in article or not (inc.get("endDateStated") is False and "終了日" in article):
+                # an increase whose end date the page does not state must still be called temporary, with that said
+                errs.append(f"temporary_increase_not_disclosed:{pid}")
+
+    return errs
 
 
 def gate(batch: Path, slug: str) -> list[str]:
@@ -263,69 +412,23 @@ def gate(batch: Path, slug: str) -> list[str]:
         if urlsplit(url).scheme != "https":
             errs.append(f"source_not_https:{sid}")
 
-    # offer table vs same-day first-party evidence
-    checks = {c["pointId"]: c for c in ev.get("checks", [])}
-    if (not is_recheck and ev_date != batch_date) or (is_recheck and ev_date < batch_date):
-        errs.append("offer_evidence_not_from_batch_date")
-    current_ids = {str(o.get("pointId")) for o in meta.get("offers") or []}
-    for prev in meta.get("previousOffers") or []:
-        pid = str(prev.get("pointId"))
-        c = {x["pointId"]: x for x in ev.get("checks", [])}.get(pid)
-        if pid in current_ids:
-            errs.append(f"previous_offer_listed_as_current:{pid}")
-        if not c or c.get("live"):
-            errs.append(f"previous_offer_not_shown_unavailable_in_latest_evidence:{pid}")
-        if prev.get("url") in {l.get("url") for l in page.get("offerLinks", [])}:
-            errs.append(f"previous_offer_linked_as_current:{pid}")
-    offers = meta.get("offers") or []
-    if not offers:
-        errs.append("metadata_offers_required")
-    offer_urls = {o.get("url") for o in offers}
-    for link in page.get("offerLinks", []):
-        if link.get("url") not in offer_urls:
-            errs.append(f"offer_link_not_in_metadata:{link.get('url')}")
-    for o in offers:
-        pid = str(o.get("pointId"))
-        c = checks.get(pid)
-        if not c or not c.get("live"):
-            errs.append(f"offer_not_live_in_evidence:{pid}")
-            continue
-        if o.get("os") != c.get("os"):
-            errs.append(f"offer_os_mismatch:{pid}")
-        if o.get("url") not in art_src.values():
-            errs.append(f"offer_url_not_cited:{pid}")
-        steps = o.get("steps") or []
-        if [(s["condition"], s["rewardPt"]) for s in steps] != [(s["condition"], s["rewardPt"]) for s in c.get("steps", [])]:
-            errs.append(f"offer_steps_differ_from_evidence:{pid}")
-        total = sum(s["rewardPt"] for s in steps)
-        if total != o.get("totalDisplayedPt") or total != c.get("totalPt"):
-            errs.append(f"offer_total_mismatch:{pid}")
-        if sum(s["rewardPt"] for s in steps if not s.get("requiresPayment")) != o.get("sumWithoutPurchaseStepsPt"):
-            errs.append(f"offer_free_sum_mismatch:{pid}")
-        for s in steps:
-            if not isinstance(s.get("deadlineDays"), int) or s["deadlineDays"] <= 0:
-                errs.append(f"step_deadline_missing:{pid}:{s.get('condition')}")
-            if not isinstance(s.get("requiresPayment"), bool):
-                errs.append(f"step_payment_flag_missing:{pid}:{s.get('condition')}")
-            if re.search(r"購入|課金|パック|パス", s["condition"]) and not s.get("requiresPayment"):
-                errs.append(f"purchase_step_not_flagged:{pid}:{s['condition']}")
-            if f"{s['rewardPt']:,}pt" not in article:
-                errs.append(f"step_reward_not_in_article:{pid}:{s['rewardPt']}")
-        if f"{total:,}pt" not in article:
-            errs.append(f"offer_total_not_in_article:{pid}")
-        inc = c.get("temporaryIncrease")
-        if inc and inc["until"] not in article:
-            errs.append(f"temporary_increase_not_disclosed:{pid}")
+    errs += offer_table_errors(meta, page, ev, article, set(art_src.values()), batch_date, ev_date, is_recheck)
 
     # player records
     players = exp.get("players", [])
     if len(players) < 3:
         errs.append("experience_needs_3_players")
     authors, today = set(), Date.fromisoformat(batch_date)
+    current_conditions = [str(step.get("condition") or "") for c in ev.get("checks", []) if c.get("state") == "readable"
+                          for step in (c.get("steps") or [])]
+    current_conditions += [str(c.get("conditionText") or "") for c in ev.get("checks", []) if c.get("state") == "readable"]
     for p in players:
         for m in p.get("milestones", []):
             if m.get("day") == 0:
                 errs.append(f"player_day_zero:{p.get('id')}")
+            if batch_date >= APPROXIMATE_DAY_RULE_FROM and m.get("day") is not None and APPROXIMATE_DAY_WORDS.search(str(m.get("label", ""))):
+                # "1週間ちょっと" / "2〜3日" / "30日前後" is what the poster wrote, not a day count: it is never stored as an exact day
+                errs.append(f"player_day_is_approximate_but_stored_exact:{p.get('id')}")
         for u in p.get("sources", []):
             if u not in {s["url"] for s in src_by_id.values()}:
                 errs.append(f"player_source_not_in_sources:{p.get('id')}")
@@ -338,8 +441,13 @@ def gate(batch: Path, slug: str) -> list[str]:
         y, mth, *rest = (int(x) for x in re.match(r"(\d{4})-(\d{2})(?:-(\d{2}))?", posted).groups() if x)
         age = (today - Date(y, mth, rest[0] if rest else 1)).days
         if age > MAX_PLAYER_RECORD_AGE_DAYS:
-            errs.append(f"player_record_older_than_365_days:{p.get('id')}")
+            errs.append(f"player_record_older_than_5_years:{p.get('id')}")
             continue
+        if age > CURRENT_PLAYER_RECORD_DAYS:
+            old_errs = older_record_condition_errors(p, current_conditions)
+            if old_errs:
+                errs += old_errs
+                continue
         detail = p.get("sourceDetails") or []
         authors.add((detail[0] if detail else p.get("id"), tuple(p.get("sources", []))))
     if len({a for a, _ in authors}) < MIN_INDEPENDENT_PLAYERS:

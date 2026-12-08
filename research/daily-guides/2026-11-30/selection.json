@@ -1,0 +1,337 @@
+{
+  "schemaVersion": 1,
+  "productionDate": "2026-11-30",
+  "timezone": "Asia/Tokyo",
+  "inputs": {
+    "monitorCheckedAt": "2026-11-29T22:42:54+00:00",
+    "checkedDateJst": "2026-11-30",
+    "mainCommit": "aa542ed",
+    "candidatesFile": "research/daily-guides/2026-11-30/candidates.json",
+    "triageFile": "research/daily-guides/2026-11-30/triage.json"
+  },
+  "dedupe": {
+    "openPullRequestsChecked": [
+      "#370",
+      "#354",
+      "#351",
+      "#350",
+      "#344",
+      "#339",
+      "#329",
+      "#289"
+    ],
+    "remoteBranchGuidePagesScanned": true,
+    "notionControlRoomChecked": true
+  },
+  "targetMax": 5,
+  "completedCount": 2,
+  "reviewedCount": 23,
+  "publicationAuthorized": false,
+  "decisions": [
+    {
+      "game": "ロードモバイル",
+      "decision": "completed",
+      "slug": "lords-mobile",
+      "reason": "ワラウAndroid209050（全9Step・9,800pt・30日以内、課金Step2件）を当日取得で確認。直近1年以内の独立したワラウ口コミ7名（2026-01〜2026-08）を採用（完了5・途中終了2、日数が数字なのは1名）。ストアはApp Store 1071976327（IGG SINGAPORE PTE. LTD.）／Google Play com.igg.android.lordsmobile（IGG.COM）、ワラウ広告主IGG.COMと一致。ワラウiOS208988・208986は表示不可、モッピー162305は steps_not_public で根拠に使わない。",
+      "playerSearch": {
+        "queries": [
+          "ロードモバイル ポイ活 案件 達成 日数 ブログ",
+          "ロードモバイル ポイ活 やってみた 体験談 ヒーロー 何日で 無課金",
+          "ワラウ口コミ（案件209050・60件の索引）"
+        ],
+        "recordsFound": 30,
+        "independentPlayers": 7
+      }
+    },
+    {
+      "game": "引っ越しペンギン",
+      "decision": "completed",
+      "slug": "moving-penguin",
+      "reason": "ワラウiOS174282・Android174284（全6Step・420pt＝265pt→420ptの増額表示・終了日記載なし・30日以内、課金Stepなし）を当日取得で確認。直近1年以内の独立したワラウ口コミ7名（2026-05〜2026-10）を採用（日数が数字なのは「3日で31回」の1名、他は幅のある表現）。ストアはEAGLE, K.K.（App Store 1638043866／com.eagle_developers.penguin）、ワラウ広告主と一致。",
+      "playerSearch": {
+        "queries": [
+          "引っ越しペンギン ポイ活 達成 日数",
+          "引っ越しペンギン 攻略 ポイ活 周回 リセット 金銀ペンギン 交配 コツ",
+          "ワラウ口コミ（案件174284・20件）"
+        ],
+        "recordsFound": 20,
+        "independentPlayers": 7
+      }
+    },
+    {
+      "game": "ウッドパズル：Screw ネジ外すゲーム - 人気 脳トレ",
+      "decision": "held",
+      "reason": "ワラウ204640（Android・レベル200/800・1,650pt）は読め、ワラウ口コミも日数つきで十分（12日・21日・27日など複数）だが、ワラウの広告主「LifePulse Puzzle Game Studio」とApp Storeの同名アプリ（ID 6642698438）の提供元「LONGSEA LINK LIMITED」が一致せず、同一アプリと断定できないため保留（store_identity_unconfirmed）。似た名前のネジ外し系アプリが多数あり、開発元・アプリIDでの同定ができなかった。",
+      "playerSearch": {
+        "queries": [
+          "ウッドパズル Screw ポイ活 案件 達成 何日",
+          "ウッドパズル：Screw ネジ外すゲーム LifePulse Puzzle Game Studio App Store",
+          "ワラウ口コミ（案件204640・100件の索引）"
+        ],
+        "recordsFound": 20,
+        "independentPlayers": 10
+      }
+    },
+    {
+      "game": "商人サーガ 「魔王城でお店開けって言われた」",
+      "decision": "held",
+      "reason": "モッピー158596（フロア550階クリア・864P）は読めるが口コミ0件で、検索でも個人の達成記録は見つからず。2026-11-22にも同じ理由で保留済み。",
+      "playerSearch": {
+        "queries": [
+          "商人サーガ 魔王城でお店開けって言われた ポイ活 達成"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "Hexa Garden Stack",
+      "decision": "held",
+      "reason": "モッピー160308（ユーザーレベル3到達・180P）は読めるが、口コミ0件・個人記録なし。条件が浅く攻略対象としても材料が乏しい。",
+      "playerSearch": {
+        "queries": [
+          "Hexa Garden Stack ポイ活 案件 レベル 達成"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "Police Rush",
+      "decision": "held",
+      "reason": "モッピー159101（レベル131-1到達・90P）は読めるが、口コミ0件・個人記録なし。",
+      "playerSearch": {
+        "queries": [
+          "Police Rush ポイ活 案件 達成 モッピー"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "ネコティア 癒し系ねこソリティアゲーム",
+      "decision": "held",
+      "reason": "モッピー159742（累計300勝利コイン・288P）は読めるが、口コミ0件・個人記録なし。",
+      "playerSearch": {
+        "queries": [
+          "ネコティア ポイ活 やってみた 達成 日数"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "Arrow Fever",
+      "decision": "held",
+      "reason": "モッピー161782（レベル100クリア・150P）は読めるが、口コミ0件・個人記録なし。",
+      "playerSearch": {
+        "queries": [
+          "Arrow Fever ポイ活 やってみた レベル 達成 日数"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "Draw Bridge - Puzzle Game",
+      "decision": "held",
+      "reason": "モッピー159627は読めるが、口コミ0件。同名・類似名のアプリが複数あり（Eureka Studio版 id1558771114 ほか）、個人記録もなし。",
+      "playerSearch": {
+        "queries": [
+          "Draw Bridge Puzzle ポイ活 やってみた 達成"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "ターミナルマスター /Terminal Master",
+      "decision": "held",
+      "reason": "モッピー160300（ステージ7到達・380P・7日以内）は読めるが口コミ0件。検索で見つかった要約的な体験談（ステージ4・7、4時間など）は特定の独立した投稿を確認できず、日付つきの個人記録として採用できない。",
+      "playerSearch": {
+        "queries": [
+          "ターミナルマスター Terminal Master ポイ活 達成 体験"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "グッズソーティング3D:マッチゲーム",
+      "decision": "held",
+      "reason": "モッピー161012は読めるが口コミ0件。類似名のアプリが複数あり、個人記録もなし。",
+      "playerSearch": {
+        "queries": [
+          "グッズソーティング3D ポイ活 やってみた 達成"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "Ball Sort Puzzle:ボールソーティングパズル",
+      "decision": "held",
+      "reason": "モッピー161455は読めるが口コミ0件。類似名のアプリが非常に多く、個人記録もなし。2026-11-22にも同じ理由で保留済み。",
+      "playerSearch": {
+        "queries": [
+          "Ball Sort Puzzle ボールソーティングパズル ポイ活 達成 日数"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "Water Sort Puzzle - ソートパズルゲーム",
+      "decision": "held",
+      "reason": "モッピー160798は読めるが口コミ0件。同名・類似名のアプリが多数あり、個人記録もなし。",
+      "playerSearch": {
+        "queries": [
+          "Water Sort Puzzle ソートパズル ポイ活 レベル達成 体験"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "Arrow Turns: Puzzle Tap Out",
+      "decision": "held",
+      "reason": "モッピー162429は読めるが口コミ0件。同名の案件ページ・個人記録が見つからず、似た名前の別アプリのみ。",
+      "playerSearch": {
+        "queries": [
+          "Arrow Turns Puzzle Tap Out ポイ活 達成"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "LINE:ジグソーパズル",
+      "decision": "held",
+      "reason": "モッピー158209は読めるが口コミ0件。検索で見えた体験談（約2時間など）は日付・投稿者を確認できず採用不可。",
+      "playerSearch": {
+        "queries": [
+          "LINE ジグソーパズル ポイ活 案件 達成 体験"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "Snail In Hole - Puzzle Game",
+      "decision": "held",
+      "reason": "アメフリ141801は読めるが、ポイ活の個人記録は見つからず。",
+      "playerSearch": {
+        "queries": [
+          "Snail In Hole Puzzle ポイ活 達成"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "Pop Block Puzzle: Match 3 Game",
+      "decision": "held",
+      "reason": "アメフリ141702は読めるが、ポイ活の個人記録は見つからず（口コミ1件は本案件の達成者か不明）。",
+      "playerSearch": {
+        "queries": [
+          "Pop Block Puzzle Match 3 ポイ活 達成 体験"
+        ],
+        "recordsFound": 1,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "ナンプレ - クラシック数字パズル",
+      "decision": "held",
+      "reason": "モッピー160540は読めるが口コミ0件。クラシルナンプレなど別アプリの案件が混在し、個人記録もなし。",
+      "playerSearch": {
+        "queries": [
+          "ナンプレ クラシック数字パズル ポイ活 達成 モッピー"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "GameTalkTalk",
+      "decision": "held",
+      "reason": "モッピー162373は読めるが口コミ0件。案件集合型のサービスの色が強く（アプリ内の別案件に参加する条件）、単体ゲームの攻略対象として不適。",
+      "playerSearch": {
+        "queries": [
+          "GameTalkTalk ポイ活 案件 体験"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "Triple Match 3D: Logic Sort",
+      "decision": "held",
+      "reason": "アメフリ137932・モッピー・ワラウの案件は読めるが、個人の達成記録は見つからず。2026-11-20にも口コミ0件で保留済み。",
+      "playerSearch": {
+        "queries": [
+          "Triple Match 3D Logic Sort ポイ活 達成 体験"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "オリくじ 超還元トレカのオリパ・オンラインオリパ",
+      "decision": "held",
+      "reason": "オンラインオリパのサービスで、条件は会員登録・初回課金・カード発送で、単体ゲームの攻略対象ではない。",
+      "playerSearch": {
+        "queries": [
+          "オリくじ 超還元トレカ ポイ活 StepUp 達成 体験"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "すみすみ~まったりパズル~",
+      "decision": "held",
+      "reason": "モッピー161925は読めるが口コミ0件。見つかった攻略記事は1件（編集記事）で個人記録ではなく、ステージ1000クリアの難易度が非常に高いと紹介されている。",
+      "playerSearch": {
+        "queries": [
+          "すみすみ まったりパズル ポイ活 達成"
+        ],
+        "recordsFound": 1,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "Screw Out 3D: Nut Sort Jam",
+      "decision": "held",
+      "reason": "ワラウ205799・205800は表示不可、アメフリ139571は読めるが個人記録なし。",
+      "playerSearch": {
+        "queries": [
+          "Screw Out 3D Nut Sort Jam ポイ活 達成 体験"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "Bingo Blitz",
+      "decision": "excluded",
+      "reason": "open PR #344 で制作済み（重複防止）。"
+    },
+    {
+      "games": [
+        "ナムコオンラインクレーン",
+        "モーリーオンライン"
+      ],
+      "game": "ナムコオンラインクレーン／モーリーオンライン",
+      "decision": "excluded",
+      "reason": "条件が初回課金（チャージ）で、進行する攻略の対象ではない（11-20・11-28決定と同じ）。"
+    }
+  ],
+  "notResearchedGames": [
+    {
+      "game": "Screw Out 3D",
+      "reasonCode": "store_identity_unconfirmed",
+      "note": "2026-11-20に似た名前の別アプリが複数あり同定できず保留済み。今回もストアで同定していない（Screw Out 3D: Nut Sort Jam は別に検索済み）。"
+    }
+  ]
+}
