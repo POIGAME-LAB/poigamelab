@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "game": "Wood Block Jam",
+  "aliases": [
+    "Wood Block Jam"
+  ],
+  "slug": "wood-block-jam",
+  "title": "Wood Block Jam ポイ活攻略｜レベル100・250・500の到達日数と30日の進め方",
+  "seoTitle": "Wood Block Jam ポイ活攻略｜レベル100・250・500の到達日数と30日の進め方",
+  "metaDescription": "Wood Block JamのワラウStepUp案件（Android・全6Step・880pt）を攻略。レベル100に5日、250に約2週間の口コミ、制限時間つきの難しさ、レベル500の壁、攻略動画の使い方を紹介。",
+  "os": [
+    "Android"
+  ],
+  "researchDate": "2026-12-03",
+  "inputData": {
+    "contentQueueCheckedAt": "2026-12-02T22:42:12+00:00",
+    "monitorCheckedAt": "2026-12-02T22:42:12+00:00",
+    "candidateOrder": 2
+  },
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "wood-block-jam-guide.html",
+  "canonical": "https://poigamelab.com/wood-block-jam-guide.html",
+  "identity": {
+    "developer": "UNICO STUDIO LLC",
+    "appStoreId": "6742648678",
+    "androidPackage": "net.happywit.wood.block.jam",
+    "advertiserOnOfferPage": "Unico Studio"
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "pointId": "198443",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198443",
+      "os": "Android",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 880,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "レベル20をクリア",
+          "rewardPt": 10,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル50をクリア",
+          "rewardPt": 30,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "初回課金",
+          "rewardPt": 130,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル100をクリア",
+          "rewardPt": 60,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル250をクリア",
+          "rewardPt": 170,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル500をクリア",
+          "rewardPt": 480,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 750,
+      "verifiedAt": "2026-12-03T03:18:33+00:00",
+      "sumIsNotPredictedEarnings": true
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "初回課金の購入金額は案件ページに記載がない",
+    "レベル500到達の記録は日数が書かれていない",
+    "案件ページの対象OSはAndroid。iOS案件は確認していない",
+    "口コミは2026年2〜7月の投稿で、当時の案件条件が今回と同じとは限らない"
+  ],
+  "offerRecheckedAt": "2026-12-08"
+}

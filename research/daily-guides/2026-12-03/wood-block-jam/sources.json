@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-03",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "ワラウ Android案件198443",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198443",
+      "type": "point_site",
+      "checkedAt": "2026-12-08",
+      "bodyConfirmed": true,
+      "claims": [
+        "全6Step・表示合計880pt（増額表示なし）、期限はインストール日起算30日以内、課金Step1件（初回課金130pt、金額の記載なし）",
+        "広告主Unico Studio、獲得対象外条件"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-08T10:13:42+00:00",
+      "responseSha256": "4752086af61338ac0aebbfc8515ef5265328759bbbd31f57a40c9aba5369de1a"
+    },
+    {
+      "id": "M2",
+      "title": "App Store UNICO STUDIO版（Wood Block Jam）",
+      "url": "https://apps.apple.com/jp/app/id6742648678",
+      "type": "official",
+      "checkedAt": "2026-12-03",
+      "bodyConfirmed": true,
+      "claims": [
+        "販売元UNICO STUDIO LLC、バンドルnet.happywit.wood.block.jam（iTunes lookup）、時間内に色つきブロックをスライドして取り除くパズル、毎週のトーナメント"
+      ]
+    },
+    {
+      "id": "M3",
+      "title": "ワラウ案件ページの口コミ（複数投稿者）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198443",
+      "type": "player",
+      "checkedAt": "2026-12-03",
+      "bodyConfirmed": true,
+      "claims": [
+        "口コミ22件を2026-12-03に確認。採用した6名の本文を確認"
+      ],
+      "retrieval": "direct_http_200",
+      "individualSourceDetailsRequired": true,
+      "reviewIndexFile": "research/daily-guides/2026-12-03/evidence/wood-block-jam-offers.json"
+    },
+    {
+      "id": "M4",
+      "title": "ワラウポイント換算",
+      "url": "https://www.warau.jp/help/qa/1475/",
+      "type": "official",
+      "checkedAt": "2026-12-03",
+      "bodyConfirmed": true,
+      "claims": [
+        "1pt＝1円"
+      ]
+    },
+    {
+      "id": "M5",
+      "title": "Google Play Unico Studio版（Wood Block Jam）",
+      "url": "https://play.google.com/store/apps/details?id=net.happywit.wood.block.jam",
+      "type": "official",
+      "checkedAt": "2026-12-03",
+      "bodyConfirmed": true,
+      "claims": [
+        "Androidパッケージnet.happywit.wood.block.jam（ページがHTTP 200で表示されることを確認）"
+      ]
+    }
+  ],
+  "retrievalNote": "案件ページは2026-12-03にscripts/daily_guide_evidence.pyで取得。口コミ本文はリポジトリへ複製せず索引のみ保存。 案件ページは公開前に2026-12-08へ取り直し（evidence/wood-block-jam-offers-recheck-20261208.json）。Step・報酬・合計は同じ。",
+  "editorialInferences": "編集部の計算・判断は本文で[編集部計算]／[編集部判断]と明示。自己申告の記録とは区別。"
+}
