@@ -1,7 +1,7 @@
 {
   "phase": "DIRECT_COMPARISON_REFRESH_V1",
-  "startedAt": "2026-12-08T05:07:16+00:00",
-  "finishedAt": "2026-12-08T05:07:16+00:00",
+  "startedAt": "2026-12-09T01:54:57+00:00",
+  "finishedAt": "2026-12-09T01:54:57+00:00",
   "enabledGames": [
     "メメントモリ",
     "きのこ伝説",
@@ -49,7 +49,18 @@
     "出荷ぶた",
     "パンダパーキング（Panda Parking）",
     "ロードモバイル",
-    "引っ越しペンギン"
+    "引っ越しペンギン",
+    "ハローキティ：マイドリームストア",
+    "咲庭 ~ひとりの花商い~",
+    "Sand Loop：砂の仕分けパズル",
+    "パズル＆コンクエスト",
+    "Wood Block Jam",
+    "グルメ・ジャーニー",
+    "ボクと惑星農園",
+    "大家さんになろう！",
+    "ザ・グランドマフィア",
+    "Bingo Blitz",
+    "Heroes vs Crazy Wiggler"
   ],
   "results": [
     {
@@ -69,7 +80,7 @@
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 0,
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
@@ -537,6 +548,115 @@
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 4,
+      "standardTotal": 10
+    },
+    {
+      "game": "ハローキティ：マイドリームストア",
+      "returncode": 0,
+      "publishableCount": 0,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 2,
+      "standardTotal": 10
+    },
+    {
+      "game": "咲庭 ~ひとりの花商い~",
+      "returncode": 0,
+      "publishableCount": 0,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 1,
+      "standardTotal": 10
+    },
+    {
+      "game": "Sand Loop：砂の仕分けパズル",
+      "returncode": 0,
+      "publishableCount": 0,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 1,
+      "standardTotal": 10
+    },
+    {
+      "game": "パズル＆コンクエスト",
+      "returncode": 0,
+      "publishableCount": 0,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 1,
+      "standardTotal": 10
+    },
+    {
+      "game": "Wood Block Jam",
+      "returncode": 0,
+      "publishableCount": 0,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 3,
+      "standardTotal": 10
+    },
+    {
+      "game": "グルメ・ジャーニー",
+      "returncode": 0,
+      "publishableCount": 0,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 1,
+      "standardTotal": 10
+    },
+    {
+      "game": "ボクと惑星農園",
+      "returncode": 0,
+      "publishableCount": 0,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 3,
+      "standardTotal": 10
+    },
+    {
+      "game": "大家さんになろう！",
+      "returncode": 0,
+      "publishableCount": 0,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 0,
+      "standardTotal": 10
+    },
+    {
+      "game": "ザ・グランドマフィア",
+      "returncode": 0,
+      "publishableCount": 0,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 2,
+      "standardTotal": 10
+    },
+    {
+      "game": "Bingo Blitz",
+      "returncode": 0,
+      "publishableCount": 0,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 2,
+      "standardTotal": 10
+    },
+    {
+      "game": "Heroes vs Crazy Wiggler",
+      "returncode": 0,
+      "publishableCount": 0,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 2,
       "standardTotal": 10
     }
   ],
