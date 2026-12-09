@@ -42,6 +42,18 @@ def _json(path: Path) -> dict:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def _presearched_games(batch: Path) -> set[str]:
+    path = batch / "presearch.json"
+    if not path.is_file():
+        return set()
+    try:
+        results = _json(path).get("results", [])
+    except (OSError, ValueError):
+        return set()
+    return {r["game"] for r in results if isinstance(r, dict) and isinstance(r.get("game"), str) and isinstance(r.get("queries"), list)
+            and any(isinstance(q, str) and q.strip() for q in r["queries"]) and isinstance(r.get("recordsFound"), int)}
+
+
 def problems(batch: Path) -> list[str]:
     date = batch.name
     if date < RULE_FROM:
@@ -55,9 +67,12 @@ def problems(batch: Path) -> list[str]:
     if len(completed) >= MAX_ARTICLES_PER_DAY:
         return []
     verified = None
+    verified_names: set[str] = set()
     if tri_path.is_file():
         tri = _json(tri_path)
-        verified = sum(1 for i in tri.get("items", []) if i.get("verdict") == "offer_verified" and i.get("bucket") != "non_game_or_service")
+        verified_items = [i for i in tri.get("items", []) if i.get("verdict") == "offer_verified" and i.get("bucket") != "non_game_or_service"]
+        verified = len(verified_items)
+        verified_names = {i.get("game") for i in verified_items}
     required = MIN_DEEP_DIVES if verified is None else min(MIN_DEEP_DIVES, verified)
     out = []
     searched = []
@@ -74,7 +89,10 @@ def problems(batch: Path) -> list[str]:
     if date >= EXHAUST_RULE_FROM and verified is not None:
         excluded = sum(len(d.get("games") or [None]) for d in decisions if d.get("decision") == "excluded")
         leftover = [x for x in (sel.get("notResearchedGames") or []) if isinstance(x, dict) and x.get("reasonCode") in LEFTOVER_REASON_CODES]
-        accounted = len(set(searched)) + excluded + len(leftover)
+        # a game whose records were searched in the stage-A2 pre-search (presearch.json, queries + counts recorded) is
+        # "searched" too - counted once, and only if it is an offer_verified game of this batch
+        presearched = _presearched_games(batch) & (verified_names - set(searched))
+        accounted = len(set(searched)) + len(presearched) + excluded + len(leftover)
         if accounted < verified:
             out.append(f"candidates_left_unexamined:{verified - accounted}")
     return out

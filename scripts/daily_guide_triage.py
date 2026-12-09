@@ -32,8 +32,20 @@ their ``gameStatus`` stays ``unconfirmed`` - an editor must confirm from the sto
 Whether independent player records exist (2+ independent players, 3+ panel entries, <= 5 years and older than 1 year only with the same condition) and the game's
 identity (store developer / app id) are still checked by the routine for ``offer_verified`` games.
 
+Stage A2 (offline; player-record pre-search, 2026-12 design)
+    Player records (2+ independent, 3+ panel entries, <= 5 years, > 1 year only with an unchanged condition) were the
+    bottleneck: most held games were held for "no records", and games with records but a low stage-A rank never got an
+    offer-page probe. ``--presearch-queue N`` lists the top stage-A games that have not been searched within
+    ``PRESEARCH_COOLDOWN_DAYS`` (no network). The routine searches records for them and writes
+    ``research/daily-guides/<date>/presearch.json``; ``build`` then raises games with records in the probe queue and lowers
+    games searched with none. This is ordering only: a pre-search never makes an offer ``offer_verified``, never replaces the
+    gate's checks (identity, condition match, age, independence) and never loosens the quality bar. ``--update-log``
+    merges the day's results into ``research/daily-guides/record-search-log.json`` (re-search after the cooldown).
+
     python scripts/daily_guide_triage.py --date 2026-11-19               # stage A only -> triage.json
+    python scripts/daily_guide_triage.py --date 2026-11-19 --presearch-queue 40   # A2 queue -> presearch-queue.json
     python scripts/daily_guide_triage.py --date 2026-11-19 --probe       # + bounded first-party probing
+    python scripts/daily_guide_triage.py --date 2026-11-19 --update-log  # merge presearch.json into the search log
 """
 from __future__ import annotations
 
@@ -62,6 +74,10 @@ DEFAULT_TARGET_VERIFIED = 12  # player research drops many offers; stop probing 
 MAX_REQUESTS = 140            # hard cap of GETs in one run (page probes + Amefuri searches)
 MAX_PAGES_PER_GAME = 3
 MAX_LOOKUPS = 20
+DEFAULT_PRESEARCH_LIMIT = 40
+MAX_PRESEARCH_LIMIT = 60
+PRESEARCH_COOLDOWN_DAYS = 14
+RECORD_LOG = Path("research/daily-guides/record-search-log.json")
 
 # (site, offer shape) -> can the public page alone back an article table?  None = depends on the page.
 EXPECTED_READABLE: dict[tuple[str, str], bool | None] = {
@@ -220,6 +236,104 @@ def _is_promising(item: dict) -> bool:
     return (item.get("playerSignal") or {}).get("firstPartyReviewCount") != 0
 
 
+# ---------------------------------------------------------------- stage A2 (record pre-search; ordering only)
+def _valid_search(r: object) -> bool:
+    return (isinstance(r, dict) and isinstance(r.get("game"), str) and bool(r.get("game")) and isinstance(r.get("queries"), list)
+            and any(isinstance(q, str) and q.strip() for q in r["queries"])
+            and isinstance(r.get("recordsFound"), int) and not isinstance(r["recordsFound"], bool) and r["recordsFound"] >= 0
+            and isinstance(r.get("independentPlayers"), int) and not isinstance(r["independentPlayers"], bool)
+            and 0 <= r["independentPlayers"] <= r["recordsFound"])
+
+
+def load_presearch(date: str, root: Path = ROOT) -> tuple[list[dict], list[str]]:
+    """Today's ``presearch.json`` results; malformed entries are rejected (never guessed) and reported."""
+    path = root / DAILY_DIR / date / "presearch.json"
+    if not path.is_file():
+        return [], []
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return [], ["presearch.json unreadable"]
+    results = data.get("results") if isinstance(data, dict) else None
+    if not isinstance(results, list):
+        return [], ["presearch.json has no results list"]
+    ok = [r for r in results if _valid_search(r)]
+    return ok, [f"rejected:{r.get('game') if isinstance(r, dict) else r!r}" for r in results if not _valid_search(r)]
+
+
+def load_record_log(root: Path = ROOT) -> dict:
+    path = root / RECORD_LOG
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    games = data.get("games") if isinstance(data, dict) else None
+    return games if isinstance(games, dict) else {}
+
+
+def _days_since(day: str, date: str) -> int | None:
+    try:
+        return (datetime.fromisoformat(date).date() - datetime.fromisoformat(day).date()).days
+    except (TypeError, ValueError):
+        return None
+
+
+def record_signals(date: str, root: Path = ROOT) -> tuple[dict, list[str]]:
+    """Per game key: what a record search found. Today's results win over the log; log entries older than the cooldown are ignored."""
+    signals: dict[str, dict] = {}
+    for key, e in load_record_log(root).items():
+        age = _days_since(e.get("lastSearchedAt"), date) if isinstance(e, dict) else None
+        if age is not None and 0 <= age < PRESEARCH_COOLDOWN_DAYS and isinstance(e.get("recordsFound"), int) and isinstance(e.get("independentPlayers"), int):
+            signals[key] = {"recordsFound": e["recordsFound"], "independentPlayers": e["independentPlayers"], "searchedAt": e["lastSearchedAt"], "from": "log"}
+    results, rejected = load_presearch(date, root)
+    for r in results:
+        signals[cand.norm_key(r["game"])] = {"recordsFound": r["recordsFound"], "independentPlayers": r["independentPlayers"], "searchedAt": date, "from": "today"}
+    return signals, rejected
+
+
+def apply_presearch(item: dict, signal: dict | None) -> None:
+    """Fold a record search into the ranking. Ordering only - ``verdict`` and ``gameStatus`` are never touched."""
+    if not signal:
+        return
+    found, independent = signal["recordsFound"], signal["independentPlayers"]
+    part = 4 if independent >= 2 else 2 if found >= 1 else -2
+    item["scoreParts"]["preRecords"] = part
+    item["score"] = round(sum(item["scoreParts"].values()), 2)
+    item["recordPresearch"] = {**signal, "note": "ordering signal only; identity, condition match, age and independence are still checked at the gate"}
+
+
+def presearch_queue(date: str, root: Path = ROOT, limit: int = DEFAULT_PRESEARCH_LIMIT) -> dict:
+    """The stage-A games to search player records for first: highest stage-A rank, not searched within the cooldown."""
+    data = json.loads((root / DAILY_DIR / date / "candidates.json").read_text(encoding="utf-8"))
+    if data.get("status") != "ok":
+        return {"schemaVersion": 1, "productionDate": date, "status": data.get("status", "unknown"), "games": []}
+    cand.ALIASES.clear()
+    cand.ALIASES.update(cand._load_aliases(root))
+    signals = {k: v for k, v in record_signals(date, root)[0].items() if v["from"] == "log"}
+    items = [triage_offline(c) for c in data["candidates"]]
+    games = sorted((i for i in items if i["bucket"] == "game_candidate"), key=lambda i: (-i["score"], i["order"] or 0, i["game"]))
+    queue = [i for i in games if cand.norm_key(i["game"]) not in signals][: max(1, min(int(limit), MAX_PRESEARCH_LIMIT))]
+    return {"schemaVersion": 1, "productionDate": date, "status": "ok", "cooldownDays": PRESEARCH_COOLDOWN_DAYS, "skippedWithinCooldown": sum(1 for i in games if cand.norm_key(i["game"]) in signals),
+            "games": [{"game": i["game"], "score": i["score"], "sources": i["sources"], "kindHints": i["kindHints"], "previouslyHeld": i["previouslyHeld"]} for i in queue]}
+
+
+def update_record_log(date: str, root: Path = ROOT) -> dict:
+    """Merge today's ``presearch.json`` into the search log (atomic replace; never drops other games' entries)."""
+    results, rejected = load_presearch(date, root)
+    if not results:
+        return {"merged": 0, "rejected": rejected}
+    path = root / RECORD_LOG
+    games = load_record_log(root)
+    for r in results:
+        games[cand.norm_key(r["game"])] = {"game": r["game"], "lastSearchedAt": date, "recordsFound": r["recordsFound"],
+                                           "independentPlayers": r["independentPlayers"], "queries": [q for q in r["queries"] if isinstance(q, str)][:5]}
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps({"schemaVersion": 1, "games": dict(sorted(games.items()))}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    tmp.replace(path)
+    return {"merged": len(results), "rejected": rejected}
+
+
 def build(date: str, root: Path = ROOT, do_probe: bool = False, probe_limit: int = DEFAULT_PROBE_LIMIT,
           target_verified: int = DEFAULT_TARGET_VERIFIED, fetcher=None, delay: float = 0.8, lookup: bool = True) -> dict:
     cpath = root / DAILY_DIR / date / "candidates.json"
@@ -230,9 +344,13 @@ def build(date: str, root: Path = ROOT, do_probe: bool = False, probe_limit: int
     cand.ALIASES.update(cand._load_aliases(root))
     limit = max(1, min(int(probe_limit), MAX_PROBE_LIMIT))
     items = [triage_offline(c) for c in data["candidates"]]
+    signals, presearch_rejected = record_signals(date, root)
+    for i in items:
+        apply_presearch(i, signals.get(cand.norm_key(i["game"])))
     # games held on an earlier day go to the back of the queue: they are probed only with what the new games leave over
     def queue_key(i):
-        return (bool(i.get("previouslyHeld")), -i["score"], i["order"] or 0, i["game"])
+        # a held game with fresh records is "new evidence" and keeps its place; held games without them go to the back
+        return (bool(i.get("previouslyHeld")) and (i["scoreParts"].get("preRecords") or 0) <= 0, -i["score"], i["order"] or 0, i["game"])
 
     games = sorted((i for i in items if i["bucket"] == "game_candidate"), key=queue_key)
     unclassified = sorted((i for i in items if i["bucket"] == "unclassified"), key=queue_key)
@@ -265,6 +383,8 @@ def build(date: str, root: Path = ROOT, do_probe: bool = False, probe_limit: int
         "stages": {"A": "offline, all candidates", "B": "bounded first-party probing" if do_probe else "not run"},
         "budget": {"probeLimit": limit, "maxProbeLimit": MAX_PROBE_LIMIT, "targetVerified": target_verified,
                    "maxRequests": MAX_REQUESTS, "maxPagesPerGame": MAX_PAGES_PER_GAME, "maxAmefuriLookups": MAX_LOOKUPS, **budget},
+        "presearch": {"games": sum(1 for i in items if "recordPresearch" in i), "withRecords": sum(1 for i in items if (i.get("recordPresearch") or {}).get("recordsFound", 0) > 0),
+                      "rejected": presearch_rejected},
         "candidateCount": len(items), "gameCandidateCount": len(games), "unclassifiedCount": len(unclassified), "verdictCounts": counts,
         "note": "score orders the research queue only. offer_verified means the first-party conditions were read; it does not mean an "
                 "article is possible (player records, store identity and gameplay sources are still required).",
@@ -282,7 +402,22 @@ def main(argv=None) -> int:
     ap.add_argument("--delay", type=float, default=0.8, help="seconds between requests")
     ap.add_argument("--out", help="output path (default research/daily-guides/<date>/triage.json)")
     ap.add_argument("--top", type=int, default=40)
+    ap.add_argument("--presearch-queue", type=int, metavar="N", help=f"stage A2: write the top N (<= {MAX_PRESEARCH_LIMIT}) games to search player records for (no network)")
+    ap.add_argument("--update-log", action="store_true", help="merge <date>/presearch.json into research/daily-guides/record-search-log.json")
     args = ap.parse_args(argv)
+    if args.update_log:
+        res = update_record_log(args.date, ROOT)
+        print(f"record-search-log: merged={res['merged']} rejected={res['rejected']}")
+        return 0 if res["merged"] or not res["rejected"] else 1
+    if args.presearch_queue:
+        q = presearch_queue(args.date, ROOT, args.presearch_queue)
+        if q.get("status") != "ok":
+            print(f"candidates status={q.get('status')}: nothing to search")
+            return 2
+        out = ROOT / DAILY_DIR / args.date / "presearch-queue.json"
+        out.write_text(json.dumps(q, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(f"wrote {out.relative_to(ROOT)}  games={len(q['games'])} skippedWithinCooldown={q['skippedWithinCooldown']}")
+        return 0
     result = build(args.date, ROOT, args.probe, args.probe_limit, args.target_verified, None, args.delay, not args.no_lookup)
     if result.get("status") != "ok":
         print(f"candidates status={result.get('status')}: nothing to triage")

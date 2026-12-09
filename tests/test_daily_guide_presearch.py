@@ -1,0 +1,130 @@
+"""Stage A2 (player-record pre-search): ordering only. It must never mark an offer verified, never accept malformed
+results, never re-search inside the cooldown and never let held games jump the queue without records."""
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+import check_daily_selection as chk  # noqa: E402
+import daily_guide_candidates as cand  # noqa: E402
+import daily_guide_triage as tri  # noqa: E402
+
+DATE = "2026-12-10"
+MOPPY = "https://pc.moppy.jp/ad/detail.php?s_id={}"
+
+
+def _cand(game, order, n, **extra):
+    row = {"source": "moppy", "url": MOPPY.format(n), "titleHint": f"{game}（レベル100クリア）_iOS 新規アプリインストール後、30日以内にレベル100クリア 300P",
+           "classification": "likely_game", "isNewToday": True}
+    return {"game": game, "key": cand.norm_key(game), "order": order, "rows": [row], "sources": ["moppy"], "kindHints": [cand.kind_hint(row["titleHint"])],
+            "osHints": [], "likelyGame": True, "listingRewardHintYen": 300, "newToday": True, **extra}
+
+
+def _root(tmp_path, cands, presearch=None, log=None):
+    d = tmp_path / "research" / "daily-guides" / DATE
+    d.mkdir(parents=True)
+    (tmp_path / "research" / "daily-guides" / "aliases.json").write_text(json.dumps({"aliases": {}}), encoding="utf-8")
+    (d / "candidates.json").write_text(json.dumps({"status": "ok", "productionDate": DATE, "candidates": cands,
+                                                   "inputs": {"monitor": {"checkedAt": "2026-12-09T22:00:00+00:00"}}}, ensure_ascii=False), encoding="utf-8")
+    if presearch is not None:
+        (d / "presearch.json").write_text(json.dumps({"results": presearch}, ensure_ascii=False), encoding="utf-8")
+    if log is not None:
+        (tmp_path / tri.RECORD_LOG).write_text(json.dumps({"schemaVersion": 1, "games": log}, ensure_ascii=False), encoding="utf-8")
+    return tmp_path
+
+
+def _res(game, found, indep, queries=("q",)):
+    return {"game": game, "queries": list(queries), "recordsFound": found, "independentPlayers": indep}
+
+
+def _order(out):
+    return [i["game"] for i in out["items"]]
+
+
+def test_games_with_records_come_first_and_games_searched_with_none_come_last(tmp_path):
+    cands = [_cand("Aaa Game", 1, 1), _cand("Bbb Game", 2, 2), _cand("Ccc Game", 3, 3)]
+    root = _root(tmp_path, cands, [_res("Aaa Game", 0, 0), _res("Ccc Game", 4, 3)])
+    assert _order(tri.build(DATE, root)) == ["Ccc Game", "Bbb Game", "Aaa Game"]
+
+
+def test_presearch_never_changes_the_verdict_or_game_status(tmp_path):
+    root = _root(tmp_path, [_cand("Ccc Game", 1, 3)], [_res("Ccc Game", 9, 9)])
+    item = tri.build(DATE, root)["items"][0]
+    assert item["verdict"] == "offer_not_probed" and item["gameStatus"] == "likely_game" and item["identityCheckRequired"] is True
+    assert item["recordPresearch"]["from"] == "today" and "ordering signal only" in item["recordPresearch"]["note"]
+
+
+def test_malformed_results_are_rejected_not_guessed(tmp_path):
+    bad = [_res("Aaa Game", 2, 3), {"game": "Bbb Game", "queries": [], "recordsFound": 5, "independentPlayers": 2},
+           {"game": "Ccc Game", "queries": ["q"], "recordsFound": "5", "independentPlayers": 2}, _res("Ddd Game", True, 0)]
+    cands = [_cand(n, i, i) for i, n in enumerate(["Aaa Game", "Bbb Game", "Ccc Game", "Ddd Game"], 1)]
+    out = tri.build(DATE, _root(tmp_path, cands, bad))
+    assert out["presearch"]["games"] == 0 and len(out["presearch"]["rejected"]) == 4
+    assert all("recordPresearch" not in i for i in out["items"])
+
+
+def test_a_held_game_stays_at_the_back_unless_it_has_new_records(tmp_path):
+    held = {"game": "x", "date": "2026-11-22", "reason": "r"}
+    cands = [_cand("Aaa Game", 1, 1, previouslyHeld=held), _cand("Bbb Game", 2, 2), _cand("Ccc Game", 3, 3, previouslyHeld=held)]
+    root = _root(tmp_path, cands, [_res("Ccc Game", 3, 2)])
+    probed = tri.build(DATE, root, do_probe=True, probe_limit=1, fetcher=lambda u: (404, b""), delay=0, lookup=False)
+    assert [i["game"] for i in probed["items"] if i["verdict"] != "offer_not_probed"] == ["Ccc Game"]
+
+
+def test_log_entries_inside_the_cooldown_count_and_older_ones_are_ignored(tmp_path):
+    log = {cand.norm_key("Aaa Game"): {"game": "Aaa Game", "lastSearchedAt": "2026-12-05", "recordsFound": 3, "independentPlayers": 2, "queries": ["q"]},
+           cand.norm_key("Bbb Game"): {"game": "Bbb Game", "lastSearchedAt": "2026-11-01", "recordsFound": 3, "independentPlayers": 2, "queries": ["q"]}}
+    cands = [_cand("Aaa Game", 2, 1), _cand("Bbb Game", 1, 2)]
+    out = tri.build(DATE, _root(tmp_path, cands, log=log))
+    by = {i["game"]: i for i in out["items"]}
+    assert by["Aaa Game"]["recordPresearch"]["from"] == "log" and "recordPresearch" not in by["Bbb Game"]
+
+
+def test_queue_skips_games_searched_inside_the_cooldown_and_is_capped(tmp_path):
+    log = {cand.norm_key("Aaa Game"): {"game": "Aaa Game", "lastSearchedAt": "2026-12-09", "recordsFound": 0, "independentPlayers": 0, "queries": ["q"]}}
+    cands = [_cand(n, i, i) for i, n in enumerate(["Aaa Game", "Bbb Game", "Ccc Game"], 1)]
+    q = tri.presearch_queue(DATE, _root(tmp_path, cands, log=log), limit=1)
+    assert [g["game"] for g in q["games"]] == ["Bbb Game"] and q["skippedWithinCooldown"] == 1
+    assert len(tri.presearch_queue(DATE, tmp_path, limit=10_000)["games"]) <= tri.MAX_PRESEARCH_LIMIT
+
+
+def test_update_log_merges_without_dropping_other_games_and_is_idempotent(tmp_path):
+    other = {cand.norm_key("Zzz Game"): {"game": "Zzz Game", "lastSearchedAt": "2026-12-01", "recordsFound": 1, "independentPlayers": 1, "queries": ["q"]}}
+    root = _root(tmp_path, [_cand("Aaa Game", 1, 1)], [_res("Aaa Game", 2, 2), {"game": "bad"}], log=other)
+    first = tri.update_record_log(DATE, root)
+    log = json.loads((root / tri.RECORD_LOG).read_text(encoding="utf-8"))["games"]
+    assert first["merged"] == 1 and len(first["rejected"]) == 1 and set(log) == {cand.norm_key("Aaa Game"), cand.norm_key("Zzz Game")}
+    tri.update_record_log(DATE, root)
+    assert json.loads((root / tri.RECORD_LOG).read_text(encoding="utf-8"))["games"] == log
+
+
+def test_without_presearch_the_order_and_budget_are_unchanged(tmp_path):
+    out = tri.build(DATE, _root(tmp_path, [_cand("Aaa Game", 1, 1), _cand("Bbb Game", 2, 2)]))
+    assert out["presearch"] == {"games": 0, "withRecords": 0, "rejected": []} and all("preRecords" not in i["scoreParts"] for i in out["items"])
+
+
+def _batch(tmp_path, presearch, verified=12):
+    b = tmp_path / "2026-12-10"
+    b.mkdir()
+    decisions = [{"game": f"s{i}", "decision": "held", "reason": "r", "playerSearch": {"queries": ["q"], "recordsFound": 1, "independentPlayers": 1}} for i in range(10)]
+    (b / "selection.json").write_text(json.dumps({"decisions": decisions}), encoding="utf-8")
+    items = [{"game": f"g{i}", "verdict": "offer_verified", "bucket": "game_candidate"} for i in range(verified)]
+    items += [{"game": f"s{i}", "verdict": "offer_verified", "bucket": "game_candidate"} for i in range(10)]
+    (b / "triage.json").write_text(json.dumps({"items": items}), encoding="utf-8")
+    if presearch is not None:
+        (b / "presearch.json").write_text(json.dumps({"results": presearch}), encoding="utf-8")
+    return b
+
+
+def test_presearched_verified_games_count_as_examined_but_not_toward_the_minimum(tmp_path):
+    pre = [_res(f"g{i}", 0, 0) for i in range(12)]
+    assert chk.problems(_batch(tmp_path, pre)) == []
+    other = tmp_path / "o"
+    other.mkdir()
+    assert chk.problems(_batch(other, None)) == ["candidates_left_unexamined:12"]
+
+
+def test_presearch_entries_without_queries_do_not_account_for_a_game(tmp_path):
+    pre = [{"game": f"g{i}", "queries": [], "recordsFound": 0, "independentPlayers": 0} for i in range(12)]
+    assert chk.problems(_batch(tmp_path, pre)) == ["candidates_left_unexamined:12"]
