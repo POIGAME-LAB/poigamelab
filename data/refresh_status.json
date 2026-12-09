@@ -1,7 +1,7 @@
 {
   "phase": "DIRECT_COMPARISON_REFRESH_V1",
-  "startedAt": "2026-12-09T01:54:57+00:00",
-  "finishedAt": "2026-12-09T01:54:57+00:00",
+  "startedAt": "2026-12-09T15:31:43+00:00",
+  "finishedAt": "2026-12-09T15:31:43+00:00",
   "enabledGames": [
     "メメントモリ",
     "きのこ伝説",
@@ -75,7 +75,7 @@
     {
       "game": "きのこ伝説",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -553,7 +553,7 @@
     {
       "game": "ハローキティ：マイドリームストア",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 4,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 2,
@@ -562,7 +562,7 @@
     {
       "game": "咲庭 ~ひとりの花商い~",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -573,7 +573,7 @@
     {
       "game": "Sand Loop：砂の仕分けパズル",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -584,7 +584,7 @@
     {
       "game": "パズル＆コンクエスト",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -595,7 +595,7 @@
     {
       "game": "Wood Block Jam",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 7,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 3,
@@ -604,7 +604,7 @@
     {
       "game": "グルメ・ジャーニー",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -615,7 +615,7 @@
     {
       "game": "ボクと惑星農園",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 8,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 3,
@@ -635,7 +635,7 @@
     {
       "game": "ザ・グランドマフィア",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 3,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 2,
@@ -644,7 +644,7 @@
     {
       "game": "Bingo Blitz",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 4,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 2,
@@ -653,7 +653,7 @@
     {
       "game": "Heroes vs Crazy Wiggler",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 3,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 2,
