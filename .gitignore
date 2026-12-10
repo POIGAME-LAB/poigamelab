@@ -5,3 +5,7 @@ __pycache__/
 *.pyc
 
 data/cache/
+
+# local copy of the player-record search log (kept on the claude/record-search-log branch; see scripts/record_search_log_sync.py)
+research/daily-guides/record-search-log.json
+research/daily-guides/record-search-log.json.tmp
