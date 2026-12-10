@@ -213,3 +213,31 @@ def test_progress_mentions_count_only_recent_reviews_with_a_figure():
             {"name": "a", "attribute": "男性・30代", "date": "2026-11-01", "title": "ステージ10到達"}]
     s = tri.summarise_warau_reviews(revs, DATE)
     assert s == {"firstPageReviews": 4, "recentReviews": 3, "distinctRecentReviewers": 2, "progressMentions": 2}
+
+
+def _multi(game, order, pids):
+    c = _wcand(game, order, pids[0])
+    c["rows"] = [dict(c["rows"][0], url=WARAU_URL.format(p)) for p in pids]
+    return c
+
+
+def test_warau_scan_tries_the_newest_offer_first_and_a_second_page_only_when_the_first_shows_no_reviews(tmp_path):
+    root = _root(tmp_path, [_multi("Aaa Game", 1, [100, 300, 200])])
+    good = (200, (FIX / "warau_stepup_undated_increase.html").read_bytes())
+    f, log = _fetch({WARAU_URL.format(300): (200, (FIX / "warau_not_viewable.html").read_bytes()), WARAU_URL.format(200): good})
+    out = tri.warau_review_scan(DATE, root, 10, f, delay=0)
+    assert [u[-3:] for u in log] == ["300", "200"] and out["requests"] == 2          # newest first, at most 2 pages per game
+    assert out["results"][0]["state"] == "readable" and out["results"][0]["url"].endswith("200")
+    f2, log2 = _fetch({WARAU_URL.format(300): good})
+    tri.warau_review_scan(DATE, root, 10, f2, delay=0)
+    assert len(log2) == 1                                                            # a page with reviews stops the search
+
+
+def test_a_non_stepup_page_that_still_lists_reviews_is_counted(tmp_path, monkeypatch):
+    revs = [{"name": "a", "attribute": "男性・30代", "date": "2026-12-01", "title": "レベル14まで2日"}, {"name": "b", "attribute": "女性・20代", "date": "2026-11-20", "title": "楽"}]
+    monkeypatch.setattr(tri.sources, "record", lambda url, fetcher=None: {"state": "parse_failed", "offerKey": "warau:1", "httpStatus": 200, "reviewIndex": revs})
+    out = tri.warau_review_scan(DATE, _root(tmp_path, [_wcand("Aaa Game", 1, 1001)]), 5, None, delay=0)
+    r = out["results"][0]
+    assert r["state"] == "parse_failed" and r["distinctRecentReviewers"] == 2 and r["progressMentions"] == 1
+    _write_warau(tmp_path, out["results"])
+    assert tri.build(DATE, tmp_path)["warauScan"]["games"] == 1

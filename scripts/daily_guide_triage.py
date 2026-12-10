@@ -32,7 +32,7 @@ their ``gameStatus`` stays ``unconfirmed`` - an editor must confirm from the sto
 Whether independent player records exist (2+ independent players, 3+ panel entries, <= 5 years and older than 1 year only with the same condition) and the game's
 identity (store developer / app id) are still checked by the routine for ``offer_verified`` games.
 
-Stage A2b (``--warau-scan N``, network, one GET per game, at most 60): Warau offer pages print the first page of player
+Stage A2b (``--warau-scan N``, network, at most 2 GETs per game and 60 in total): Warau offer pages print the first page of player
     reviews (name, attribute, date, a title that often states days/levels). The scan counts, per game, reviews, reviews from
     the last year, distinct reviewers and reviews that mention a progress figure, and writes ``warau-reviews.json``. ``build``
     uses it only to order the probe queue: a review count is a first-party signal, never a count of independent players, and
@@ -87,7 +87,8 @@ MAX_PRESEARCH_LIMIT = 60
 PRESEARCH_COOLDOWN_DAYS = 14
 RECORD_LOG = Path("research/daily-guides/record-search-log.json")
 DEFAULT_WARAU_SCAN = 40
-MAX_WARAU_SCAN = 60            # one GET per game, never more, whatever the flag says
+MAX_WARAU_SCAN = 60            # GET cap for the whole scan, whatever the flag says
+WARAU_PAGES_PER_GAME = 2       # try the newest Warau offer first; a second page only if the first shows no review list
 WARAU_REVIEWS_FILE = "warau-reviews.json"
 RECENT_REVIEW_DAYS = 365
 _PROGRESS = re.compile(r"\d.*(?:日|週|時間|[かヶヵカ]月|レベル|Lv|ステージ)|(?:レベル|Lv|ステージ).*\d", re.I)
@@ -327,7 +328,7 @@ def summarise_warau_reviews(reviews: list[dict], date: str) -> dict:
 
 
 def warau_review_scan(date: str, root: Path = ROOT, limit: int = DEFAULT_WARAU_SCAN, fetcher=None, delay: float = 0.8) -> dict:
-    """One GET per game (its first non-SKYFLAG Warau offer page) for the top stage-A games that have a Warau page."""
+    """For the top stage-A games with a Warau page: the newest non-SKYFLAG offer page (a second one only if the first shows no review list). ``limit`` caps the GETs."""
     data = json.loads((root / DAILY_DIR / date / "candidates.json").read_text(encoding="utf-8"))
     if data.get("status") != "ok":
         return {"schemaVersion": 1, "productionDate": date, "status": data.get("status", "unknown"), "results": []}
@@ -338,18 +339,26 @@ def warau_review_scan(date: str, root: Path = ROOT, limit: int = DEFAULT_WARAU_S
     limit = max(1, min(int(limit), MAX_WARAU_SCAN))
     results, requests = [], 0
     for item in games:
-        paths = sorted((p for p in item["paths"] if p["site"] == "warau"), key=lambda p: p["skyflagTagged"])
-        if not paths or paths[0]["skyflagTagged"]:        # SKYFLAG/SmaAD Warau pages are not viewable publicly
+        # newest offer ids first (older Warau offers are mostly ended / not viewable); SKYFLAG/SmaAD pages are never requested
+        paths = sorted((p for p in item["paths"] if p["site"] == "warau" and not p["skyflagTagged"]),
+                       key=lambda p: -int(p["offerId"]) if str(p["offerId"]).isdigit() else 0)[:WARAU_PAGES_PER_GAME]
+        if not paths:
             continue
         if requests >= limit:
             break
-        if requests:
-            time.sleep(delay)
-        requests += 1
-        ev = sources.record(paths[0]["url"], fetcher)
-        row = {"game": item["game"], "offerKey": ev.get("offerKey"), "url": paths[0]["url"], "state": ev.get("state"), "httpStatus": ev.get("httpStatus")}
-        if ev.get("state") == "readable":
-            row.update(summarise_warau_reviews(ev.get("reviewIndex") or [], date))
+        row = None
+        for path in paths:
+            if requests >= limit:
+                break
+            if requests:
+                time.sleep(delay)
+            requests += 1
+            ev = sources.record(path["url"], fetcher)
+            row = {"game": item["game"], "offerKey": ev.get("offerKey"), "url": path["url"], "state": ev.get("state"), "httpStatus": ev.get("httpStatus")}
+            # a page whose offer table is not a StepUp/single shape (e.g. crane games) still prints its first-party review list
+            if ev.get("state") == "readable" or (ev.get("state") == "parse_failed" and ev.get("reviewIndex")):
+                row.update(summarise_warau_reviews(ev.get("reviewIndex") or [], date))
+                break
         results.append(row)
     return {"schemaVersion": 1, "productionDate": date, "status": "ok", "requests": requests, "maxRequests": MAX_WARAU_SCAN,
             "note": "review counts are a first-party signal for ordering only; never a count of independent players", "results": results}
@@ -363,7 +372,7 @@ def load_warau_signals(date: str, root: Path = ROOT) -> dict:
         return {}
     out = {}
     for r in data.get("results", []) if isinstance(data, dict) and data.get("productionDate") == date else []:
-        if (isinstance(r, dict) and r.get("state") == "readable" and isinstance(r.get("game"), str)
+        if (isinstance(r, dict) and r.get("state") in ("readable", "parse_failed") and isinstance(r.get("game"), str)
                 and all(isinstance(r.get(k), int) and not isinstance(r.get(k), bool) for k in ("recentReviews", "distinctRecentReviewers", "progressMentions"))):
             out[cand.norm_key(r["game"])] = r
     return out
