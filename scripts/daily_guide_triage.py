@@ -32,6 +32,12 @@ their ``gameStatus`` stays ``unconfirmed`` - an editor must confirm from the sto
 Whether independent player records exist (2+ independent players, 3+ panel entries, <= 5 years and older than 1 year only with the same condition) and the game's
 identity (store developer / app id) are still checked by the routine for ``offer_verified`` games.
 
+Stage A2b (``--warau-scan N``, network, one GET per game, at most 60): Warau offer pages print the first page of player
+    reviews (name, attribute, date, a title that often states days/levels). The scan counts, per game, reviews, reviews from
+    the last year, distinct reviewers and reviews that mention a progress figure, and writes ``warau-reviews.json``. ``build``
+    uses it only to order the probe queue: a review count is a first-party signal, never a count of independent players, and
+    a failed or unreadable page is recorded by state, never as "0 reviews".
+
 Stage A2 (offline; player-record pre-search, 2026-12 design)
     Player records (2+ independent, 3+ panel entries, <= 5 years, > 1 year only with an unchanged condition) were the
     bottleneck: most held games were held for "no records", and games with records but a low stage-A rank never got an
@@ -44,6 +50,7 @@ Stage A2 (offline; player-record pre-search, 2026-12 design)
 
     python scripts/daily_guide_triage.py --date 2026-11-19               # stage A only -> triage.json
     python scripts/daily_guide_triage.py --date 2026-11-19 --presearch-queue 40   # A2 queue -> presearch-queue.json
+    python scripts/daily_guide_triage.py --date 2026-11-19 --warau-scan 40   # A2b: Warau review signal (one GET per game)
     python scripts/daily_guide_triage.py --date 2026-11-19 --probe       # + bounded first-party probing
     python scripts/daily_guide_triage.py --date 2026-11-19 --update-log  # merge presearch.json into the search log
 """
@@ -52,6 +59,7 @@ from __future__ import annotations
 import argparse
 import json
 import math
+import re
 import sys
 import time
 from datetime import datetime, timedelta, timezone
@@ -78,6 +86,11 @@ DEFAULT_PRESEARCH_LIMIT = 40
 MAX_PRESEARCH_LIMIT = 60
 PRESEARCH_COOLDOWN_DAYS = 14
 RECORD_LOG = Path("research/daily-guides/record-search-log.json")
+DEFAULT_WARAU_SCAN = 40
+MAX_WARAU_SCAN = 60            # one GET per game, never more, whatever the flag says
+WARAU_REVIEWS_FILE = "warau-reviews.json"
+RECENT_REVIEW_DAYS = 365
+_PROGRESS = re.compile(r"\d.*(?:日|週|時間|[かヶヵカ]月|レベル|Lv|ステージ)|(?:レベル|Lv|ステージ).*\d", re.I)
 
 # (site, offer shape) -> can the public page alone back an article table?  None = depends on the page.
 EXPECTED_READABLE: dict[tuple[str, str], bool | None] = {
@@ -302,6 +315,70 @@ def apply_presearch(item: dict, signal: dict | None) -> None:
     item["recordPresearch"] = {**signal, "note": "ordering signal only; identity, condition match, age and independence are still checked at the gate"}
 
 
+# ---------------------------------------------------------------- stage A2b (Warau review signal; ordering only)
+def summarise_warau_reviews(reviews: list[dict], date: str) -> dict:
+    """Counts from the first page of Warau reviews. Reviews are never copied; only counts are kept."""
+    def age(r):
+        return _days_since(r.get("date"), date)
+    recent = [r for r in reviews if (a := age(r)) is not None and 0 <= a <= RECENT_REVIEW_DAYS]
+    return {"firstPageReviews": len(reviews), "recentReviews": len(recent),
+            "distinctRecentReviewers": len({(r.get("name"), r.get("attribute")) for r in recent}),
+            "progressMentions": sum(1 for r in recent if _PROGRESS.search(r.get("title") or ""))}
+
+
+def warau_review_scan(date: str, root: Path = ROOT, limit: int = DEFAULT_WARAU_SCAN, fetcher=None, delay: float = 0.8) -> dict:
+    """One GET per game (its first non-SKYFLAG Warau offer page) for the top stage-A games that have a Warau page."""
+    data = json.loads((root / DAILY_DIR / date / "candidates.json").read_text(encoding="utf-8"))
+    if data.get("status") != "ok":
+        return {"schemaVersion": 1, "productionDate": date, "status": data.get("status", "unknown"), "results": []}
+    cand.ALIASES.clear()
+    cand.ALIASES.update(cand._load_aliases(root))
+    games = sorted((i for i in (triage_offline(c) for c in data["candidates"]) if i["bucket"] == "game_candidate"),
+                   key=lambda i: (-i["score"], i["order"] or 0, i["game"]))
+    limit = max(1, min(int(limit), MAX_WARAU_SCAN))
+    results, requests = [], 0
+    for item in games:
+        paths = sorted((p for p in item["paths"] if p["site"] == "warau"), key=lambda p: p["skyflagTagged"])
+        if not paths or paths[0]["skyflagTagged"]:        # SKYFLAG/SmaAD Warau pages are not viewable publicly
+            continue
+        if requests >= limit:
+            break
+        if requests:
+            time.sleep(delay)
+        requests += 1
+        ev = sources.record(paths[0]["url"], fetcher)
+        row = {"game": item["game"], "offerKey": ev.get("offerKey"), "url": paths[0]["url"], "state": ev.get("state"), "httpStatus": ev.get("httpStatus")}
+        if ev.get("state") == "readable":
+            row.update(summarise_warau_reviews(ev.get("reviewIndex") or [], date))
+        results.append(row)
+    return {"schemaVersion": 1, "productionDate": date, "status": "ok", "requests": requests, "maxRequests": MAX_WARAU_SCAN,
+            "note": "review counts are a first-party signal for ordering only; never a count of independent players", "results": results}
+
+
+def load_warau_signals(date: str, root: Path = ROOT) -> dict:
+    path = root / DAILY_DIR / date / WARAU_REVIEWS_FILE
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    out = {}
+    for r in data.get("results", []) if isinstance(data, dict) and data.get("productionDate") == date else []:
+        if (isinstance(r, dict) and r.get("state") == "readable" and isinstance(r.get("game"), str)
+                and all(isinstance(r.get(k), int) and not isinstance(r.get(k), bool) for k in ("recentReviews", "distinctRecentReviewers", "progressMentions"))):
+            out[cand.norm_key(r["game"])] = r
+    return out
+
+
+def apply_warau_signal(item: dict, signal: dict | None) -> None:
+    """Ordering only. A page with no recent reviews gets no penalty: one page proves nothing about other sites or offers."""
+    if not signal:
+        return
+    part = 3 if signal["distinctRecentReviewers"] >= 2 and signal["progressMentions"] >= 1 else 2 if signal["distinctRecentReviewers"] >= 2 else 1 if signal["recentReviews"] >= 1 else 0
+    item["scoreParts"]["warauReviews"] = part
+    item["score"] = round(sum(item["scoreParts"].values()), 2)
+    item["warauReviewSignal"] = {k: signal[k] for k in ("firstPageReviews", "recentReviews", "distinctRecentReviewers", "progressMentions") if k in signal}
+
+
 def presearch_queue(date: str, root: Path = ROOT, limit: int = DEFAULT_PRESEARCH_LIMIT) -> dict:
     """The stage-A games to search player records for first: highest stage-A rank, not searched within the cooldown."""
     data = json.loads((root / DAILY_DIR / date / "candidates.json").read_text(encoding="utf-8"))
@@ -345,8 +422,10 @@ def build(date: str, root: Path = ROOT, do_probe: bool = False, probe_limit: int
     limit = max(1, min(int(probe_limit), MAX_PROBE_LIMIT))
     items = [triage_offline(c) for c in data["candidates"]]
     signals, presearch_rejected = record_signals(date, root)
+    warau_signals = load_warau_signals(date, root)
     for i in items:
         apply_presearch(i, signals.get(cand.norm_key(i["game"])))
+        apply_warau_signal(i, warau_signals.get(cand.norm_key(i["game"])))
     # games held on an earlier day go to the back of the queue: they are probed only with what the new games leave over
     def queue_key(i):
         # a held game with fresh records is "new evidence" and keeps its place; held games without them go to the back
@@ -383,6 +462,7 @@ def build(date: str, root: Path = ROOT, do_probe: bool = False, probe_limit: int
         "stages": {"A": "offline, all candidates", "B": "bounded first-party probing" if do_probe else "not run"},
         "budget": {"probeLimit": limit, "maxProbeLimit": MAX_PROBE_LIMIT, "targetVerified": target_verified,
                    "maxRequests": MAX_REQUESTS, "maxPagesPerGame": MAX_PAGES_PER_GAME, "maxAmefuriLookups": MAX_LOOKUPS, **budget},
+        "warauScan": {"games": len(warau_signals)},
         "presearch": {"games": sum(1 for i in items if "recordPresearch" in i), "withRecords": sum(1 for i in items if (i.get("recordPresearch") or {}).get("recordsFound", 0) > 0),
                       "rejected": presearch_rejected},
         "candidateCount": len(items), "gameCandidateCount": len(games), "unclassifiedCount": len(unclassified), "verdictCounts": counts,
@@ -403,12 +483,23 @@ def main(argv=None) -> int:
     ap.add_argument("--out", help="output path (default research/daily-guides/<date>/triage.json)")
     ap.add_argument("--top", type=int, default=40)
     ap.add_argument("--presearch-queue", type=int, metavar="N", help=f"stage A2: write the top N (<= {MAX_PRESEARCH_LIMIT}) games to search player records for (no network)")
+    ap.add_argument("--warau-scan", type=int, metavar="N", help=f"stage A2b: one GET per game for up to N (<= {MAX_WARAU_SCAN}) games' Warau review counts -> warau-reviews.json (network)")
     ap.add_argument("--update-log", action="store_true", help="merge <date>/presearch.json into research/daily-guides/record-search-log.json")
     args = ap.parse_args(argv)
     if args.update_log:
         res = update_record_log(args.date, ROOT)
         print(f"record-search-log: merged={res['merged']} rejected={res['rejected']}")
         return 0 if res["merged"] or not res["rejected"] else 1
+    if args.warau_scan:
+        w = warau_review_scan(args.date, ROOT, args.warau_scan, None, args.delay)
+        if w.get("status") != "ok":
+            print(f"candidates status={w.get('status')}: nothing to scan")
+            return 2
+        out = ROOT / DAILY_DIR / args.date / WARAU_REVIEWS_FILE
+        out.write_text(json.dumps(w, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        ok = [r for r in w["results"] if r["state"] == "readable"]
+        print(f"wrote {out.relative_to(ROOT)}  requests={w['requests']}/{MAX_WARAU_SCAN} readable={len(ok)} with_recent_reviews={sum(1 for r in ok if r['recentReviews'])}")
+        return 0
     if args.presearch_queue:
         q = presearch_queue(args.date, ROOT, args.presearch_queue)
         if q.get("status") != "ok":

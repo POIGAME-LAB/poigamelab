@@ -128,3 +128,88 @@ def test_presearched_verified_games_count_as_examined_but_not_toward_the_minimum
 def test_presearch_entries_without_queries_do_not_account_for_a_game(tmp_path):
     pre = [{"game": f"g{i}", "queries": [], "recordsFound": 0, "independentPlayers": 0} for i in range(12)]
     assert chk.problems(_batch(tmp_path, pre)) == ["candidates_left_unexamined:12"]
+
+
+# ---------------------------------------------------------------- stage A2b: Warau review signal
+WARAU_URL = "https://www.warau.jp/contents/point/pointEntrance.php?point_id={}"
+FIX = ROOT / "tests" / "fixtures" / "offer_pages"
+
+
+def _wcand(game, order, pid, title_prefix=""):
+    row = {"source": "warau", "url": WARAU_URL.format(pid), "titleHint": f"{title_prefix}{game}（StepUp） 初回アプリインストール後、【StepUpミッション】をクリア 最大 1,000 pt 通帳記載",
+           "classification": "likely_game", "isNewToday": True}
+    return {"game": game, "key": cand.norm_key(game), "order": order, "rows": [row], "sources": ["warau"], "kindHints": [cand.kind_hint(row["titleHint"])],
+            "osHints": [], "likelyGame": True, "listingRewardHintYen": 1000, "newToday": True}
+
+
+def _fetch(pages):
+    log = []
+
+    def f(url):
+        log.append(url)
+        return pages.get(url, (404, b""))
+    return f, log
+
+
+def test_warau_scan_counts_recent_reviews_and_distinct_reviewers_without_copying_text(tmp_path):
+    root = _root(tmp_path, [_wcand("Aaa Game", 1, 1001)])
+    f, log = _fetch({WARAU_URL.format(1001): (200, (FIX / "warau_stepup_undated_increase.html").read_bytes())})
+    out = tri.warau_review_scan(DATE, root, 10, f, delay=0)
+    r = out["results"][0]
+    assert r["state"] == "readable" and r["firstPageReviews"] == 30 and r["recentReviews"] >= 1
+    assert r["distinctRecentReviewers"] <= r["recentReviews"] and len(log) == 1 and out["requests"] == 1
+    assert "title" not in r and "reviewIndex" not in r          # counts only
+
+
+def test_warau_scan_is_one_get_per_game_capped_and_skips_skyflag_pages(tmp_path):
+    cands = [_wcand(f"Game{chr(65 + i)}", i, 2000 + i) for i in range(5)] + [_wcand("Flag Game", 9, 3000, "【SKYFLAG】")]
+    root = _root(tmp_path, cands)
+    f, log = _fetch({})
+    out = tri.warau_review_scan(DATE, root, 3, f, delay=0)
+    assert len(log) == 3 and out["requests"] == 3 and all("3000" not in u for u in log)
+    assert len(tri.warau_review_scan(DATE, root, 10_000, _fetch({})[0], delay=0)["results"]) <= tri.MAX_WARAU_SCAN
+
+
+def test_warau_scan_records_unreadable_pages_by_state_never_as_zero_reviews(tmp_path):
+    root = _root(tmp_path, [_wcand("Aaa Game", 1, 1001), _wcand("Bbb Game", 2, 1002)])
+    f, _ = _fetch({WARAU_URL.format(1001): (503, b""), WARAU_URL.format(1002): (200, (FIX / "warau_not_viewable.html").read_bytes())})
+    res = tri.warau_review_scan(DATE, root, 10, f, delay=0)["results"]
+    assert [r["state"] for r in res] == ["http_error", "not_viewable"] and all("recentReviews" not in r for r in res)
+
+
+def _write_warau(root, results, date=DATE):
+    (root / "research" / "daily-guides" / DATE / tri.WARAU_REVIEWS_FILE).write_text(json.dumps({"productionDate": date, "results": results}), encoding="utf-8")
+
+
+def _wres(game, recent, distinct, progress):
+    return {"game": game, "state": "readable", "firstPageReviews": 30, "recentReviews": recent, "distinctRecentReviewers": distinct, "progressMentions": progress}
+
+
+def test_warau_reviews_raise_the_probe_order_but_zero_reviews_are_not_penalised(tmp_path):
+    cands = [_cand("Aaa Game", 1, 1), _cand("Bbb Game", 2, 2), _cand("Ccc Game", 3, 3)]
+    root = _root(tmp_path, cands)
+    _write_warau(root, [_wres("Ccc Game", 6, 5, 2), _wres("Aaa Game", 0, 0, 0)])
+    out = tri.build(DATE, root)
+    by = {i["game"]: i for i in out["items"]}
+    assert _order(out)[0] == "Ccc Game" and by["Ccc Game"]["scoreParts"]["warauReviews"] == 3
+    assert by["Aaa Game"]["scoreParts"]["warauReviews"] == 0 and "warauReviews" not in by["Bbb Game"]["scoreParts"]
+    assert by["Ccc Game"]["verdict"] == "offer_not_probed" and out["warauScan"]["games"] == 2
+
+
+def test_warau_signal_is_ignored_when_stale_or_malformed(tmp_path):
+    root = _root(tmp_path, [_cand("Aaa Game", 1, 1)])
+    _write_warau(root, [_wres("Aaa Game", 6, 5, 2)], date="2026-12-01")
+    assert tri.build(DATE, root)["warauScan"]["games"] == 0
+    _write_warau(root, [{"game": "Aaa Game", "state": "readable", "recentReviews": "6", "distinctRecentReviewers": 5, "progressMentions": 2}])
+    assert tri.build(DATE, root)["warauScan"]["games"] == 0
+    _write_warau(root, [{**_wres("Aaa Game", 6, 5, 2), "state": "not_viewable"}])
+    assert tri.build(DATE, root)["warauScan"]["games"] == 0
+
+
+def test_progress_mentions_count_only_recent_reviews_with_a_figure():
+    revs = [{"name": "a", "attribute": "男性・30代", "date": "2026-12-01", "title": "レベル14までなら2日"},
+            {"name": "b", "attribute": "女性・20代", "date": "2026-11-20", "title": "とにかく時間かかる"},
+            {"name": "c", "attribute": "女性・40代", "date": "2024-01-01", "title": "3日で終わった"},
+            {"name": "a", "attribute": "男性・30代", "date": "2026-11-01", "title": "ステージ10到達"}]
+    s = tri.summarise_warau_reviews(revs, DATE)
+    assert s == {"firstPageReviews": 4, "recentReviews": 3, "distinctRecentReviewers": 2, "progressMentions": 2}
