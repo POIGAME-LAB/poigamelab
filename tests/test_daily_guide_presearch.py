@@ -4,6 +4,8 @@ import json
 import sys
 from pathlib import Path
 
+import pytest
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import check_daily_selection as chk  # noqa: E402
@@ -161,13 +163,31 @@ def test_warau_scan_counts_recent_reviews_and_distinct_reviewers_without_copying
     assert "title" not in r and "reviewIndex" not in r          # counts only
 
 
-def test_warau_scan_is_one_get_per_game_capped_and_skips_skyflag_pages(tmp_path):
-    cands = [_wcand(f"Game{chr(65 + i)}", i, 2000 + i) for i in range(5)] + [_wcand("Flag Game", 9, 3000, "【SKYFLAG】")]
+def test_warau_scan_skips_skyflag_pages_even_when_they_rank_first(tmp_path, monkeypatch):
+    root = _root(tmp_path, [_wcand("Flag Game", 0, 3000, "【SKYFLAG】"), _wcand("Aaa Game", 1, 2000)])
+    real = tri.triage_offline
+
+    def boosted(c):                       # force the SKYFLAG game to the top of the stage-A queue
+        out = real(c)
+        if c["game"] == "Flag Game":
+            out["score"] = 99.0
+        return out
+    monkeypatch.setattr(tri, "triage_offline", boosted)
+    f, log = _fetch({})
+    out = tri.warau_review_scan(DATE, root, 10, f, delay=0)
+    assert log == [WARAU_URL.format(2000)] and [r["game"] for r in out["results"]] == ["Aaa Game"]
+    # control: without the SKYFLAG filter the boosted game would be requested first
+    assert next(i for i in sorted((boosted(c) for c in [_wcand("Flag Game", 0, 3000, "【SKYFLAG】"), _wcand("Aaa Game", 1, 2000)]), key=lambda i: -i["score"]))["game"] == "Flag Game"
+
+
+def test_warau_scan_never_exceeds_its_get_cap(tmp_path, monkeypatch):
+    cands = [_wcand(f"Game {i:03d}", i, 5000 + i) for i in range(tri.MAX_WARAU_SCAN + 15)]
     root = _root(tmp_path, cands)
     f, log = _fetch({})
-    out = tri.warau_review_scan(DATE, root, 3, f, delay=0)
-    assert len(log) == 3 and out["requests"] == 3 and all("3000" not in u for u in log)
-    assert len(tri.warau_review_scan(DATE, root, 10_000, _fetch({})[0], delay=0)["results"]) <= tri.MAX_WARAU_SCAN
+    out = tri.warau_review_scan(DATE, root, 10_000, f, delay=0)
+    assert len(log) == tri.MAX_WARAU_SCAN == out["requests"]
+    f2, log2 = _fetch({})
+    assert tri.warau_review_scan(DATE, root, 7, f2, delay=0)["requests"] == 7 and len(log2) == 7
 
 
 def test_warau_scan_records_unreadable_pages_by_state_never_as_zero_reviews(tmp_path):
@@ -241,3 +261,50 @@ def test_a_non_stepup_page_that_still_lists_reviews_is_counted(tmp_path, monkeyp
     assert r["state"] == "parse_failed" and r["distinctRecentReviewers"] == 2 and r["progressMentions"] == 1
     _write_warau(tmp_path, out["results"])
     assert tri.build(DATE, tmp_path)["warauScan"]["games"] == 1
+
+
+def test_a_readable_page_with_no_parsed_reviews_is_unknown_not_zero_and_the_next_page_is_tried(tmp_path):
+    root = _root(tmp_path, [_multi("Aaa Game", 1, [100, 300])])
+    f, log = _fetch({WARAU_URL.format(300): (200, (FIX / "warau_single_tile_match.html").read_bytes()),     # readable, no review list
+                     WARAU_URL.format(100): (200, (FIX / "warau_stepup_undated_increase.html").read_bytes())})
+    out = tri.warau_review_scan(DATE, root, 10, f, delay=0)
+    assert len(log) == 2 and out["results"][0]["url"].endswith("100") and "recentReviews" in out["results"][0]
+
+
+def test_a_single_page_without_a_review_list_records_a_note_and_no_counts(tmp_path):
+    root = _root(tmp_path, [_wcand("Aaa Game", 1, 1001)])
+    f, _ = _fetch({WARAU_URL.format(1001): (200, (FIX / "warau_single_tile_match.html").read_bytes())})
+    row = tri.warau_review_scan(DATE, root, 10, f, delay=0)["results"][0]
+    assert row["state"] == "readable" and row["reviewsNote"] == "no_reviews_parsed" and "recentReviews" not in row
+    _write_warau(root, [row])
+    assert tri.build(DATE, root)["warauScan"]["games"] == 0
+
+
+def test_a_malformed_warau_results_value_is_ignored_not_a_crash(tmp_path):
+    root = _root(tmp_path, [_cand("Aaa Game", 1, 1)])
+    for bad in (None, 5, "x", {"a": 1}):
+        (root / "research" / "daily-guides" / DATE / tri.WARAU_REVIEWS_FILE).write_text(json.dumps({"productionDate": DATE, "results": bad}), encoding="utf-8")
+        assert tri.build(DATE, root)["warauScan"]["games"] == 0
+    _write_warau(root, [_wres("Aaa Game", -1, 2, 0)])
+    assert tri.build(DATE, root)["warauScan"]["games"] == 0                      # negative counts are rejected
+
+
+def test_update_log_refuses_to_overwrite_an_unreadable_or_misshapen_log(tmp_path):
+    root = _root(tmp_path, [_cand("Aaa Game", 1, 1)], [_res("Aaa Game", 2, 2)])
+    path = root / tri.RECORD_LOG
+    for bad in ("{not json", json.dumps({"games": []}), json.dumps([1])):
+        path.write_text(bad, encoding="utf-8")
+        with pytest.raises(tri.RecordLogError):
+            tri.update_record_log(DATE, root)
+        assert path.read_text(encoding="utf-8") == bad                           # untouched
+    path.unlink()
+    assert tri.update_record_log(DATE, root)["merged"] == 1                     # a missing log is simply created
+
+
+def test_cli_writes_the_warau_file_atomically_and_exits_zero(tmp_path, monkeypatch, capsys):
+    root = _root(tmp_path, [_wcand("Aaa Game", 1, 1001)])
+    monkeypatch.setattr(tri, "ROOT", root)
+    monkeypatch.setattr(tri.sources, "_default_fetch", lambda url: (200, (FIX / "warau_stepup_undated_increase.html").read_bytes()))
+    assert tri.main(["--date", DATE, "--warau-scan", "5", "--delay", "0"]) == 0
+    out = root / "research" / "daily-guides" / DATE / tri.WARAU_REVIEWS_FILE
+    assert out.is_file() and not out.with_suffix(".json.tmp").exists() and json.loads(out.read_text(encoding="utf-8"))["requests"] == 1
