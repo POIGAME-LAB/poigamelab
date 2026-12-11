@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "game": "グッズソーティング3D：マッチゲーム",
+  "aliases": [
+    "グッズソーティング3D",
+    "グッズソーティング3D:マッチゲーム",
+    "グッズソーティング3D：マッチゲーム（レベル300クリア）"
+  ],
+  "slug": "goods-sorting-3d",
+  "title": "グッズソーティング3D ポイ活攻略｜レベル300クリアの所要日数と進め方",
+  "seoTitle": "グッズソーティング3D ポイ活攻略｜レベル300クリアの所要日数と進め方",
+  "metaDescription": "グッズソーティング3Dのレベル300クリア案件を攻略。モッピー600P・アメフリ451円・ワラウ460ptの条件と期限30日、1週間〜3週間でクリアした実例、広告の扱いを紹介。",
+  "os": [
+    "iOS"
+  ],
+  "researchDate": "2026-12-11",
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "goods-sorting-3d-guide.html",
+  "canonical": "https://poigamelab.com/goods-sorting-3d-guide.html",
+  "identity": {
+    "developer": "Guru Smart Holding Limited",
+    "appStoreId": "6499306806",
+    "androidPackage": null,
+    "advertiserOnOfferPage": "Guru Smart Holding Limited"
+  },
+  "offers": [
+    {
+      "site": "moppy",
+      "offerKey": "moppy:161012",
+      "kind": "single",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161012",
+      "os": null,
+      "currency": "P",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 600,
+      "temporaryIncrease": null,
+      "deadlineBase": "click_day",
+      "steps": [
+        {
+          "condition": "新規インストール後、レベル300クリアでポイント獲得",
+          "rewardPt": 600,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 600,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-11T03:13:06+00:00",
+      "sumIsNotPredictedEarnings": true
+    },
+    {
+      "site": "amefuri",
+      "offerKey": "amefuri:134199",
+      "kind": "single",
+      "url": "https://www.amefri.net/detail/id/134199",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 0.1,
+      "totalDisplayedPt": 4510,
+      "temporaryIncrease": {
+        "regularYen": 275,
+        "increasedYen": 451,
+        "until": null,
+        "endDateStated": false
+      },
+      "deadlineBase": "click_day",
+      "steps": [
+        {
+          "condition": "レベル300クリア",
+          "rewardPt": 4510,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 4510,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-11T03:13:11+00:00",
+      "sumIsNotPredictedEarnings": true
+    },
+    {
+      "site": "warau",
+      "offerKey": "warau:204474",
+      "kind": "single",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204474",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 460,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "レベル300クリア",
+          "rewardPt": 460,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 460,
+      "guaranteeApplicationDays": 50,
+      "verifiedAt": "2026-12-11T03:13:08+00:00",
+      "sumIsNotPredictedEarnings": true,
+      "pointId": "204474"
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "モッピー161012の案件ページにOSの記載がなく、対象OSは確認できていない",
+    "アメフリ134199は増額表示（通常275円→451円）で、増額の終了日はページに記載がない",
+    "Google Playのアプリは確認できておらずAndroidの条件は扱っていない。ワラウ196868は公開ページが表示できず根拠に使っていない",
+    "ワラウ口コミは投稿時期の案件条件で書かれており、当時の報酬額は今回と異なる可能性がある。モッピー・アメフリのページにはアプリIDや広告主の記載がなく、同定はワラウiOS案件の説明文とApp Store紹介文の一致による"
+  ]
+}

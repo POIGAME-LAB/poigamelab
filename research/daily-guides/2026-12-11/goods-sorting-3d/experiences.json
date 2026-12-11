@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "game": "グッズソーティング3D：マッチゲーム",
+  "updatedAt": "2026-12-11",
+  "title": "実際の到達ペース",
+  "intro": "独立した公開記録の個別実例です。平均や達成保証ではありません。",
+  "notice": "投稿時期の案件条件・ポイント額に差があります。日数は本人の記載どおりで、幅のある書き方の日数は推定していません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-11。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "completed",
+      "summary": "「1週間ちょっと」で達成",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル300クリア（本人記載は「1週間ちょっと」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204474"
+      ],
+      "sourceDetails": [
+        "そばとうどん（ワラウ口コミ・女性・30代）",
+        "2026-02-17",
+        "期限は30日という期間でしたが、1週間ちょっとで達成"
+      ],
+      "postedOn": "2026-02-17",
+      "checkedAt": "2026-12-11",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "暇を見つけて一気に進め、一度も開かない日もあった。行き詰まったら広告（約1分）を見たと記載。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "completed",
+      "summary": "「2週間ほど」でクリア",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル300クリア（本人記載は「2週間ほど」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204474"
+      ],
+      "sourceDetails": [
+        "かかか（ワラウ口コミ・女性・30代）",
+        "2026-02-23",
+        "2週間ほどでクリア"
+      ],
+      "postedOn": "2026-02-23",
+      "checkedAt": "2026-12-11",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "正確ではないが20時間くらいと記載。電池の減りと発熱が大きかったと記載。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "completed",
+      "summary": "「2〜3週間」で終了",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル300クリア（本人記載は「2〜3週間」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204474"
+      ],
+      "sourceDetails": [
+        "ハル（ワラウ口コミ・女性・40代）",
+        "2026-03-08",
+        "時間制限に注意"
+      ],
+      "postedOn": "2026-03-08",
+      "checkedAt": "2026-12-11",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ツール（アイテム）を使いながら何時間かまとめて遊んだと記載。評価は3点。"
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "completed",
+      "summary": "「1週間たたず」で終了",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル300クリア（本人記載は「1週間たたず」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204474"
+      ],
+      "sourceDetails": [
+        "あいのん（ワラウ口コミ・女性・40代）",
+        "2026-03-06",
+        "同じ絵柄を３つ揃えて消していくゲームです"
+      ],
+      "postedOn": "2026-03-06",
+      "checkedAt": "2026-12-11",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "出来ない日もあったと記載。"
+    },
+    {
+      "id": "E",
+      "label": "プレイヤーE",
+      "status": "completed",
+      "summary": "「大体2週間くらい」でクリア",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル300クリア（本人記載は「大体2週間くらい」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204474"
+      ],
+      "sourceDetails": [
+        "もよ（ワラウ口コミ・女性・40代）",
+        "2026-07-09",
+        "楽しくできました。"
+      ],
+      "postedOn": "2026-07-09",
+      "checkedAt": "2026-12-11",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "広告はあるが多くないと記載。"
+    }
+  ]
+}

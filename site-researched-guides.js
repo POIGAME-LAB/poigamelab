@@ -257,5 +257,12 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
     links: [
       { label: "レベル40・20日の攻略を読む →", href: "gourmet-journey-guide.html" }
     ]
+  },
+  "グッズソーティング3D：マッチゲーム": {
+    title: "グッズソーティング3D：マッチゲーム ポイ活攻略",
+    description: "モッピー・アメフリ・ワラウのレベル300クリア案件（期限30日）の条件と金額をサイト別に整理し、1週間〜3週間でクリアした実例、広告の扱い、反映の注意をまとめています。",
+    links: [
+      { label: "レベル300クリア攻略を読む →", href: "goods-sorting-3d-guide.html" }
+    ]
   }
 });

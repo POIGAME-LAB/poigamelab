@@ -1,0 +1,324 @@
+{
+  "schemaVersion": 2,
+  "slug": "goods-sorting-3d",
+  "site": "multi",
+  "sites": [
+    "amefuri",
+    "moppy",
+    "warau"
+  ],
+  "checkedAtJst": "2026-12-11T12:13:13+09:00",
+  "checks": [
+    {
+      "schemaVersion": 2,
+      "offerKey": "moppy:161012",
+      "site": "moppy",
+      "siteLabel": "モッピー",
+      "offerId": "161012",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161012",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "グッズソーティング3D：マッチゲーム（レベル300クリア）",
+      "gameName": "グッズソーティング3D：マッチゲーム",
+      "os": null,
+      "osSource": null,
+      "kind": "single",
+      "pointUnit": "P",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "新規インストール後、レベル300クリアでポイント獲得",
+      "deadlineDays": 30,
+      "deadlineBasis": "click",
+      "steps": [
+        {
+          "condition": "新規インストール後、レベル300クリアでポイント獲得",
+          "rewardPt": 600,
+          "rewardYen": 600,
+          "deadlineDays": 30
+        }
+      ],
+      "totalPt": 600,
+      "totalYen": 600,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "reviewCount": 0,
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-11T03:13:06+00:00",
+      "responseSha256": "169c3461f3c04ccb12bbe4d22388701c908cd07de3b2328e1700901a82d4b6c5"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "warau:204474",
+      "site": "warau",
+      "siteLabel": "ワラウ",
+      "offerId": "204474",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204474",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "グッズソーティング3D：マッチゲーム（レベル300クリア）でポイントを貯める",
+      "gameName": "グッズソーティング3D：マッチゲーム",
+      "os": "iOS",
+      "osSource": "page",
+      "kind": "single",
+      "pointUnit": "pt",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "レベル300クリア",
+      "deadlineDays": 30,
+      "deadlineBasis": "install",
+      "steps": [
+        {
+          "condition": "レベル300クリア",
+          "rewardPt": 460,
+          "rewardYen": 460
+        }
+      ],
+      "totalPt": 460,
+      "totalYen": 460,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "advertiser": null,
+      "reviewIndex": [
+        {
+          "name": "ろろ",
+          "attribute": "女性・50代",
+          "date": "2026-10-17",
+          "title": "クリアごとのCMは面倒だけどクチコミで短..."
+        },
+        {
+          "name": "藍",
+          "attribute": "女性・30代",
+          "date": "2026-10-16",
+          "title": "楽しいゲーム"
+        },
+        {
+          "name": "そばとうどん",
+          "attribute": "女性・30代",
+          "date": "2026-02-17",
+          "title": "期限は30日という期間でしたが、1週間ち..."
+        },
+        {
+          "name": "キッシュ",
+          "attribute": "男性・40代",
+          "date": "2026-02-13",
+          "title": "1ステージに掛かる時間は3〜5分程"
+        },
+        {
+          "name": "ハル",
+          "attribute": "女性・40代",
+          "date": "2026-03-08",
+          "title": "時間制限に注意"
+        },
+        {
+          "name": "かかか",
+          "attribute": "女性・30代",
+          "date": "2026-02-23",
+          "title": "2週間ほどでクリア。寝落ちて開きっぱなし..."
+        },
+        {
+          "name": "あいのん",
+          "attribute": "女性・40代",
+          "date": "2026-03-06",
+          "title": "同じ絵柄を３つ揃えて消していくゲームです..."
+        },
+        {
+          "name": "かなな",
+          "attribute": "女性・50代",
+          "date": "2026-07-17",
+          "title": "楽しく出来た！"
+        },
+        {
+          "name": "もよ",
+          "attribute": "女性・40代",
+          "date": "2026-07-09",
+          "title": "楽しくできました。"
+        },
+        {
+          "name": "ごいちんごりら",
+          "attribute": "女性・20代",
+          "date": "2026-05-29",
+          "title": "こういう類のパズルゲームが好きな方にはお..."
+        },
+        {
+          "name": "くれは",
+          "attribute": "女性・20代",
+          "date": "2026-04-29",
+          "title": "300レベル到達なのでコツコツ進めれたら..."
+        },
+        {
+          "name": "ゴーヤ",
+          "attribute": "女性・30代",
+          "date": "2026-04-13",
+          "title": "3つそろえる簡単なゲームです。時間はかか..."
+        },
+        {
+          "name": "猫です。",
+          "attribute": "女性・10代",
+          "date": "2026-03-23",
+          "title": "少し操作がしづらいかもしれない。"
+        },
+        {
+          "name": "ろろ",
+          "attribute": "女性・50代",
+          "date": "2026-10-17",
+          "title": "クリアごとのCMは面倒だけどクチコミで短..."
+        },
+        {
+          "name": "藍",
+          "attribute": "女性・30代",
+          "date": "2026-10-16",
+          "title": "楽しいゲーム"
+        },
+        {
+          "name": "かなな",
+          "attribute": "女性・50代",
+          "date": "2026-07-17",
+          "title": "楽しく出来た！"
+        },
+        {
+          "name": "もよ",
+          "attribute": "女性・40代",
+          "date": "2026-07-09",
+          "title": "楽しくできました。"
+        },
+        {
+          "name": "ごいちんごりら",
+          "attribute": "女性・20代",
+          "date": "2026-05-29",
+          "title": "こういう類のパズルゲームが好きな方にはお..."
+        },
+        {
+          "name": "くれは",
+          "attribute": "女性・20代",
+          "date": "2026-04-29",
+          "title": "300レベル到達なのでコツコツ進めれたら..."
+        },
+        {
+          "name": "ゴーヤ",
+          "attribute": "女性・30代",
+          "date": "2026-04-13",
+          "title": "3つそろえる簡単なゲームです。時間はかか..."
+        },
+        {
+          "name": "猫です。",
+          "attribute": "女性・10代",
+          "date": "2026-03-23",
+          "title": "少し操作がしづらいかもしれない。"
+        },
+        {
+          "name": "ハル",
+          "attribute": "女性・40代",
+          "date": "2026-03-08",
+          "title": "時間制限に注意"
+        },
+        {
+          "name": "あいのん",
+          "attribute": "女性・40代",
+          "date": "2026-03-06",
+          "title": "同じ絵柄を３つ揃えて消していくゲームです..."
+        }
+      ],
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動をしてください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "アプリ起動時に「Appにトラッキングしないように要求」をタップした",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証",
+        "アプリを起動→設定画面→フィードバックをタップ→メール作成画面に表示されるUID"
+      ],
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-11T03:13:08+00:00",
+      "responseSha256": "21586d90787cf5eaa2e3c30e5a6beba2446d2657541bb36c7994a21d81a5805a"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "amefuri:134199",
+      "site": "amefuri",
+      "siteLabel": "アメフリ",
+      "offerId": "134199",
+      "url": "https://www.amefri.net/detail/id/134199",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "グッズソーティング3D：マッチゲーム（レベル300クリア）（iOS）",
+      "gameName": "グッズソーティング3D：マッチゲーム",
+      "os": "iOS",
+      "osSource": "page",
+      "kind": "single",
+      "pointUnit": "pt",
+      "yenPerPoint": 0.1,
+      "rateVerified": true,
+      "conditionText": "レベル300クリア",
+      "deadlineDays": 30,
+      "deadlineBasis": "click",
+      "steps": [
+        {
+          "condition": "レベル300クリア",
+          "rewardPt": 4510,
+          "rewardYen": 451,
+          "deadlineDays": 30
+        }
+      ],
+      "totalPt": 4510,
+      "totalYen": 451,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": {
+        "regularYen": 275,
+        "increasedYen": 451,
+        "until": null,
+        "endDateStated": false
+      },
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-11T03:13:11+00:00",
+      "responseSha256": "745390955d155ef0e1be15b5eef5ce31693e2281eb6e091318da261fd96243ce"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "warau:196868",
+      "site": "warau",
+      "siteLabel": "ワラウ",
+      "offerId": "196868",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=196868",
+      "state": "not_viewable",
+      "live": false,
+      "unavailableReason": "page_not_viewable_publicly",
+      "title": "ポイ活ならワラウ - 初心者でも貯まりやすいポイントサイト",
+      "gameName": "ポイ活ならワラウ - 初心者でも貯まりやすいポイントサイト",
+      "os": null,
+      "osSource": null,
+      "kind": "unknown",
+      "pointUnit": "pt",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": null,
+      "deadlineDays": null,
+      "deadlineBasis": null,
+      "steps": [],
+      "totalPt": null,
+      "totalYen": null,
+      "stepSumMatchesTotal": false,
+      "temporaryIncrease": null,
+      "advertiser": null,
+      "reviewIndex": [],
+      "termNotes": [
+        "あんしん保証"
+      ],
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-11T03:13:13+00:00",
+      "responseSha256": "09a9f8b00c963b9a06407dfb8e15ce9a0d23b41085a7f34eda6905ab33bb8765"
+    }
+  ]
+}

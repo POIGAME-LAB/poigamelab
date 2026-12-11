@@ -1,0 +1,87 @@
+{
+ "schemaVersion": 1,
+ "checkedAt": "2026-12-11",
+ "sources": [
+  {
+   "id": "M1",
+   "title": "モッピー案件161012",
+   "url": "https://pc.moppy.jp/ad/detail.php?s_id=161012",
+   "type": "point_site",
+   "checkedAt": "2026-12-11",
+   "bodyConfirmed": true,
+   "claims": [
+    "単一条件：レベル300クリア、600P、クリック日から30日以内、増額表示なし。OSの記載なし"
+   ],
+   "retrieval": "direct_http_200",
+   "retrievedAt": "2026-12-11T03:13:06+00:00",
+   "responseSha256": "169c3461f3c04ccb12bbe4d22388701c908cd07de3b2328e1700901a82d4b6c5"
+  },
+  {
+   "id": "M2",
+   "title": "アメフリ iOS案件134199",
+   "url": "https://www.amefri.net/detail/id/134199",
+   "type": "point_site",
+   "checkedAt": "2026-12-11",
+   "bodyConfirmed": true,
+   "claims": [
+    "単一条件：レベル300クリア、4,510pt（10pt＝1円で451円）、クリック日から30日以内",
+    "通常275円から451円への増額表示（終了日の記載なし）"
+   ],
+   "retrieval": "direct_http_200",
+   "retrievedAt": "2026-12-11T03:13:11+00:00",
+   "responseSha256": "745390955d155ef0e1be15b5eef5ce31693e2281eb6e091318da261fd96243ce"
+  },
+  {
+   "id": "M3",
+   "title": "ワラウ iOS案件204474",
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204474",
+   "type": "point_site",
+   "checkedAt": "2026-12-11",
+   "bodyConfirmed": true,
+   "claims": [
+    "単一条件：レベル300クリア、460pt、インストール日から30日以内、増額なし",
+    "獲得対象外条件・あんしん保証（インストール日起算50日以内）・判定期間は条件達成後24時間以内。広告主Guru Smart Holding Limited"
+   ],
+   "retrieval": "direct_http_200",
+   "retrievedAt": "2026-12-11T03:13:08+00:00",
+   "responseSha256": "21586d90787cf5eaa2e3c30e5a6beba2446d2657541bb36c7994a21d81a5805a"
+  },
+  {
+   "id": "M4",
+   "title": "App Store グッズソーティング3D：マッチゲーム（Guru Smart Holding Limited）",
+   "url": "https://apps.apple.com/jp/app/id6499306806",
+   "type": "official",
+   "checkedAt": "2026-12-11",
+   "bodyConfirmed": true,
+   "claims": [
+    "アプリ名、デベロッパGuru Smart Holding Limited、アプリID 6499306806、アプリ内購入あり",
+    "3Dグッズのトリプルマッチ・ソートパズル。制限時間あり、約300種類のグッズ、ブースター"
+   ]
+  },
+  {
+   "id": "M5",
+   "title": "ワラウ案件ページの口コミ（複数投稿者）",
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204474",
+   "type": "player",
+   "checkedAt": "2026-12-11",
+   "bodyConfirmed": true,
+   "claims": [
+    "口コミ13件を確認。直近1年以内の投稿者5名を実例に採用"
+   ],
+   "retrieval": "direct_http_200",
+   "individualSourceDetailsRequired": true,
+   "reviewIndexFile": "research/daily-guides/2026-12-11/evidence/goods-sorting-3d-offers.json"
+  },
+  {
+   "id": "M6",
+   "title": "ワラウポイント換算",
+   "url": "https://www.warau.jp/help/qa/1475/",
+   "type": "official",
+   "checkedAt": "2026-12-11",
+   "bodyConfirmed": true,
+   "claims": [
+    "1pt＝1円"
+   ]
+  }
+ ]
+}
