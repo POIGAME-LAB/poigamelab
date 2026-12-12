@@ -377,6 +377,36 @@
       "difficulty": "高難度（ヘル70）",
       "overview": "難易度別のバトルを進めるゲーム。ポイ活ではワラウiOSに30日以内の段階報酬案件。",
       "tips": "報酬は後半に偏り、ノーマル2・6・10の合計は50円相当。購入条件は赤いダイヤの一括購入で、青いダイヤは対象外。"
+    },
+    {
+      "game": "Beads Out",
+      "guide": "beads-out-guide.html",
+      "addedDate": "2026-12-12",
+      "aliases": [
+        "Beads Out",
+        "Beads Out（StepUp）"
+      ],
+      "condition": "StepUp全12Step（レベル5〜2000クリアと課金Step・30日以内）",
+      "days": "レベル500まで9日の実例あり（断念例が多い）",
+      "difficulty": "時間がかかる（待ち時間が長い）",
+      "overview": "ベルトコンベアで流れるボールを色ごとの箱に仕分けるパズル。ワラウのAndroid案件で最大4,000pt。",
+      "tips": "レベル100〜120あたりから広告が入るとの口コミ。レベル130から2倍速にできると記載。"
+    },
+    {
+      "game": "ガーデンスケイプ(Gardenscapes)",
+      "guide": "gardenscapes-guide.html",
+      "addedDate": "2026-12-12",
+      "aliases": [
+        "ガーデンスケイプ(Gardenscapes)",
+        "ガーデンスケイプ",
+        "ガーデンスケイプ - Gardenscapes",
+        "Gardenscapes"
+      ],
+      "condition": "StepUp全16Step（レベル2〜5000到達と初回課金・90日以内）",
+      "days": "4日でLv190・2週間でLv700の実例あり",
+      "difficulty": "レベル50あたりから難しくなる",
+      "overview": "マッチ3パズルを解いて庭を修復するデザインゲーム。ワラウのAndroid案件で最大4,600pt。",
+      "tips": "チームやイベントでアイテムを補えると口コミに記載。強制広告はないとの記載。"
     }
   ]
 }

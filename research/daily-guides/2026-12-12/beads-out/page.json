@@ -1,0 +1,28 @@
+{
+  "heroStats": [
+    {
+      "label": "期限",
+      "value": "30日以内"
+    },
+    {
+      "label": "表示報酬",
+      "value": "最大4,000pt"
+    },
+    {
+      "label": "公開記録の到達",
+      "value": "Lv500まで9日（記録1件）"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（Android・205592）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205592"
+    }
+  ],
+  "contextLabel": "ワラウの現在の案件ページを見る →",
+  "related": [],
+  "registry": {
+    "label": "StepUp全12Stepの攻略を読む →",
+    "description": "ワラウAndroid案件（期限30日・最大4,000pt）の全12Stepと課金Stepを整理し、レベル500まで9日で進んだ実例と断念例、広告・待ち時間の扱いをまとめています。"
+  }
+}

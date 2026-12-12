@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "game": "ガーデンスケイプ(Gardenscapes)",
+  "aliases": [
+    "ガーデンスケイプ",
+    "ガーデンスケイプ - Gardenscapes",
+    "Gardenscapes"
+  ],
+  "slug": "gardenscapes",
+  "title": "ガーデンスケイプ ポイ活攻略｜90日・全16Stepとレベル200〜700の到達実例",
+  "seoTitle": "ガーデンスケイプ ポイ活攻略｜90日・全16Stepとレベル200〜700の到達実例",
+  "metaDescription": "ガーデンスケイプ（Playrix）のワラウStepUp案件を攻略。期限90日・全16Step・最大4,600ptの条件と、4日でLv190・2週間でLv700に届いた実例、広告と難易度を出典つきで紹介。",
+  "os": [
+    "Android"
+  ],
+  "researchDate": "2026-12-12",
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "gardenscapes-guide.html",
+  "canonical": "https://poigamelab.com/gardenscapes-guide.html",
+  "identity": {
+    "developer": "Playrix",
+    "appStoreId": null,
+    "androidPackage": "com.playrix.gardenscapes",
+    "advertiserOnOfferPage": "Playrix"
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "offerKey": "warau:206356",
+      "pointId": "206356",
+      "kind": "stepup",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206356",
+      "os": "Android",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 4600,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "レベル2に到達",
+          "rewardPt": 4,
+          "requiresPayment": false,
+          "deadlineDays": 90
+        },
+        {
+          "condition": "レベル10に到達",
+          "rewardPt": 4,
+          "requiresPayment": false,
+          "deadlineDays": 90
+        },
+        {
+          "condition": "レベル24に到達",
+          "rewardPt": 6,
+          "requiresPayment": false,
+          "deadlineDays": 90
+        },
+        {
+          "condition": "レベル50に到達",
+          "rewardPt": 7,
+          "requiresPayment": false,
+          "deadlineDays": 90
+        },
+        {
+          "condition": "レベル99に到達",
+          "rewardPt": 10,
+          "requiresPayment": false,
+          "deadlineDays": 90
+        },
+        {
+          "condition": "レベル125に到達",
+          "rewardPt": 10,
+          "requiresPayment": false,
+          "deadlineDays": 90
+        },
+        {
+          "condition": "レベル200に到達",
+          "rewardPt": 10,
+          "requiresPayment": false,
+          "deadlineDays": 90
+        },
+        {
+          "condition": "レベル350に到達",
+          "rewardPt": 14,
+          "requiresPayment": false,
+          "deadlineDays": 90
+        },
+        {
+          "condition": "レベル600に到達",
+          "rewardPt": 20,
+          "requiresPayment": false,
+          "deadlineDays": 90
+        },
+        {
+          "condition": "レベル700に到達",
+          "rewardPt": 35,
+          "requiresPayment": false,
+          "deadlineDays": 90
+        },
+        {
+          "condition": "レベル1500に到達",
+          "rewardPt": 80,
+          "requiresPayment": false,
+          "deadlineDays": 90
+        },
+        {
+          "condition": "レベル2250に到達",
+          "rewardPt": 290,
+          "requiresPayment": false,
+          "deadlineDays": 90
+        },
+        {
+          "condition": "レベル3000に到達",
+          "rewardPt": 550,
+          "requiresPayment": false,
+          "deadlineDays": 90
+        },
+        {
+          "condition": "レベル3500に到達",
+          "rewardPt": 1100,
+          "requiresPayment": false,
+          "deadlineDays": 90
+        },
+        {
+          "condition": "レベル5000に到達",
+          "rewardPt": 2200,
+          "requiresPayment": false,
+          "deadlineDays": 90
+        },
+        {
+          "condition": "初回課金",
+          "rewardPt": 260,
+          "requiresPayment": true,
+          "deadlineDays": 90
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 4340,
+      "guaranteeApplicationDays": 110,
+      "verifiedAt": "2026-12-12T03:16:49+00:00",
+      "sumIsNotPredictedEarnings": true
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "対象はワラウのAndroid案件（206356）のみ。iOS案件（207527・207528）は公開ページが表示できず根拠にしていない",
+    "App StoreのアプリIDは今回確認しておらず、iOSの条件は扱わない",
+    "初回課金Stepの購入金額は案件ページに記載がなく未確認",
+    "ワラウ口コミは投稿時期の案件条件で書かれており、当時の報酬額やStep構成は今回と異なる可能性がある",
+    "他のポイントサイトの案件は今回の調査で読める形で確認できていない"
+  ]
+}

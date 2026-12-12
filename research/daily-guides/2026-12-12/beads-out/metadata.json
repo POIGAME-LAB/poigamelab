@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "game": "Beads Out",
+  "aliases": [
+    "Beads Out",
+    "Beads Out（StepUp）",
+    "ビーズアウト"
+  ],
+  "slug": "beads-out",
+  "title": "Beads Out ポイ活攻略｜レベル500までの実例とStepUp全12Stepの進め方",
+  "seoTitle": "Beads Out ポイ活攻略｜レベル500までの実例とStepUp全12Stepの進め方",
+  "metaDescription": "Beads Out（VOODOO）のワラウStepUp案件を攻略。全12Stepと最大4,000pt、期限30日、レベル500まで9日で進んだ実例と断念例、広告・待ち時間の扱いを出典つきで紹介。",
+  "os": [
+    "Android"
+  ],
+  "researchDate": "2026-12-12",
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "beads-out-guide.html",
+  "canonical": "https://poigamelab.com/beads-out-guide.html",
+  "identity": {
+    "developer": "VOODOO",
+    "appStoreId": "6745879781",
+    "androidPackage": "com.gogames.sandsout",
+    "advertiserOnOfferPage": "VOODOO"
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "offerKey": "warau:205592",
+      "pointId": "205592",
+      "kind": "stepup",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205592",
+      "os": "Android",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 4000,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "レベル5クリア",
+          "rewardPt": 8,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル50クリア",
+          "rewardPt": 12,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル100クリア",
+          "rewardPt": 30,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル250クリア",
+          "rewardPt": 80,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル500クリア",
+          "rewardPt": 220,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル1000クリア",
+          "rewardPt": 470,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル1500クリア",
+          "rewardPt": 780,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル2000クリア",
+          "rewardPt": 1200,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "「広告を見ずにプレイ」以外の課金アイテムを初回購入",
+          "rewardPt": 140,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "「広告を見ずにプレイ」以外の課金アイテムを3回購入",
+          "rewardPt": 210,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "「広告を見ずにプレイ」以外の課金アイテムを5回購入",
+          "rewardPt": 350,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "「広告を見ずにプレイ」を購入",
+          "rewardPt": 500,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 2800,
+      "guaranteeApplicationDays": 50,
+      "verifiedAt": "2026-12-12T03:13:03+00:00",
+      "sumIsNotPredictedEarnings": true
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "対象はワラウのAndroid案件（205592）のみ。iOS案件は今回確認しておらず、条件を扱わない",
+    "課金Stepの購入金額は案件ページに記載がなく未確認",
+    "ワラウ口コミは投稿時期の案件条件で書かれており、当時の報酬額やStep構成は今回と異なる可能性がある",
+    "他のポイントサイトの案件は今回の調査で読める形で確認できていない"
+  ]
+}
