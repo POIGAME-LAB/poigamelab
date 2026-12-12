@@ -406,6 +406,15 @@
       "known_urls_by_source": {
         "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=205754&pl=pc_categoryService"]
       }
+    },
+    {
+      "game": "グッズソーティング3D：マッチゲーム",
+      "aliases": ["グッズソーティング3D：マッチゲーム", "グッズソーティング3D:マッチゲーム", "グッズソーティング3D"],
+      "known_urls_by_source": {
+        "amefuri": ["https://www.amefri.net/detail/id/134199"],
+        "moppy": ["https://pc.moppy.jp/ad/detail.php?s_id=161012"],
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=204474"]
+      }
     }
   ]
 }
