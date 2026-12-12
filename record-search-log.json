@@ -1,6 +1,15 @@
 {
   "schemaVersion": 1,
   "games": {
+    "3dtoysshadowmatch": {
+      "game": "3D Toys: Shadow Match",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "3D Toys: Shadow Match ポイ活 案件 達成"
+      ]
+    },
     "arrowawaytapmaze": {
       "game": "Arrow Away : Tap Maze",
       "lastSearchedAt": "2026-12-11",
@@ -46,6 +55,15 @@
         "Block Puzzle - Gems Adventure ポイ活 達成"
       ]
     },
+    "bulldozermaster": {
+      "game": "Bulldozer Master",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Bulldozer Master ポイ活 案件 達成"
+      ]
+    },
     "catdropcuteslidematch": {
       "game": "Cat Drop: Cute Slide & Match",
       "lastSearchedAt": "2026-12-11",
@@ -53,6 +71,51 @@
       "independentPlayers": 0,
       "queries": [
         "Cat Drop: Cute Slide & Match ポイ活 達成"
+      ]
+    },
+    "catgardenmerge": {
+      "game": "Cat Garden Merge",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Cat Garden Merge ポイ活 案件 達成"
+      ]
+    },
+    "colorbustrip": {
+      "game": "Color Bus Trip",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Color Bus Trip ポイ活 案件 達成"
+      ]
+    },
+    "colorsing": {
+      "game": "ColorSing",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "ColorSing ポイ活 案件 達成"
+      ]
+    },
+    "doublenumbermerging": {
+      "game": "Double Number Merging",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Double Number Merging ポイ活 案件 達成"
+      ]
+    },
+    "dragondown": {
+      "game": "Dragon Down",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Dragon Down ポイ活 案件 達成"
       ]
     },
     "drawbridgepuzzlegame": {
@@ -73,6 +136,15 @@
         "GiGO ONLINE CRANE ギゴクレ ポイ活 達成"
       ]
     },
+    "goodsfactorysortingmatch": {
+      "game": "Goods Factory Sorting-Match",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Goods Factory Sorting-Match ポイ活 案件 達成"
+      ]
+    },
     "goodsmakeovershelftycoon": {
       "game": "Goods Makeover: Shelf Tycoon",
       "lastSearchedAt": "2026-12-11",
@@ -82,6 +154,15 @@
         "Goods Makeover: Shelf Tycoon ポイ活 達成"
       ]
     },
+    "hamdokuハムスタのナンプレロジックパズル": {
+      "game": "Hamdoku:ハムスターのナンプレ・ロジックパズル",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Hamdoku:ハムスターのナンプレ・ロジックパズル ポイ活 案件 達成"
+      ]
+    },
     "heroessurvivalbattle": {
       "game": "Heroes Survival Battle",
       "lastSearchedAt": "2026-12-11",
@@ -89,6 +170,15 @@
       "independentPlayers": 0,
       "queries": [
         "Heroes Survival Battle ポイ活 達成"
+      ]
+    },
+    "hexaescapetapcolorslide": {
+      "game": "Hexa Escape: Tap Color slide",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Hexa Escape: Tap Color slide ポイ活 案件 達成"
       ]
     },
     "hexagardenstack": {
@@ -109,6 +199,15 @@
         "IRIAM ポイ活 案件 達成"
       ]
     },
+    "lineジグソパズル": {
+      "game": "LINE:ジグソーパズル",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "LINE:ジグソーパズル ポイ活 案件 達成"
+      ]
+    },
     "lineナンプレ": {
       "game": "LINE:ナンプレ",
       "lastSearchedAt": "2026-12-11",
@@ -116,6 +215,24 @@
       "independentPlayers": 0,
       "queries": [
         "LINE:ナンプレ ポイ活 達成"
+      ]
+    },
+    "loopsort": {
+      "game": "Loop Sort",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Loop Sort ポイ活 案件 達成"
+      ]
+    },
+    "luckrockオンラインクレンゲムラックロック": {
+      "game": "LUCK ROCK オンラインクレーンゲーム（ラックロック）",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "LUCK ROCK オンラインクレーンゲーム（ラックロック） ポイ活 案件 達成"
       ]
     },
     "mergedreamhome": {
@@ -145,6 +262,60 @@
         "Police Rush ポイ活 達成"
       ]
     },
+    "riseofkingdoms―万国覚醒―": {
+      "game": "Rise of Kingdoms ―万国覚醒―",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Rise of Kingdoms ―万国覚醒― ポイ活 案件 達成"
+      ]
+    },
+    "screwoutfactorypuzzle": {
+      "game": "Screw Out Factory Puzzle",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Screw Out Factory Puzzle ポイ活 案件 達成"
+      ]
+    },
+    "snakeawaycasualpuzzle": {
+      "game": "Snake Away: Casual Puzzle",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Snake Away: Casual Puzzle ポイ活 案件 達成"
+      ]
+    },
+    "sortdashenchanted": {
+      "game": "Sort Dash: Enchanted",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Sort Dash: Enchanted ポイ活 案件 達成"
+      ]
+    },
+    "survivaldefensezombie": {
+      "game": "Survival Defense:Zombie",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Survival Defense:Zombie ポイ活 案件 達成"
+      ]
+    },
+    "sushispintriplematch": {
+      "game": "Sushi Spin: Triple Match",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Sushi Spin: Triple Match ポイ活 案件 達成"
+      ]
+    },
     "tiktok": {
       "game": "TikTok",
       "lastSearchedAt": "2026-12-11",
@@ -163,6 +334,33 @@
         "Water Sort Puzzle - ソートパズルゲーム ポイ活 達成"
       ]
     },
+    "wormsincoming": {
+      "game": "Worms Incoming",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Worms Incoming ポイ活 案件 達成"
+      ]
+    },
+    "yarnfever毛糸を外すパズルゲム": {
+      "game": "Yarn Fever! 毛糸を外すパズルゲーム",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Yarn Fever! 毛糸を外すパズルゲーム ポイ活 案件 達成"
+      ]
+    },
+    "ぼくとネコ": {
+      "game": "ぼくとネコ",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "ぼくとネコ ポイ活 案件 達成"
+      ]
+    },
     "イケメンヴィラン": {
       "game": "イケメンヴィラン",
       "lastSearchedAt": "2026-12-11",
@@ -170,6 +368,15 @@
       "independentPlayers": 0,
       "queries": [
         "イケメンヴィラン ポイ活 達成"
+      ]
+    },
+    "イケメン戦国時をかける恋永縁": {
+      "game": "イケメン戦国 時をかける恋-永縁-",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "イケメン戦国 時をかける恋-永縁- ポイ活 案件 達成"
       ]
     },
     "イケメン王子": {
@@ -181,6 +388,24 @@
         "イケメン王子 ポイ活 達成"
       ]
     },
+    "オリパならポケパ365オンラインオリパポケカ": {
+      "game": "オリパならポケパ365 オンラインオリパ・ポケカ",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "オリパならポケパ365 オンラインオリパ・ポケカ ポイ活 案件 達成"
+      ]
+    },
+    "オリパワントレカのオリパ": {
+      "game": "オリパワン -トレカのオリパ-",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "オリパワン -トレカのオリパ- ポイ活 案件 達成"
+      ]
+    },
     "カプコンネットキャッチャカプとれ": {
       "game": "カプコンネットキャッチャー カプとれ",
       "lastSearchedAt": "2026-12-11",
@@ -190,6 +415,15 @@
         "カプコンネットキャッチャー カプとれ ポイ活 達成"
       ]
     },
+    "キャットポップンマッチ": {
+      "game": "キャットポップンマッチ",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "キャットポップンマッチ ポイ活 案件 達成"
+      ]
+    },
     "クラウドキャッチャ": {
       "game": "クラウドキャッチャー",
       "lastSearchedAt": "2026-12-11",
@@ -197,6 +431,15 @@
       "independentPlayers": 0,
       "queries": [
         "クラウドキャッチャー ポイ活 達成"
+      ]
+    },
+    "クラシックソリティア": {
+      "game": "クラシックソリティア",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "クラシックソリティア ポイ活 案件 達成"
       ]
     },
     "グッズソティング3dマッチゲム": {
@@ -215,6 +458,33 @@
       "independentPlayers": 0,
       "queries": [
         "ゴシップハーバー:マージ & ストーリー ポイ活 達成"
+      ]
+    },
+    "ゴルデンホイヤ": {
+      "game": "ゴールデンホイヤー",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "ゴールデンホイヤー ポイ活 案件 達成"
+      ]
+    },
+    "サバイバルアイランド――放置型ストラテジゲム凍てつく島の船lv9到達": {
+      "game": "サバイバルアイランド――放置型ストラテジーゲーム（凍てつく島の船LV.9到達）",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "サバイバルアイランド――放置型ストラテジーゲーム（凍てつく島の船LV.9到達） ポイ活 案件 達成"
+      ]
+    },
+    "スパラッキカジノ": {
+      "game": "スーパーラッキーカジノ",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "スーパーラッキーカジノ ポイ活 案件 達成"
       ]
     },
     "タイルマッチ3dトリプルマスタ": {
@@ -271,6 +541,24 @@
         "パズル＆カオス ポイ活 達成 日数"
       ]
     },
+    "フェイトウォ": {
+      "game": "フェイトウォー",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "フェイトウォー ポイ活 案件 達成"
+      ]
+    },
+    "ブレドウォ三国": {
+      "game": "ブレードウォー三国",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "ブレードウォー三国 ポイ活 案件 達成"
+      ]
+    },
     "ペタペタペンギン団": {
       "game": "ペタペタペンギン団",
       "lastSearchedAt": "2026-12-11",
@@ -278,6 +566,24 @@
       "independentPlayers": 0,
       "queries": [
         "ペタペタペンギン団 ポイ活 達成"
+      ]
+    },
+    "マイナファイタズ": {
+      "game": "マイナーファイターズ!",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 1,
+      "independentPlayers": 1,
+      "queries": [
+        "マイナーファイターズ! ポイ活 案件 達成"
+      ]
+    },
+    "マジンアイランド9つ目の島クリア": {
+      "game": "マジンアイランド（9つ目の島クリア）",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "マジンアイランド（9つ目の島クリア） ポイ活 案件 達成"
       ]
     },
     "モリオンライン": {
@@ -296,6 +602,24 @@
       "independentPlayers": 2,
       "queries": [
         "ラズベリーマッシュ ポイ活 達成"
+      ]
+    },
+    "リヴリアイランド": {
+      "game": "リヴリーアイランド",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 1,
+      "independentPlayers": 1,
+      "queries": [
+        "リヴリーアイランド ポイ活 案件 達成"
+      ]
+    },
+    "ロイヤルマッチ": {
+      "game": "ロイヤルマッチ",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "ロイヤルマッチ ポイ活 案件 達成"
       ]
     },
     "信長の野望真戦": {
@@ -343,6 +667,15 @@
         "商人サーガ 「魔王城でお店開けって言われた」 ポイ活 達成 日数"
       ]
     },
+    "商人サガ魔王城でお店開けって言われたフロア550階クリア": {
+      "game": "商人サーガ 「魔王城でお店開けって言われた」（フロア550階クリア）",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "商人サーガ 「魔王城でお店開けって言われた」（フロア550階クリア） ポイ活 案件 達成"
+      ]
+    },
     "実りの地": {
       "game": "実りの地",
       "lastSearchedAt": "2026-12-11",
@@ -359,6 +692,33 @@
       "independentPlayers": 0,
       "queries": [
         "捨て猫レスキュー ポイ活 達成"
+      ]
+    },
+    "石垣職人": {
+      "game": "石垣職人",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "石垣職人 ポイ活 案件 達成"
+      ]
+    },
+    "間違い探し見つけてスポット": {
+      "game": "間違い探し-見つけてスポット",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "間違い探し-見つけてスポット ポイ活 案件 達成"
+      ]
+    },
+    "鬼たおし": {
+      "game": "鬼たおし",
+      "lastSearchedAt": "2026-12-12",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "鬼たおし ポイ活 案件 達成"
       ]
     }
   }
