@@ -2,148 +2,148 @@
   "schemaVersion": 1,
   "offers": {
     "hapitas:pathid:101349": {
-      "runs": 66,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 67,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "hapitas:pathid:101444": {
-      "runs": 49,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 50,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "hapitas:pathid:101445": {
-      "runs": 49,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 50,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "hapitas:pathid:101453": {
-      "runs": 66,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 67,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "hapitas:pathid:101454": {
-      "runs": 66,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 67,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "hapitas:pathid:102450": {
-      "runs": 58,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 59,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "hapitas:pathid:102451": {
-      "runs": 58,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 59,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "hapitas:pathid:99850": {
-      "runs": 66,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 67,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "moppy:url:https://pc.moppy.jp/timeerror.php": {
-      "runs": 20,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 21,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:162175": {
-      "runs": 14,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 15,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:162176": {
-      "runs": 14,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 15,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:165635": {
-      "runs": 20,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 21,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:165831": {
-      "runs": 20,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 21,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:166847": {
-      "runs": 14,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 15,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:166848": {
-      "runs": 14,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 15,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:173172": {
-      "runs": 17,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 18,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:173173": {
-      "runs": 17,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 18,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:174134": {
-      "runs": 20,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 21,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:174135": {
-      "runs": 20,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 21,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:176382": {
-      "runs": 20,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 21,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:176389": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:176390": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:176415": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:177108": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:177327": {
-      "runs": 60,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 61,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:177443": {
-      "runs": 60,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 61,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:177468": {
-      "runs": 43,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 44,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:177469": {
-      "runs": 50,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 51,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:177497": {
-      "runs": 60,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 61,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:177498": {
-      "runs": 60,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 61,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:177971": {
-      "runs": 60,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 61,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:180323": {
-      "runs": 60,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 61,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:186232": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:188016": {
       "runs": 27,
       "lastUnavailableAt": "2026-11-29T22:42:54+00:00"
     },
     "warau:point_id:189491": {
-      "runs": 20,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 21,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:189551": {
-      "runs": 20,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 21,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:191400": {
       "runs": 41,
@@ -158,8 +158,8 @@
       "lastUnavailableAt": "2026-11-25T00:50:25+00:00"
     },
     "warau:point_id:197674": {
-      "runs": 42,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 43,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:198094": {
       "runs": 16,
@@ -170,80 +170,80 @@
       "lastUnavailableAt": "2026-12-10T06:17:41+00:00"
     },
     "warau:point_id:198180": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:198181": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:198413": {
-      "runs": 6,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 7,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:198415": {
-      "runs": 6,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 7,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:199792": {
-      "runs": 20,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 21,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:199793": {
-      "runs": 20,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 21,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:199880": {
-      "runs": 60,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 61,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:199881": {
-      "runs": 60,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 61,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:201085": {
       "runs": 2,
       "lastUnavailableAt": "2026-10-02T20:47:52+00:00"
     },
     "warau:point_id:201563": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:201645": {
       "runs": 2,
       "lastUnavailableAt": "2026-10-02T20:47:52+00:00"
     },
     "warau:point_id:201666": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:201739": {
-      "runs": 6,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 7,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:201740": {
-      "runs": 6,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 7,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:201864": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:201865": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:202183": {
       "runs": 41,
       "lastUnavailableAt": "2026-11-25T00:50:25+00:00"
     },
     "warau:point_id:204287": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:204288": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:204346": {
       "runs": 2,
@@ -254,28 +254,28 @@
       "lastUnavailableAt": "2026-10-02T20:47:52+00:00"
     },
     "warau:point_id:204643": {
-      "runs": 60,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 61,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:204645": {
-      "runs": 60,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 61,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:204941": {
-      "runs": 6,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 7,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:204942": {
-      "runs": 6,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 7,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:204983": {
-      "runs": 60,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 61,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:204984": {
-      "runs": 60,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 61,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:205042": {
       "runs": 47,
@@ -286,32 +286,32 @@
       "lastUnavailableAt": "2026-12-03T18:16:47+00:00"
     },
     "warau:point_id:205071": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:205176": {
       "runs": 2,
       "lastUnavailableAt": "2026-10-02T20:47:52+00:00"
     },
     "warau:point_id:205258": {
-      "runs": 20,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 21,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:205259": {
-      "runs": 20,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 21,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:205361": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:205482": {
-      "runs": 60,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 61,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:205483": {
-      "runs": 60,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 61,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:205484": {
       "runs": 2,
@@ -322,96 +322,96 @@
       "lastUnavailableAt": "2026-10-02T20:47:52+00:00"
     },
     "warau:point_id:205557": {
-      "runs": 60,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 61,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:205731": {
-      "runs": 6,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 7,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:205732": {
-      "runs": 6,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 7,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:205760": {
-      "runs": 60,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 61,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:205761": {
-      "runs": 60,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 61,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:205816": {
-      "runs": 6,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 7,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:205817": {
-      "runs": 6,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 7,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:205975": {
-      "runs": 60,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 61,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:206035": {
-      "runs": 60,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 61,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:206085": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:206086": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:206141": {
-      "runs": 60,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 61,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:206142": {
-      "runs": 60,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 61,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:206151": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:206152": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:206155": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:206156": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:206352": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:206353": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:206376": {
-      "runs": 6,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 7,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:206377": {
-      "runs": 6,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 7,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:206425": {
-      "runs": 60,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 61,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:206460": {
-      "runs": 60,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 61,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:206461": {
       "runs": 11,
@@ -422,24 +422,24 @@
       "lastUnavailableAt": "2026-10-28T21:09:03+00:00"
     },
     "warau:point_id:206488": {
-      "runs": 60,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 61,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:206500": {
-      "runs": 60,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 61,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:206501": {
-      "runs": 60,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 61,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:206522": {
-      "runs": 20,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 21,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:206523": {
-      "runs": 20,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 21,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:206609": {
       "runs": 3,
@@ -450,36 +450,36 @@
       "lastUnavailableAt": "2026-10-31T20:01:49+00:00"
     },
     "warau:point_id:206615": {
-      "runs": 53,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 54,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:206616": {
-      "runs": 53,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 54,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:206635": {
-      "runs": 6,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 7,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:206873": {
-      "runs": 60,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 61,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:206910": {
-      "runs": 60,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 61,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:206912": {
-      "runs": 60,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 61,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:206915": {
-      "runs": 60,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 61,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:207035": {
-      "runs": 51,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 52,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:207049": {
       "runs": 3,
@@ -490,32 +490,32 @@
       "lastUnavailableAt": "2026-12-11T08:06:14+00:00"
     },
     "warau:point_id:207177": {
-      "runs": 6,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 7,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:207356": {
-      "runs": 51,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 52,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:207396": {
-      "runs": 6,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 7,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:207397": {
-      "runs": 6,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 7,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:207406": {
       "runs": 3,
       "lastUnavailableAt": "2026-10-19T21:07:41+00:00"
     },
     "warau:point_id:207466": {
-      "runs": 6,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 7,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:207467": {
-      "runs": 6,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 7,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:207637": {
       "runs": 3,
@@ -538,40 +538,40 @@
       "lastUnavailableAt": "2026-10-31T20:01:49+00:00"
     },
     "warau:point_id:207913": {
-      "runs": 58,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 59,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:207914": {
-      "runs": 58,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 59,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:207970": {
       "runs": 25,
       "lastUnavailableAt": "2026-11-11T22:45:11+00:00"
     },
     "warau:point_id:208005": {
-      "runs": 3,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 4,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:208006": {
       "runs": 3,
       "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
     },
     "warau:point_id:208011": {
-      "runs": 18,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 19,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:208012": {
-      "runs": 18,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 19,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:208076": {
-      "runs": 6,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 7,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:208077": {
-      "runs": 6,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 7,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:208129": {
       "runs": 3,
@@ -590,20 +590,20 @@
       "lastUnavailableAt": "2026-10-28T21:09:03+00:00"
     },
     "warau:point_id:208419": {
-      "runs": 45,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 46,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:208420": {
-      "runs": 45,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 46,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:208435": {
-      "runs": 6,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 7,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:208436": {
-      "runs": 6,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 7,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:208446": {
       "runs": 3,
@@ -614,12 +614,12 @@
       "lastUnavailableAt": "2026-11-03T21:49:22+00:00"
     },
     "warau:point_id:208512": {
-      "runs": 17,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 18,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:208513": {
-      "runs": 17,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 18,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:208516": {
       "runs": 22,
@@ -630,12 +630,12 @@
       "lastUnavailableAt": "2026-12-03T18:16:47+00:00"
     },
     "warau:point_id:208519": {
-      "runs": 17,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 18,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:208520": {
-      "runs": 17,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 18,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:208522": {
       "runs": 3,
@@ -654,12 +654,12 @@
       "lastUnavailableAt": "2026-12-09T15:31:43+00:00"
     },
     "warau:point_id:208705": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:208706": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:208764": {
       "runs": 21,
@@ -670,28 +670,28 @@
       "lastUnavailableAt": "2026-11-25T00:50:25+00:00"
     },
     "warau:point_id:208905": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:208906": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:208911": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:208912": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:208986": {
-      "runs": 14,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 15,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:208988": {
-      "runs": 14,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 15,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:208997": {
       "runs": 3,
@@ -714,20 +714,20 @@
       "lastUnavailableAt": "2026-12-11T08:06:14+00:00"
     },
     "warau:point_id:209181": {
-      "runs": 6,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 7,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:209182": {
-      "runs": 6,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 7,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:209212": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:209263": {
-      "runs": 29,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 30,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:209359": {
       "runs": 16,
@@ -742,16 +742,16 @@
       "lastUnavailableAt": "2026-12-06T22:48:47+00:00"
     },
     "warau:point_id:209374": {
-      "runs": 1,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 2,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:209434": {
       "runs": 17,
       "lastUnavailableAt": "2026-12-10T15:21:35+00:00"
     },
     "warau:point_id:209574": {
-      "runs": 19,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 20,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:209577": {
       "runs": 1,
@@ -762,16 +762,16 @@
       "lastUnavailableAt": "2026-11-29T22:42:54+00:00"
     },
     "warau:point_id:209806": {
-      "runs": 6,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 7,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:209807": {
-      "runs": 6,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 7,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:210005": {
-      "runs": 1,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 2,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:210035": {
       "runs": 5,
@@ -782,28 +782,28 @@
       "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
     },
     "warau:point_id:210112": {
-      "runs": 1,
-      "lastUnavailableAt": "2026-12-11T08:06:14+00:00"
+      "runs": 2,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:210171": {
-      "runs": 3,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 4,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:210184": {
-      "runs": 3,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 4,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:210185": {
-      "runs": 3,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 4,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:210190": {
-      "runs": 3,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 4,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     },
     "warau:point_id:210247": {
-      "runs": 1,
-      "lastUnavailableAt": "2026-12-11T16:21:43+00:00"
+      "runs": 2,
+      "lastUnavailableAt": "2026-12-12T08:15:18+00:00"
     }
   }
 }
