@@ -10,7 +10,7 @@
     {
       "id": "A",
       "label": "プレイヤーA",
-      "status": "stopped",
+      "status": "retired",
       "summary": "Lv500まで9日目で到達し断念",
       "milestones": [
         {
@@ -46,7 +46,7 @@
     {
       "id": "B",
       "label": "プレイヤーB",
-      "status": "stopped",
+      "status": "in_progress",
       "summary": "2週間目でレベル500超え、1000までは続ける予定",
       "milestones": [
         {
@@ -74,7 +74,7 @@
     {
       "id": "C",
       "label": "プレイヤーC",
-      "status": "stopped",
+      "status": "retired",
       "summary": "レベル600まで進んで断念",
       "milestones": [
         {
@@ -102,7 +102,7 @@
     {
       "id": "D",
       "label": "プレイヤーD",
-      "status": "stopped",
+      "status": "retired",
       "summary": "レベル500で断念",
       "milestones": [
         {
@@ -130,7 +130,7 @@
     {
       "id": "E",
       "label": "プレイヤーE",
-      "status": "stopped",
+      "status": "retired",
       "summary": "レベル250まで（「1ヶ月くらいかな？」）で離脱",
       "milestones": [
         {
@@ -158,7 +158,7 @@
     {
       "id": "F",
       "label": "プレイヤーF",
-      "status": "stopped",
+      "status": "retired",
       "summary": "レベル330ごろまでで離脱",
       "milestones": [
         {
