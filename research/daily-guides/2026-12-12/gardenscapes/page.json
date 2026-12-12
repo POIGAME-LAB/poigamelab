@@ -1,0 +1,28 @@
+{
+  "heroStats": [
+    {
+      "label": "期限",
+      "value": "90日以内"
+    },
+    {
+      "label": "表示報酬",
+      "value": "最大4,600pt"
+    },
+    {
+      "label": "公開記録の到達",
+      "value": "2週間でLv700"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（Android・206356）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206356"
+    }
+  ],
+  "contextLabel": "ワラウの現在の案件ページを見る →",
+  "related": [],
+  "registry": {
+    "label": "全16Stepの攻略を読む →",
+    "description": "ワラウAndroid案件（期限90日・最大4,600pt）の全16Stepと初回課金Stepを整理し、4日でレベル190・2週間でレベル700に届いた実例と、難易度・広告の扱いをまとめています。"
+  }
+}

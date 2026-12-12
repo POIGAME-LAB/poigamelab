@@ -74,6 +74,8 @@ ROOT_FILES = (
     "sand-loop-guide.html",
     "wood-block-jam-guide.html",
     "gourmet-journey-guide.html",
+    "beads-out-guide.html",
+    "gardenscapes-guide.html",
     "data-status.html",
     "new-game-status.html",
     "existing-game-status.html",
