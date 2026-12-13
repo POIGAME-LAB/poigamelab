@@ -1,0 +1,480 @@
+{
+  "schemaVersion": 1,
+  "productionDate": "2026-12-13",
+  "status": "ok",
+  "cooldownDays": 14,
+  "skippedWithinCooldown": 78,
+  "games": [
+    {
+      "game": "ベガス クレイズ カジノ",
+      "score": 8.0,
+      "sources": [
+        "coincome",
+        "kurashiru_reward",
+        "mikoshi",
+        "moppy",
+        "warau"
+      ],
+      "kindHints": [
+        "stepup"
+      ],
+      "previouslyHeld": {
+        "date": "2026-11-05",
+        "reason": "ワラウ207700・205175は公開ページが表示不可（ログイン外から全Step未確認）。10/31保留理由（365日以内の独立した到達記録不足）を解消する新しい記録も未確認。"
+      }
+    },
+    {
+      "game": "ソウルシフト RE:BORN",
+      "score": 7.94,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [
+        "stepup"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Sort Dash - Match Color Puzzle",
+      "score": 7.93,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Paint Loop",
+      "score": 7.92,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Splash Sort: Tub Tidy 3D",
+      "score": 7.91,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Catclave: Sudoku Cat Puzzle",
+      "score": 7.91,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Arkcraft",
+      "score": 7.9,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "メジェ教団 - 放置ゲーム",
+      "score": 7.87,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Sweet Impact - Match 3 Game",
+      "score": 7.86,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Sand Sorting Challenge",
+      "score": 7.84,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Path of Mystic Beasts",
+      "score": 7.82,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Color Sort Water Purrfect Puzz",
+      "score": 7.82,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Rise of Chicks - 雛の立ち上がり",
+      "score": 7.78,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Real War: Not Fake",
+      "score": 7.73,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "moppy"
+      ],
+      "kindHints": [
+        "stepup"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "GameTalkTalk",
+      "score": 7.73,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "moppy"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": {
+        "date": "2026-11-30",
+        "reason": "モッピー162373は読めるが口コミ0件。案件集合型のサービスの色が強く（アプリ内の別案件に参加する条件）、単体ゲームの攻略対象として不適。"
+      }
+    },
+    {
+      "game": "信長の野望 真戦（部将lv7）",
+      "score": 7.72,
+      "sources": [
+        "kurashiru_reward",
+        "moppy",
+        "trima"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Yarnation",
+      "score": 7.72,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "メジェ教団",
+      "score": 7.71,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "信長の野望 真戦（シーズン1で役職部将lv7に到達）",
+      "score": 7.7,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "駅メモ！- ステーションメモリーズ！",
+      "score": 7.69,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "喧嘩の花道",
+      "score": 7.69,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "mikoshi"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Earth Inc.",
+      "score": 7.68,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Cozy Tiles: Match & Journey",
+      "score": 7.67,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "間違い探し 江戸時代の文化 -浮世絵で脳トレ-",
+      "score": 7.66,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "ナンプレ - クラシック数字パズル",
+      "score": 7.66,
+      "sources": [
+        "amefuri",
+        "moppy"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": {
+        "date": "2026-11-30",
+        "reason": "モッピー160540は読めるが口コミ0件。クラシルナンプレなど別アプリの案件が混在し、個人記録もなし。"
+      }
+    },
+    {
+      "game": "バス クレイズ - 渋滞パズル",
+      "score": 7.65,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "派遣モンスター",
+      "score": 7.62,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "trima",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "勇者なんてお断り！",
+      "score": 7.59,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "trima"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "触ったら少女に 指一本で救世する少年の話",
+      "score": 7.59,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "trima"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Voxel Blast Jam",
+      "score": 7.59,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Onet Master: Tile Match Puzzle",
+      "score": 7.58,
+      "sources": [
+        "kurashiru_reward",
+        "moppy"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": {
+        "date": "2026-11-22",
+        "reason": "Web検索で独立2人以上・実例3件以上・365日以内の到達記録を確認できず（見つかったのはポイントサイトの案件ページ・攻略記事のみ）。基準は緩めず保留。名前の似た別アプリ（Onet Master: Puzzle & Art）の記録と混同しない"
+      }
+    },
+    {
+      "game": "Card Match",
+      "score": 7.57,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Alice's Mergeland",
+      "score": 7.56,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Car Sort: Color Puzzle",
+      "score": 7.55,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Survivor Camp Z: Idle Tycoon",
+      "score": 7.54,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "ruler match-tile puzzle",
+      "score": 7.54,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Smash Grid",
+      "score": 7.54,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "The Tower",
+      "score": 7.52,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "オリくじ 超還元トレカのオリパ・オンラインオリパ",
+      "score": 7.51,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "moppy",
+        "warau"
+      ],
+      "kindHints": [
+        "stepup"
+      ],
+      "previouslyHeld": {
+        "date": "2026-11-30",
+        "reason": "オンラインオリパのサービスで、条件は会員登録・初回課金・カード発送で、単体ゲームの攻略対象ではない。"
+      }
+    },
+    {
+      "game": "Box Away: Collect & Sort 3D",
+      "score": 7.49,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "game": "ハチミツコレクション",
+  "updatedAt": "2026-12-13",
+  "title": "実際の到達ペース",
+  "intro": "独立した公開記録の個別実例です。平均や達成保証ではありません。",
+  "notice": "投稿時期の案件条件・ポイント額に差があります。日数は本人の記載どおりで、幅のある書き方の日数は推定していません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-13。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "completed",
+      "summary": "7日で31周到達",
+      "milestones": [
+        {
+          "day": 7,
+          "label": "31周到達（本人記載は「7日目に31周到達」）"
+        }
+      ],
+      "sources": [
+        "https://ainopoikatu.hatenablog.com/entry/20231117/1700146800"
+      ],
+      "sourceDetails": [
+        "ainopoikatu（ブログ）",
+        "2023-11-17",
+        "1日目の0周目から7日目に31周到達"
+      ],
+      "postedOn": "2023-11-17",
+      "checkedAt": "2026-12-13",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "広告視聴とゲーム内通貨での購入あり。実際のお金での課金の記載はなし。1年超の記録で、本人が達成した条件は今日の案件条件と同じ。",
+      "recordCondition": "お花畑のリセット数31回(周回数31)到達",
+      "conditionUnchanged": true
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "completed",
+      "summary": "3日（総プレイ約9時間）で周回数31",
+      "milestones": [
+        {
+          "day": 3,
+          "label": "周回数31（本人記載は「3日」）"
+        }
+      ],
+      "sources": [
+        "https://random-gameskki.com/poikatsu-honeycollection/"
+      ],
+      "sourceDetails": [
+        "random-gameskki（ブログ）",
+        "2023-11-17",
+        "3日（総プレイ約9時間）"
+      ],
+      "postedOn": "2023-11-17",
+      "checkedAt": "2026-12-13",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "総プレイ時間は本人記載で約9時間。周を重ねるほど所要時間は短くなったと記載。課金の記載なし。1年超の記録。",
+      "recordCondition": "周回数31",
+      "conditionUnchanged": true
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "completed",
+      "summary": "16日で周回数31を達成",
+      "milestones": [
+        {
+          "day": 16,
+          "label": "周回数31（本人記載は「16日」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=169673"
+      ],
+      "sourceDetails": [
+        "Ｍ．（ワラウ口コミ・女性・40代）",
+        "2024-11-25",
+        "私は16日(1日1時間から3時間弱くらい)で周回数31を達成しました"
+      ],
+      "postedOn": "2024-11-25",
+      "checkedAt": "2026-12-13",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ポイントアップ中（380pt）に挑戦。1周目がなかなか終わらなかったが、周回が進むとコインが貯まる速度が上がったと記載。評価3点。1年超の記録。",
+      "recordCondition": "周回数31",
+      "conditionUnchanged": true
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "completed",
+      "summary": "「毎度広告みて5日ほど」でクリア",
+      "milestones": [
+        {
+          "day": null,
+          "label": "クリア（本人記載は「毎度広告みて5日ほどでクリア」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=169673"
+      ],
+      "sourceDetails": [
+        "くぅ（ワラウ口コミ・女性・30代）",
+        "2026-02-01",
+        "自分は毎度広告みて5日ほどでクリアしました"
+      ],
+      "postedOn": "2026-02-01",
+      "checkedAt": "2026-12-13",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "広告を見ずにクリアするのはかなり時間がかかりそうと記載。評価5点。"
+    },
+    {
+      "id": "E",
+      "label": "プレイヤーE",
+      "status": "completed",
+      "summary": "約16時間で到達（日数の記載なし）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "周回数31到達（本人記載は「約16時間かかりました」、日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://diary.re-search-365.com/honey-collection/"
+      ],
+      "sourceDetails": [
+        "re-search-365（ブログ）",
+        "2026-04-18",
+        "約16時間かかりました"
+      ],
+      "postedOn": "2026-04-18",
+      "checkedAt": "2026-12-13",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "報酬は350Pと記載。課金の記載なし。画面の周回表示は30周目でリセットするとクリアと書かれており、案件名の31回との食い違いを指摘している。"
+    }
+  ]
+}

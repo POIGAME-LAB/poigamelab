@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "game": "ハチミツコレクション",
+  "aliases": [
+    "ハチミツコレクション",
+    "ハチミツコレクション（お花畑のリセット数31回(周回数31)到達）",
+    "ハチミツ収集放置ゲーム ハチミツコレクション"
+  ],
+  "slug": "honey-collection",
+  "title": "ハチミツコレクション ポイ活攻略｜周回数31到達の所要日数と進め方",
+  "seoTitle": "ハチミツコレクション ポイ活攻略｜周回数31到達の所要日数と進め方",
+  "metaDescription": "ハチミツコレクションの周回数31到達案件を攻略。ワラウ290pt・アメフリ287円の条件と期限30日、3日・7日・16日で到達した実例、周回ごとの進め方と反映の注意を紹介。",
+  "os": [
+    "Android",
+    "iOS"
+  ],
+  "researchDate": "2026-12-13",
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "honey-collection-guide.html",
+  "canonical": "https://poigamelab.com/honey-collection-guide.html",
+  "identity": {
+    "developer": "EAGLE, K.K.",
+    "appStoreId": "6462999594",
+    "androidPackage": "com.eagle_developers.hachi",
+    "advertiserOnOfferPage": "EAGLE, K.K."
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "offerKey": "warau:169673",
+      "kind": "single",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=169673",
+      "os": "Android",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 290,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "お花畑のリセット数31回(周回数31)到達",
+          "rewardPt": 290,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 290,
+      "guaranteeApplicationDays": 50,
+      "verifiedAt": "2026-12-13T03:20:05+00:00",
+      "sumIsNotPredictedEarnings": true,
+      "pointId": "169673"
+    },
+    {
+      "site": "warau",
+      "offerKey": "warau:169672",
+      "kind": "single",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=169672",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 290,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "お花畑のリセット数31回(周回数31)到達",
+          "rewardPt": 290,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 290,
+      "guaranteeApplicationDays": 50,
+      "verifiedAt": "2026-12-13T03:20:07+00:00",
+      "sumIsNotPredictedEarnings": true,
+      "pointId": "169672"
+    },
+    {
+      "site": "amefuri",
+      "offerKey": "amefuri:121259",
+      "kind": "single",
+      "url": "https://www.amefri.net/detail/id/121259",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 0.1,
+      "totalDisplayedPt": 2870,
+      "temporaryIncrease": {
+        "regularYen": 175,
+        "increasedYen": 287,
+        "until": null,
+        "endDateStated": false
+      },
+      "deadlineBase": "click_day",
+      "steps": [
+        {
+          "condition": "お花畑のリセット数31回(周回数31)到達",
+          "rewardPt": 2870,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 2870,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-13T03:20:09+00:00",
+      "sumIsNotPredictedEarnings": true
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "アメフリ121259は増額表示（通常175円→287円）で、増額の終了日はページに記載がない。ページにアプリIDや広告主の記載はなく、同定はワラウ案件・ストア説明との一致による",
+    "ハピタス・クラシルリワード等の他サイトの案件ページは今日確認していない。hapahare.comの記録は取得できず使っていない",
+    "1年超の記録3件のうち2023年の2件はブログの本人記載で、当時の報酬額・仕様は今回と同じとは限らない。条件文（周回数31）のみ現在の案件と一致を確認した",
+    "ブログ・口コミの日数は自己申告で、約・ほど等の幅のある日数は日数欄を空にしている"
+  ]
+}

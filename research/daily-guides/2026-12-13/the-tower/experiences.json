@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "game": "The Tower - Idle Tower Defense",
+  "updatedAt": "2026-12-13",
+  "title": "実際の到達ペース",
+  "intro": "独立した公開記録の個別実例です。平均や達成保証ではありません。",
+  "notice": "投稿時期の案件条件・ポイントサイト・課金状況に差があります。日数は本人の記載どおりで、幅のある書き方の日数は推定していません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-13。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "completed",
+      "summary": "無課金で11日目にTier4 Wave100",
+      "milestones": [
+        {
+          "day": 2,
+          "label": "Tier1 Wave61（記事の表。本人のツイートはWave100と記載）"
+        },
+        {
+          "day": 9,
+          "label": "Tier2 Wave100"
+        },
+        {
+          "day": 10,
+          "label": "Tier3 Wave100"
+        },
+        {
+          "day": 11,
+          "label": "Tier4 Wave100"
+        }
+      ],
+      "sources": [
+        "https://tsukitama-blog.com/5545/the-tower-pk/"
+      ],
+      "sourceDetails": [
+        "tsukitama-blog（ブログ）",
+        "2026-07-27",
+        "無課金。9日目Tier2 Wave100、11日目Tier4 Wave100"
+      ],
+      "postedOn": "2026-07-27",
+      "checkedAt": "2026-12-13",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "モッピー案件での記録（条件はTier4 Wave100まで）。初回任意課金（303円分）は不要で赤字になると記載。2026-09-07にTier7 Wave100の条件が出ていた旨の追記あり。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "completed",
+      "summary": "無課金で20日でTier4 Wave100",
+      "milestones": [
+        {
+          "day": 10,
+          "label": "Tier2 Wave31（本人記載は「開始10日で」）"
+        },
+        {
+          "day": 20,
+          "label": "Tier4 Wave100（本人記載は「20日で」）"
+        }
+      ],
+      "sources": [
+        "https://www.hitoiki-blog.net/entry/2026/08/09/003317"
+      ],
+      "sourceDetails": [
+        "善吉ブログ（ブログ）",
+        "2026-08-09",
+        "無課金でTier4 Wave100。20日でTier4 Wave100まで達成"
+      ],
+      "postedOn": "2026-08-09",
+      "checkedAt": "2026-12-13",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "案件のポイントサイト名は記載なし。トゲ中心のビルド。ここまでの報酬を受けたあと課金するか迷っていると記載。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "completed",
+      "summary": "無課金で9日でTier7 Wave100",
+      "milestones": [
+        {
+          "day": 7,
+          "label": "Tier4 Wave100（本人記載は「7日間」）"
+        },
+        {
+          "day": 9,
+          "label": "Tier7 Wave100（Tier4から2日）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210116&sort=new"
+      ],
+      "sourceDetails": [
+        "羊たち（ワラウ口コミ・男性・50代）",
+        "2026-09-12",
+        "無課金9日でtier7wave100達成"
+      ],
+      "postedOn": "2026-09-12",
+      "checkedAt": "2026-12-13",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "序盤にキャッシュを伸ばす方針。Tier1の周回が主な作業になるため、作業メインが苦でないとキツいかもと記載。"
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "completed",
+      "summary": "11日目にTier7 Wave100",
+      "milestones": [
+        {
+          "day": 11,
+          "label": "Tier7 Wave100（本人記載は「11日目で」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210116&sort=new"
+      ],
+      "sourceDetails": [
+        "かくたす（ワラウ口コミ・男性・40代）",
+        "2026-09-12",
+        "11日目でティア7の100wクリア"
+      ],
+      "postedOn": "2026-09-12",
+      "checkedAt": "2026-12-13",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "Tier2から一気に厳しくなったと記載。途中から達成が承認されず保証待ちとして星4。"
+    },
+    {
+      "id": "E",
+      "label": "プレイヤーE",
+      "status": "completed",
+      "summary": "13日でTier7 Wave100",
+      "milestones": [
+        {
+          "day": 13,
+          "label": "Tier7 Wave100（本人記載は「13日で」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210116&sort=new"
+      ],
+      "sourceDetails": [
+        "ナナピー（ワラウ口コミ・男性・30代）",
+        "2026-11-09",
+        "13日でTier7 Wave100まで到達"
+      ],
+      "postedOn": "2026-11-09",
+      "checkedAt": "2026-12-13",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "最初の1週間はデイリー消化程度で手を付けていなかったと記載。Tier2のWave100を抜ければ後は簡単だったと記載。"
+    },
+    {
+      "id": "F",
+      "label": "プレイヤーF",
+      "status": "completed",
+      "summary": "開始9日目にステージ7-100",
+      "milestones": [
+        {
+          "day": 9,
+          "label": "ステージ7-100（本人記載は「開始9日目にて」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210116&sort=new"
+      ],
+      "sourceDetails": [
+        "みょ（ワラウ口コミ・男性・30代）",
+        "2026-11-04",
+        "開始9日目にてステージ7-100を達成"
+      ],
+      "postedOn": "2026-11-04",
+      "checkedAt": "2026-12-13",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "8日目にWave2から6までを一気に進めた判定が反映されず、安心補償を申請中と記載。ゴールデンタワーが早期攻略の助けと記載。"
+    },
+    {
+      "id": "G",
+      "label": "プレイヤーG",
+      "status": "completed",
+      "summary": "25日ほどでクリア（本人記載）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "25日ほどでクリア（本人記載。どのStepかは明記なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210116&sort=new"
+      ],
+      "sourceDetails": [
+        "くもくも（ワラウ口コミ・男性・20代）",
+        "2026-09-30",
+        "毎日はやらずに25日ほどでクリア"
+      ],
+      "postedOn": "2026-09-30",
+      "checkedAt": "2026-12-13",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "毎日はやらなかったと記載。Tier2が最初のつまずきどころと記載。"
+    },
+    {
+      "id": "H",
+      "label": "プレイヤーH",
+      "status": "retired",
+      "summary": "Tier2 Wave41まで約25時間で撤退",
+      "milestones": [
+        {
+          "day": null,
+          "label": "Tier2 Wave41（本人記載の所要時間は約25時間、Tier1は2.5時間程）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210116&sort=new"
+      ],
+      "sourceDetails": [
+        "らーさん（ワラウ口コミ・男性・20代）",
+        "2026-09-05",
+        "撤退決定 でも面白い&良案件"
+      ],
+      "postedOn": "2026-09-05",
+      "checkedAt": "2026-12-13",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ゴールデンタワー（究極の武器）を引けず撤退と記載。ゲーム自体は面白いと評価。"
+    },
+    {
+      "id": "I",
+      "label": "プレイヤーI",
+      "status": "retired",
+      "summary": "Tier1クリアで撤退",
+      "milestones": [
+        {
+          "day": null,
+          "label": "Tier1クリア（本人記載。Tier2に時間がかかると記載）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210116&sort=new"
+      ],
+      "sourceDetails": [
+        "ねむ（ワラウ口コミ・女性・40代）",
+        "2026-11-23",
+        "ティア1はすぐクリアできましたが、ティア..."
+      ],
+      "postedOn": "2026-11-23",
+      "checkedAt": "2026-12-13",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "Tier1の周回に飽きて辞めたと記載。評価は1点。"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "game": "君の目的はボクを殺すこと3",
+  "aliases": [
+    "君の目的はボクを殺すこと３",
+    "君の目的はボクを殺すこと3（StepUp）",
+    "ボクを殺すこと3",
+    "ボク殺3"
+  ],
+  "slug": "boku-wo-korosu-3",
+  "title": "君の目的はボクを殺すこと3 ポイ活攻略｜第4000・4500の魔神の実例とStepUp全3Step",
+  "seoTitle": "君の目的はボクを殺すこと3 ポイ活攻略｜第4000・4500の魔神の実例とStepUp全3Step",
+  "metaDescription": "君の目的はボクを殺すこと3のワラウStepUp案件を攻略。全3Stepと表示合計1,900pt、期限60日、第4000の魔神まで17日・23日の実例と、第4500に届いた記録の条件を出典つきで紹介。",
+  "os": [
+    "Android"
+  ],
+  "researchDate": "2026-12-13",
+  "inputData": {
+    "candidateOrder": 24
+  },
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "boku-wo-korosu-3-guide.html",
+  "canonical": "https://poigamelab.com/boku-wo-korosu-3-guide.html",
+  "identity": {
+    "developer": "FUNDOSHI PARADE K.K.",
+    "appStoreId": "1176070496",
+    "androidPackage": "com.fundoshiparade.bokukoro3jp",
+    "advertiserOnOfferPage": "FUNDOSHI PARADE K.K.",
+    "playDeveloperLabel": "FUNDOSHI PARADE CO., LTD."
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "kind": "stepup",
+      "pointId": "189771",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=189771",
+      "os": "Android",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 1900,
+      "temporaryIncrease": {
+        "regularPt": 1450,
+        "increasedPt": 1900,
+        "until": null,
+        "endDateStated": false
+      },
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "第3500の魔神クリア",
+          "rewardPt": 200,
+          "requiresPayment": false,
+          "deadlineDays": 60
+        },
+        {
+          "condition": "第4000の魔神クリア",
+          "rewardPt": 450,
+          "requiresPayment": false,
+          "deadlineDays": 60
+        },
+        {
+          "condition": "第4500の魔神クリア",
+          "rewardPt": 1250,
+          "requiresPayment": false,
+          "deadlineDays": 60
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 1900,
+      "verifiedAt": "2026-12-13T03:21:44+00:00",
+      "sumIsNotPredictedEarnings": true
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "対象はワラウのAndroid案件（189771）のみ。iOS案件・他のポイントサイトの案件は今回確認しておらず、条件を扱わない",
+    "案件の増額（通常1,450pt→1,900pt）は終了日がページに記載されていない",
+    "実例の多くは1年以上前の投稿で、当時のポイントサイト・期限（30日・45日・60日）・報酬額は今回と異なる。使っているのは本人が倒した魔神の体数が今日のStep名と同じ区切りだけ",
+    "ワラウ口コミの直近1年の投稿は0件",
+    "poijalの記事は本文に投稿日の表示がなく、ページのメタデータ（datePublished 2024-06-06）を投稿日とした",
+    "ゲームとポイ活+αの記事は2025.01.15と2024.12.08の両方を表示。古い方の2024-12-08を投稿日として扱った",
+    "AndroidのGoogle Play提供元表記（FUNDOSHI PARADE CO., LTD.）とApp Store・案件ページの表記（FUNDOSHI PARADE K.K.）は法人格の表記が異なる"
+  ]
+}
