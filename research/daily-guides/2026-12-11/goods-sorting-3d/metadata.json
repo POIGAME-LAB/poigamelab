@@ -30,7 +30,7 @@
       "offerKey": "moppy:161012",
       "kind": "single",
       "url": "https://pc.moppy.jp/ad/detail.php?s_id=161012",
-      "os": null,
+      "os": "iOS",
       "currency": "P",
       "yenPerPoint": 1,
       "totalDisplayedPt": 600,
@@ -46,7 +46,7 @@
       ],
       "sumWithoutPurchaseStepsPt": 600,
       "guaranteeApplicationDays": null,
-      "verifiedAt": "2026-12-11T03:13:06+00:00",
+      "verifiedAt": "2026-12-13T00:35:01+00:00",
       "sumIsNotPredictedEarnings": true
     },
     {
@@ -75,7 +75,7 @@
       ],
       "sumWithoutPurchaseStepsPt": 4510,
       "guaranteeApplicationDays": null,
-      "verifiedAt": "2026-12-11T03:13:11+00:00",
+      "verifiedAt": "2026-12-13T00:35:02+00:00",
       "sumIsNotPredictedEarnings": true
     },
     {
@@ -99,14 +99,14 @@
       ],
       "sumWithoutPurchaseStepsPt": 460,
       "guaranteeApplicationDays": 50,
-      "verifiedAt": "2026-12-11T03:13:08+00:00",
+      "verifiedAt": "2026-12-13T00:35:04+00:00",
       "sumIsNotPredictedEarnings": true,
       "pointId": "204474"
     }
   ],
   "limitations": [
     "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
-    "モッピー161012の案件ページにOSの記載がなく、対象OSは確認できていない",
+    "モッピー161012の案件ページには「iOSのみ成果対象」と記載がある",
     "アメフリ134199は増額表示（通常275円→451円）で、増額の終了日はページに記載がない",
     "Google Playのアプリは確認できておらずAndroidの条件は扱っていない。ワラウ196868は公開ページが表示できず根拠に使っていない",
     "ワラウ口コミは投稿時期の案件条件で書かれており、当時の報酬額は今回と異なる可能性がある。モッピー・アメフリのページにはアプリIDや広告主の記載がなく、同定はワラウiOS案件の説明文とApp Store紹介文の一致による"

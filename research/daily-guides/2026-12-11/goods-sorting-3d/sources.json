@@ -7,44 +7,44 @@
    "title": "モッピー案件161012",
    "url": "https://pc.moppy.jp/ad/detail.php?s_id=161012",
    "type": "point_site",
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-13",
    "bodyConfirmed": true,
    "claims": [
-    "単一条件：レベル300クリア、600P、クリック日から30日以内、増額表示なし。OSの記載なし"
+    "単一条件：レベル300クリア、600P、クリック日から30日以内、増額表示なし。「iOSのみ成果対象」と記載"
    ],
    "retrieval": "direct_http_200",
-   "retrievedAt": "2026-12-11T03:13:06+00:00",
-   "responseSha256": "169c3461f3c04ccb12bbe4d22388701c908cd07de3b2328e1700901a82d4b6c5"
+   "retrievedAt": "2026-12-13T00:35:01+00:00",
+   "responseSha256": "520638d16226138c17acc8ef997a9029bd4f0059a7fd719d4d05809a1ef505de"
   },
   {
    "id": "M2",
    "title": "アメフリ iOS案件134199",
    "url": "https://www.amefri.net/detail/id/134199",
    "type": "point_site",
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-13",
    "bodyConfirmed": true,
    "claims": [
     "単一条件：レベル300クリア、4,510pt（10pt＝1円で451円）、クリック日から30日以内",
     "通常275円から451円への増額表示（終了日の記載なし）"
    ],
    "retrieval": "direct_http_200",
-   "retrievedAt": "2026-12-11T03:13:11+00:00",
-   "responseSha256": "745390955d155ef0e1be15b5eef5ce31693e2281eb6e091318da261fd96243ce"
+   "retrievedAt": "2026-12-13T00:35:02+00:00",
+   "responseSha256": "593dd55ef068c35265702c77bbf52c1374ba42b7a0ccac75f88beed7b57c66a6"
   },
   {
    "id": "M3",
    "title": "ワラウ iOS案件204474",
    "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204474",
    "type": "point_site",
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-13",
    "bodyConfirmed": true,
    "claims": [
     "単一条件：レベル300クリア、460pt、インストール日から30日以内、増額なし",
     "獲得対象外条件・あんしん保証（インストール日起算50日以内）・判定期間は条件達成後24時間以内。広告主Guru Smart Holding Limited"
    ],
    "retrieval": "direct_http_200",
-   "retrievedAt": "2026-12-11T03:13:08+00:00",
-   "responseSha256": "21586d90787cf5eaa2e3c30e5a6beba2446d2657541bb36c7994a21d81a5805a"
+   "retrievedAt": "2026-12-13T00:35:04+00:00",
+   "responseSha256": "8b3a8b13d33b80a7bc40f9415c2694ada7cb670060a087fb802fdff81eadb266"
   },
   {
    "id": "M4",
