@@ -52,5 +52,9 @@
     "independentPlayers": 21
    }
   }
- ]
+ ],
+ "manualBatch": {
+  "operatorRequested": true,
+  "reason": "運営者（ササ）が2本を指名した手動制作。毎日の自動制作ではないため、10ゲーム以上の検索ルールは対象外（2026-12-14 運営者の承認）。"
+ }
 }
