@@ -49,6 +49,26 @@ def test_five_completed_articles_need_no_more_searches(tmp_path):
     assert chk.problems(_write(tmp_path, _searched(5, decision="completed"))) == []
 
 
+def test_manual_batch_requested_by_the_operator_skips_the_minimum(tmp_path):
+    done = _searched(2, decision="completed")
+    b = _write(tmp_path, done)
+    sel = {"decisions": done, "manualBatch": {"operatorRequested": True, "reason": "運営者が2本を指名"}}
+    (b / "selection.json").write_text(json.dumps(sel, ensure_ascii=False), encoding="utf-8")
+    assert chk.problems(b) == []
+
+
+def test_manual_batch_without_the_operator_flag_or_search_record_still_fails(tmp_path):
+    done = _searched(2, decision="completed")
+    b = _write(tmp_path, done)
+    no_flag = {"decisions": done, "manualBatch": {"operatorRequested": False, "reason": "x"}}
+    (b / "selection.json").write_text(json.dumps(no_flag, ensure_ascii=False), encoding="utf-8")
+    assert chk.problems(b) == ["too_few_player_searches:2<10"]
+    bare = [{"game": "a", "decision": "completed", "reason": "r"}]
+    sel = {"decisions": bare, "manualBatch": {"operatorRequested": True, "reason": "x"}}
+    (b / "selection.json").write_text(json.dumps(sel, ensure_ascii=False), encoding="utf-8")
+    assert "player_search_not_recorded:a" in chk.problems(b)
+
+
 def test_batches_before_the_rule_are_not_checked():
     result = subprocess.run([sys.executable, "scripts/check_daily_selection.py", "--all"], cwd=ROOT, capture_output=True, text=True)
     assert result.returncode == 0, result.stdout + result.stderr

@@ -1,0 +1,1398 @@
+{
+  "schemaVersion": 2,
+  "slug": "blade-war-three-kingdoms",
+  "site": "multi",
+  "sites": [
+    "amefuri",
+    "moppy",
+    "warau"
+  ],
+  "checkedAtJst": "2026-12-14T15:53:17+09:00",
+  "checks": [
+    {
+      "pointId": "207966",
+      "offerKey": "warau:207966",
+      "site": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966",
+      "retrievedAt": "2026-12-14T06:52:41+00:00",
+      "httpStatus": 200,
+      "responseSha256": "7c7b63555b1ed306f34f8ec91451f6d5e5f72078f4e3d71c37376004760f09a7",
+      "title": "ブレードウォー三国（StepUp）でポイントを貯める",
+      "live": true,
+      "deadlineIfInstalledToday": "2027年1月12日",
+      "condition": "新規アプリインストール後、インストール日から起算して30日以内にStepUpミッションの各達成条件をクリア",
+      "steps": [
+        {
+          "condition": "火炉レベル5達成",
+          "rewardPt": 15
+        },
+        {
+          "condition": "初回課金完了",
+          "rewardPt": 80
+        },
+        {
+          "condition": "討伐 第5章クリア",
+          "rewardPt": 45
+        },
+        {
+          "condition": "討伐 第10章クリア",
+          "rewardPt": 120
+        },
+        {
+          "condition": "『月パス』購入完了",
+          "rewardPt": 380
+        },
+        {
+          "condition": "火炉レベル17達成",
+          "rewardPt": 280
+        },
+        {
+          "condition": "累計課金金額 3,000円以上達成",
+          "rewardPt": 500
+        },
+        {
+          "condition": "火炉レベル21達成",
+          "rewardPt": 600
+        },
+        {
+          "condition": "火炉レベル22達成",
+          "rewardPt": 800
+        },
+        {
+          "condition": "累計課金金額 8,000円以上達成",
+          "rewardPt": 2000
+        },
+        {
+          "condition": "火炉レベル23達成",
+          "rewardPt": 1380
+        },
+        {
+          "condition": "火炉レベル25達成",
+          "rewardPt": 2100
+        }
+      ],
+      "totalPt": 8300,
+      "stepSum": 8300,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "os": "iOS",
+      "advertiser": "EVISTA PTE. LTD.",
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "初回課金完了",
+        "『月パス』購入完了",
+        "累計課金金額 3,000円以上達成",
+        "累計課金金額 8,000円以上達成",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動してください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "アプリ起動時に「Appにトラッキングしないように要求」をタップした",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証"
+      ],
+      "reviewIndex": [
+        {
+          "name": "明るい廃墟",
+          "attribute": "女性・20代",
+          "date": "2026-12-14",
+          "title": "レベル25は諦めた"
+        },
+        {
+          "name": "ミツ",
+          "attribute": "男性・40代",
+          "date": "2026-12-12",
+          "title": "もう少し"
+        },
+        {
+          "name": "らら",
+          "attribute": "女性・30代",
+          "date": "2026-12-12",
+          "title": "イベントと同盟のお陰でクリア"
+        },
+        {
+          "name": "わしず",
+          "attribute": "男性・40代",
+          "date": "2026-12-11",
+          "title": "19日で到達"
+        },
+        {
+          "name": "凪",
+          "attribute": "男性・10代",
+          "date": "2026-12-09",
+          "title": "スキマ時間でコツコツやる人には悪くない"
+        },
+        {
+          "name": "まみ",
+          "attribute": "女性・30代",
+          "date": "2026-12-09",
+          "title": "高ポイントな上に達成しやすい"
+        },
+        {
+          "name": "風雅",
+          "attribute": "男性・40代",
+          "date": "2026-12-08",
+          "title": "火炉25までクリア"
+        },
+        {
+          "name": "ｘ＿ｘ",
+          "attribute": "女性・30代",
+          "date": "2026-12-06",
+          "title": "無課金分は全クリア"
+        },
+        {
+          "name": "にに。",
+          "attribute": "女性・30代",
+          "date": "2026-12-06",
+          "title": "レベル23で撤退…レベル24までは行きま..."
+        },
+        {
+          "name": "たくあん",
+          "attribute": "男性・40代",
+          "date": "2026-12-05",
+          "title": "簡単"
+        },
+        {
+          "name": "あ",
+          "attribute": "男性・20代",
+          "date": "2026-12-05",
+          "title": "何よりも同盟選びが重要。完全な同盟ゲー。"
+        },
+        {
+          "name": "あんじ",
+          "attribute": "女性・40代",
+          "date": "2026-12-05",
+          "title": "古いサーバーに行ければもっと頑張れたのに"
+        },
+        {
+          "name": "なーちゃん",
+          "attribute": "女性・30代",
+          "date": "2026-12-05",
+          "title": "城ゲーが好きならおすすめ"
+        },
+        {
+          "name": "ＭＩＲＶＨＩＮ",
+          "attribute": "男性・40代",
+          "date": "2026-11-30",
+          "title": "ちょうど30日目でLV.25達成！！！"
+        },
+        {
+          "name": "なかよーん",
+          "attribute": "男性・40代",
+          "date": "2026-11-29",
+          "title": "楽しくやれましたが25は間に合わず…"
+        },
+        {
+          "name": "バリスタ",
+          "attribute": "男性・40代",
+          "date": "2026-11-27",
+          "title": "簡単な城ゲー"
+        },
+        {
+          "name": "キンカジュー",
+          "attribute": "男性・40代",
+          "date": "2026-11-26",
+          "title": "23までなら多分余裕"
+        },
+        {
+          "name": "夏",
+          "attribute": "女性・30代",
+          "date": "2026-11-26",
+          "title": "動きのある同盟に入る！"
+        },
+        {
+          "name": "かかかか",
+          "attribute": "男性・40代",
+          "date": "2026-11-25",
+          "title": "城ゲー"
+        },
+        {
+          "name": "とまとまとまとま",
+          "attribute": "男性・30代",
+          "date": "2026-11-25",
+          "title": "23でリタイア"
+        },
+        {
+          "name": "わた",
+          "attribute": "女性・50代",
+          "date": "2026-11-25",
+          "title": "上位ギルドに入ることが必要みたい"
+        },
+        {
+          "name": "マル",
+          "attribute": "女性・30代",
+          "date": "2026-11-25",
+          "title": "21日でレベル25達成"
+        },
+        {
+          "name": "にくうどん",
+          "attribute": "男性・40代",
+          "date": "2026-11-23",
+          "title": "普通の城ゲー"
+        },
+        {
+          "name": "ゴルディ",
+          "attribute": "男性・50代",
+          "date": "2026-11-21",
+          "title": "オススメ"
+        },
+        {
+          "name": "田中犬",
+          "attribute": "男性・50代",
+          "date": "2026-11-21",
+          "title": "Lv23まで20日程度でした。"
+        },
+        {
+          "name": "レイ",
+          "attribute": "女性・40代",
+          "date": "2026-11-20",
+          "title": "イラストの登場人物が綺麗でとても好き。男..."
+        },
+        {
+          "name": "しと",
+          "attribute": "女性・30代",
+          "date": "2026-11-20",
+          "title": "無課金で25Lvいけます"
+        },
+        {
+          "name": "れお",
+          "attribute": "女性・20代",
+          "date": "2026-11-20",
+          "title": "27日無課金で23レベルまで達成しました..."
+        },
+        {
+          "name": "チャンタちゃん",
+          "attribute": "男性・30代",
+          "date": "2026-11-19",
+          "title": "★城ゲーの中では簡単"
+        },
+        {
+          "name": "まちゃ",
+          "attribute": "女性・70代",
+          "date": "2026-11-19",
+          "title": "遊びやすい城ゲー"
+        },
+        {
+          "name": "にゃんこくん",
+          "attribute": "女性・30代",
+          "date": "2026-11-19",
+          "title": "よかった"
+        },
+        {
+          "name": "おぶしん",
+          "attribute": "男性・40代",
+          "date": "2026-11-18",
+          "title": "楽です"
+        },
+        {
+          "name": "ゆうた",
+          "attribute": "男性・30代",
+          "date": "2026-11-18",
+          "title": "楽しい"
+        },
+        {
+          "name": "しょたろ",
+          "attribute": "男性・30代",
+          "date": "2026-11-17",
+          "title": "無課金でもできます"
+        },
+        {
+          "name": "うね",
+          "attribute": "女性・20代",
+          "date": "2026-11-17",
+          "title": "やり込めばそこそこ！"
+        },
+        {
+          "name": "ちーたろ",
+          "attribute": "男性・50代",
+          "date": "2026-11-16",
+          "title": "簡単"
+        },
+        {
+          "name": "ポイ活用",
+          "attribute": "女性・40代",
+          "date": "2026-11-16",
+          "title": "城ゲー初心者向き"
+        },
+        {
+          "name": "プリン",
+          "attribute": "女性・20代",
+          "date": "2026-11-16",
+          "title": "課金前まで"
+        },
+        {
+          "name": "まーと",
+          "attribute": "男性・40代",
+          "date": "2026-11-15",
+          "title": "23までで2週間で達成できたけど25はあ..."
+        },
+        {
+          "name": "まん",
+          "attribute": "女性・30代",
+          "date": "2026-11-15",
+          "title": "軍勢を整えが無くなってしまいましたが、2..."
+        },
+        {
+          "name": "たまち",
+          "attribute": "男性・20代",
+          "date": "2026-11-13",
+          "title": "同盟選びが肝心"
+        },
+        {
+          "name": "あーる様",
+          "attribute": "男性・60代",
+          "date": "2026-11-12",
+          "title": "城ゲー慣れしている人なら楽勝"
+        },
+        {
+          "name": "まる―",
+          "attribute": "男性・40代",
+          "date": "2026-11-10",
+          "title": "やはり広告ないゲーム"
+        },
+        {
+          "name": "イッチ",
+          "attribute": "男性・50代",
+          "date": "2026-11-09",
+          "title": "とても難しいので、途中でやめてしまいまし..."
+        },
+        {
+          "name": "ナナピー",
+          "attribute": "男性・30代",
+          "date": "2026-11-09",
+          "title": "無課金で23達成は出来ます"
+        },
+        {
+          "name": "ののすけ",
+          "attribute": "男性・40代",
+          "date": "2026-11-08",
+          "title": "20日で城25達成でした。 達成時の戦..."
+        },
+        {
+          "name": "ユキ",
+          "attribute": "男性・40代",
+          "date": "2026-11-07",
+          "title": "確実に稼げる1本"
+        },
+        {
+          "name": "かげひらみか",
+          "attribute": "女性・20代",
+          "date": "2026-11-06",
+          "title": "気長に続けられた"
+        },
+        {
+          "name": "ナオ",
+          "attribute": "男性・30代",
+          "date": "2026-11-05",
+          "title": "簡単でした"
+        },
+        {
+          "name": "のびた",
+          "attribute": "男性・30代",
+          "date": "2026-11-05",
+          "title": "14日でLv25達成"
+        },
+        {
+          "name": "さくらこ",
+          "attribute": "女性・50代",
+          "date": "2026-11-05",
+          "title": "良案件"
+        },
+        {
+          "name": "ぽん",
+          "attribute": "男性・40代",
+          "date": "2026-11-04",
+          "title": "簡単"
+        },
+        {
+          "name": "すばらしい麦茶",
+          "attribute": "男性・50代",
+          "date": "2026-11-02",
+          "title": "典型的な城ゲーです"
+        },
+        {
+          "name": "かずふみ",
+          "attribute": "男性・30代",
+          "date": "2026-11-02",
+          "title": "火炉17まで達成"
+        },
+        {
+          "name": "しゅうじ",
+          "attribute": "男性・30代",
+          "date": "2026-10-31",
+          "title": "ボチボチやっても30日で終わりますね"
+        },
+        {
+          "name": "雄太",
+          "attribute": "男性・30代",
+          "date": "2026-10-31",
+          "title": "キングショットとかと同じ系統でutc0時..."
+        },
+        {
+          "name": "とり",
+          "attribute": "男性・30代",
+          "date": "2026-10-31",
+          "title": "よくある城ゲー"
+        },
+        {
+          "name": "まろましゅ",
+          "attribute": "女性・40代",
+          "date": "2026-10-31",
+          "title": "かなりウマウマ案件"
+        },
+        {
+          "name": "えり",
+          "attribute": "女性・20代",
+          "date": "2026-10-29",
+          "title": "城ゲー"
+        },
+        {
+          "name": "ふぁぶ",
+          "attribute": "男性・50代",
+          "date": "2026-10-28",
+          "title": "最後の城Lvはちょっと日数がかかるが城ゲ..."
+        },
+        {
+          "name": "ダラン",
+          "attribute": "男性・40代",
+          "date": "2026-10-27",
+          "title": "城ゲー"
+        },
+        {
+          "name": "ガーディアン",
+          "attribute": "女性・40代",
+          "date": "2026-10-26",
+          "title": "いい案件でした〜"
+        },
+        {
+          "name": "しゅうーー",
+          "attribute": "男性・30代",
+          "date": "2026-10-24",
+          "title": "広告無し"
+        },
+        {
+          "name": "りん",
+          "attribute": "男性・20代",
+          "date": "2026-10-24",
+          "title": "凄く良かった！"
+        },
+        {
+          "name": "あかさ",
+          "attribute": "男性・30代",
+          "date": "2026-10-20",
+          "title": "25いけるかと"
+        },
+        {
+          "name": "ｐｐｍ",
+          "attribute": "女性・50代",
+          "date": "2026-10-18",
+          "title": "よくある城ゲーです。火炉をレベルアップす..."
+        },
+        {
+          "name": "はる",
+          "attribute": "男性・20代",
+          "date": "2026-10-16",
+          "title": "同盟が大事"
+        }
+      ]
+    },
+    {
+      "pointId": "207971",
+      "offerKey": "warau:207971",
+      "site": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207971",
+      "retrievedAt": "2026-12-14T06:52:53+00:00",
+      "httpStatus": 200,
+      "responseSha256": "8ea13568d0bc3222f5f0e3cdcfa36df8af066b509a29f8fe0da82acadd486092",
+      "title": "ブレードウォー三国（StepUp）でポイントを貯める",
+      "live": true,
+      "deadlineIfInstalledToday": "2027年1月12日",
+      "condition": "新規アプリインストール後、インストール日から起算して30日以内にStepUpミッションの各達成条件をクリア",
+      "steps": [
+        {
+          "condition": "火炉レベル5達成",
+          "rewardPt": 15
+        },
+        {
+          "condition": "初回課金完了",
+          "rewardPt": 80
+        },
+        {
+          "condition": "討伐 第5章クリア",
+          "rewardPt": 45
+        },
+        {
+          "condition": "討伐 第10章クリア",
+          "rewardPt": 120
+        },
+        {
+          "condition": "『月パス』購入完了",
+          "rewardPt": 380
+        },
+        {
+          "condition": "火炉レベル17達成",
+          "rewardPt": 280
+        },
+        {
+          "condition": "累計課金金額 3,000円以上達成",
+          "rewardPt": 500
+        },
+        {
+          "condition": "火炉レベル21達成",
+          "rewardPt": 600
+        },
+        {
+          "condition": "火炉レベル22達成",
+          "rewardPt": 800
+        },
+        {
+          "condition": "累計課金金額 8,000円以上達成",
+          "rewardPt": 2000
+        },
+        {
+          "condition": "火炉レベル23達成",
+          "rewardPt": 1380
+        },
+        {
+          "condition": "火炉レベル25達成",
+          "rewardPt": 2100
+        }
+      ],
+      "totalPt": 8300,
+      "stepSum": 8300,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "os": "Android",
+      "advertiser": "EVISTA PTE. LTD.",
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "初回課金完了",
+        "『月パス』購入完了",
+        "累計課金金額 3,000円以上達成",
+        "累計課金金額 8,000円以上達成",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動してください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証",
+        "アプリ起動→プレイ画面左上のアイコンをタップ→画面左下に記載されたID"
+      ],
+      "reviewIndex": [
+        {
+          "name": "明るい廃墟",
+          "attribute": "女性・20代",
+          "date": "2026-12-14",
+          "title": "レベル25は諦めた"
+        },
+        {
+          "name": "ミツ",
+          "attribute": "男性・40代",
+          "date": "2026-12-12",
+          "title": "もう少し"
+        },
+        {
+          "name": "らら",
+          "attribute": "女性・30代",
+          "date": "2026-12-12",
+          "title": "イベントと同盟のお陰でクリア"
+        },
+        {
+          "name": "わしず",
+          "attribute": "男性・40代",
+          "date": "2026-12-11",
+          "title": "19日で到達"
+        },
+        {
+          "name": "凪",
+          "attribute": "男性・10代",
+          "date": "2026-12-09",
+          "title": "スキマ時間でコツコツやる人には悪くない"
+        },
+        {
+          "name": "まみ",
+          "attribute": "女性・30代",
+          "date": "2026-12-09",
+          "title": "高ポイントな上に達成しやすい"
+        },
+        {
+          "name": "風雅",
+          "attribute": "男性・40代",
+          "date": "2026-12-08",
+          "title": "火炉25までクリア"
+        },
+        {
+          "name": "ｘ＿ｘ",
+          "attribute": "女性・30代",
+          "date": "2026-12-06",
+          "title": "無課金分は全クリア"
+        },
+        {
+          "name": "にに。",
+          "attribute": "女性・30代",
+          "date": "2026-12-06",
+          "title": "レベル23で撤退…レベル24までは行きま..."
+        },
+        {
+          "name": "たくあん",
+          "attribute": "男性・40代",
+          "date": "2026-12-05",
+          "title": "簡単"
+        },
+        {
+          "name": "あ",
+          "attribute": "男性・20代",
+          "date": "2026-12-05",
+          "title": "何よりも同盟選びが重要。完全な同盟ゲー。"
+        },
+        {
+          "name": "あんじ",
+          "attribute": "女性・40代",
+          "date": "2026-12-05",
+          "title": "古いサーバーに行ければもっと頑張れたのに"
+        },
+        {
+          "name": "なーちゃん",
+          "attribute": "女性・30代",
+          "date": "2026-12-05",
+          "title": "城ゲーが好きならおすすめ"
+        },
+        {
+          "name": "ＭＩＲＶＨＩＮ",
+          "attribute": "男性・40代",
+          "date": "2026-11-30",
+          "title": "ちょうど30日目でLV.25達成！！！"
+        },
+        {
+          "name": "なかよーん",
+          "attribute": "男性・40代",
+          "date": "2026-11-29",
+          "title": "楽しくやれましたが25は間に合わず…"
+        },
+        {
+          "name": "バリスタ",
+          "attribute": "男性・40代",
+          "date": "2026-11-27",
+          "title": "簡単な城ゲー"
+        },
+        {
+          "name": "キンカジュー",
+          "attribute": "男性・40代",
+          "date": "2026-11-26",
+          "title": "23までなら多分余裕"
+        },
+        {
+          "name": "夏",
+          "attribute": "女性・30代",
+          "date": "2026-11-26",
+          "title": "動きのある同盟に入る！"
+        },
+        {
+          "name": "かかかか",
+          "attribute": "男性・40代",
+          "date": "2026-11-25",
+          "title": "城ゲー"
+        },
+        {
+          "name": "とまとまとまとま",
+          "attribute": "男性・30代",
+          "date": "2026-11-25",
+          "title": "23でリタイア"
+        },
+        {
+          "name": "わた",
+          "attribute": "女性・50代",
+          "date": "2026-11-25",
+          "title": "上位ギルドに入ることが必要みたい"
+        },
+        {
+          "name": "マル",
+          "attribute": "女性・30代",
+          "date": "2026-11-25",
+          "title": "21日でレベル25達成"
+        },
+        {
+          "name": "にくうどん",
+          "attribute": "男性・40代",
+          "date": "2026-11-23",
+          "title": "普通の城ゲー"
+        },
+        {
+          "name": "ゴルディ",
+          "attribute": "男性・50代",
+          "date": "2026-11-21",
+          "title": "オススメ"
+        },
+        {
+          "name": "田中犬",
+          "attribute": "男性・50代",
+          "date": "2026-11-21",
+          "title": "Lv23まで20日程度でした。"
+        },
+        {
+          "name": "レイ",
+          "attribute": "女性・40代",
+          "date": "2026-11-20",
+          "title": "イラストの登場人物が綺麗でとても好き。男..."
+        },
+        {
+          "name": "しと",
+          "attribute": "女性・30代",
+          "date": "2026-11-20",
+          "title": "無課金で25Lvいけます"
+        },
+        {
+          "name": "れお",
+          "attribute": "女性・20代",
+          "date": "2026-11-20",
+          "title": "27日無課金で23レベルまで達成しました..."
+        },
+        {
+          "name": "チャンタちゃん",
+          "attribute": "男性・30代",
+          "date": "2026-11-19",
+          "title": "★城ゲーの中では簡単"
+        },
+        {
+          "name": "まちゃ",
+          "attribute": "女性・70代",
+          "date": "2026-11-19",
+          "title": "遊びやすい城ゲー"
+        },
+        {
+          "name": "にゃんこくん",
+          "attribute": "女性・30代",
+          "date": "2026-11-19",
+          "title": "よかった"
+        },
+        {
+          "name": "おぶしん",
+          "attribute": "男性・40代",
+          "date": "2026-11-18",
+          "title": "楽です"
+        },
+        {
+          "name": "ゆうた",
+          "attribute": "男性・30代",
+          "date": "2026-11-18",
+          "title": "楽しい"
+        },
+        {
+          "name": "しょたろ",
+          "attribute": "男性・30代",
+          "date": "2026-11-17",
+          "title": "無課金でもできます"
+        },
+        {
+          "name": "うね",
+          "attribute": "女性・20代",
+          "date": "2026-11-17",
+          "title": "やり込めばそこそこ！"
+        },
+        {
+          "name": "ちーたろ",
+          "attribute": "男性・50代",
+          "date": "2026-11-16",
+          "title": "簡単"
+        },
+        {
+          "name": "ポイ活用",
+          "attribute": "女性・40代",
+          "date": "2026-11-16",
+          "title": "城ゲー初心者向き"
+        },
+        {
+          "name": "プリン",
+          "attribute": "女性・20代",
+          "date": "2026-11-16",
+          "title": "課金前まで"
+        },
+        {
+          "name": "まーと",
+          "attribute": "男性・40代",
+          "date": "2026-11-15",
+          "title": "23までで2週間で達成できたけど25はあ..."
+        },
+        {
+          "name": "まん",
+          "attribute": "女性・30代",
+          "date": "2026-11-15",
+          "title": "軍勢を整えが無くなってしまいましたが、2..."
+        },
+        {
+          "name": "たまち",
+          "attribute": "男性・20代",
+          "date": "2026-11-13",
+          "title": "同盟選びが肝心"
+        },
+        {
+          "name": "あーる様",
+          "attribute": "男性・60代",
+          "date": "2026-11-12",
+          "title": "城ゲー慣れしている人なら楽勝"
+        },
+        {
+          "name": "まる―",
+          "attribute": "男性・40代",
+          "date": "2026-11-10",
+          "title": "やはり広告ないゲーム"
+        },
+        {
+          "name": "イッチ",
+          "attribute": "男性・50代",
+          "date": "2026-11-09",
+          "title": "とても難しいので、途中でやめてしまいまし..."
+        },
+        {
+          "name": "ナナピー",
+          "attribute": "男性・30代",
+          "date": "2026-11-09",
+          "title": "無課金で23達成は出来ます"
+        },
+        {
+          "name": "ののすけ",
+          "attribute": "男性・40代",
+          "date": "2026-11-08",
+          "title": "20日で城25達成でした。 達成時の戦..."
+        },
+        {
+          "name": "ユキ",
+          "attribute": "男性・40代",
+          "date": "2026-11-07",
+          "title": "確実に稼げる1本"
+        },
+        {
+          "name": "かげひらみか",
+          "attribute": "女性・20代",
+          "date": "2026-11-06",
+          "title": "気長に続けられた"
+        },
+        {
+          "name": "ナオ",
+          "attribute": "男性・30代",
+          "date": "2026-11-05",
+          "title": "簡単でした"
+        },
+        {
+          "name": "のびた",
+          "attribute": "男性・30代",
+          "date": "2026-11-05",
+          "title": "14日でLv25達成"
+        },
+        {
+          "name": "さくらこ",
+          "attribute": "女性・50代",
+          "date": "2026-11-05",
+          "title": "良案件"
+        },
+        {
+          "name": "ぽん",
+          "attribute": "男性・40代",
+          "date": "2026-11-04",
+          "title": "簡単"
+        },
+        {
+          "name": "すばらしい麦茶",
+          "attribute": "男性・50代",
+          "date": "2026-11-02",
+          "title": "典型的な城ゲーです"
+        },
+        {
+          "name": "かずふみ",
+          "attribute": "男性・30代",
+          "date": "2026-11-02",
+          "title": "火炉17まで達成"
+        },
+        {
+          "name": "しゅうじ",
+          "attribute": "男性・30代",
+          "date": "2026-10-31",
+          "title": "ボチボチやっても30日で終わりますね"
+        },
+        {
+          "name": "雄太",
+          "attribute": "男性・30代",
+          "date": "2026-10-31",
+          "title": "キングショットとかと同じ系統でutc0時..."
+        },
+        {
+          "name": "とり",
+          "attribute": "男性・30代",
+          "date": "2026-10-31",
+          "title": "よくある城ゲー"
+        },
+        {
+          "name": "まろましゅ",
+          "attribute": "女性・40代",
+          "date": "2026-10-31",
+          "title": "かなりウマウマ案件"
+        },
+        {
+          "name": "えり",
+          "attribute": "女性・20代",
+          "date": "2026-10-29",
+          "title": "城ゲー"
+        },
+        {
+          "name": "ふぁぶ",
+          "attribute": "男性・50代",
+          "date": "2026-10-28",
+          "title": "最後の城Lvはちょっと日数がかかるが城ゲ..."
+        },
+        {
+          "name": "ダラン",
+          "attribute": "男性・40代",
+          "date": "2026-10-27",
+          "title": "城ゲー"
+        },
+        {
+          "name": "ガーディアン",
+          "attribute": "女性・40代",
+          "date": "2026-10-26",
+          "title": "いい案件でした〜"
+        },
+        {
+          "name": "しゅうーー",
+          "attribute": "男性・30代",
+          "date": "2026-10-24",
+          "title": "広告無し"
+        },
+        {
+          "name": "りん",
+          "attribute": "男性・20代",
+          "date": "2026-10-24",
+          "title": "凄く良かった！"
+        },
+        {
+          "name": "あかさ",
+          "attribute": "男性・30代",
+          "date": "2026-10-20",
+          "title": "25いけるかと"
+        },
+        {
+          "name": "ｐｐｍ",
+          "attribute": "女性・50代",
+          "date": "2026-10-18",
+          "title": "よくある城ゲーです。火炉をレベルアップす..."
+        },
+        {
+          "name": "はる",
+          "attribute": "男性・20代",
+          "date": "2026-10-16",
+          "title": "同盟が大事"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "amefuri:142366",
+      "site": "amefuri",
+      "siteLabel": "アメフリ",
+      "offerId": "142366",
+      "url": "https://www.amefri.net/detail/id/142366",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "ブレードウォー三国（多段階）【iOS】",
+      "gameName": "ブレードウォー三国",
+      "os": "iOS",
+      "osSource": "page",
+      "kind": "stepup",
+      "pointUnit": "pt",
+      "yenPerPoint": 0.1,
+      "rateVerified": true,
+      "conditionText": "条件達成",
+      "deadlineDays": 30,
+      "deadlineBasis": "click",
+      "steps": [
+        {
+          "condition": "30日以内に火炉レベル10到達",
+          "rewardPt": 380,
+          "rewardYen": 38,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に第2建築隊列を購入",
+          "rewardPt": 1700,
+          "rewardYen": 170,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に火炉レベル22到達",
+          "rewardPt": 3100,
+          "rewardYen": 310,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に加速週パスを購入",
+          "rewardPt": 3410,
+          "rewardYen": 341,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に火炉レベル25到達",
+          "rewardPt": 9320,
+          "rewardYen": 932,
+          "deadlineDays": 30
+        }
+      ],
+      "totalPt": 17910,
+      "totalYen": 1791,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": {
+        "regularYen": 1094,
+        "increasedYen": 1791,
+        "until": null,
+        "endDateStated": false
+      },
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-14T06:53:06+00:00",
+      "responseSha256": "33b62d9d80399bb51459fc552729ee30fc1f9433e39031a0d0026d0ee4d0a07f"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "amefuri:142349",
+      "site": "amefuri",
+      "siteLabel": "アメフリ",
+      "offerId": "142349",
+      "url": "https://www.amefri.net/detail/id/142349",
+      "state": "parse_failed",
+      "live": false,
+      "unavailableReason": "deadline_ambiguous",
+      "title": "ブレードウォー三国【iOS】",
+      "gameName": "ブレードウォー三国",
+      "os": "iOS",
+      "osSource": "page",
+      "kind": "stepup",
+      "pointUnit": "pt",
+      "yenPerPoint": 0.1,
+      "rateVerified": true,
+      "conditionText": "条件達成",
+      "deadlineDays": null,
+      "deadlineBasis": null,
+      "steps": [
+        {
+          "condition": "新規アプリインストール後、初回起動",
+          "rewardPt": 0,
+          "rewardYen": 0
+        },
+        {
+          "condition": "火炉レベル10達成",
+          "rewardPt": 1230,
+          "rewardYen": 123
+        },
+        {
+          "condition": "隊商の輸送を累計18回完了",
+          "rewardPt": 1840,
+          "rewardYen": 184
+        },
+        {
+          "condition": "火炉レベル19達成",
+          "rewardPt": 3690,
+          "rewardYen": 369
+        },
+        {
+          "condition": "烽火台レベル14達成",
+          "rewardPt": 1840,
+          "rewardYen": 184
+        },
+        {
+          "condition": "火炉レベル23達成",
+          "rewardPt": 9220,
+          "rewardYen": 922
+        },
+        {
+          "condition": "火炉レベル25達成",
+          "rewardPt": 12300,
+          "rewardYen": 1230
+        },
+        {
+          "condition": "第二建設隊列を購入して解放（320円）",
+          "rewardPt": 1470,
+          "rewardYen": 147
+        },
+        {
+          "condition": "スーパー月パス購入（1,280円）",
+          "rewardPt": 3070,
+          "rewardYen": 307
+        },
+        {
+          "condition": "加速週パス購入（640円）",
+          "rewardPt": 3070,
+          "rewardYen": 307
+        },
+        {
+          "condition": "発展基金購入（3,200円）",
+          "rewardPt": 12300,
+          "rewardYen": 1230
+        },
+        {
+          "condition": "32800元宝購入（8,000円）",
+          "rewardPt": 33820,
+          "rewardYen": 3382
+        }
+      ],
+      "totalPt": 83850,
+      "totalYen": 8385,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": {
+        "regularYen": 5115,
+        "increasedYen": 8385,
+        "until": null,
+        "endDateStated": false
+      },
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-14T06:53:08+00:00",
+      "responseSha256": "38c3ae2a7572dfe1d902b838e387c726f2c188fdd7c37003267f7564cba91fb5"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "amefuri:142350",
+      "site": "amefuri",
+      "siteLabel": "アメフリ",
+      "offerId": "142350",
+      "url": "https://www.amefri.net/detail/id/142350",
+      "state": "parse_failed",
+      "live": false,
+      "unavailableReason": "deadline_ambiguous",
+      "title": "ブレードウォー三国【Android】",
+      "gameName": "ブレードウォー三国",
+      "os": "Android",
+      "osSource": "page",
+      "kind": "stepup",
+      "pointUnit": "pt",
+      "yenPerPoint": 0.1,
+      "rateVerified": true,
+      "conditionText": "条件達成",
+      "deadlineDays": null,
+      "deadlineBasis": null,
+      "steps": [
+        {
+          "condition": "新規アプリインストール後、初回起動",
+          "rewardPt": 0,
+          "rewardYen": 0
+        },
+        {
+          "condition": "火炉レベル10達成",
+          "rewardPt": 1230,
+          "rewardYen": 123
+        },
+        {
+          "condition": "隊商の輸送を累計18回完了",
+          "rewardPt": 1840,
+          "rewardYen": 184
+        },
+        {
+          "condition": "火炉レベル19達成",
+          "rewardPt": 3690,
+          "rewardYen": 369
+        },
+        {
+          "condition": "烽火台レベル14達成",
+          "rewardPt": 1840,
+          "rewardYen": 184
+        },
+        {
+          "condition": "火炉レベル23達成",
+          "rewardPt": 9220,
+          "rewardYen": 922
+        },
+        {
+          "condition": "火炉レベル25達成",
+          "rewardPt": 12300,
+          "rewardYen": 1230
+        },
+        {
+          "condition": "第二建設隊列を購入して解放（320円）",
+          "rewardPt": 1470,
+          "rewardYen": 147
+        },
+        {
+          "condition": "スーパー月パス購入（1,280円）",
+          "rewardPt": 3070,
+          "rewardYen": 307
+        },
+        {
+          "condition": "加速週パス購入（640円）",
+          "rewardPt": 3070,
+          "rewardYen": 307
+        },
+        {
+          "condition": "発展基金購入（3,200円）",
+          "rewardPt": 12300,
+          "rewardYen": 1230
+        },
+        {
+          "condition": "32800元宝購入（8,000円）",
+          "rewardPt": 33820,
+          "rewardYen": 3382
+        }
+      ],
+      "totalPt": 83850,
+      "totalYen": 8385,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": {
+        "regularYen": 5115,
+        "increasedYen": 8385,
+        "until": null,
+        "endDateStated": false
+      },
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-14T06:53:10+00:00",
+      "responseSha256": "0c290bd1726c1dc607192a1957938be3d901a6284384ab9ce2235bc6b8b6167f"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "amefuri:142189",
+      "site": "amefuri",
+      "siteLabel": "アメフリ",
+      "offerId": "142189",
+      "url": "https://www.amefri.net/detail/id/142189",
+      "state": "parse_failed",
+      "live": false,
+      "unavailableReason": "condition_or_deadline_missing",
+      "title": "【M】【火炉レベル25達成】ブレードウォー三国_iOS",
+      "gameName": "【M】【火炉レベル25達成】ブレードウォー三国",
+      "os": "iOS",
+      "osSource": "page",
+      "kind": "stepup",
+      "pointUnit": "pt",
+      "yenPerPoint": 0.1,
+      "rateVerified": true,
+      "conditionText": "条件達成",
+      "deadlineDays": null,
+      "deadlineBasis": null,
+      "steps": [
+        {
+          "condition": "火炉レベル10達成（1～2日程度）",
+          "rewardPt": 1400,
+          "rewardYen": 140
+        },
+        {
+          "condition": "初回課金（-）",
+          "rewardPt": 680,
+          "rewardYen": 68
+        },
+        {
+          "condition": "火炉レベル22達成（15日程度）",
+          "rewardPt": 18000,
+          "rewardYen": 1800
+        },
+        {
+          "condition": "月パス購入（-）",
+          "rewardPt": 4800,
+          "rewardYen": 480
+        },
+        {
+          "condition": "火炉レベル25達成（24日程度）",
+          "rewardPt": 36000,
+          "rewardYen": 3600
+        }
+      ],
+      "totalPt": 60880,
+      "totalYen": 6088,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": {
+        "regularYen": 3805,
+        "increasedYen": 6088,
+        "until": null,
+        "endDateStated": false
+      },
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-14T06:53:12+00:00",
+      "responseSha256": "4cc067fda483c2947fe47866e34e9ef200c7255294bcddbd8f859f08fa9d4517"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "moppy:162426",
+      "site": "moppy",
+      "siteLabel": "モッピー",
+      "offerId": "162426",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162426",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "ブレードウォー三国",
+      "gameName": "ブレードウォー三国",
+      "os": null,
+      "osSource": null,
+      "kind": "single",
+      "pointUnit": "P",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "新規アプリインストール後、火炉レベル25達成で成果となります。",
+      "deadlineDays": 20,
+      "deadlineBasis": "click",
+      "steps": [
+        {
+          "condition": "新規アプリインストール後、火炉レベル25達成で成果となります。",
+          "rewardPt": 5225,
+          "rewardYen": 5225,
+          "deadlineDays": 20
+        }
+      ],
+      "totalPt": 5225,
+      "totalYen": 5225,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "reviewCount": 0,
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-14T06:53:14+00:00",
+      "responseSha256": "a8bf8c42ab73404b9ee77891ef8b112fe0760a9021a0db8c1c6ef779c24caf73"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "moppy:162427",
+      "site": "moppy",
+      "siteLabel": "モッピー",
+      "offerId": "162427",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162427",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "ブレードウォー三国",
+      "gameName": "ブレードウォー三国",
+      "os": null,
+      "osSource": null,
+      "kind": "single",
+      "pointUnit": "P",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "新規アプリインストール後、火炉レベル25達成で成果となります。",
+      "deadlineDays": 20,
+      "deadlineBasis": "click",
+      "steps": [
+        {
+          "condition": "新規アプリインストール後、火炉レベル25達成で成果となります。",
+          "rewardPt": 5225,
+          "rewardYen": 5225,
+          "deadlineDays": 20
+        }
+      ],
+      "totalPt": 5225,
+      "totalYen": 5225,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "reviewCount": 0,
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-14T06:53:17+00:00",
+      "responseSha256": "5ab60d103ae493f040e7c07fcba0efd1474b81a73cbf78884e8a98741edfb2a1"
+    }
+  ]
+}

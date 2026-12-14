@@ -1,0 +1,603 @@
+{
+  "schemaVersion": 1,
+  "game": "ウッドパズル：Screw ネジ外すゲーム - 人気 脳トレ",
+  "updatedAt": "2026-12-14",
+  "title": "実際の到達ペース",
+  "intro": "独立した公開記録の個別実例です。達成保証ではありません。",
+  "notice": "ワラウの口コミは同じ一覧が案件ページ2つ（iOS・Android）に表示されます。投稿時の案件条件や報酬額は今回と異なる可能性があります。日数は本人の記載どおりで、「くらい」「ほど」などの表現は数値化していません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-14。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "completed",
+      "summary": "12日でレベル800到達",
+      "milestones": [
+        {
+          "day": 3,
+          "label": "Lv200"
+        },
+        {
+          "day": 12,
+          "label": "Lv800（全StepUpクリア）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+      ],
+      "sourceDetails": [
+        "憂哉さん（ワラウ口コミ・女性・30代）",
+        "2025-12-16",
+        "12日でレベル800到達"
+      ],
+      "postedOn": "2025-12-16",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "本人の記載は「レベル200→3日」「レベル800→12日」。課金の記載なし。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "completed",
+      "summary": "16日でレベル800到達",
+      "milestones": [
+        {
+          "day": 16,
+          "label": "Lv800クリア"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+      ],
+      "sourceDetails": [
+        "ゆゆさん（ワラウ口コミ・男性・30代）",
+        "2026-02-06",
+        "16日でレベル800到達"
+      ],
+      "postedOn": "2026-02-06",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "1日2〜3時間と本人が記載（「やっていた気がします」）。課金の記載なし。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "completed",
+      "summary": "21日目でレベル800到達",
+      "milestones": [
+        {
+          "day": 21,
+          "label": "Lv800クリア"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+      ],
+      "sourceDetails": [
+        "ファー助さん（ワラウ口コミ・男性・30代）",
+        "2025-12-30",
+        "21日目でレベル800到達"
+      ],
+      "postedOn": "2025-12-30",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "課金の記載なし。"
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "completed",
+      "summary": "27日でレベル800到達",
+      "milestones": [
+        {
+          "day": 27,
+          "label": "Lv800クリア"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+      ],
+      "sourceDetails": [
+        "みかんさん（ワラウ口コミ・女性・40代）",
+        "2026-02-27",
+        "27日でレベル800到達"
+      ],
+      "postedOn": "2026-02-27",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "課金の記載なし。"
+    },
+    {
+      "id": "E",
+      "label": "プレイヤーE",
+      "status": "completed",
+      "summary": "28日目で条件クリア",
+      "milestones": [
+        {
+          "day": 28,
+          "label": "条件クリア（800面の案件）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+      ],
+      "sourceDetails": [
+        "マリポーさん（ワラウ口コミ・男性・40代）",
+        "2026-08-16",
+        "28日目で条件クリア"
+      ],
+      "postedOn": "2026-08-16",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "仕事中の空き時間で毎日2時間使えたと記載。課金の記載なし。"
+    },
+    {
+      "id": "F",
+      "label": "プレイヤーF",
+      "status": "completed",
+      "summary": "3週間ほどでレベル800到達",
+      "milestones": [
+        {
+          "day": null,
+          "label": "Lv800到達（3週間ほどと記載。日数は数値化しない）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+      ],
+      "sourceDetails": [
+        "祐子さん（ワラウ口コミ・女性・40代）",
+        "2026-01-18",
+        "3週間ほどでレベル800到達"
+      ],
+      "postedOn": "2026-01-18",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "フルタイム勤務と家事育児のスキマ時間でプレイしたと記載。課金の記載なし。"
+    },
+    {
+      "id": "G",
+      "label": "プレイヤーG",
+      "status": "completed",
+      "summary": "27日くらいでレベル800到達",
+      "milestones": [
+        {
+          "day": null,
+          "label": "Lv800到達（27日くらいと記載。日数は数値化しない）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+      ],
+      "sourceDetails": [
+        "かれんさん（ワラウ口コミ・女性・20代）",
+        "2026-03-30",
+        "27日くらいでレベル800到達"
+      ],
+      "postedOn": "2026-03-30",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "課金の記載なし。"
+    },
+    {
+      "id": "H",
+      "label": "プレイヤーH",
+      "status": "completed",
+      "summary": "レベル800クリア（27日ぐらいと記載）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "Lv800クリア（27日ぐらいと記載。日数は数値化しない）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+      ],
+      "sourceDetails": [
+        "もりちゃんさん（ワラウ口コミ・女性・40代）",
+        "2026-06-28",
+        "レベル800クリア（27日ぐらいと記載）"
+      ],
+      "postedOn": "2026-06-28",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「７００あたりからアイテムを使っていかないと難しい」と記載。課金の記載なし。"
+    },
+    {
+      "id": "I",
+      "label": "プレイヤーI",
+      "status": "completed",
+      "summary": "2週間で最後までクリア",
+      "milestones": [
+        {
+          "day": null,
+          "label": "最後までクリア（2週間と記載。日数は数値化しない）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+      ],
+      "sourceDetails": [
+        "となりのトロロさん（ワラウ口コミ・男性・40代）",
+        "2026-08-25",
+        "2週間で最後までクリア"
+      ],
+      "postedOn": "2026-08-25",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ポイント加算は達成から10分待つと反映されたと記載。課金の記載なし。"
+    },
+    {
+      "id": "J",
+      "label": "プレイヤーJ",
+      "status": "completed",
+      "summary": "レベル800到達（日数の記載なし）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "Lv800到達（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+      ],
+      "sourceDetails": [
+        "はるさん（ワラウ口コミ・女性・30代）",
+        "2026-03-27",
+        "レベル800到達（日数の記載なし）"
+      ],
+      "postedOn": "2026-03-27",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「一日あたり26くらいやれば800に到達できます」と記載。課金の記載なし。"
+    },
+    {
+      "id": "K",
+      "label": "プレイヤーK",
+      "status": "completed",
+      "summary": "期間内にレベル800到達（日数の記載なし）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "Lv800到達（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+      ],
+      "sourceDetails": [
+        "ＭＩＫＩさん（ワラウ口コミ・女性・40代）",
+        "2026-03-04",
+        "期間内にレベル800到達（日数の記載なし）"
+      ],
+      "postedOn": "2026-03-04",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "1日2時間半〜3時間半を費やしたと記載。課金の記載なし。"
+    },
+    {
+      "id": "L",
+      "label": "プレイヤーL",
+      "status": "completed",
+      "summary": "レベル800までプレイ（日数の記載なし）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "Lv800までプレイ（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+      ],
+      "sourceDetails": [
+        "とらまるさん（ワラウ口コミ・女性・40代）",
+        "2026-02-13",
+        "レベル800までプレイ（日数の記載なし）"
+      ],
+      "postedOn": "2026-02-13",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "広告視聴の多さへの不満を記載。課金の記載なし。"
+    },
+    {
+      "id": "M",
+      "label": "プレイヤーM",
+      "status": "completed",
+      "summary": "4日でレベル200到達",
+      "milestones": [
+        {
+          "day": 4,
+          "label": "Lv200到達"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+      ],
+      "sourceDetails": [
+        "ゆきだるまさん（ワラウ口コミ・女性・50代）",
+        "2026-02-11",
+        "4日でレベル200到達"
+      ],
+      "postedOn": "2026-02-11",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「かなり張り付いて」と記載。レベル800への挑戦の有無は記載なし。課金の記載なし。"
+    },
+    {
+      "id": "N",
+      "label": "プレイヤーN",
+      "status": "in_progress",
+      "summary": "15日でレベル500（進捗報告）",
+      "milestones": [
+        {
+          "day": 15,
+          "label": "レベル500到達時点の報告"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+      ],
+      "sourceDetails": [
+        "みみっぴさん（ワラウ口コミ・女性・30代）",
+        "2026-02-26",
+        "15日でレベル500（進捗報告）"
+      ],
+      "postedOn": "2026-02-26",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「結構はりついてやりました」と記載。最終結果は記載なし。"
+    },
+    {
+      "id": "O",
+      "label": "プレイヤーO",
+      "status": "in_progress",
+      "summary": "7日目でレベル500（進捗報告）",
+      "milestones": [
+        {
+          "day": 7,
+          "label": "レベル500到達時点の報告"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+      ],
+      "sourceDetails": [
+        "スプーンさん（ワラウ口コミ・女性・40代）",
+        "2026-02-17",
+        "7日目でレベル500（進捗報告）"
+      ],
+      "postedOn": "2026-02-17",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「3日以内に200は行ける」とも記載。最終結果は記載なし。"
+    },
+    {
+      "id": "P",
+      "label": "プレイヤーP",
+      "status": "retired",
+      "summary": "レベル750で断念",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル750で断念（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+      ],
+      "sourceDetails": [
+        "ケウタさん（ワラウ口コミ・女性・30代）",
+        "2026-01-19",
+        "レベル750で断念"
+      ],
+      "postedOn": "2026-01-19",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "毎日コンスタントにできるか、まとまった時間が取れないと800は厳しいと記載。"
+    },
+    {
+      "id": "Q",
+      "label": "プレイヤーQ",
+      "status": "retired",
+      "summary": "レベル200までで終了",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル200までのポイントを受け取り、その先は断念（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+      ],
+      "sourceDetails": [
+        "ケイティさん（ワラウ口コミ・女性・50代）",
+        "2026-06-01",
+        "レベル200までで終了"
+      ],
+      "postedOn": "2026-06-01",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "途中で時間が足りなくなったと記載。"
+    },
+    {
+      "id": "R",
+      "label": "プレイヤーR",
+      "status": "retired",
+      "summary": "レベル200までで終了",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル200までで終了（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+      ],
+      "sourceDetails": [
+        "こぐまさん（ワラウ口コミ・女性・40代）",
+        "2026-05-10",
+        "レベル200までで終了"
+      ],
+      "postedOn": "2026-05-10",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「800はかなり時間かかる」と記載。"
+    },
+    {
+      "id": "S",
+      "label": "プレイヤーS",
+      "status": "retired",
+      "summary": "レベル200で断念",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル200で断念（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+      ],
+      "sourceDetails": [
+        "きゅんおさん（ワラウ口コミ・女性・30代）",
+        "2026-04-13",
+        "レベル200で断念"
+      ],
+      "postedOn": "2026-04-13",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "800までは時間と根気が必要と記載。"
+    },
+    {
+      "id": "T",
+      "label": "プレイヤーT",
+      "status": "retired",
+      "summary": "レベル200でリタイア",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル200でリタイア（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+      ],
+      "sourceDetails": [
+        "Ｌｅｏさん（ワラウ口コミ・女性・30代）",
+        "2026-03-13",
+        "レベル200でリタイア"
+      ],
+      "postedOn": "2026-03-13",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "広告動画が長いと記載。"
+    },
+    {
+      "id": "U",
+      "label": "プレイヤーU",
+      "status": "retired",
+      "summary": "レベル200でストップ",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル200でストップ（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+      ],
+      "sourceDetails": [
+        "茶子さん（ワラウ口コミ・女性・40代）",
+        "2026-02-12",
+        "レベル200でストップ"
+      ],
+      "postedOn": "2026-02-12",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ステップアップ案件で良かったと記載。"
+    }
+  ]
+}

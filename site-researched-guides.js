@@ -257,5 +257,19 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
     links: [
       { label: "レベル40・20日の攻略を読む →", href: "gourmet-journey-guide.html" }
     ]
+  },
+  "ブレードウォー三国": {
+    title: "ブレードウォー三国 ポイ活攻略",
+    description: "ワラウ12Stepとアメフリ・モッピーの条件、課金Stepの金額、火炉レベル25に14〜30日で届いた実例と23で止まった例、同盟選びの注意をまとめています。",
+    links: [
+      { label: "火炉レベル25・30日の攻略を読む →", href: "blade-war-three-kingdoms-guide.html" }
+    ]
+  },
+  "ウッドパズル：Screw ネジ外すゲーム - 人気 脳トレ": {
+    title: "ウッドパズル：Screw ネジ外すゲーム - 人気 脳トレ ポイ活攻略",
+    description: "ワラウ・アメフリ・モッピーの案件条件と報酬、レベル800に12〜28日で届いた実例と撤退した例、反映の注意をまとめています。",
+    links: [
+      { label: "レベル800・30日の攻略を読む →", href: "wood-puzzle-screw-guide.html" }
+    ]
   }
 });

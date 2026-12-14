@@ -1,0 +1,318 @@
+{
+  "schemaVersion": 1,
+  "game": "ブレードウォー三国",
+  "aliases": [
+    "ブレードウォー三国（StepUp）",
+    "ブレードウォー三国（多段階）"
+  ],
+  "slug": "blade-war-three-kingdoms",
+  "title": "ブレードウォー三国 ポイ活攻略｜火炉レベル25まで30日の実例と課金Step",
+  "seoTitle": "ブレードウォー三国 ポイ活攻略｜火炉レベル25まで30日の実例と課金Step",
+  "metaDescription": "ブレードウォー三国のポイ活案件を攻略。ワラウ12Stepの条件と課金Step、火炉レベル25に14〜30日で届いた実例、23で止まった例、同盟選びの注意をまとめます。",
+  "os": [
+    "iOS",
+    "Android"
+  ],
+  "researchDate": "2026-12-14",
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "blade-war-three-kingdoms-guide.html",
+  "canonical": "https://poigamelab.com/blade-war-three-kingdoms-guide.html",
+  "identity": {
+    "advertiserOnOfferPage": "EVISTA PTE. LTD.（ワラウ案件ページの表示）"
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "offerKey": "warau:207966",
+      "kind": "stepup",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 8300,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "火炉レベル5達成",
+          "rewardPt": 15,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "初回課金完了",
+          "rewardPt": 80,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "討伐 第5章クリア",
+          "rewardPt": 45,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "討伐 第10章クリア",
+          "rewardPt": 120,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "『月パス』購入完了",
+          "rewardPt": 380,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "火炉レベル17達成",
+          "rewardPt": 280,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "累計課金金額 3,000円以上達成",
+          "rewardPt": 500,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "火炉レベル21達成",
+          "rewardPt": 600,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "火炉レベル22達成",
+          "rewardPt": 800,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "累計課金金額 8,000円以上達成",
+          "rewardPt": 2000,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "火炉レベル23達成",
+          "rewardPt": 1380,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "火炉レベル25達成",
+          "rewardPt": 2100,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 5340,
+      "guaranteeApplicationDays": 35,
+      "verifiedAt": "2026-12-14T06:52:41+00:00",
+      "sumIsNotPredictedEarnings": true,
+      "pointId": "207966"
+    },
+    {
+      "site": "warau",
+      "offerKey": "warau:207971",
+      "kind": "stepup",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207971",
+      "os": "Android",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 8300,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "火炉レベル5達成",
+          "rewardPt": 15,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "初回課金完了",
+          "rewardPt": 80,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "討伐 第5章クリア",
+          "rewardPt": 45,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "討伐 第10章クリア",
+          "rewardPt": 120,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "『月パス』購入完了",
+          "rewardPt": 380,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "火炉レベル17達成",
+          "rewardPt": 280,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "累計課金金額 3,000円以上達成",
+          "rewardPt": 500,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "火炉レベル21達成",
+          "rewardPt": 600,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "火炉レベル22達成",
+          "rewardPt": 800,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "累計課金金額 8,000円以上達成",
+          "rewardPt": 2000,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "火炉レベル23達成",
+          "rewardPt": 1380,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "火炉レベル25達成",
+          "rewardPt": 2100,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 5340,
+      "guaranteeApplicationDays": 35,
+      "verifiedAt": "2026-12-14T06:52:53+00:00",
+      "sumIsNotPredictedEarnings": true,
+      "pointId": "207971"
+    },
+    {
+      "site": "amefuri",
+      "offerKey": "amefuri:142366",
+      "kind": "stepup",
+      "url": "https://www.amefri.net/detail/id/142366",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 0.1,
+      "totalDisplayedPt": 17910,
+      "temporaryIncrease": {
+        "regularYen": 1094,
+        "increasedYen": 1791,
+        "until": null,
+        "endDateStated": false
+      },
+      "deadlineBase": "click_day",
+      "steps": [
+        {
+          "condition": "30日以内に火炉レベル10到達",
+          "rewardPt": 380,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に第2建築隊列を購入",
+          "rewardPt": 1700,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に火炉レベル22到達",
+          "rewardPt": 3100,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に加速週パスを購入",
+          "rewardPt": 3410,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に火炉レベル25到達",
+          "rewardPt": 9320,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 12800,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-14T06:53:06+00:00",
+      "sumIsNotPredictedEarnings": true
+    },
+    {
+      "site": "moppy",
+      "offerKey": "moppy:162426",
+      "kind": "single",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162426",
+      "os": null,
+      "currency": "P",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 5225,
+      "temporaryIncrease": null,
+      "deadlineBase": "click_day",
+      "steps": [
+        {
+          "condition": "新規アプリインストール後、火炉レベル25達成で成果となります。",
+          "rewardPt": 5225,
+          "requiresPayment": false,
+          "deadlineDays": 20
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 5225,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-14T06:53:14+00:00",
+      "sumIsNotPredictedEarnings": true
+    },
+    {
+      "site": "moppy",
+      "offerKey": "moppy:162427",
+      "kind": "single",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162427",
+      "os": null,
+      "currency": "P",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 5225,
+      "temporaryIncrease": null,
+      "deadlineBase": "click_day",
+      "steps": [
+        {
+          "condition": "新規アプリインストール後、火炉レベル25達成で成果となります。",
+          "rewardPt": 5225,
+          "requiresPayment": false,
+          "deadlineDays": 20
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 5225,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-14T06:53:17+00:00",
+      "sumIsNotPredictedEarnings": true
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "ストアのアプリID・開発元・内課金の中身は今回の直接確認ができておらず、本文では扱わない",
+    "ワラウの口コミは案件ページ2つに同じ一覧が表示され、各投稿者がどちらの条件・どのOSで挑戦したかは分からない",
+    "2026年10月までの口コミには、最高報酬がレベル23・期限40日だった時期の記録があり、現在の条件と違うため実例に使っていない",
+    "アメフリの12Step型（142349・142350）と5Step変形型（142189）は期限・条件を読み取れず、金額を根拠にしていない",
+    "ハピタス・ちょびリッチ・COINCOMEの案件は今回確認していない（掲載なしとは断定しない）"
+  ],
+  "previousOffers": []
+}

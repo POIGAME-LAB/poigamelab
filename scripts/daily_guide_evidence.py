@@ -74,7 +74,10 @@ def parse_offer(raw: str) -> dict:
     out["condition"] = m.group(1).strip() if m else None
     steps = []
     i = t.find("達成条件\n獲得pt")
-    j = t.find("\n累計", i) if i >= 0 else -1
+    # The total row is "累計\n<pt>\npt". A Step condition may also start with 累計 (e.g. "累計課金金額 3,000円以上達成"),
+    # so a bare "\n累計" would cut the table at that Step and drop the rest (point_id 207966, 2026-12-13).
+    m_total = re.compile(r"\n累計\s*\n[\d,]+\s*\npt").search(t, i) if i >= 0 else None
+    j = m_total.start() if m_total else -1
     if i >= 0 and j > i:
         seg = [s.strip() for s in t[i + len("達成条件\n獲得pt"):j].split("\n") if s.strip()]
         k = 0
