@@ -1,0 +1,991 @@
+{
+  "schemaVersion": 1,
+  "game": "ブレードウォー三国",
+  "updatedAt": "2026-12-14",
+  "title": "実際の到達ペース",
+  "notice": "ワラウの口コミは案件ページ2つ（iOS・Android）に同じ一覧が表示されます。投稿時期の案件条件や報酬額は今回と異なる可能性があります。日数は本人の記載どおりで、「くらい」「ほど」などの表現は数値化していません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-14。",
+  "intro": "独立した公開記録の個別実例です。達成保証ではありません。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "completed",
+      "summary": "14日で火炉レベル25到達",
+      "milestones": [
+        {
+          "day": 14,
+          "label": "火炉Lv25達成"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "のびたさん（ワラウ口コミ・男性・30代）",
+        "2026-11-05",
+        "14日で火炉レベル25到達"
+      ],
+      "postedOn": "2026-11-05",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "paid",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「半額の月パスに課金」と記載。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "completed",
+      "summary": "17日で火炉レベル25クリア",
+      "milestones": [
+        {
+          "day": 17,
+          "label": "火炉Lv25クリア"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "ナオさん（ワラウ口コミ・男性・30代）",
+        "2026-11-05",
+        "17日で火炉レベル25クリア"
+      ],
+      "postedOn": "2026-11-05",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「後半は資源が枯渇気味」「加速は最後の25だけ枯渇」と記載。課金の記載なし。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "completed",
+      "summary": "18日で火炉レベル25到達",
+      "milestones": [
+        {
+          "day": 18,
+          "label": "火炉Lv25到達"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "たくあんさん（ワラウ口コミ・男性・40代）",
+        "2026-12-05",
+        "18日で火炉レベル25到達"
+      ],
+      "postedOn": "2026-12-05",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "課金の記載なし。"
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "completed",
+      "summary": "19日で火炉レベル25達成",
+      "milestones": [
+        {
+          "day": 19,
+          "label": "火炉Lv25達成"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "さくらこさん（ワラウ口コミ・女性・50代）",
+        "2026-11-05",
+        "19日で火炉レベル25達成"
+      ],
+      "postedOn": "2026-11-05",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "第2建築隊は課金せず元宝で解放したと記載。ほかの課金の記載なし。討伐第5章だけポイントが入らなかったと記載。"
+    },
+    {
+      "id": "E",
+      "label": "プレイヤーE",
+      "status": "completed",
+      "summary": "19日で火炉レベル25達成",
+      "milestones": [
+        {
+          "day": 19,
+          "label": "火炉Lv25達成"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "ののすけさん（ワラウ口コミ・男性・40代)\n2026/11/08\n20日で城25達成でした。\n達成時の戦...\n(5.0)\n20日で城25達成でした。\n達成時の戦力は1,600万でした。\n必ず上位の同盟入りましょう、入る為には戦力は必須です。\n達成までに同盟を3回変わりました。\n課金は月課金のみで、ゲームを進めると手に入る月課金半額券をゲットしてから課金しました。\nこの課金で手に入る趙雲と貂蝉は最後までエースで活躍します。\n課金の判断が遅かったら期間内の目標達成が困難だったかもとは思います。\n建築加速が足りなくなるので万能加速は勝負所以外は建築に回した方が良いです。\nアクティブな人が多いので上位で活躍は難しく感じましたがゲーム自体は楽しく熱中して遊べました。\nオススメです。\nこのクチコミは\n3\n人が参考になったと回答しています\nユキ\nさん (男性・40代）",
+        "2026-11-07",
+        "19日で火炉レベル25達成"
+      ],
+      "postedOn": "2026-11-07",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「月パスと第2建造隊列は買うことをお勧めします」と記載。本人が購入したかは明記なし。"
+    },
+    {
+      "id": "F",
+      "label": "プレイヤーF",
+      "status": "completed",
+      "summary": "無課金19日目で火炉レベル25達成",
+      "milestones": [
+        {
+          "day": 19,
+          "label": "火炉Lv25達成"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "あさん（ワラウ口コミ・男性・20代）",
+        "2026-12-05",
+        "無課金19日目で火炉レベル25達成"
+      ],
+      "postedOn": "2026-12-05",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "日本人の上位同盟に入れたと記載。"
+    },
+    {
+      "id": "G",
+      "label": "プレイヤーG",
+      "status": "completed",
+      "summary": "無課金19日目で25達成",
+      "milestones": [
+        {
+          "day": 19,
+          "label": "火炉Lv25達成"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "わしずさん（ワラウ口コミ・男性・40代）",
+        "2026-12-11",
+        "無課金19日目で25達成"
+      ],
+      "postedOn": "2026-12-11",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "8位の日本人同盟に入ったと記載。最後に元宝を使って加速したと記載。"
+    },
+    {
+      "id": "H",
+      "label": "プレイヤーH",
+      "status": "completed",
+      "summary": "21日で火炉レベル25達成",
+      "milestones": [
+        {
+          "day": 21,
+          "label": "火炉Lv25達成"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "マルさん（ワラウ口コミ・女性・30代）",
+        "2026-11-25",
+        "21日で火炉レベル25達成"
+      ],
+      "postedOn": "2026-11-25",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "paid",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "月パス・隊列×2などに課金したと記載。"
+    },
+    {
+      "id": "I",
+      "label": "プレイヤーI",
+      "status": "completed",
+      "summary": "22日目で火炉レベル25到達",
+      "milestones": [
+        {
+          "day": 22,
+          "label": "火炉Lv25到達"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "にくうどんさん（ワラウ口コミ・男性・40代）",
+        "2026-11-23",
+        "22日目で火炉レベル25到達"
+      ],
+      "postedOn": "2026-11-23",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "paid",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「月パス無しの建築2隊目のみ購入」と記載。"
+    },
+    {
+      "id": "J",
+      "label": "プレイヤーJ",
+      "status": "completed",
+      "summary": "22日目に城25クリア",
+      "milestones": [
+        {
+          "day": 22,
+          "label": "城25クリア（15日目に建設開始）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "チャンタちゃんさん（ワラウ口コミ・男性・30代）",
+        "2026-11-19",
+        "22日目に城25クリア"
+      ],
+      "postedOn": "2026-11-19",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "第二建設隊列の購入を勧める記載あり。本人の課金は明記なし。"
+    },
+    {
+      "id": "K",
+      "label": "プレイヤーK",
+      "status": "completed",
+      "summary": "24日で達成",
+      "milestones": [
+        {
+          "day": 24,
+          "label": "火炉Lv25達成"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "夏さん（ワラウ口コミ・女性・30代）",
+        "2026-11-26",
+        "24日で達成"
+      ],
+      "postedOn": "2026-11-26",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "paid",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "月パスと加速パスを購入したと記載。"
+    },
+    {
+      "id": "L",
+      "label": "プレイヤーL",
+      "status": "completed",
+      "summary": "完全無課金で26日で25Lv達成",
+      "milestones": [
+        {
+          "day": 26,
+          "label": "25Lv達成"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "たまちさん（ワラウ口コミ・男性・20代）",
+        "2026-11-13",
+        "完全無課金で26日で25Lv達成"
+      ],
+      "postedOn": "2026-11-13",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "最大手の同盟に入れたことが大きかったと記載。"
+    },
+    {
+      "id": "M",
+      "label": "プレイヤーM",
+      "status": "completed",
+      "summary": "無課金でレベル25まで27日",
+      "milestones": [
+        {
+          "day": 27,
+          "label": "レベル25達成"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "まちゃさん（ワラウ口コミ・女性・70代）",
+        "2026-11-19",
+        "無課金でレベル25まで27日"
+      ],
+      "postedOn": "2026-11-19",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "途中でアクティブな同盟に移ったと記載。"
+    },
+    {
+      "id": "N",
+      "label": "プレイヤーN",
+      "status": "completed",
+      "summary": "無課金で29日目に25Lv到達",
+      "milestones": [
+        {
+          "day": 29,
+          "label": "25Lv到達"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "しとさん（ワラウ口コミ・女性・30代）",
+        "2026-11-20",
+        "無課金で29日目に25Lv到達"
+      ],
+      "postedOn": "2026-11-20",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "24Lv・25Lvの建築に加速アイテムと元宝を集中したと記載。"
+    },
+    {
+      "id": "O",
+      "label": "プレイヤーO",
+      "status": "completed",
+      "summary": "無課金30日目の夜に火炉Lv25到達",
+      "milestones": [
+        {
+          "day": 30,
+          "label": "火炉Lv25到達（30日目の夜）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "ｘ＿ｘさん（ワラウ口コミ・女性・30代）",
+        "2026-12-06",
+        "無課金30日目の夜に火炉Lv25到達"
+      ],
+      "postedOn": "2026-12-06",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「かなりギリギリの到達」と記載。"
+    },
+    {
+      "id": "P",
+      "label": "プレイヤーP",
+      "status": "completed",
+      "summary": "ちょうど30日目でLv25達成",
+      "milestones": [
+        {
+          "day": 30,
+          "label": "Lv25達成"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "ＭＩＲＶＨＩＮさん（ワラウ口コミ・男性・40代）",
+        "2026-11-30",
+        "ちょうど30日目でLv25達成"
+      ],
+      "postedOn": "2026-11-30",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "paid",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "課金は月パスのみと記載。"
+    },
+    {
+      "id": "Q",
+      "label": "プレイヤーQ",
+      "status": "completed",
+      "summary": "無課金で30日以内に火炉25達成",
+      "milestones": [
+        {
+          "day": null,
+          "label": "火炉25達成（30日以内と記載）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "あーる様さん（ワラウ口コミ・男性・60代）",
+        "2026-11-12",
+        "無課金で30日以内に火炉25達成"
+      ],
+      "postedOn": "2026-11-12",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "VIP4まで早めに上げたと記載。"
+    },
+    {
+      "id": "R",
+      "label": "プレイヤーR",
+      "status": "completed",
+      "summary": "無課金で余裕を持って25までクリア",
+      "milestones": [
+        {
+          "day": null,
+          "label": "25までクリア（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "にゃんこくんさん（ワラウ口コミ・女性・30代）",
+        "2026-11-19",
+        "無課金で余裕を持って25までクリア"
+      ],
+      "postedOn": "2026-11-19",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "最後に元宝を使って加速したと記載。"
+    },
+    {
+      "id": "S",
+      "label": "プレイヤーS",
+      "status": "completed",
+      "summary": "火炉25までクリア",
+      "milestones": [
+        {
+          "day": null,
+          "label": "火炉25クリア（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "風雅さん（ワラウ口コミ・男性・40代）",
+        "2026-12-08",
+        "火炉25までクリア"
+      ],
+      "postedOn": "2026-12-08",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "課金の記載なし。"
+    },
+    {
+      "id": "T",
+      "label": "プレイヤーT",
+      "status": "completed",
+      "summary": "月パスのみで城25達成",
+      "milestones": [
+        {
+          "day": null,
+          "label": "城25達成（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "まみさん（ワラウ口コミ・女性・30代）",
+        "2026-12-09",
+        "月パスのみで城25達成"
+      ],
+      "postedOn": "2026-12-09",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "paid",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "月パスのみ購入と記載。半額になった時期に購入したと記載。"
+    },
+    {
+      "id": "U",
+      "label": "プレイヤーU",
+      "status": "completed",
+      "summary": "期間目前でレベル25クリア",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル25クリア（期間目前と記載）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "ららさん（ワラウ口コミ・女性・30代）",
+        "2026-12-12",
+        "期間目前でレベル25クリア"
+      ],
+      "postedOn": "2026-12-12",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "paid",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "最低額の初回課金のみと記載。「最後は運だったかも」と記載。"
+    },
+    {
+      "id": "V",
+      "label": "プレイヤーV",
+      "status": "retired",
+      "summary": "25は日にちが足りなかった",
+      "milestones": [
+        {
+          "day": null,
+          "label": "火炉25は期限に間に合わず"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "ミツさん（ワラウ口コミ・男性・40代）",
+        "2026-12-12",
+        "25は日にちが足りなかった"
+      ],
+      "postedOn": "2026-12-12",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "討伐が反映されず、あんしん保証で受け取ったと記載。"
+    },
+    {
+      "id": "W",
+      "label": "プレイヤーW",
+      "status": "retired",
+      "summary": "23まで2週間、25は間に合わず",
+      "milestones": [
+        {
+          "day": null,
+          "label": "火炉23まで到達（2週間と記載）。25は期限に間に合わず"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "まーとさん（ワラウ口コミ・男性・40代）",
+        "2026-11-15",
+        "23まで2週間、25は間に合わず"
+      ],
+      "postedOn": "2026-11-15",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「25はある程度課金しないと無理」と記載。加速アイテムの不足を挙げている。"
+    },
+    {
+      "id": "X",
+      "label": "プレイヤーX",
+      "status": "retired",
+      "summary": "レベル24まで進み、残り5日で撤退",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル24まで進み残り5日で停止"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "にに。さん（ワラウ口コミ・女性・30代）",
+        "2026-12-06",
+        "レベル24まで進み、残り5日で撤退"
+      ],
+      "postedOn": "2026-12-06",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "2週間経った頃に上位同盟に入ったと記載。"
+    },
+    {
+      "id": "Y",
+      "label": "プレイヤーY",
+      "status": "retired",
+      "summary": "レベル23で終了",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル23で終了"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "わたさん（ワラウ口コミ・女性・50代）",
+        "2026-11-25",
+        "レベル23で終了"
+      ],
+      "postedOn": "2026-11-25",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "下位ギルドに入り、加速も資源も足りなかったと記載。"
+    },
+    {
+      "id": "Z",
+      "label": "プレイヤーZ",
+      "status": "retired",
+      "summary": "レベル23でリタイア",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル23でリタイア"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "とまとまとまとまさん（ワラウ口コミ・男性・30代）",
+        "2026-11-25",
+        "レベル23でリタイア"
+      ],
+      "postedOn": "2026-11-25",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「30日で25はきつい」と記載。"
+    },
+    {
+      "id": "a",
+      "label": "プレイヤーa",
+      "status": "retired",
+      "summary": "レベル23までで25は間に合わず",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル23までクリア"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "なかよーんさん（ワラウ口コミ・男性・40代）",
+        "2026-11-29",
+        "レベル23までで25は間に合わず"
+      ],
+      "postedOn": "2026-11-29",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "建設のタイミングと合わなかったと記載。"
+    },
+    {
+      "id": "b",
+      "label": "プレイヤーb",
+      "status": "retired",
+      "summary": "レベル21で撤退",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル21で撤退（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "かげひらみかさん（ワラウ口コミ・女性・20代）",
+        "2026-11-06",
+        "レベル21で撤退"
+      ],
+      "postedOn": "2026-11-06",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "後半の資源不足を挙げている。"
+    },
+    {
+      "id": "c",
+      "label": "プレイヤーc",
+      "status": "retired",
+      "summary": "無課金で23レベルが限界",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル23クリア（20くらいと記載。日数は数値化しない）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "まる―さん（ワラウ口コミ・男性・40代）",
+        "2026-11-10",
+        "無課金で23レベルが限界"
+      ],
+      "postedOn": "2026-11-10",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "資源は余ったが加速が足りなかったと記載。"
+    },
+    {
+      "id": "d",
+      "label": "プレイヤーd",
+      "status": "in_progress",
+      "summary": "開始14日ほどでレベル18弱（リタイア検討）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル18弱（開始14日ほどと記載）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "あんじさん（ワラウ口コミ・女性・40代）",
+        "2026-12-05",
+        "開始14日ほどでレベル18弱（リタイア検討）"
+      ],
+      "postedOn": "2026-12-05",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「目の前でリタイアしようかな」と記載。"
+    },
+    {
+      "id": "e",
+      "label": "プレイヤーe",
+      "status": "in_progress",
+      "summary": "12日目でレベル23目前",
+      "milestones": [
+        {
+          "day": 12,
+          "label": "レベル23目前"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "キンカジューさん（ワラウ口コミ・男性・40代）",
+        "2026-11-26",
+        "12日目でレベル23目前"
+      ],
+      "postedOn": "2026-11-26",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "paid",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "課金は月パスのみと記載。"
+    },
+    {
+      "id": "f",
+      "label": "プレイヤーf",
+      "status": "in_progress",
+      "summary": "20日でレベル23まで到達",
+      "milestones": [
+        {
+          "day": 20,
+          "label": "Lv23到達"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "田中犬さん（ワラウ口コミ・男性・50代）",
+        "2026-11-21",
+        "20日でレベル23まで到達"
+      ],
+      "postedOn": "2026-11-21",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "第二建設隊列なし。25は加速が圧倒的に足りなくなると記載。"
+    },
+    {
+      "id": "g",
+      "label": "プレイヤーg",
+      "status": "in_progress",
+      "summary": "無課金でレベル23まで",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル23までクリア（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "うねさん（ワラウ口コミ・女性・20代）",
+        "2026-11-17",
+        "無課金でレベル23まで"
+      ],
+      "postedOn": "2026-11-17",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「結構やり込んだ」と記載。"
+    },
+    {
+      "id": "h",
+      "label": "プレイヤーh",
+      "status": "in_progress",
+      "summary": "無課金で3週間程度で23達成",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル23達成（3週間程度と記載。日数は数値化しない）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "ナナピーさん（ワラウ口コミ・男性・30代）",
+        "2026-11-09",
+        "無課金で3週間程度で23達成"
+      ],
+      "postedOn": "2026-11-09",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「かなりのんびり」と記載。"
+    },
+    {
+      "id": "i",
+      "label": "プレイヤーi",
+      "status": "in_progress",
+      "summary": "27日無課金で23レベルまで",
+      "milestones": [
+        {
+          "day": 27,
+          "label": "Lv23まで達成"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+      ],
+      "sourceDetails": [
+        "れおさん（ワラウ口コミ・女性・20代）",
+        "2026-11-20",
+        "27日無課金で23レベルまで"
+      ],
+      "postedOn": "2026-11-20",
+      "checkedAt": "2026-12-14",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "資材は足りたと記載。最終結果の記載なし。"
+    }
+  ]
+}
