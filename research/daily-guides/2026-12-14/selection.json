@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "productionDate": "2026-12-14",
+ "timezone": "Asia/Tokyo",
+ "inputs": {
+  "checkedDateJst": "2026-12-14",
+  "mainCommit": "72251c1",
+  "candidatesFile": "research/daily-guides/2026-12-14/candidates.json",
+  "triageFile": null,
+  "note": "運営者（ササ）の依頼による手動制作。Museが口コミ探しを担当した2本を、ワラウの口コミ欄から直接確認し直して記事化した。triage.jsonは作っていない。"
+ },
+ "dedupe": {
+  "openPullRequestsChecked": [
+   "#394",
+   "#393",
+   "#391",
+   "#390",
+   "#389",
+   "#388"
+  ],
+  "remoteBranchGuidePagesScanned": true,
+  "notionControlRoomChecked": false,
+  "overlapNote": "PR #390（ブレードウォー三国の下書き、research/drafts/）と同じゲーム。#390は未公開の下書きで、ゲート対象外。閉じていない。"
+ },
+ "targetMax": 5,
+ "completedCount": 2,
+ "publicationAuthorized": false,
+ "decisions": [
+  {
+   "game": "ブレードウォー三国",
+   "decision": "completed",
+   "slug": "blade-war-three-kingdoms",
+   "reason": "ワラウiOS207966・Android207971（全12Step・8,300pt、30日以内、課金Step4件）、アメフリiOS142366（5Step・17,910pt）、モッピー162426・162427（火炉Lv25・5,225P、20日以内）を当日取得で確認。ワラウ口コミ欄から2026年11月以降の独立35人を原文で確認して採用。アメフリ142349・142350・142189は期限・条件を読み取れず金額を根拠にしていない。",
+   "playerSearch": {
+    "queries": [
+     "ワラウ口コミ欄（案件207966・67件を全件取得）"
+    ],
+    "recordsFound": 35,
+    "independentPlayers": 35
+   }
+  },
+  {
+   "game": "ウッドパズル：Screw ネジ外すゲーム - 人気 脳トレ",
+   "decision": "completed",
+   "slug": "wood-puzzle-screw",
+   "reason": "ワラウiOS204639（Lv250/850）・Android204640（Lv200/800）、アメフリiOS131916・Android141929、モッピーAndroid161639を当日取得で確認。ワラウ口コミ欄（110件を取得）から結果が書かれた独立21人を原文で確認して採用。レベル250/850の実例は0件。",
+   "playerSearch": {
+    "queries": [
+     "ワラウ口コミ欄（案件204639・110件を取得）"
+    ],
+    "recordsFound": 21,
+    "independentPlayers": 21
+   }
+  }
+ ]
+}
