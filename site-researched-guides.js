@@ -257,5 +257,19 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
     links: [
       { label: "レベル40・20日の攻略を読む →", href: "gourmet-journey-guide.html" }
     ]
+  },
+  "Beads Out": {
+    title: "Beads Out ポイ活攻略",
+    description: "ワラウAndroid案件（期限30日・最大4,000pt）の全12Stepと課金Stepを整理し、レベル500まで9日で進んだ実例と断念例、広告・待ち時間の扱いをまとめています。",
+    links: [
+      { label: "StepUp全12Stepの攻略を読む →", href: "beads-out-guide.html" }
+    ]
+  },
+  "ガーデンスケイプ(Gardenscapes)": {
+    title: "ガーデンスケイプ(Gardenscapes) ポイ活攻略",
+    description: "ワラウAndroid案件（期限90日・最大4,600pt）の全16Stepと初回課金Stepを整理し、4日でレベル190・2週間でレベル700に届いた実例と、難易度・広告の扱いをまとめています。",
+    links: [
+      { label: "全16Stepの攻略を読む →", href: "gardenscapes-guide.html" }
+    ]
   }
 });

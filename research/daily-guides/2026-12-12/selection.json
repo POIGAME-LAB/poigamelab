@@ -1,0 +1,306 @@
+{
+ "schemaVersion": 1,
+ "productionDate": "2026-12-12",
+ "timezone": "Asia/Tokyo",
+ "inputs": {
+  "checkedDateJst": "2026-12-12",
+  "mainCommit": "02db8c0",
+  "candidatesFile": "research/daily-guides/2026-12-12/candidates.json",
+  "triageFile": "research/daily-guides/2026-12-12/triage.json"
+ },
+ "dedupe": {
+  "openPullRequestsChecked": [
+   "#388 グッズソーティング3D"
+  ],
+  "remoteBranchGuidePagesScanned": true,
+  "notionControlRoomChecked": false
+ },
+ "targetMax": 5,
+ "completedCount": 2,
+ "reviewedCount": 23,
+ "publicationAuthorized": false,
+ "decisions": [
+  {
+   "game": "君の目的はボクを殺すこと3",
+   "decision": "held",
+   "reason": "ワラウ口コミは直近1年の投稿0件（12-11と同じ）で、条件が今日の案件と同じと確認できる記録3件・独立2名に届かない。",
+   "playerSearch": {
+    "queries": [
+     "君の目的はボクを殺すこと3 ポイ活 達成",
+     "ワラウ口コミ索引（27件・直近1年0件）"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "リヴリーアイランド",
+   "decision": "held",
+   "reason": "ワラウ口コミ（案件209893）に日数・レベルを書いた直近1年の独立4名（みーこ・しるこサンド・このみ・美紅）あり。ただしAndroidのストアページ（パッケージ）を同定できず（検索で見えたjp.cocone.lwlivliesは別アプリ「リヴリヴ」）、広告主cocone corporationとApp Store側の提供元表記も一致を確認できていない。同定できるまで保留。",
+   "playerSearch": {
+    "queries": [
+     "リヴリーアイランド ポイ活 案件 達成 日数",
+     "ワラウ口コミ（案件209893）"
+    ],
+    "recordsFound": 4,
+    "independentPlayers": 4
+   }
+  },
+  {
+   "game": "マイナーファイターズ!",
+   "decision": "held",
+   "reason": "モッピー161912はsteps_not_public、ワラウ208060は読めるが、実プレイヤー記録は独立1名以下（過去に保留済み、新しい根拠なし）。",
+   "playerSearch": {
+    "queries": [
+     "マイナーファイターズ ポイ活 案件 達成 日数"
+    ],
+    "recordsFound": 1,
+    "independentPlayers": 1
+   }
+  },
+  {
+   "game": "Path of Mystic Beasts",
+   "decision": "held",
+   "reason": "ワラウ口コミは「ステップ1が限界」「ステップ1〜2で撤退」など到達日数のない撤退記録のみで、到達日数・レベルを確認できる記録3件に届かない。",
+   "playerSearch": {
+    "queries": [
+     "Path of Mystic Beasts ポイ活 達成 日数",
+     "ワラウ口コミ（案件202822・16件）"
+    ],
+    "recordsFound": 2,
+    "independentPlayers": 2
+   }
+  },
+  {
+   "game": "Arkcraft",
+   "decision": "held",
+   "reason": "ワラウ口コミで日数つきの記録は憂哉さん1名（5日でStepUp4）のみ。独立2名・実例3件に届かない。",
+   "playerSearch": {
+    "queries": [
+     "Arkcraft ポイ活 達成 日数 ブログ",
+     "ワラウ口コミ（案件206413・22件）"
+    ],
+    "recordsFound": 1,
+    "independentPlayers": 1
+   }
+  },
+  {
+   "game": "Splash Sort: Tub Tidy 3D",
+   "decision": "held",
+   "reason": "ワラウ口コミで到達レベルを書いたのは2名（日数なし）。独立2名・実例3件に届かず、日数の裏づけもない。",
+   "playerSearch": {
+    "queries": [
+     "Splash Sort Tub Tidy 3D ポイ活 達成",
+     "ワラウ口コミ（案件206459・20件）"
+    ],
+    "recordsFound": 2,
+    "independentPlayers": 2
+   }
+  },
+  {
+   "game": "ガーデンスケイプ(Gardenscapes)",
+   "decision": "completed",
+   "slug": "gardenscapes",
+   "reason": "ワラウAndroid206356（全16Step・最大4,600pt・90日）を当日取得で確認。Google Play（com.playrix.gardenscapes・Playrix）で同定、ワラウ広告主Playrixと一致。口コミ23件から直近1年の独立5名の到達レベルと日数を採用。iOS案件は閲覧不可、他サイトは未確認。",
+   "playerSearch": {
+    "queries": [
+     "ガーデンスケイプ ポイ活 達成",
+     "ワラウ口コミ（案件206356・全文確認）"
+    ],
+    "recordsFound": 6,
+    "independentPlayers": 6
+   }
+  },
+  {
+   "game": "Beads Out",
+   "decision": "completed",
+   "slug": "beads-out",
+   "reason": "ワラウAndroid205592（全12Step・最大4,000pt・30日・Android）を当日取得で確認。Google Play（com.gogames.sandsout・VOODOO）とApp Store（6745879781）で同定、ワラウ広告主VOODOOと一致。口コミ31件から直近1年の独立6名の到達レベル（日数は憂哉さんのみ）を採用。Android案件のみ扱い、他サイトは未確認。",
+   "playerSearch": {
+    "queries": [
+     "Beads Out ポイ活 達成",
+     "ワラウ口コミ（案件205592・全文確認）"
+    ],
+    "recordsFound": 6,
+    "independentPlayers": 6
+   }
+  },
+  {
+   "game": "Color Sort Water Purrfect Puzz",
+   "decision": "held",
+   "reason": "ワラウ口コミ14件に到達日数・レベルの記録を確認できず（検索でも案件ページのみ）。",
+   "playerSearch": {
+    "queries": [
+     "Color Sort Water Purrfect Puzzle ポイ活 達成",
+     "ワラウ口コミ（案件205119・14件）"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Rise of Chicks - 雛の立ち上がり",
+   "decision": "held",
+   "reason": "案件ページと攻略まとめ以外の個人の実プレイヤー記録が見つからず（0件）。",
+   "playerSearch": {
+    "queries": [
+     "Rise of Chicks 雛の立ち上がり ポイ活 達成"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "勇者「剣投げるしかねーか」",
+   "decision": "held",
+   "reason": "モッピーのみ。案件ページ以外の個人の実プレイヤー記録が見つからず（0件）。",
+   "playerSearch": {
+    "queries": [
+     "勇者「剣投げるしかねーか」 ポイ活 達成 日数"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "ラズベリーマッシュ",
+   "decision": "held",
+   "reason": "モッピーのみ。個人の記録は日数不明の感想1件のみで、独立2名・3件に届かない。",
+   "playerSearch": {
+    "queries": [
+     "ラズベリーマッシュ ポイ活 達成 日数"
+    ],
+    "recordsFound": 1,
+    "independentPlayers": 1
+   }
+  },
+  {
+   "game": "ゴシップハーバー:マージ & ストーリー",
+   "decision": "held",
+   "reason": "モッピー・COINCOMEの案件ページのみ。ポイ活の実プレイヤー記録が見つからず（0件）。",
+   "playerSearch": {
+    "queries": [
+     "ゴシップハーバー マージ ストーリー ポイ活 達成"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Rise of Kingdoms ―万国覚醒―",
+   "decision": "held",
+   "reason": "モッピーの案件のみ。ポイ活の実プレイヤー記録が見つからず（0件）。",
+   "playerSearch": {
+    "queries": [
+     "Rise of Kingdoms ポイ活 案件 達成 日数"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Sort Dash - Match Color Puzzle",
+   "decision": "held",
+   "reason": "アメフリのみ読める。実プレイヤー記録が見つからず（0件）。",
+   "playerSearch": {
+    "queries": [
+     "Sort Dash Enchanted ポイ活 案件 達成"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "信長の野望 真戦（部将lv7）",
+   "decision": "held",
+   "reason": "モッピーのみ。ワラウ記事は運営側の解析で独立した個人記録ではなく、個人の記録は見つからず（0件）。",
+   "playerSearch": {
+    "queries": [
+     "信長の野望 真戦 ポイ活 部将レベル7 達成 日数"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Paint Loop",
+   "decision": "held",
+   "reason": "アメフリのみ読める。実プレイヤー記録が見つからず（0件）。",
+   "playerSearch": {
+    "queries": [
+     "Paint Loop ポイ活 達成"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "ブレードウォー三国 火炉レベル25達成",
+   "decision": "held",
+   "reason": "モッピーのみ。実プレイヤー記録が見つからず（0件）。",
+   "playerSearch": {
+    "queries": [
+     "ブレードウォー三国 ポイ活 案件 達成"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Catclave: Sudoku Cat Puzzle",
+   "decision": "held",
+   "reason": "アメフリのみ読める。実プレイヤー記録が見つからず（0件）。",
+   "playerSearch": {
+    "queries": [
+     "Catclave Sudoku Cat Puzzle ポイ活 達成"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "メジェ教団 - 放置ゲーム",
+   "decision": "held",
+   "reason": "アメフリのみ読める。ワラウ口コミに日数不明の感想2件はあるが、独立2名・日数つき3件に届かない。",
+   "playerSearch": {
+    "queries": [
+     "メジェ教団 放置ゲーム ポイ活 達成 日数"
+    ],
+    "recordsFound": 2,
+    "independentPlayers": 2
+   }
+  },
+  {
+   "game": "Sweet Impact - Match 3 Game",
+   "decision": "held",
+   "reason": "アメフリのみ読める。実プレイヤー記録が見つからず（0件）。",
+   "playerSearch": {
+    "queries": [
+     "Sweet Impact Match 3 Game ポイ活 達成"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Snake Away: Casual Puzzle",
+   "decision": "held",
+   "reason": "モッピーのみ。実プレイヤー記録が見つからず（0件）。",
+   "playerSearch": {
+    "queries": [
+     "Snake Away Casual Puzzle ポイ活 案件 達成"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "decision": "excluded",
+   "game": "信長の野望 真戦（シーズン1で役職部将lv7に到達）",
+   "games": [
+    "信長の野望 真戦（シーズン1で役職部将lv7に到達）"
+   ],
+   "reason": "信長の野望 真戦（部将lv7）と同一ゲームの別表記。同じ検索で扱い、記録は見つからず（0件）。"
+  }
+ ]
+}

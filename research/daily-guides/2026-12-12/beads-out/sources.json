@@ -1,0 +1,70 @@
+{
+ "schemaVersion": 1,
+ "checkedAt": "2026-12-12",
+ "sources": [
+  {
+   "id": "M1",
+   "title": "ワラウ Android案件205592（Beads Out StepUp）",
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205592",
+   "type": "point_site",
+   "checkedAt": "2026-12-12",
+   "bodyConfirmed": true,
+   "claims": [
+    "StepUp全12Step・表示合計4,000pt・インストール日から30日以内・Android・広告主VOODOO・増額表示なし",
+    "あんしん保証（判定期間保証）は申請期限インストール日から50日以内"
+   ],
+   "retrieval": "direct_http_200",
+   "retrievedAt": "2026-12-12T03:13:03+00:00",
+   "responseSha256": "754f06fac2003700fe8014d9166260c31503d1c1f792f0a21f2454eaf1f253f2"
+  },
+  {
+   "id": "M2",
+   "title": "Google Play Beads Out（VOODOO）",
+   "url": "https://play.google.com/store/apps/details?id=com.gogames.sandsout&hl=ja",
+   "type": "official",
+   "checkedAt": "2026-12-12",
+   "bodyConfirmed": true,
+   "claims": [
+    "アプリ名Beads Out、提供元VOODOO、パッケージcom.gogames.sandsout、アプリ内購入あり",
+    "説明：コンベアからボールを集めるパズル"
+   ]
+  },
+  {
+   "id": "M3",
+   "title": "App Store Beads Out（Voodoo）",
+   "url": "https://apps.apple.com/jp/app/id6745879781",
+   "type": "official",
+   "checkedAt": "2026-12-12",
+   "bodyConfirmed": true,
+   "claims": [
+    "アプリID 6745879781、開発元Voodoo、無料・アプリ内購入あり、年齢4+",
+    "説明：ベルトコンベアからボールを集め、色ごとに箱へ仕分ける"
+   ]
+  },
+  {
+   "id": "M4",
+   "title": "ワラウ案件ページの口コミ（複数投稿者）",
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205592",
+   "type": "player",
+   "checkedAt": "2026-12-12",
+   "bodyConfirmed": true,
+   "claims": [
+    "口コミ31件の索引を確認。うち到達レベル・日数を書いた投稿者6名を実例に採用"
+   ],
+   "retrieval": "direct_http_200",
+   "individualSourceDetailsRequired": true,
+   "reviewIndexFile": "research/daily-guides/2026-12-12/evidence/beads-out-offers.json"
+  },
+  {
+   "id": "M5",
+   "title": "ワラウポイント換算",
+   "url": "https://www.warau.jp/help/qa/1475/",
+   "type": "official",
+   "checkedAt": "2026-12-12",
+   "bodyConfirmed": true,
+   "claims": [
+    "1pt＝1円"
+   ]
+  }
+ ]
+}

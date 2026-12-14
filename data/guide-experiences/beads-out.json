@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "game": "Beads Out",
+  "updatedAt": "2026-12-12",
+  "title": "実際の到達ペース",
+  "intro": "独立した公開記録の個別実例です。平均や達成保証ではありません。",
+  "notice": "投稿時期の案件条件・ポイント額に差があります。日数は本人の記載どおりで、幅のある書き方の日数は推定していません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-12。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "retired",
+      "summary": "Lv500まで9日目で到達し断念",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル50・100（本人記載は「当日」）"
+        },
+        {
+          "day": 5,
+          "label": "レベル250（5日目）"
+        },
+        {
+          "day": 9,
+          "label": "レベル500（9日目）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205592"
+      ],
+      "sourceDetails": [
+        "憂哉（ワラウ口コミ・女性・30代）",
+        "2026-07-20",
+        "9日でStepUp4まで達成しました"
+      ],
+      "postedOn": "2026-07-20",
+      "checkedAt": "2026-12-12",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "1ステージのクリアに時間がかかるとして、レベル500クリアで断念。ポイント付与は即時と記載。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "in_progress",
+      "summary": "2週間目でレベル500超え、1000までは続ける予定",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル500超え（本人記載は「今2週間目で500超えました」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205592"
+      ],
+      "sourceDetails": [
+        "てぷくろ（ワラウ口コミ・女性・40代）",
+        "2026-04-22",
+        "今2週間目で500超えました"
+      ],
+      "postedOn": "2026-04-22",
+      "checkedAt": "2026-12-12",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "1000まではやるが2000クリアは無理と記載。評価は2点。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "retired",
+      "summary": "レベル600まで進んで断念",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル600（本人記載は「Lv600までで諦めました」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205592"
+      ],
+      "sourceDetails": [
+        "ねむ（ワラウ口コミ・女性・40代）",
+        "2026-08-24",
+        "Lv600までで諦めました"
+      ],
+      "postedOn": "2026-08-24",
+      "checkedAt": "2026-12-12",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "Lv300を超えた辺りから読み込み不良で再起動を繰り返したと記載。評価は2点。"
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "retired",
+      "summary": "レベル500で断念",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル500（本人記載は「500ステージで断念しました」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205592"
+      ],
+      "sourceDetails": [
+        "マサ（ワラウ口コミ・男性・30代）",
+        "2026-07-16",
+        "500ステージで断念しました"
+      ],
+      "postedOn": "2026-07-16",
+      "checkedAt": "2026-12-12",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ビーズが流れてくるのを待つ時間が長いと記載。評価は2点。"
+    },
+    {
+      "id": "E",
+      "label": "プレイヤーE",
+      "status": "retired",
+      "summary": "レベル250まで（「1ヶ月くらいかな？」）で離脱",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル250（本人記載は「1ヶ月くらいかな？」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205592"
+      ],
+      "sourceDetails": [
+        "そら（ワラウ口コミ・女性・10代）",
+        "2026-05-03",
+        "250レベルまでやったのですが割に合わないと感じました。(1ヶ月くらいかな？）"
+      ],
+      "postedOn": "2026-05-03",
+      "checkedAt": "2026-12-12",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "評価は4点。広告視聴でコインが2倍になると記載。"
+    },
+    {
+      "id": "F",
+      "label": "プレイヤーF",
+      "status": "retired",
+      "summary": "レベル330ごろまでで離脱",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル330（本人記載は「330くらいまではやった」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205592"
+      ],
+      "sourceDetails": [
+        "蒼空（ワラウ口コミ・男性・50代）",
+        "2026-05-05",
+        "330くらいまではやったけど500は無理そうなので離脱"
+      ],
+      "postedOn": "2026-05-05",
+      "checkedAt": "2026-12-12",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "割に合わないと記載。評価は2点。"
+    }
+  ]
+}
