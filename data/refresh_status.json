@@ -1,7 +1,7 @@
 {
   "phase": "DIRECT_COMPARISON_REFRESH_V1",
-  "startedAt": "2026-12-13T06:28:37+00:00",
-  "finishedAt": "2026-12-13T06:28:37+00:00",
+  "startedAt": "2026-12-14T06:30:12+00:00",
+  "finishedAt": "2026-12-14T06:30:12+00:00",
   "enabledGames": [
     "メメントモリ",
     "きのこ伝説",
@@ -461,7 +461,7 @@
       "publishableCount": 0,
       "collectionComplete": true,
       "degradedReasons": [],
-      "standardConfirmed": 3,
+      "standardConfirmed": 4,
       "standardTotal": 10
     },
     {
