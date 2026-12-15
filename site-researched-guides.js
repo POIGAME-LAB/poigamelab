@@ -271,5 +271,12 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
     links: [
       { label: "レベル800・30日の攻略を読む →", href: "wood-puzzle-screw-guide.html" }
     ]
+  },
+  "フェイトウォー": {
+    title: "フェイトウォー ポイ活攻略",
+    description: "ワラウ8Stepの条件、課金Stepの金額、館レベル25に10〜21日で届いた実例とレベル20で止まった例、資源と同盟の注意をまとめています。",
+    links: [
+      { label: "首領の館レベル25・30日の攻略を読む →", href: "fate-war-guide.html" }
+    ]
   }
 });

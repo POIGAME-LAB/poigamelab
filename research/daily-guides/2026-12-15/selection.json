@@ -1,0 +1,55 @@
+{
+ "schemaVersion": 1,
+ "productionDate": "2026-12-15",
+ "timezone": "Asia/Tokyo",
+ "inputs": {
+  "checkedDateJst": "2026-12-15",
+  "mainCommit": "46b6735",
+  "candidatesFile": "research/daily-guides/2026-12-15/candidates.json",
+  "triageFile": null,
+  "note": "運営者（ササ）の依頼で、Muse（口コミ集計担当のAI）の2026-12-14/15の集計から1本を手動で記事化した。triage.jsonは作っていない。"
+ },
+ "dedupe": {
+  "openPullRequestsChecked": [
+   "#394",
+   "#393"
+  ],
+  "remoteBranchGuidePagesScanned": true,
+  "notionControlRoomChecked": false,
+  "overlapNote": "フェイトウォーの公開済み記事・下書きPRは見当たらない（過去のtriageでは保留扱い）。"
+ },
+ "targetMax": 5,
+ "completedCount": 1,
+ "publicationAuthorized": false,
+ "decisions": [
+  {
+   "game": "フェイトウォー",
+   "decision": "completed",
+   "slug": "fate-war",
+   "reason": "ワラウiOS208338・Android208340（全8Step・9,430pt、30日以内、課金Step2件）を当日取得で確認。ワラウ口コミ欄（164件を取得、重複を除くと72件）から、2026年2月12日以降の独立22人を原文で確認して採用。2026年2月より前の投稿は、アップデートで環境が変わったため使っていない。モッピー162251は合計のみで内訳不明のため金額を扱わない。",
+   "playerSearch": {
+    "queries": [
+     "ワラウ口コミ欄（案件208340・全9ページを取得）"
+    ],
+    "recordsFound": 22,
+    "independentPlayers": 22
+   }
+  },
+  {
+   "game": "信長の野望 真戦",
+   "decision": "held",
+   "reason": "ワラウ198002・198003（通常版・4,000pt→5,000ptの増額あり）は単一条件の増額表示で、取得スクリプトが読み取れない。現行のStepUp版（206758・206760）は口コミが数件で、Museの記録は旧条件（30日以内の単発）のものと見られ、条件が一致しない。",
+   "playerSearch": {
+    "queries": [
+     "Muse集計（2026-12-15）のうちワラウ口コミ"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  }
+ ],
+ "manualBatch": {
+  "operatorRequested": true,
+  "reason": "運営者（ササ）が毎日Museの集計から記事化するよう依頼した手動制作。10ゲーム以上の検索ルールは対象外（2026-12-14 運営者の承認を引き継ぐ）。"
+ }
+}

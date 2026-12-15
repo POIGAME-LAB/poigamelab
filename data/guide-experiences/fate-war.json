@@ -1,0 +1,631 @@
+{
+  "schemaVersion": 1,
+  "game": "フェイトウォー",
+  "updatedAt": "2026-12-15",
+  "title": "実際の到達ペース",
+  "intro": "独立した公開記録の個別実例です。達成保証ではありません。",
+  "notice": "ワラウの口コミは案件ページ2つ（iOS・Android）に同じ一覧が表示されます。2026年2月のアップデート後の投稿だけを使っています。日数は本人の記載どおりで、「くらい」「ほど」「約」などの表現は数値化していません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-15。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "completed",
+      "summary": "21日でレベル25達成",
+      "milestones": [
+        {
+          "day": 21,
+          "label": "首領の館レベル25達成"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208340"
+      ],
+      "sourceDetails": [
+        "ことさん（ワラウ口コミ・女性・30代）",
+        "2026-02-18",
+        "21日でレベル25達成"
+      ],
+      "postedOn": "2026-02-18",
+      "checkedAt": "2026-12-15",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "23レベル付近のアップデートで城門前の無限湧きモンスターが出なくなり、マップ上のレベル18〜20の魔獣を5部隊で狩って達成したと記載。課金の記載なし。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "completed",
+      "summary": "17日でレベル25達成",
+      "milestones": [
+        {
+          "day": 17,
+          "label": "レベル25達成"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208340"
+      ],
+      "sourceDetails": [
+        "ミヤさん（ワラウ口コミ・男性・30代）",
+        "2026-03-15",
+        "17日でレベル25達成"
+      ],
+      "postedOn": "2026-03-15",
+      "checkedAt": "2026-12-15",
+      "platform": null,
+      "paymentStatus": "paid",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "少量課金して自動狩りを有効にし、ジェムはスタミナ回復だけに使ったと記載。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "completed",
+      "summary": "3日でレベル20、10日でレベル25に到達",
+      "milestones": [
+        {
+          "day": 3,
+          "label": "館レベル20到達"
+        },
+        {
+          "day": 10,
+          "label": "館レベル25到達"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208340"
+      ],
+      "sourceDetails": [
+        "やすさん（ワラウ口コミ・男性・30代）",
+        "2026-04-23",
+        "3日でレベル20、10日でレベル25に到達"
+      ],
+      "postedOn": "2026-04-23",
+      "checkedAt": "2026-12-15",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "無課金と記載。サブスクは無料トライアルを使ったと記載。"
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "completed",
+      "summary": "13日目に館レベル25達成",
+      "milestones": [
+        {
+          "day": 13,
+          "label": "館レベル25達成"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208340"
+      ],
+      "sourceDetails": [
+        "つなさん（ワラウ口コミ・男性・30代）",
+        "2026-09-20",
+        "13日目に館レベル25達成"
+      ],
+      "postedOn": "2026-09-20",
+      "checkedAt": "2026-12-15",
+      "platform": null,
+      "paymentStatus": "paid",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "金の月パスを課金したと記載。ゲームの不具合で約10日拡張できなかったが、直った後に最大まで拡張したと記載。"
+    },
+    {
+      "id": "E",
+      "label": "プレイヤーE",
+      "status": "completed",
+      "summary": "無課金でレベル25クリア",
+      "milestones": [
+        {
+          "day": null,
+          "label": "館レベル25クリア（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208340"
+      ],
+      "sourceDetails": [
+        "たまごさん（ワラウ口コミ・女性・30代）",
+        "2026-11-14",
+        "無課金でレベル25クリア"
+      ],
+      "postedOn": "2026-11-14",
+      "checkedAt": "2026-12-15",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "無料サブスクは初日に入り、無料期間中に解除したと記載。強いトライブに入って資源を分けてもらったと記載。"
+    },
+    {
+      "id": "F",
+      "label": "プレイヤーF",
+      "status": "retired",
+      "summary": "8日でレベル20達成、21以降は資材が必要で撤退",
+      "milestones": [
+        {
+          "day": 8,
+          "label": "レベル20達成"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208340"
+      ],
+      "sourceDetails": [
+        "しゅーじんさん（ワラウ口コミ・男性・30代）",
+        "2026-02-18",
+        "8日でレベル20達成、21以降は資材が必要で撤退"
+      ],
+      "postedOn": "2026-02-18",
+      "checkedAt": "2026-12-15",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "建築加速は最後まで余り、一度も使わなかったと記載。"
+    },
+    {
+      "id": "G",
+      "label": "プレイヤーG",
+      "status": "retired",
+      "summary": "6日でレベル20、25は時間がかかると見て撤退",
+      "milestones": [
+        {
+          "day": 6,
+          "label": "レベル20到達"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208340"
+      ],
+      "sourceDetails": [
+        "上様さん（ワラウ口コミ・男性・30代）",
+        "2026-03-02",
+        "6日でレベル20、25は時間がかかると見て撤退"
+      ],
+      "postedOn": "2026-03-02",
+      "checkedAt": "2026-12-15",
+      "platform": null,
+      "paymentStatus": "paid",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ゴールドを購入して課金を分割した、月パスは480円だったと記載。"
+    },
+    {
+      "id": "H",
+      "label": "プレイヤーH",
+      "status": "retired",
+      "summary": "無課金でレベル20まで、資材が集まらず終了",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル20（「20日ぐらい」と記載。数値化しない）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208340"
+      ],
+      "sourceDetails": [
+        "ポコタさん（ワラウ口コミ・女性・40代）",
+        "2026-03-16",
+        "無課金でレベル20まで、資材が集まらず終了"
+      ],
+      "postedOn": "2026-03-16",
+      "checkedAt": "2026-12-15",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「ゆっくりやって20日ぐらい」と記載。"
+    },
+    {
+      "id": "I",
+      "label": "プレイヤーI",
+      "status": "retired",
+      "summary": "レベル20で撤退",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル20で撤退（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208340"
+      ],
+      "sourceDetails": [
+        "鯛焼きさん（ワラウ口コミ・女性・40代）",
+        "2026-03-18",
+        "レベル20で撤退"
+      ],
+      "postedOn": "2026-03-18",
+      "checkedAt": "2026-12-15",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "レベル15を過ぎたあたりから資源の量が大きく増えると記載。"
+    },
+    {
+      "id": "J",
+      "label": "プレイヤーJ",
+      "status": "retired",
+      "summary": "レベル20まで進めた（無課金の限界と記載）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル20まで（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208340"
+      ],
+      "sourceDetails": [
+        "こちょこちょさん（ワラウ口コミ・男性・30代）",
+        "2026-04-04",
+        "レベル20まで進めた（無課金の限界と記載）"
+      ],
+      "postedOn": "2026-04-04",
+      "checkedAt": "2026-12-15",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「20までが無課金で限界かな」と記載。"
+    },
+    {
+      "id": "K",
+      "label": "プレイヤーK",
+      "status": "retired",
+      "summary": "無課金でレベル20まで",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル20まで（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208340"
+      ],
+      "sourceDetails": [
+        "マコさん（ワラウ口コミ・女性・40代）",
+        "2026-04-19",
+        "無課金でレベル20まで"
+      ],
+      "postedOn": "2026-04-19",
+      "checkedAt": "2026-12-15",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "資源がなかなか貯まらず苦労したと記載。"
+    },
+    {
+      "id": "L",
+      "label": "プレイヤーL",
+      "status": "retired",
+      "summary": "約21日でレベル20、25は素材的に無理と判断",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル20クリア（「約21日」と記載。数値化しない）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208340"
+      ],
+      "sourceDetails": [
+        "にわさん（ワラウ口コミ・男性・20代）",
+        "2026-06-26",
+        "約21日でレベル20、25は素材的に無理と判断"
+      ],
+      "postedOn": "2026-06-26",
+      "checkedAt": "2026-12-15",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "全体的に素材が大変と記載。"
+    },
+    {
+      "id": "M",
+      "label": "プレイヤーM",
+      "status": "retired",
+      "summary": "レベル20までゆっくり進め、25は現実的でないと判断",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル20まで（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208340"
+      ],
+      "sourceDetails": [
+        "サボさん（ワラウ口コミ・男性・30代）",
+        "2026-09-14",
+        "レベル20までゆっくり進め、25は現実的でないと判断"
+      ],
+      "postedOn": "2026-09-14",
+      "checkedAt": "2026-12-15",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "加速アイテムは20までは足りるが、素材が圧倒的に足りないと記載。"
+    },
+    {
+      "id": "N",
+      "label": "プレイヤーN",
+      "status": "retired",
+      "summary": "無課金でレベル20まで",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル20まで（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208340"
+      ],
+      "sourceDetails": [
+        "にゃんこくんさん（ワラウ口コミ・女性・30代）",
+        "2026-09-26",
+        "無課金でレベル20まで"
+      ],
+      "postedOn": "2026-09-26",
+      "checkedAt": "2026-12-15",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "無限湧きモンスターが削除されたからか、20までしか無理だったと記載。"
+    },
+    {
+      "id": "O",
+      "label": "プレイヤーO",
+      "status": "retired",
+      "summary": "レベル20まで到達（15と20のポイントは申請して受け取り）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル20まで（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208340"
+      ],
+      "sourceDetails": [
+        "あおさん（ワラウ口コミ・男性・20代）",
+        "2026-10-27",
+        "レベル20まで到達（15と20のポイントは申請して受け取り）"
+      ],
+      "postedOn": "2026-10-27",
+      "checkedAt": "2026-12-15",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "レベル15と20到達のポイントが付かず、申請して受け取ったと記載。"
+    },
+    {
+      "id": "P",
+      "label": "プレイヤーP",
+      "status": "retired",
+      "summary": "無課金でレベル20まで（建物はレベル23まで）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル20まで（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208340"
+      ],
+      "sourceDetails": [
+        "うねさん（ワラウ口コミ・女性・20代）",
+        "2026-12-11",
+        "無課金でレベル20まで（建物はレベル23まで）"
+      ],
+      "postedOn": "2026-12-11",
+      "checkedAt": "2026-12-15",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ログインが少なかったと記載。同盟に入るべきと記載。"
+    },
+    {
+      "id": "Q",
+      "label": "プレイヤーQ",
+      "status": "retired",
+      "summary": "レベル20に1日届かず",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル20に1日届かなかった"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208340"
+      ],
+      "sourceDetails": [
+        "ＤＥＳＯＮＥさん（ワラウ口コミ・男性・50代）",
+        "2026-04-19",
+        "レベル20に1日届かず"
+      ],
+      "postedOn": "2026-04-19",
+      "checkedAt": "2026-12-15",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "途中でやる気をなくして再開したためと記載。"
+    },
+    {
+      "id": "R",
+      "label": "プレイヤーR",
+      "status": "retired",
+      "summary": "資源が足りず時間切れ",
+      "milestones": [
+        {
+          "day": null,
+          "label": "時間切れ（到達レベルの記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208340"
+      ],
+      "sourceDetails": [
+        "羊たちさん（ワラウ口コミ・男性・50代）",
+        "2026-07-01",
+        "資源が足りず時間切れ"
+      ],
+      "postedOn": "2026-07-01",
+      "checkedAt": "2026-12-15",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "終盤まで狩りでの資源集めをあまりせず、弱い同盟に居続けたことが原因と本人が記載。"
+    },
+    {
+      "id": "S",
+      "label": "プレイヤーS",
+      "status": "in_progress",
+      "summary": "7日目で首領館レベル17着工",
+      "milestones": [
+        {
+          "day": 7,
+          "label": "首領館レベル17着工"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208340"
+      ],
+      "sourceDetails": [
+        "アイリスさん（ワラウ口コミ・女性・30代）",
+        "2026-03-13",
+        "7日目で首領館レベル17着工"
+      ],
+      "postedOn": "2026-03-13",
+      "checkedAt": "2026-12-15",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "資源の枯渇が早く、常に採集か魔獣狩りと記載。"
+    },
+    {
+      "id": "T",
+      "label": "プレイヤーT",
+      "status": "in_progress",
+      "summary": "約2週間でレベル21着工",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル21着工（「2週間ほど」と記載。数値化しない）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208340"
+      ],
+      "sourceDetails": [
+        "ツナマヨさん（ワラウ口コミ・女性・30代）",
+        "2026-02-12",
+        "約2週間でレベル21着工"
+      ],
+      "postedOn": "2026-02-12",
+      "checkedAt": "2026-12-15",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "メンテ後に無限湧きの魔獣が狩れなくなったと記載。"
+    },
+    {
+      "id": "U",
+      "label": "プレイヤーU",
+      "status": "in_progress",
+      "summary": "レベル18で19に着手、リタイアも検討",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル18（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208340"
+      ],
+      "sourceDetails": [
+        "どこまでもたぬきさん（ワラウ口コミ・男性・40代）",
+        "2026-02-14",
+        "レベル18で19に着手、リタイアも検討"
+      ],
+      "postedOn": "2026-02-14",
+      "checkedAt": "2026-12-15",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "アップデート後は魔獣の出現頻度が下がり資源が集まりにくいと記載。レベル20は期限内にいけそうと記載。"
+    },
+    {
+      "id": "V",
+      "label": "プレイヤーV",
+      "status": "in_progress",
+      "summary": "レベル15、撤退を検討中",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル15（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208340"
+      ],
+      "sourceDetails": [
+        "えるさん（ワラウ口コミ・男性・40代）",
+        "2026-03-17",
+        "レベル15、撤退を検討中"
+      ],
+      "postedOn": "2026-03-17",
+      "checkedAt": "2026-12-15",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "資源不足、採取中に攻撃されること、兵士の回復の遅さを挙げている。"
+    }
+  ]
+}
