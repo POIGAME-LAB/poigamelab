@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "game": "勇者「剣投げるしかねーか」",
+  "updatedAt": "2026-12-15",
+  "title": "実際の到達ペース",
+  "intro": "独立した公開記録の個別実例です。平均や達成保証ではありません。",
+  "notice": "日数を書いた投稿者はいません。時間は本人の記載どおりで、日数への換算はしていません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-15。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "completed",
+      "summary": "剣を買って強化しリタイアを繰り返してクリア（日数の記載なし）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "ステージ8-3クリア（日数の記載なし。「すぐにクリアできました」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=187624"
+      ],
+      "sourceDetails": [
+        "はーちゃん。（ワラウ口コミ・女性・20代）",
+        "2025-10-24",
+        "剣を買って強化してリタイアの繰り返し"
+      ],
+      "postedOn": "2025-10-24",
+      "checkedAt": "2026-12-15",
+      "platform": "iOS",
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "広告は途中に入らなかったと記載。剣の購入コストを抑えられ、オフラインでも遊べたと記載。評価5点。",
+      "recordCondition": "ステージ8-3クリア",
+      "conditionUnchanged": true
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "completed",
+      "summary": "実績のバグで8-3が達成表示にならず、翌日の承認で反映（日数の記載なし）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "ステージ8-3クリア（実績バグで表示されず、翌日承認と本人記載）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=187624"
+      ],
+      "sourceDetails": [
+        "スズキ（ワラウ口コミ・男性・30代）",
+        "2026-01-20",
+        "シンプルなゲーム"
+      ],
+      "postedOn": "2026-01-20",
+      "checkedAt": "2026-12-15",
+      "platform": "iOS",
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ステージ6クリア後に広告を見ると資金が貯まりやすいと記載。攻撃力強化の作業は単調と記載。評価3点。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "completed",
+      "summary": "8-3は到達時点でポイントが付与されたと記載（日数の記載なし）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "ステージ8-3（到達時点でポイント付与と本人記載）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=187624"
+      ],
+      "sourceDetails": [
+        "まひろ（ワラウ口コミ・男性・20代）",
+        "2026-04-10",
+        "到達で"
+      ],
+      "postedOn": "2026-04-10",
+      "checkedAt": "2026-12-15",
+      "platform": "iOS",
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "8-3は非常に難しかったと記載。評価4点。"
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "completed",
+      "summary": "8-2のボスを倒せば8-3到達扱い（日数の記載なし）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "ステージ8-3（8-2ボス撃破で到達扱いと本人記載）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=187624"
+      ],
+      "sourceDetails": [
+        "コロッチ（ワラウ口コミ・男性・40代）",
+        "2026-05-27",
+        "基礎攻撃力1000必要"
+      ],
+      "postedOn": "2026-05-27",
+      "checkedAt": "2026-12-15",
+      "platform": "iOS",
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "剣の購入・強化・リタイアが前提で、基礎攻撃力1000が必要、ボスのHPは1000万超と記載。評価2点。"
+    },
+    {
+      "id": "E",
+      "label": "プレイヤーE",
+      "status": "completed",
+      "summary": "クリアまで約8時間（日数の記載なし）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "ステージ8-3クリア（本人記載は「約8時間」。日数ではない）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=187624"
+      ],
+      "sourceDetails": [
+        "ガタ（ワラウ口コミ・男性・10代）",
+        "2026-07-31",
+        "ひたすら繰り返し"
+      ],
+      "postedOn": "2026-07-31",
+      "checkedAt": "2026-12-15",
+      "platform": "iOS",
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": 480,
+      "dailyPlayMinutes": null,
+      "note": "ステージ5あたりから通常の強化では進めず、剣の購入・強化・リタイアの繰り返しを勧めていると記載。評価4点。"
+    }
+  ]
+}

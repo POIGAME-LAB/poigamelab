@@ -76,6 +76,8 @@ ROOT_FILES = (
     "gourmet-journey-guide.html",
     "blade-war-three-kingdoms-guide.html",
     "wood-puzzle-screw-guide.html",
+    "raspberry-mash-guide.html",
+    "yuusha-tsurugi-guide.html",
     "data-status.html",
     "new-game-status.html",
     "existing-game-status.html",

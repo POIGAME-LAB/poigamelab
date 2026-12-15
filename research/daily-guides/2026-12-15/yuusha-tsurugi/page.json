@@ -1,0 +1,32 @@
+{
+  "heroStats": [
+    {
+      "label": "期限",
+      "value": "30日以内"
+    },
+    {
+      "label": "表示報酬",
+      "value": "モッピー370P／ワラウ250pt"
+    },
+    {
+      "label": "公開記録",
+      "value": "口コミ5人（日数の記載なし・約8時間の記録あり）"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "モッピーの案件ページ（159633）",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159633&track_ref=category"
+    },
+    {
+      "label": "ワラウの案件ページ（iOS・187624）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=187624"
+    }
+  ],
+  "contextLabel": "モッピーの現在の案件ページを見る →",
+  "related": [],
+  "registry": {
+    "label": "ステージ8-3クリア攻略を読む →",
+    "description": "モッピー370P・ワラウ250ptのステージ8-3クリア案件（期限30日）の条件をサイト別に整理し、口コミ5人の記録、ステージ5からの進め方、反映の注意をまとめています。"
+  }
+}
