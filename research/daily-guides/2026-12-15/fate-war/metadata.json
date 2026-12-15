@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "game": "フェイトウォー",
+  "aliases": [
+    "フェイトウォー（StepUp）"
+  ],
+  "slug": "fate-war",
+  "title": "フェイトウォー ポイ活攻略｜首領の館レベル25まで30日の実例と課金Step",
+  "seoTitle": "フェイトウォー ポイ活攻略｜首領の館レベル25まで30日の実例と課金Step",
+  "metaDescription": "フェイトウォーのポイ活案件を攻略。ワラウ8Stepの条件と課金Step、首領の館レベル20・25に届いた実例、資源が足りず止まった例、同盟選びの注意をまとめます。",
+  "os": [
+    "iOS",
+    "Android"
+  ],
+  "researchDate": "2026-12-15",
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "fate-war-guide.html",
+  "canonical": "https://poigamelab.com/fate-war-guide.html",
+  "identity": {},
+  "offers": [
+    {
+      "site": "warau",
+      "offerKey": "warau:208338",
+      "kind": "stepup",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208338",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 9430,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "首領の館レベル4到達",
+          "rewardPt": 40,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "首領の館レベル9到達",
+          "rewardPt": 100,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "一括で800円課金",
+          "rewardPt": 400,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "首領の館レベル15到達",
+          "rewardPt": 220,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "首領の館レベル20到達",
+          "rewardPt": 770,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "一括で1600円課金",
+          "rewardPt": 800,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "首領の館レベル25到達",
+          "rewardPt": 2100,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "首領の館レベル28到達",
+          "rewardPt": 5000,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 8230,
+      "guaranteeApplicationDays": 50,
+      "verifiedAt": "2026-12-15T14:56:11+00:00",
+      "sumIsNotPredictedEarnings": true,
+      "pointId": "208338"
+    },
+    {
+      "site": "warau",
+      "offerKey": "warau:208340",
+      "kind": "stepup",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208340",
+      "os": "Android",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 9430,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "首領の館レベル4到達",
+          "rewardPt": 40,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "首領の館レベル9到達",
+          "rewardPt": 100,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "一括で800円課金",
+          "rewardPt": 400,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "首領の館レベル15到達",
+          "rewardPt": 220,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "首領の館レベル20到達",
+          "rewardPt": 770,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "一括で1600円課金",
+          "rewardPt": 800,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "首領の館レベル25到達",
+          "rewardPt": 2100,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "首領の館レベル28到達",
+          "rewardPt": 5000,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 8230,
+      "guaranteeApplicationDays": 50,
+      "verifiedAt": "2026-12-15T14:56:05+00:00",
+      "sumIsNotPredictedEarnings": true,
+      "pointId": "208340"
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "ストアのアプリID・開発元・内課金の中身は今回の直接確認ができておらず、本文では扱わない",
+    "ワラウの口コミは案件ページ2つに同じ一覧が表示され、各投稿者がどちらのOSで挑戦したかは分からない",
+    "2026年2月のアップデートで城門前の無限湧き魔獣が出なくなったとの口コミが複数あり、それ以前の投稿は実例に使っていない",
+    "モッピー（162251）は合計のみ公開され、StepUpの内訳が確認できなかったため金額を扱わない",
+    "アメフリ・ハピタス・ちょびリッチ・COINCOMEの案件は今回確認していない（掲載なしとは断定しない）",
+    "課金Step（800円・1,600円の一括課金）の商品名・価格はワラウの案件ページの記載のみで、ストアでは確認していない"
+  ],
+  "previousOffers": []
+}

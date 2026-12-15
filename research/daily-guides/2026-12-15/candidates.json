@@ -1,0 +1,22 @@
+{
+ "schemaVersion": 1,
+ "productionDate": "2026-12-15",
+ "candidateOnly": true,
+ "publicationAuthorized": false,
+ "status": "manual",
+ "note": "手動制作のため日次スキャンの候補一覧は作っていない。Museの集計（Googleドライブ）を入口にした。",
+ "candidateCount": 1,
+ "candidates": [
+  {
+   "game": "フェイトウォー",
+   "key": "フェイトウォー",
+   "offerUrls": [
+    "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208338",
+    "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208340"
+   ],
+   "order": 1
+  }
+ ],
+ "excluded": [],
+ "excludedCount": 0
+}

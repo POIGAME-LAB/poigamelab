@@ -424,6 +424,13 @@
         "moppy": ["https://pc.moppy.jp/ad/detail.php?site_id=161639"],
         "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204640"]
       }
+    },
+    {
+      "game": "フェイトウォー",
+      "aliases": ["フェイトウォー", "フェイトウォー（StepUp）"],
+      "known_urls_by_source": {
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=208338", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208340"]
+      }
     }
   ]
 }
