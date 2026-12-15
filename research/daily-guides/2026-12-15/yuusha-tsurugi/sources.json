@@ -1,0 +1,73 @@
+{
+ "schemaVersion": 1,
+ "checkedAt": "2026-12-15",
+ "sources": [
+  {
+   "id": "M1",
+   "title": "モッピー 案件159633",
+   "url": "https://pc.moppy.jp/ad/detail.php?s_id=159633&track_ref=category",
+   "type": "point_site",
+   "checkedAt": "2026-12-15",
+   "bodyConfirmed": true,
+   "claims": [
+    "単一条件：新規インストール後、ステージ8-3クリアでポイント獲得、370P（1P＝1円）、クリック日から30日以内、増額表示なし、OS記載なし"
+   ],
+   "retrieval": "direct_http_200",
+   "retrievedAt": "2026-12-15T03:14:21+00:00",
+   "responseSha256": "bced106589f35a706655f2933a14b104655c010a77cb2389203abf5aef51bd3d"
+  },
+  {
+   "id": "M2",
+   "title": "ワラウ iOS案件187624",
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=187624",
+   "type": "point_site",
+   "checkedAt": "2026-12-15",
+   "bodyConfirmed": true,
+   "claims": [
+    "単一条件：ステージ8-3クリア、250pt（1pt＝1円）、インストール日から30日以内、OSはiOS、増額表示なし",
+    "「判定中」の表示が必要、起動後最短30分で通帳記載、実績→物語画面で進行確認"
+   ],
+   "retrieval": "direct_http_200",
+   "retrievedAt": "2026-12-15T03:14:24+00:00",
+   "responseSha256": "ae7b092de5a7a47a754e228c9059de3d9e407a6913656f701e5b0b7cfa88aa36"
+  },
+  {
+   "id": "M3",
+   "title": "App Store 勇者「剣投げるしかねーか」",
+   "url": "https://apps.apple.com/jp/app/%E5%8B%87%E8%80%85-%E5%89%A3%E6%8A%95%E3%81%92%E3%82%8B%E3%81%97%E3%81%8B%E3%81%AD%E3%83%BC%E3%81%8B/id1417776165",
+   "type": "official",
+   "checkedAt": "2026-12-15",
+   "bodyConfirmed": true,
+   "claims": [
+    "アプリ名 勇者「剣投げるしかねーか」、販売元Cybergate technology Ltd.、アプリID 1417776165、無料・アプリ内購入あり（広告を消す480円・動画スキップ1,100円・常にゲーム速度2倍320円など）",
+    "説明：剣を投げて敵に当てる、棺の仲間も武器を投げる、MPで召喚獣、スキルは強化できる"
+   ]
+  },
+  {
+   "id": "M4",
+   "title": "ワラウ案件ページの口コミ（複数投稿者）",
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=187624",
+   "type": "player",
+   "checkedAt": "2026-12-15",
+   "bodyConfirmed": true,
+   "claims": [
+    "案件ページの口コミ5件（評価平均3.6）。5人すべてを実例に採用"
+   ],
+   "retrieval": "direct_http_200",
+   "individualSourceDetailsRequired": true,
+   "reviewIndexFile": "research/daily-guides/2026-12-15/evidence/yuusha-tsurugi-offers.json"
+  },
+  {
+   "id": "M5",
+   "title": "adamhsu.com 勇者「剣投げるしかねーか」レビュー記事",
+   "url": "https://www.adamhsu.com/turugi-review/",
+   "type": "guide",
+   "checkedAt": "2026-12-15",
+   "bodyConfirmed": true,
+   "claims": [
+    "公開2026-05-08・更新2026-08-10。5ステージ目あたりから敵HPが急上昇、ゴールドで剣の本数・反射回数・攻撃力などを強化、囚われた仲間を剣で解放、ボス戦は召喚獣が有効",
+    "筆者は無課金で全ステージをプレイした経験に基づくと記載"
+   ]
+  }
+ ]
+}

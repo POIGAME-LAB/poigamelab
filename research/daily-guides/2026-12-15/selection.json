@@ -1,0 +1,239 @@
+{
+ "schemaVersion": 1,
+ "productionDate": "2026-12-15",
+ "timezone": "Asia/Tokyo",
+ "inputs": {
+  "checkedDateJst": "2026-12-15",
+  "mainCommit": "bc3a0b0",
+  "candidatesFile": "research/daily-guides/2026-12-15/candidates.json",
+  "triageFile": "research/daily-guides/2026-12-15/triage.json"
+ },
+ "dedupe": {
+  "openPullRequestsChecked": [
+   "#388 グッズソーティング3D",
+   "#389 Beads Out・ガーデンスケイプ",
+   "#391 君の目的はボクを殺すこと3・The Tower・ハチミツコレクション・ハト郵便局"
+  ],
+  "remoteBranchGuidePagesScanned": true,
+  "notionControlRoomChecked": false
+ },
+ "targetMax": 5,
+ "completedCount": 2,
+ "reviewedCount": 16,
+ "publicationAuthorized": false,
+ "decisions": [
+  {
+   "game": "勇者「剣投げるしかねーか」",
+   "decision": "completed",
+   "slug": "yuusha-tsurugi",
+   "reason": "モッピー159633（370P）・ワラウiOS187624（250pt）の単一条件「ステージ8-3クリア」を当日取得で確認。App Storeで同定。ワラウ口コミの独立5名（日数の記載なし・2025-10の1件は条件同一として使用）を採用。前日（12-13）は条件一致3件に届かず保留としたが、2026年の口コミ4件を確認できたため再判定。広告主名とストア提供元の一致は未確認（限界に記載）。",
+   "playerSearch": {
+    "queries": [
+     "勇者「剣投げるしかねーか」 ポイ活",
+     "剣投げるしかねーか 案件 達成 日数",
+     "剣投げるしかねーか ポイ活 ブログ 8-3 クリア 日"
+    ],
+    "recordsFound": 5,
+    "independentPlayers": 5
+   }
+  },
+  {
+   "game": "ラズベリーマッシュ",
+   "decision": "completed",
+   "slug": "raspberry-mash",
+   "reason": "モッピー158866（118P）・ワラウiOS181411（130pt）の単一条件「Normalステージ全クリア（フロア6クリア）」を当日取得で確認。IGNITION M（App Store 1562630091・Google Play com.ignm.raspberrymash.jp）で同定、広告主と一致。直近1年のワラウ口コミ独立3名を採用（到達日数の根拠は1件のみ）。前日の保留理由（独立2名・1年超）は、2026年の口コミで解消。",
+   "playerSearch": {
+    "queries": [
+     "ラズベリーマッシュ ポイ活",
+     "ラズベリーマッシュ 案件 達成 日数 モッピー"
+    ],
+    "recordsFound": 7,
+    "independentPlayers": 7
+   }
+  },
+  {
+   "game": "リヴリーアイランド",
+   "decision": "held",
+   "reason": "Androidのストア同定ができない状態が前日までと同じ。ワラウ口コミ5名の記録はあるが、広告主とストア提供元の一致を確認できるまで保留。",
+   "playerSearch": {
+    "queries": [
+     "リヴリーアイランド ポイ活 案件 達成 日数",
+     "リヴリーアイランド ポイ活 StepUp ブログ 攻略 レベル 到達"
+    ],
+    "recordsFound": 5,
+    "independentPlayers": 5
+   }
+  },
+  {
+   "game": "マイナーファイターズ!",
+   "decision": "held",
+   "reason": "モッピー161912はsteps_not_public。ワラウ208060は読めるが、条件を達成した独立プレイヤーは1名のみ。",
+   "playerSearch": {
+    "queries": [
+     "マイナーファイターズ ポイ活 達成",
+     "マイナーファイターズ ポイ活 レベル250 6日 ブログ"
+    ],
+    "recordsFound": 1,
+    "independentPlayers": 1
+   }
+  },
+  {
+   "game": "Splash Sort: Tub Tidy 3D",
+   "decision": "held",
+   "reason": "ワラウ口コミ3件は条件・日数の記載が曖昧（Lv40付近・Lv400付近が限界など）で、達成を確認できる記録が足りない。",
+   "playerSearch": {
+    "queries": [
+     "Splash Sort Tub Tidy 3D ポイ活",
+     "Splash Sort Tub Tidy 3D 攻略 ポイ活 ブログ レベル 日数"
+    ],
+    "recordsFound": 3,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "3D Arrow Escape",
+   "decision": "held",
+   "reason": "口コミ3件は感想のみで、達成条件・日数・課金の記載がない。",
+   "playerSearch": {
+    "queries": [
+     "3D Arrow Escape ポイ活 達成",
+     "3D Arrow Escape ポイ活 ワラウ 日数 ブログ"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Cup Heroes",
+   "decision": "held",
+   "reason": "独立1名（チャプター45・14日）のみ。最終条件の達成記録なし。",
+   "playerSearch": {
+    "queries": [
+     "Cup Heroes ポイ活 達成 日数",
+     "カップヒーローズ ポイ活 ブログ 体験 クリア しました"
+    ],
+    "recordsFound": 1,
+    "independentPlayers": 1
+   }
+  },
+  {
+   "game": "Mochi Fall",
+   "decision": "held",
+   "reason": "達成日数・マイルストーン達成の記載がなく、独立プレイヤーの確認ができない。",
+   "playerSearch": {
+    "queries": [
+     "Mochi Fall ポイ活 案件 達成",
+     "モチフォール ポイ活 星 達成 ブログ やってみた"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "トゥーンブラスト",
+   "decision": "held",
+   "reason": "ワラウ口コミに2023年の記録が多数あるが、当時の案件条件（レベル1500等）と現行StepUpの条件が同じか確認できず、条件一致を証明できない。次回、旧条件との照合ができれば候補。",
+   "playerSearch": {
+    "queries": [
+     "トゥーンブラスト ポイ活 達成 日数",
+     "トゥーンブラスト レベル1000 ポイ活 やってみた ブログ"
+    ],
+    "recordsFound": 12,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Shelf Tidy 3D: Tap n Sort",
+   "decision": "held",
+   "reason": "口コミ1件は感想のみで、達成条件・日数の記載なし。",
+   "playerSearch": {
+    "queries": [
+     "Shelf Tidy 3D Tap n Sort ポイ活",
+     "Shelf Tidy 3D ポイ活 レベル 達成 やってみた"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Snake Away: Casual Puzzle",
+   "decision": "held",
+   "reason": "案件・プレイ記録とも見つからず。",
+   "playerSearch": {
+    "queries": [
+     "Snake Away Casual Puzzle ポイ活",
+     "Snake Away ポイ活 レベル 達成 日数",
+     "スネークアウェイ ポイ活 案件 レベル"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "フルハウスカジノ",
+   "decision": "held",
+   "reason": "COINCOME 10940は読めるが、見つかった記録は別条件（レベル40）の同一ブログ1件のみ。前日の保留理由から変化なし。モッピーはsteps_not_public。",
+   "playerSearch": {
+    "queries": [
+     "フルハウスカジノ ポイ活 達成 日数",
+     "フルハウスカジノ ポイ活 レベル モッピー 攻略 ブログ"
+    ],
+    "recordsFound": 1,
+    "independentPlayers": 1
+   }
+  },
+  {
+   "game": "Screw Out Factory Puzzle",
+   "decision": "held",
+   "reason": "日本語の体験記録なし。",
+   "playerSearch": {
+    "queries": [
+     "Screw Out Factory Puzzle ポイ活",
+     "Screw Out Factory Puzzle 案件 達成 日数",
+     "Screw Out Factory ポイ活 レベル 攻略 ブログ アメフリ"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "パズル＆カオス",
+   "decision": "held",
+   "reason": "本人記録なし（攻略記事は推定シミュレーションで除外）。",
+   "playerSearch": {
+    "queries": [
+     "パズル＆カオス ポイ活 レベル 達成",
+     "パズル＆カオス 案件 達成 日数 ブログ"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "エンドレスオネット：タイル集め",
+   "decision": "held",
+   "reason": "本人記録なし。",
+   "playerSearch": {
+    "queries": [
+     "エンドレスオネット タイル集め ポイ活",
+     "エンドレスオネット タイル集め 案件 達成 日数"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Tile Joy：マッチ＆コネクト",
+   "decision": "held",
+   "reason": "本人記録なし。",
+   "playerSearch": {
+    "queries": [
+     "Tile Joy マッチ＆コネクト ポイ活",
+     "Tile Joy マッチ＆コネクト 案件 達成 日数"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  }
+ ]
+}

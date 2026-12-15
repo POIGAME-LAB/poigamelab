@@ -1,0 +1,32 @@
+{
+ "heroStats": [
+  {
+   "label": "期限",
+   "value": "30日以内"
+  },
+  {
+   "label": "表示報酬",
+   "value": "モッピー118P／ワラウ130pt"
+  },
+  {
+   "label": "公開記録の到達",
+   "value": "3日の記録あり（直近の口コミ3件）"
+  }
+ ],
+ "offerLinks": [
+  {
+   "label": "モッピーの案件ページ（158866）",
+   "url": "https://pc.moppy.jp/ad/detail.php?s_id=158866&track_ref=category"
+  },
+  {
+   "label": "ワラウの案件ページ（iOS・181411）",
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=181411"
+  }
+ ],
+ "contextLabel": "ワラウの現在の案件ページを見る →",
+ "related": [],
+ "registry": {
+  "label": "Normalステージ全クリアの攻略を読む →",
+  "description": "モッピー118P・ワラウ130ptのNormalステージ全クリア案件（期限30日）の条件を整理し、3日でクリアした口コミ、全フロアの仕掛け、反映の注意をまとめています。"
+ }
+}

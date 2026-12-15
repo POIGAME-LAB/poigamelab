@@ -1,0 +1,153 @@
+{
+ "schemaVersion": 1,
+ "game": "ラズベリーマッシュ",
+ "updatedAt": "2026-12-15",
+ "title": "実際の到達ペース",
+ "intro": "独立した公開記録の個別実例です。平均や達成保証ではありません。",
+ "notice": "投稿時期の案件条件・ポイント額に差があります。日数は本人の記載どおりで、記載のないものは推定していません。",
+ "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-15。",
+ "players": [
+  {
+   "id": "A",
+   "label": "プレイヤーA",
+   "status": "completed",
+   "summary": "3日かけてクリア",
+   "milestones": [
+    {
+     "day": 3,
+     "label": "Normalステージ全クリア（本人記載は「3日かけてクリアしました」）"
+    }
+   ],
+   "sources": [
+    "https://www.warau.jp/contents/point/pointEntrance.php?point_id=181411"
+   ],
+   "sourceDetails": [
+    "かかかか（ワラウ口コミ・男性・40代）",
+    "2026-09-22",
+    "アクション得意な方ならすぐクリア出来そうですが、私は無理だったので3日かけてクリアしました。放置報酬を広告を見て受け取り、ポイントをHPにふりあとは適当に。"
+   ],
+   "postedOn": "2026-09-22",
+   "checkedAt": "2026-12-15",
+   "platform": null,
+   "paymentStatus": "unknown",
+   "paidYen": null,
+   "totalPlayMinutes": null,
+   "dailyPlayMinutes": null,
+   "note": "題名は「何かと並行しながらやれば」。ダンジョンの進め方はネットで検索するのが一番よいと記載。評価3点。"
+  },
+  {
+   "id": "B",
+   "label": "プレイヤーB",
+   "status": "ongoing",
+   "summary": "総日数の記載なし、全フロアの仕掛けで何回か1から入り直し",
+   "milestones": [
+    {
+     "day": null,
+     "label": "全フロア条件に取り組み中の記述（総日数・クリア日の記載なし）"
+    }
+   ],
+   "sources": [
+    "https://www.warau.jp/contents/point/pointEntrance.php?point_id=181411"
+   ],
+   "sourceDetails": [
+    "とっしい（ワラウ口コミ・男性・30代）",
+    "2026-09-26",
+    "全フロアはそのまま6ステージ終わりではなくアイテムを入手した状態でないと行けないフロアもあるので何回か1から入り直さないといけない"
+   ],
+   "postedOn": "2026-09-26",
+   "checkedAt": "2026-12-15",
+   "platform": null,
+   "paymentStatus": "unknown",
+   "paidYen": null,
+   "totalPlayMinutes": null,
+   "dailyPlayMinutes": null,
+   "note": "題名は「全フロア」。ゲーム自体は面白いと記載。クリアしたかどうかの明記はなし。評価3点。"
+  },
+  {
+   "id": "C",
+   "label": "プレイヤーC",
+   "status": "completed",
+   "summary": "総日数の記載なし、ポイントは即付与",
+   "milestones": [
+    {
+     "day": null,
+     "label": "Normalステージ全クリア後にポイント即付与と記載（総日数の記載なし）"
+    }
+   ],
+   "sources": [
+    "https://www.warau.jp/contents/point/pointEntrance.php?point_id=181411"
+   ],
+   "sourceDetails": [
+    "すてるす（ワラウ口コミ・男性・40代）",
+    "2026-03-14",
+    "ゲーム自体はすごく面白かったです。気付いたらポイント度外視で普通に遊んでしまってました。ちなみにポイントは即付与されました。"
+   ],
+   "postedOn": "2026-03-14",
+   "checkedAt": "2026-12-15",
+   "platform": null,
+   "paymentStatus": "unknown",
+   "paidYen": null,
+   "totalPlayMinutes": null,
+   "dailyPlayMinutes": null,
+   "note": "題名は「ポイントが見合ってるかは置いといて」。評価5点。"
+  },
+  {
+   "id": "D",
+   "label": "参考記録D",
+   "status": "completed",
+   "summary": "攻略サイトを見て2日でクリア",
+   "milestones": [
+    {
+     "day": 2,
+     "label": "本人記載は「攻略サイトを見ながらプレイしたら２日でクリアできました」"
+    }
+   ],
+   "sources": [
+    "https://www.warau.jp/contents/point/pointEntrance.php?point_id=181411"
+   ],
+   "sourceDetails": [
+    "すねこすり（ワラウ口コミ・男性・30代）",
+    "2024-11-25",
+    "攻略サイトを見ながらプレイしたら２日でクリアできました。ポイントもすぐについたので楽な作業で助かりました。"
+   ],
+   "postedOn": "2024-11-25",
+   "checkedAt": "2026-12-15",
+   "platform": null,
+   "paymentStatus": "unknown",
+   "paidYen": null,
+   "totalPlayMinutes": null,
+   "dailyPlayMinutes": null,
+   "note": "本人が達成した条件の記載がなく、現在の案件条件と同じと確認できないため、件数には数えない参考記録。",
+   "dateEligibility": "reference_only_no_record_condition"
+  },
+  {
+   "id": "E",
+   "label": "参考記録E",
+   "status": "completed",
+   "summary": "6時間ほどでクリア、完全クリアは4周ほど必要",
+   "milestones": [
+    {
+     "day": null,
+     "label": "本人記載は「6時間ほどでクリアできます」（日数ではなく時間）"
+    }
+   ],
+   "sources": [
+    "https://www.warau.jp/contents/point/pointEntrance.php?point_id=181411"
+   ],
+   "sourceDetails": [
+    "あいかなん（ワラウ口コミ・男性・30代）",
+    "2024-11-07",
+    "6時間ほどでクリアできます。ステージ6クリアと書いてあるが完全クリアはシナリオを網羅する必要があり4周ほど周回が必要。攻略サイトを見ることが必要"
+   ],
+   "postedOn": "2024-11-07",
+   "checkedAt": "2026-12-15",
+   "platform": null,
+   "paymentStatus": "unknown",
+   "paidYen": null,
+   "totalPlayMinutes": null,
+   "dailyPlayMinutes": null,
+   "note": "当時の条件は「ステージ6クリア」と書かれており、現在の条件文と一致しないため、件数には数えない参考記録。評価3点。",
+   "dateEligibility": "reference_only_condition_differs"
+  }
+ ]
+}
