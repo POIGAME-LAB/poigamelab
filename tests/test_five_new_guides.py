@@ -195,8 +195,17 @@ def _sitemap_game_locs(text):
     return [loc for loc in re.findall(r"<loc>([^<]+)</loc>", text) if "game.html" in loc]
 
 
+def test_sitemap_lists_no_game_detail_urls():
+    """Game detail pages are kept out of the sitemap (operator decision, 2026-12-15).
+
+    game.html?game=... pages share the same initial HTML and set their canonical only by JS, and
+    Search Console reported them as duplicates. The guide articles are the pages to index.
+    """
+    assert _sitemap_game_locs((ROOT / "sitemap.xml").read_text(encoding="utf-8")) == []
+
+
 def test_sitemap_game_detail_urls_are_the_urls_the_site_links_to_and_canonicalises_to():
-    """Sitemap, internal links and the JS canonical must all name the same game URL.
+    """If game URLs are ever listed again, sitemap, internal links and the JS canonical must match.
 
     One-directional on purpose: a catalog game that is not (yet) listed is not an error here, but a
     listed URL must be a real catalog game written exactly like the internal links.
@@ -204,7 +213,6 @@ def test_sitemap_game_detail_urls_are_the_urls_the_site_links_to_and_canonicalis
     with (ROOT / "games.csv").open(encoding="utf-8-sig", newline="") as handle:
         catalog = {row["name"].strip() for row in csv.DictReader(handle) if row.get("name", "").strip()}
     locs = _sitemap_game_locs((ROOT / "sitemap.xml").read_text(encoding="utf-8"))
-    assert locs, "game detail URLs are expected in the sitemap"
     assert len(locs) == len(set(locs))
     guides_html = (ROOT / "guides.html").read_text(encoding="utf-8")
     for loc in locs:
