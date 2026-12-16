@@ -1,0 +1,133 @@
+{
+ "schemaVersion": 1,
+ "checkedAt": "2026-12-13",
+ "sources": [
+  {
+   "id": "M1",
+   "title": "ワラウ Android案件169673（ハチミツコレクション）",
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=169673",
+   "type": "point_site",
+   "checkedAt": "2026-12-13",
+   "bodyConfirmed": true,
+   "claims": [
+    "単一条件・周回数31到達・290pt・インストール日から30日以内・Android・広告主EAGLE, K.K.・増額表示なし",
+    "あんしん保証（判定期間保証）の申請期限はインストール日から50日以内",
+    "通帳記載は起動後最短30分、判定期間は条件達成後24時間以内"
+   ],
+   "retrieval": "direct_http_200",
+   "retrievedAt": "2026-12-13T03:20:05+00:00",
+   "responseSha256": "d2a17a14be95deb34b7263aba45ac42cda8fdea7af343307c8146d93b3da5def"
+  },
+  {
+   "id": "M2",
+   "title": "Google Play ハチミツコレクション（EAGLE, K.K.）",
+   "url": "https://play.google.com/store/apps/details?id=com.eagle_developers.hachi&hl=ja",
+   "type": "official",
+   "checkedAt": "2026-12-13",
+   "bodyConfirmed": true,
+   "claims": [
+    "パッケージcom.eagle_developers.hachi、提供元EAGLE, K.K.、アプリ内購入あり・広告表示あり",
+    "説明：木から出るハチにハチミツを集めさせコインを貯める・育成アイテム・1日1回の交配・外敵と花の妖精・ハチ40種類以上"
+   ]
+  },
+  {
+   "id": "M3",
+   "title": "App Store ハチミツコレクション（EAGLE, K.K.）",
+   "url": "https://apps.apple.com/jp/app/id6462999594",
+   "type": "official",
+   "checkedAt": "2026-12-13",
+   "bodyConfirmed": true,
+   "claims": [
+    "アプリID 6462999594、開発元EAGLE, K.K.、無料・アプリ内購入あり",
+    "説明：放置型・育成アイテムのレベルアップ・交配・外敵と花の妖精"
+   ]
+  },
+  {
+   "id": "M4",
+   "title": "ワラウ案件ページの口コミ（複数投稿者）",
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=169673",
+   "type": "player",
+   "checkedAt": "2026-12-13",
+   "bodyConfirmed": true,
+   "claims": [
+    "案件ページ表示の口コミ83件のうち新着順で30件の索引を確認。周回数31の到達日数・時間を書いた投稿者を実例に採用（Ｍ．）。周回数の記載がない「5日ほど」「20日」「4日」の口コミは不採用"
+   ],
+   "retrieval": "direct_http_200",
+   "retrievedAt": "2026-12-13T03:20:05+00:00",
+   "individualSourceDetailsRequired": true,
+   "reviewIndexFile": "research/daily-guides/2026-12-13/evidence/honey-collection-offers.json"
+  },
+  {
+   "id": "M5",
+   "title": "ainopoikatu ハチミツコレクション（2023年11月17日）",
+   "url": "https://ainopoikatu.hatenablog.com/entry/20231117/1700146800",
+   "type": "player",
+   "checkedAt": "2026-12-13",
+   "bodyConfirmed": true,
+   "claims": [
+    "7日で31周到達、リセット手順（ロボット55個購入・最大グレード・確認する）、放置報酬で完了"
+   ]
+  },
+  {
+   "id": "M6",
+   "title": "random-gameskki ハチミツコレクション（2023年11月17日）",
+   "url": "https://random-gameskki.com/poikatsu-honeycollection/",
+   "type": "player",
+   "checkedAt": "2026-12-13",
+   "bodyConfirmed": true,
+   "claims": [
+    "3日（総プレイ約9時間）で周回数31、周回手順（蜂・ハチビタンD・袋・殺虫スプレー・ロボット55個）"
+   ]
+  },
+  {
+   "id": "M7",
+   "title": "re-search-365 ハチミツコレクション（2026年4月）",
+   "url": "https://diary.re-search-365.com/honey-collection/",
+   "type": "player",
+   "checkedAt": "2026-12-13",
+   "bodyConfirmed": true,
+   "claims": [
+    "約16時間かかったと記載（日数なし）、報酬350P、リセット条件・外敵・木の購入・育成アイテム上限300個、30周目表示との食い違いの指摘"
+   ]
+  },
+  {
+   "id": "M8",
+   "title": "ワラウポイント換算",
+   "url": "https://www.warau.jp/help/qa/1475/",
+   "type": "official",
+   "checkedAt": "2026-12-13",
+   "bodyConfirmed": true,
+   "claims": [
+    "1pt＝1円"
+   ]
+  },
+  {
+   "id": "M9",
+   "title": "ワラウ iOS案件169672（ハチミツコレクション）",
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=169672",
+   "type": "point_site",
+   "checkedAt": "2026-12-13",
+   "bodyConfirmed": true,
+   "claims": [
+    "単一条件・周回数31到達・290pt・インストール日から30日以内・iOS・増額表示なし"
+   ],
+   "retrieval": "direct_http_200",
+   "retrievedAt": "2026-12-13T03:20:07+00:00",
+   "responseSha256": "53f965bdf70661e19164f6c08639dc5f756bd6e2fc3e48f124e0c4a54b29f4e8"
+  },
+  {
+   "id": "M10",
+   "title": "アメフリ iOS案件121259（ハチミツコレクション）",
+   "url": "https://www.amefri.net/detail/id/121259",
+   "type": "point_site",
+   "checkedAt": "2026-12-13",
+   "bodyConfirmed": true,
+   "claims": [
+    "単一条件・周回数31到達・2,870pt（287円）・クリック日から30日以内・iOS・通常175円から287円への増額（終了日の記載なし）"
+   ],
+   "retrieval": "direct_http_200",
+   "retrievedAt": "2026-12-13T03:20:09+00:00",
+   "responseSha256": "406db669e2021d7b69f73e37dda4cb7ceef22fdd04d7679cbb6c44b0a4ba7f9d"
+  }
+ ]
+}

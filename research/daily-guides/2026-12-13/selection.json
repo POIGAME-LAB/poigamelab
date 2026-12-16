@@ -1,0 +1,365 @@
+{
+ "schemaVersion": 1,
+ "productionDate": "2026-12-13",
+ "timezone": "Asia/Tokyo",
+ "inputs": {
+  "checkedDateJst": "2026-12-13",
+  "mainCommit": "3ce25c4",
+  "candidatesFile": "research/daily-guides/2026-12-13/candidates.json",
+  "triageFile": "research/daily-guides/2026-12-13/triage.json"
+ },
+ "dedupe": {
+  "openPullRequestsChecked": [
+   "#388 グッズソーティング3D",
+   "#389 Beads Out・ガーデンスケイプ",
+   "#390 ブレードウォー三国（下書き）"
+  ],
+  "remoteBranchGuidePagesScanned": true,
+  "notionControlRoomChecked": false
+ },
+ "targetMax": 5,
+ "completedCount": 4,
+ "reviewedCount": 24,
+ "publicationAuthorized": false,
+ "decisions": [
+  {
+   "game": "君の目的はボクを殺すこと３",
+   "decision": "completed",
+   "slug": "boku-wo-korosu-3",
+   "reason": "ワラウAndroid189771（StepUp全3Step・表示合計1,900pt・60日）を当日取得で確認。App Store(1176070496)・Google Play(com.fundoshiparade.bokukoro3jp)で同定、広告主FUNDOSHI PARADEと一致（法人格表記の差は限界に記載）。条件が同じ区切りの独立6名（個人ブログ3・ワラウ口コミ3）を採用。前日の保留理由（直近1年の記録不足）は、5年ルールで解消。iOS・他サイトは未確認。",
+   "playerSearch": {
+    "queries": [
+     "君の目的はボクを殺すこと３ ポイ活",
+     "君の目的はボクを殺すこと3 ポイ活 やってみた ブログ 日数 無課金",
+     "\"君の目的はボクを殺すこと3\" ポイ活 4500体 達成 note OR ブログ OR 知恵袋"
+    ],
+    "recordsFound": 5,
+    "independentPlayers": 5
+   }
+  },
+  {
+   "game": "リヴリーアイランド",
+   "decision": "held",
+   "reason": "Android側のストア同定ができず（前日12-12と同じ。jp.cocone.lwlivliesは別アプリ「リヴリヴ」）。個人ブログ記録は5名いるが、広告主cocone corporationとストアの提供元一致を確認できるまで保留。",
+   "playerSearch": {
+    "queries": [
+     "リヴリーアイランド ポイ活 案件 達成 日数",
+     "リヴリーアイランド ポイ活 やってみた 体験 ブログ 挫折 OR 達成",
+     "\"リヴリーアイランド\" ポイ活 レベル50 ブログ OR note OR 知恵袋 日"
+    ],
+    "recordsFound": 5,
+    "independentPlayers": 5
+   }
+  },
+  {
+   "game": "マイナーファイターズ!",
+   "decision": "held",
+   "reason": "モッピー161912はsteps_not_public、ワラウ208060は読めるが、個人記録は独立1名（過去に保留済み、新しい根拠は1件のみ）。",
+   "playerSearch": {
+    "queries": [
+     "マイナーファイターズ ポイ活 達成",
+     "マイナーファイターズ ポイ活 やってみた 体験談 note OR ブログ",
+     "\"マイナーファイターズ\" ポイ活 レベル250 ブログ OR note OR 知恵袋 日",
+     "マイナーファイターズ ポイ活 6日目 レベル75 プレイ時間 3時間16分",
+     "マイナーファイターズ！ ポイ活 レベル100 到達 日目 ブログ 記録 アーチャー"
+    ],
+    "recordsFound": 2,
+    "independentPlayers": 1
+   }
+  },
+  {
+   "game": "The Tower",
+   "decision": "completed",
+   "slug": "the-tower",
+   "reason": "ワラウiOS210116（StepUp全9Step・課金Step含む・表示合計3,300pt・30日）を当日取得で確認。App Store(1575590830・Tech Tree Games LLC)で同定、広告主と一致。2026年内の独立9名を採用。Android210122・アメフリ(parse_failed)は根拠にしていない。",
+   "playerSearch": {
+    "queries": [
+     "The Tower ポイ活 案件 達成 日数",
+     "The Tower ザ・タワー ポイ活 やってみた ブログ 無課金 日数",
+     "\"The Tower\" 放置 ポイ活 Wave 達成 note OR ブログ OR 知恵袋 日目"
+    ],
+    "recordsFound": 4,
+    "independentPlayers": 4
+   }
+  },
+  {
+   "game": "ハチミツコレクション（お花畑のリセット数31回(周回数31)到達）",
+   "decision": "completed",
+   "slug": "honey-collection",
+   "reason": "ワラウ169673／169672・アメフリ121259（single・290pt／2,870pt）を当日取得で確認。EAGLE, K.K.（App Store 6462999594・Google Play com.eagle_developers.hachi）で同定。独立5名を採用（1年超の3件は条件文が案件と一致するもののみ）。",
+   "playerSearch": {
+    "queries": [
+     "ハチミツコレクション ポイ活 リセット 31回",
+     "ハチミツコレクション ポイ活 やってみた ブログ 日数",
+     "\"ハチミツコレクション\" ポイ活 周回 ブログ OR note OR ameblo OR 知恵袋"
+    ],
+    "recordsFound": 4,
+    "independentPlayers": 3
+   }
+  },
+  {
+   "game": "ハト郵便局（訓練所のリセット数31回(周回数31)到達）",
+   "decision": "completed",
+   "slug": "hato-post-office",
+   "reason": "ワラウ171529／171528・アメフリ121693（single・290pt／2,870pt）を当日取得で確認。EAGLE, K.K.（App Store 6462999395・Google Play com.eagle_developers.hato）で同定。独立4名を採用（1年超は条件一致の1件のみ）。",
+   "playerSearch": {
+    "queries": [
+     "ハト郵便局 ポイ活 訓練所 リセット 達成",
+     "ハト郵便局 ゲーム ポイ活 やってみた ブログ 日数",
+     "\"ハト郵便局\" 訓練所 リセット ポイ活 note OR ブログ OR 知恵袋"
+    ],
+    "recordsFound": 4,
+    "independentPlayers": 4
+   }
+  },
+  {
+   "game": "Yarn Out 3D",
+   "decision": "held",
+   "reason": "案件ページ以外の個人の実プレイヤー記録が見つからず（独立2名・実例3件に届かない）。",
+   "playerSearch": {
+    "queries": [
+     "Yarn Out 3D ポイ活 達成 日数",
+     "Yarn Out 3D ポイ活 やってみた ブログ 課金 レベル 日で達成",
+     "\"Yarn Out\" ポイ活 レベル1000 到達 日記"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "My Gym：フィットネススタジオマネージャー",
+   "decision": "held",
+   "reason": "案件ページ以外の個人の実プレイヤー記録が見つからず（独立2名・実例3件に届かない）。",
+   "playerSearch": {
+    "queries": [
+     "My Gym フィットネススタジオマネージャー ポイ活 案件 達成",
+     "マイジム フィットネススタジオ ポイ活 note 達成した 日 課金なし",
+     "\"My Gym\" ポイ活 プレイヤーレベル32 到達 ブログ"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "数学ソリティア",
+   "decision": "held",
+   "reason": "案件ページ以外の個人の実プレイヤー記録が見つからず（独立2名・実例3件に届かない）。",
+   "playerSearch": {
+    "queries": [
+     "数学ソリティア ポイ活 案件 達成 日数",
+     "数学ソリティア ポイ活 やってみた 体験 ブログ 知恵袋",
+     "\"数学ソリティア\" 案件 ステップアップ 達成 ブログ"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "プランツ・オン・ファイア",
+   "decision": "held",
+   "reason": "案件ページ以外の個人の実プレイヤー記録が見つからず（独立2名・実例3件に届かない）。",
+   "playerSearch": {
+    "queries": [
+     "プランツ・オン・ファイア ポイ活 達成",
+     "プランツオンファイア ポイ活 体験談 ブログ note 達成 断念",
+     "\"Plants on Fire\" OR \"プランツ・オン・ファイア\" ポイ活 ブログ 日目"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Block Travel",
+   "decision": "held",
+   "reason": "案件ページ以外の個人の実プレイヤー記録が見つからず（独立2名・実例3件に届かない）。",
+   "playerSearch": {
+    "queries": [
+     "Block Travel ポイ活 案件 達成 日数",
+     "ブロックトラベル Block Travel ポイ活 体験 ブログ 達成 日 課金",
+     "\"Block Travel\" ポイ活 案件 ブログ 日目 クリア"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "ハロータウン(Hello Town)：マージ＆ストーリー",
+   "decision": "held",
+   "reason": "案件ページ以外の個人の実プレイヤー記録が見つからず（独立2名・実例3件に届かない）。",
+   "playerSearch": {
+    "queries": [
+     "ハロータウン ポイ活 達成 日数",
+     "ハロータウン マージ ポイ活 体験 ブログ note 達成 リタイア",
+     "\"Hello Town\" ポイ活 案件 ブログ 日目 レベル"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Egg Sort: Color Drop",
+   "decision": "held",
+   "reason": "案件ページ以外の個人の実プレイヤー記録が見つからず（独立2名・実例3件に届かない）。",
+   "playerSearch": {
+    "queries": [
+     "Egg Sort Color Drop ポイ活",
+     "Egg Sort Color Drop 案件 達成 日数 ブログ",
+     "\"Egg Sort\" ポイ活 レベル1000 到達 体験",
+     "\"Egg Sort: Color Drop\" レベル ポイ活 ブログ OR note OR X"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "勇者「剣投げるしかねーか」",
+   "decision": "held",
+   "reason": "モッピーのみ。記録3件はあるが到達点が案件条件（ステージ8-3クリア）と一致するのは1件のみで、1年超の記録は条件一致を確認できない。独立2名・条件一致3件に届かない。",
+   "playerSearch": {
+    "queries": [
+     "勇者「剣投げるしかねーか」 ポイ活",
+     "剣投げるしかねーか ポイ活 8-3 クリア 日数 やってみた",
+     "勇者 剣投げるしかねーか ポイ活 モッピー 達成 体験談"
+    ],
+    "recordsFound": 3,
+    "independentPlayers": 3
+   }
+  },
+  {
+   "game": "ラズベリーマッシュ",
+   "decision": "held",
+   "reason": "モッピーのみ。記録は独立2名（2022年・2024年、いずれも1年超）で、実例3件に届かない。",
+   "playerSearch": {
+    "queries": [
+     "ラズベリーマッシュ ポイ活 達成",
+     "ラズベリーマッシュ ポイ活 やってみた ブログ 日数",
+     "ラズベリーマッシュ ポイ活 フロア6 クリア 体験談"
+    ],
+    "recordsFound": 2,
+    "independentPlayers": 2
+   }
+  },
+  {
+   "game": "Snake Away: Casual Puzzle",
+   "decision": "held",
+   "reason": "案件ページ以外の個人の実プレイヤー記録が見つからず（独立2名・実例3件に届かない）。",
+   "playerSearch": {
+    "queries": [
+     "Snake Away Casual Puzzle ポイ活",
+     "Snake Away 案件 達成 日数 ポイ活 note",
+     "\"Snake Away\" ポイ活 レベル 体験",
+     "Snake Away ヘビ パズル ポイ活 StepUp レベル 達成 やってみた"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Farm Craze",
+   "decision": "held",
+   "reason": "個人記録は独立1名（同一アプリか未確認）。基準に届かない。",
+   "playerSearch": {
+    "queries": [
+     "Farm Craze ポイ活 案件 達成",
+     "Farm Craze Traffic Jam Puzzle ポイ活 レベル 達成 やってみた",
+     "\"Farm Craze\" ポイ活 レベル500 体験談 ブログ"
+    ],
+    "recordsFound": 1,
+    "independentPlayers": 1
+   }
+  },
+  {
+   "game": "Sort n Loop",
+   "decision": "held",
+   "reason": "個人記録はLoop Sort（別アプリの可能性が高い）のものだけで、同一アプリと確認できない。",
+   "playerSearch": {
+    "queries": [
+     "Sort n Loop ポイ活",
+     "Sort n Loop 案件 達成 日数 ブログ 課金",
+     "\"Sort n Loop\" ポイ活 ブログ 到達 レベル 撤退",
+     "\"Sort n Loop\" OR \"Loop Sort\" ポイ活 レベル 達成 体験談"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Math Solitaire",
+   "decision": "held",
+   "reason": "案件ページ以外の個人の実プレイヤー記録が見つからず（独立2名・実例3件に届かない）。",
+   "playerSearch": {
+    "queries": [
+     "Math Solitaire ポイ活 達成 日数",
+     "\"Math Solitaire\" ポイ活 ブログ OR note OR 知恵袋 レベル到達"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "間違い探し 海の生き物",
+   "decision": "held",
+   "reason": "案件ページ以外の個人の実プレイヤー記録が見つからず（独立2名・実例3件に届かない）。",
+   "playerSearch": {
+    "queries": [
+     "間違い探し 海の生き物 ポイ活 案件",
+     "\"間違い探し 海の生き物\" ポイ活 やってみた 日記"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Screw Out Factory Puzzle 3D",
+   "decision": "held",
+   "reason": "案件ページ以外の個人の実プレイヤー記録が見つからず（独立2名・実例3件に届かない）。",
+   "playerSearch": {
+    "queries": [
+     "Screw Out Factory Puzzle 3D ポイ活",
+     "\"Screw Out Factory\" ポイ活 やってみた ブログ 課金 撤退"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Sliding Match Puzzle Game",
+   "decision": "held",
+   "reason": "案件ページ以外の個人の実プレイヤー記録が見つからず（独立2名・実例3件に届かない）。",
+   "playerSearch": {
+    "queries": [
+     "Sliding Match Puzzle Game ポイ活 案件 達成",
+     "\"Sliding Match\" ポイ活 やってみた ブログ OR note 達成 日"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Screw Out Factory Puzzle",
+   "decision": "held",
+   "reason": "案件ページ以外の個人の実プレイヤー記録が見つからず（独立2名・実例3件に届かない）。",
+   "playerSearch": {
+    "queries": [
+     "Screw Out Factory Puzzle ポイ活 案件 達成 日数",
+     "\"Screw Out Factory\" ポイ活 やってみた ブログ 課金 撤退"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Block King Puzzle",
+   "decision": "held",
+   "reason": "案件ページ以外の個人の実プレイヤー記録が見つからず（独立2名・実例3件に届かない）。",
+   "playerSearch": {
+    "queries": [
+     "Block King Puzzle ポイ活 達成",
+     "\"Block King\" パズル ポイ活 やってみた ブログ OR note 達成 日数"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  }
+ ]
+}

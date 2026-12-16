@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-13",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "ワラウ iOS案件210116（The Tower StepUp）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210116",
+      "type": "point_site",
+      "checkedAt": "2026-12-13",
+      "bodyConfirmed": true,
+      "claims": [
+        "全9Step・表示合計3,300pt（増額表示なし）、期限はインストール日から30日以内、iOS、広告主Tech Tree Games LLC",
+        "課金Step1件（初回課金完了・800pt）、獲得対象外条件、あんしん保証・購入履歴キャプチャの案内"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-13T03:16:45+00:00",
+      "responseSha256": "0f0eeff14307c0535e2ef019d1558f53cd5e51100d6d0c8234c39e6109bb8efa"
+    },
+    {
+      "id": "M2",
+      "title": "ワラウ案件ページの口コミ（複数投稿者）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210116&sort=new",
+      "type": "player",
+      "checkedAt": "2026-12-13",
+      "bodyConfirmed": true,
+      "claims": [
+        "羊たち・かくたす・ナナピー・みょ・くもくも・らーさん・ねむ・こまめ・にくうどん・エアマンの口コミ（到達日数・育成方針・保証申請）"
+      ],
+      "retrieval": "direct_http_200"
+    },
+    {
+      "id": "M3",
+      "title": "App Store The Tower - Idle Tower Defense（Tech Tree Games LLC）",
+      "url": "https://apps.apple.com/jp/app/the-tower-idle-tower-defense/id1575590830",
+      "type": "official",
+      "checkedAt": "2026-12-13",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名The Tower - Idle Tower Defense、提供元Tech Tree Games LLC、アプリID1575590830、無料・アプリ内課金あり（最安Small Gem Pack 870円）",
+        "コイン・ワークショップ・研究・カード・トーナメントなどの進行システム"
+      ],
+      "retrieval": "direct_http_200"
+    },
+    {
+      "id": "M4",
+      "title": "tsukitama-blog・The Towerの記録",
+      "url": "https://tsukitama-blog.com/5545/the-tower-pk/",
+      "type": "player",
+      "checkedAt": "2026-12-13",
+      "bodyConfirmed": true,
+      "claims": [
+        "2026年7月27日投稿、無課金。9日目Tier2 Wave100、10日目Tier3 Wave100、11日目Tier4 Wave100",
+        "モッピー案件の条件（Tier1 Wave61〜Tier4 Wave100、合計2,755円）"
+      ],
+      "retrieval": "direct_http_200"
+    },
+    {
+      "id": "M5",
+      "title": "善吉ブログ・The Tower ポイ活攻略まとめ",
+      "url": "https://www.hitoiki-blog.net/entry/2026/08/09/003317",
+      "type": "player",
+      "checkedAt": "2026-12-13",
+      "bodyConfirmed": true,
+      "claims": [
+        "2026年8月9日投稿、無課金でTier4 Wave100達成。開始10日でTier2 Wave31、20日でTier4 Wave100（本人の過去記事の見出し）"
+      ],
+      "retrieval": "direct_http_200"
+    },
+    {
+      "id": "M6",
+      "title": "ワラウポイント換算",
+      "url": "https://www.warau.jp/help/qa/1475/",
+      "type": "point_site",
+      "checkedAt": "2026-12-13",
+      "bodyConfirmed": true,
+      "claims": [
+        "ワラウ1pt＝1円"
+      ],
+      "retrieval": "direct_http_200"
+    }
+  ],
+  "retrievalNote": "案件ページは2026-12-13にscripts/daily_guide_evidence.pyで取得（ワラウ210116）。口コミ本文はリポジトリへ複製せず索引のみ保存。ストア・ブログ・口コミは2026-12-13にHTTP 200を確認し本文を読んだ。",
+  "editorialInferences": "編集部の計算・判断は本文で[編集部計算]／[編集部判断]と明示。自己申告の記録とは区別。"
+}

@@ -1,0 +1,711 @@
+{
+  "slug": "the-tower",
+  "game": "The Tower - Idle Tower Defense",
+  "file": "the-tower-guide.html",
+  "title": "The Tower ポイ活攻略｜Tier7 Wave100までの実例とStepUp全9Stepの進め方",
+  "description": "The Towerのワラウ（iOS）StepUp案件を攻略。全9Stepと表示合計3,300pt、期限30日、Tier4・Tier7のWave100まで進んだ実例と撤退例、育成の型、課金Stepの損得を紹介。",
+  "lead": "The Tower - Idle Tower Defense（Tech Tree Games LLC）は、画面中央のタワーに押し寄せる敵の波を防ぎ、戦闘で得たコインでタワーを永続強化していく放置型のタワーディフェンスです。ワラウ（iOS・案件210116）のStepUp案件は、インストール日から30日以内にTier1のWave61からTier7のWave100まで全9Stepを順に進める形で、表示合計は3,300ptです。[M1][M3]",
+  "heroStats": [
+    {
+      "label": "期限（インストール日から）",
+      "value": "30日以内"
+    },
+    {
+      "label": "表示合計（iOS）",
+      "value": "3,300pt"
+    },
+    {
+      "label": "課金Stepを除く合計",
+      "value": "2,500pt"
+    }
+  ],
+  "heroNote": "公開された記録では、無課金でTier4のWave100まで11日・20日、Tier7のWave100まで9日で届いた例と、課金の記載がないままTier7のWave100まで11日・13日で届いた例がある一方、Tier2の途中や、Tier1だけで撤退した例もあります。最大額は達成の見込みではなく、序盤の育成と周回に時間を使えるかで決まる案件です。[M2][M4][M5]",
+  "toc": [
+    {
+      "id": "condition",
+      "label": "案件条件と報酬"
+    },
+    {
+      "id": "pace",
+      "label": "実際の到達ペース"
+    },
+    {
+      "id": "records",
+      "label": "到達記録の比較表"
+    },
+    {
+      "id": "outlook",
+      "label": "難易度と達成の見通し"
+    },
+    {
+      "id": "early",
+      "label": "序盤：Tier1で土台を作る"
+    },
+    {
+      "id": "middle",
+      "label": "中盤：Tier2〜Tier3で育成の型を変える"
+    },
+    {
+      "id": "late",
+      "label": "終盤：Tier4とTier7のWave100"
+    },
+    {
+      "id": "stop",
+      "label": "課金の損得と撤退ライン"
+    },
+    {
+      "id": "tracking",
+      "label": "ポイント反映と保証の注意"
+    },
+    {
+      "id": "faq",
+      "label": "よくある質問"
+    },
+    {
+      "id": "sources",
+      "label": "出典"
+    }
+  ],
+  "sections": [
+    {
+      "id": "condition",
+      "h2": "案件条件と報酬",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "2026年12月13日に確認したワラウのiOS案件（210116）は、全9Stepで表示合計3,300pt、期限はすべてインストール日から30日以内です。増額表示はなく、ワラウは1pt＝1円です。案件ページに記載された広告主はTech Tree Games LLCで、対象OSはiOSです。[M1][M6]"
+        },
+        {
+          "t": "table",
+          "head": [
+            "条件（iOS・210116）",
+            "期限",
+            "報酬",
+            "課金"
+          ],
+          "rows": [
+            [
+              "Tier1 のWave 61に到達",
+              "30日以内",
+              "30pt",
+              "なし"
+            ],
+            [
+              "初回課金完了",
+              "30日以内",
+              "800pt",
+              "必要"
+            ],
+            [
+              "Tier2 のWave 71に到達",
+              "30日以内",
+              "100pt",
+              "なし"
+            ],
+            [
+              "Tier2 のWave 100に到達",
+              "30日以内",
+              "140pt",
+              "なし"
+            ],
+            [
+              "Tier3 のWave 31に到達",
+              "30日以内",
+              "150pt",
+              "なし"
+            ],
+            [
+              "Tier3 のWave 71に到達",
+              "30日以内",
+              "160pt",
+              "なし"
+            ],
+            [
+              "Tier3 のWave 100に到達",
+              "30日以内",
+              "270pt",
+              "なし"
+            ],
+            [
+              "Tier4 のWave 100に到達",
+              "30日以内",
+              "750pt",
+              "なし"
+            ],
+            [
+              "Tier7 のWave 100に到達",
+              "30日以内",
+              "900pt",
+              "なし"
+            ]
+          ]
+        },
+        {
+          "t": "key",
+          "x": "2026年12月13日（日本時間）に上表の案件ページを直接取得し、全Stepの条件・個別報酬・合計が上表と同じであることを確認しました。参加時の画面に表示される条件が優先されます。"
+        },
+        {
+          "t": "p",
+          "x": "課金Stepを除いた8Stepの合計は2,500ptです。そのうちTier4のWave100までの7Stepは1,600pt、Tier7のWave100は900ptです。表示合計3,300ptには課金Stepの800ptが含まれるため、無課金で受け取れる上限は2,500ptになります。[M1／編集部計算]"
+        },
+        {
+          "t": "p",
+          "x": "期限の30日はインストール日から数えます。2026年12月13日にインストールした場合の期限は、ページ上は2027年1月11日です。この案件のStepは、同じゲームでもポイントサイトによって条件の並びと金額が違います。たとえばtsukitama-blogの記事に載っているモッピーの案件は、Tier1のWave61からTier4のWave100までで合計2,755円と書かれており、この表とは別の案件です。[M1][M4]"
+        },
+        {
+          "t": "p",
+          "x": "対象アプリはTech Tree Games LLCの The Tower - Idle Tower Defense、App StoreのアプリIDは1575590830です。「Tower」を名前に含む別のタワーディフェンスは多数あるため、参加時の遷移先と開発元を確認してください。[M3]"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "h2": "到達記録の比較表",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "以下は独立した個人の公開記録です。当サイト自身がプレイした結果ではありません。案件のポイントサイトと掲載時期、条件の並びが人によって違うため、数字を平均化していません。"
+        },
+        {
+          "t": "table",
+          "head": [
+            "記録",
+            "確認できた結果",
+            "注意点"
+          ],
+          "rows": [
+            [
+              "tsukitama-blog／2026年7月27日の記事",
+              "9日目にTier2 Wave100、10日目にTier3 Wave100、11日目にTier4 Wave100",
+              "無課金。期間限定のMIKOSHIの案件で達成（記事にはモッピーの条件表も掲載）。2日目の到達点は表とツイートで記載が違う"
+            ],
+            [
+              "善吉ブログ／2026年8月9日の記事",
+              "開始10日でTier2 Wave31、20日でTier4 Wave100",
+              "無課金。案件のポイントサイト名は記載なし"
+            ],
+            [
+              "羊たち／ワラウ口コミ2026年9月12日",
+              "Tier4 Wave100まで7日、Tier7 Wave100まで9日",
+              "無課金。作業メインが苦でないなら、と記載"
+            ],
+            [
+              "かくたす／ワラウ口コミ2026年9月12日",
+              "11日目にTier7 Wave100",
+              "課金の記載なし。途中から承認されず保証待ち"
+            ],
+            [
+              "ナナピー／ワラウ口コミ2026年11月9日",
+              "13日でTier7 Wave100",
+              "課金の記載なし。最初の1週間はデイリー消化程度"
+            ],
+            [
+              "みょ／ワラウ口コミ2026年11月4日",
+              "開始9日目にステージ7-100",
+              "課金の記載なし。8日目の到達が反映されず保証を申請中"
+            ],
+            [
+              "くもくも／ワラウ口コミ2026年9月30日",
+              "毎日はやらずに25日ほどでクリア",
+              "課金の記載なし。どのStepかは明記なし"
+            ],
+            [
+              "らーさん／ワラウ口コミ2026年9月5日",
+              "Tier2 Wave41まで進んで撤退。所要時間は約25時間",
+              "課金の記載なし。Tier1は約2.5時間と記載"
+            ],
+            [
+              "ねむ／ワラウ口コミ2026年11月23日",
+              "Tier1クリアで撤退",
+              "課金の記載なし。Tier2に時間がかかり周回に飽きたと記載"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "出典：[M2][M4][M5]。ワラウの記録は投稿者名・属性・投稿日・見出しで区別し、同じ投稿を重複して数えていません。取得した口コミは41件で、この表に載せたのはその中で日数や到達点を具体的に書いた投稿だけです。"
+        }
+      ]
+    },
+    {
+      "id": "outlook",
+      "h2": "難易度と達成の見通し",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "難しさは操作ではなく、育成の組み立てにあります。ワラウの口コミには、序盤のTier1に時間がかかり、Tier2から急に難しくなるという声が複数あります。一方で、Tier2のWave100を抜けるとその後は進みやすいと書く投稿もあります。[M2]"
+        },
+        {
+          "t": "p",
+          "x": "記録を並べると、最初の壁はTier2です。Tier7のWave100に9日・11日・13日で届いた例は、攻略情報を見て育成の方針を決めたと書いており、25日ほどかかった例や、Tier2の途中で約25時間を使って撤退した例もあります。「無課金5日ぐらい」と書いた口コミもありますが、どのStepの話かは本文に書かれておらず、日数としては使っていません。[M2]"
+        },
+        {
+          "t": "p",
+          "x": "Tier7のWave100まで届いた記録は、上の表で羊たち・かくたす・ナナピー・みょの4件です（みょはステージ7-100の表記）。ただし、毎日一定時間を使って育成の方針を調べた人の記録であり、全員が再現できる結果ではありません。直近の口コミでも「放置は無理」「単調な周回作業が苦でなければ」という趣旨の声があり、画面を触り続ける時間が必要なゲームです。[M2／編集部判断]"
+        }
+      ]
+    },
+    {
+      "id": "early",
+      "h2": "序盤：Tier1で土台を作る",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "ゲームの基本は、タワーを守る1回の挑戦（ラン）で得たコインを、ワークショップでの永続強化に使う繰り返しです。ランはタワーが壊れるたびに最初のWaveからやり直しになり、コインで攻撃・防御などの能力を伸ばして、より先のWaveを目指します。研究はアプリを閉じている間も進み、ゲーム速度などが開放されます。[M3]"
+        },
+        {
+          "t": "p",
+          "x": "Tier1の攻略として、ワラウの口コミに共通するのは「防御を厚くして被ダメージを減らし、トゲ（反撃）で倒す」型です。羊たちは、序盤にキャッシュ（戦闘中の強化に使い、ランごとにリセットされる通貨）のレベルを上げ、絶対防御でダメージを受けない間にキャッシュを増やす方法を挙げています。ナナピーは「序盤のTier1はトゲ＋絶対防御」と書いています。[M2]"
+        },
+        {
+          "t": "p",
+          "x": "研究の時間は長いため、ゲーム速度の短縮は早めに着手するのがよい、と羊たちは書いています。善吉ブログは7月19日に開始を報告し、7月23日にTier1のWave61到達を報告し、その後トゲ中心の型に切り替えています。tsukitama-blogは2日目にTier1のWave61を超えたと表に書いています。この段階の報酬は、Wave61の30ptだけです。[M2][M5／編集部計算]"
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "h2": "中盤：Tier2〜Tier3で育成の型を変える",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Tier2からは、Tier1の絶対防御中心の型が通用しなくなるという記録が複数あります。らーさんは、攻撃力・防御力・体力・ノックバック・攻撃速度、オーブ関連の項目が必要になり、特に攻撃速度が重要と書いています。にくうどんは、雑魚敵はオーブとノックバックで倒し、ボスは体力で受けてトゲで倒す形に変わると書いています。[M2]"
+        },
+        {
+          "t": "p",
+          "x": "カードは戦闘前に組み替える強化で、かくたすはキャッシュ・敵バランス・攻撃速度・プラズマ砲・追加防御・ヘルスの6枚、らーさんは体力・攻撃速度・防御力を挙げています。こまめは「ティア1は最大防御型、ティア2からは最大ヘルスからblender型へ移行するのがよい」と書いています。型の名前は口コミでの呼び方で、公式の用語ではありません。[M2][M3]"
+        },
+        {
+          "t": "p",
+          "x": "この区間の報酬は、Tier2のWave71で100pt、Wave100で140pt、Tier3のWave31・71・100で150pt・160pt・270ptです。Tier3のWave100までの合計は、Tier1のWave61の30ptを加えて850ptになります。くもくもは「恐らく全員がつまづくのはTier2。Tier1を複数回1000まで到達できるようになってから」と書いています。[M1][M2／編集部計算]"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "h2": "終盤：Tier4とTier7のWave100",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Tier4のWave100（750pt）とTier7のWave100（900pt）は、案件の無課金合計2,500ptのうち合わせて1,650ptで、約66％を占めます。[M1／編集部計算]"
+        },
+        {
+          "t": "p",
+          "x": "終盤のコツとして、ナナピーは「Tier7はボスの攻撃が痛くなるため、ヘルスと防御%を重点的に上げた」と書いています。羊たちは「最後はヘルスで押し切った」、みょは「ゲーム速度を4まで上げるとコインの回収も攻略も速い。究極の武器でゴールデンタワーが出たら取るとよい」と書いています。らーさんは、ゴールデンタワーを引けなかったことが撤退の理由だと書いています。[M2]"
+        },
+        {
+          "t": "p",
+          "x": "一通り強化したあと、かくたすは画面右上のC BONUSで広告を何回か見てコイン獲得率を上げ、放置してコインを集めたと書いています。コインを稼ぐ周回は、Tier1で行うことを勧める声が複数あります。この周回が主な作業になるため、作業メインが苦でないかを先に考えてください。[M2]"
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "h2": "課金の損得と撤退ライン",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "課金Stepは「初回課金完了」で、報酬は800ptです。案件ページには購入する商品や金額の指定がなく、App Storeに掲載されているアプリ内課金で最も安い商品はSmall Gem Packの870円です。商品の内容がStepの対象になるかは案件ページから分からないため、購入の前に確認が必要です。870円は800ptを上回ります。[M1][M3／編集部計算]"
+        },
+        {
+          "t": "p",
+          "x": "記録に載せた人のうち、羊たち・tsukitama-blog・善吉ブログは無課金でTier4以降に届いたと書いています。エアマンは「無課金でも達成できた」「広告は初日以外ほぼ見なかったが、ゲーム内の報酬で足りた」と書いています。ダイヤはカード枠を増やす用途で使えばTier7のWave100まで進める、という声もあります。課金をしなくても進める作りですが、時間は必要です。[M2][M4][M5]"
+        },
+        {
+          "t": "p",
+          "x": "撤退の目安は、報酬と掛かる時間で決めます。らーさんはTier2のWave41までに約25時間を使い、届いたStepはTier1のWave61の30ptだけです。30pt÷25時間＝1.2pt/時間という計算になり、この区間だけを見ると時間に対して報酬は小さくなります。一方、Tier4のWave100からは報酬が大きくなる配置です。[M1][M2／編集部計算]"
+        },
+        {
+          "t": "p",
+          "x": "Tier2のWave100を抜けるまでに数日かけても進まない場合は、残りStepの報酬（Tier2のWave100からTier3のWave100まで合計720pt、Tier4のWave100で750pt）と残り日数を並べて、続けるかを決めます。判断基準は人によって違います。[編集部判断]"
+        }
+      ]
+    },
+    {
+      "id": "tracking",
+      "h2": "ポイント反映と保証の注意",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "ワラウの案内では、「ポイントを貯める」を押してから1時間以内にアプリを起動し、起動まで通信環境を変えず、ほかのアプリやサイトを開かないことが条件です。ポイント通帳の判定状態に「判定中」と出ない場合は対象外で、アプリを削除して再インストールした場合や、起動時に「Appにトラッキングしないように要求」を選んだ場合も対象外です。[M1]"
+        },
+        {
+          "t": "p",
+          "x": "案件ページには、あんしん保証制度（判定期間保証）の案内があります。課金Stepの申請には、App Storeの購入履歴の画面が必要です。保証が終わるまでアプリを削除しないでください。申請期限や手順は、参加する日の案件ページで確認してください。[M1]"
+        },
+        {
+          "t": "p",
+          "x": "口コミでは、承認が途中から付かず保証待ちになった例（かくたす）、8日目に一気に進めたStepの判定が反映されず補償を申請した例（みょ）、3〜4個目のStepまでは即時付与で、その後は申請してからの付与だった例（こまめ）があります。Stepに届いた日は、画面を保存しておくと申請が楽になります。[M2]"
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "h2": "よくある質問",
+      "blocks": [
+        {
+          "t": "h3",
+          "x": "無課金でTier7のWave100まで届きますか？"
+        },
+        {
+          "t": "p",
+          "x": "無課金で9日（羊たち）で届いた記録があります。ただし、攻略情報を見て育成方針を決めた人の記録で、全員が再現できる結果ではありません。[M2]"
+        },
+        {
+          "t": "h3",
+          "x": "最初の数日は何をすればよいですか？"
+        },
+        {
+          "t": "p",
+          "x": "Tier1で防御とトゲを伸ばし、コインを貯めて研究の時間を早く進めるという記録が多くあります。Tier1のWave61は記録上は早く、2日目に超えた例があります。一方、そのあとのTier2で足止めされる人がいます。[M2][M4]"
+        },
+        {
+          "t": "h3",
+          "x": "課金Stepは取るべきですか？"
+        },
+        {
+          "t": "p",
+          "x": "案件ページに商品の指定がなく、App Storeの最安の課金は870円です。報酬800ptより高いため、課金Stepを取らない前提で、無課金で届く2,500ptまでを目標に考える方が無理がありません。[M1][M3／編集部判断]"
+        },
+        {
+          "t": "h3",
+          "x": "モッピーなど他のポイントサイトの案件と同じですか？"
+        },
+        {
+          "t": "p",
+          "x": "同じではありません。この記事の表はワラウのiOS案件210116だけの内容です。他サイトの案件は条件の並びも金額も別なので、参加するサイトのページで確認してください。[M1][M4]"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "M1",
+      "label": "M1：ワラウ iOS案件210116（The Tower StepUp）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210116"
+    },
+    {
+      "id": "M2",
+      "label": "M2：ワラウ案件ページの口コミ（複数投稿者）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210116&sort=new"
+    },
+    {
+      "id": "M3",
+      "label": "M3：App Store The Tower - Idle Tower Defense（Tech Tree Games LLC）",
+      "url": "https://apps.apple.com/jp/app/the-tower-idle-tower-defense/id1575590830"
+    },
+    {
+      "id": "M4",
+      "label": "M4：tsukitama-blog・The Towerの記録",
+      "url": "https://tsukitama-blog.com/5545/the-tower-pk/"
+    },
+    {
+      "id": "M5",
+      "label": "M5：善吉ブログ・The Tower ポイ活攻略まとめ",
+      "url": "https://www.hitoiki-blog.net/entry/2026/08/09/003317"
+    },
+    {
+      "id": "M6",
+      "label": "M6：ワラウポイント換算",
+      "url": "https://www.warau.jp/help/qa/1475/"
+    }
+  ],
+  "sourceNote": "調査日：2026年12月13日。案件はワラウのiOS公開ページを直接取得して確認しました。ストア情報はApp Storeの掲載ページ、体験記と口コミは投稿者本人の自己申告で、到達日数・課金額・プレイ時間には個人差があります。投稿時期の案件条件と今回の条件を区別して掲載しています。",
+  "context": {
+    "href": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210116",
+    "label": "ワラウの現在の案件ページを見る →"
+  },
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（iOS・210116）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210116"
+    }
+  ],
+  "related": [],
+  "registry": {
+    "title": "The Tower - Idle Tower Defense ポイ活攻略",
+    "label": "StepUp全9Stepの攻略を読む →",
+    "description": "ワラウiOS案件（期限30日・表示合計3,300pt）の全9Stepと課金Stepを整理し、無課金でTier4・Tier7のWave100まで進んだ実例と撤退例、育成の型の切り替え、課金の損得をまとめています。"
+  },
+  "experience": {
+    "updatedAt": "2026-12-13",
+    "title": "実際の到達ペース",
+    "intro": "独立した公開記録の個別実例です。平均や達成保証ではありません。",
+    "notice": "投稿時期の案件条件・ポイントサイト・課金状況に差があります。日数は本人の記載どおりで、幅のある書き方の日数は推定していません。",
+    "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-13。",
+    "players": [
+      {
+        "id": "A",
+        "label": "プレイヤーA",
+        "status": "completed",
+        "summary": "無課金で11日目にTier4 Wave100",
+        "milestones": [
+          {
+            "day": 2,
+            "label": "Tier1 Wave61（記事の表。本人のツイートはWave100と記載）"
+          },
+          {
+            "day": 9,
+            "label": "Tier2 Wave100"
+          },
+          {
+            "day": 10,
+            "label": "Tier3 Wave100"
+          },
+          {
+            "day": 11,
+            "label": "Tier4 Wave100"
+          }
+        ],
+        "sources": [
+          "https://tsukitama-blog.com/5545/the-tower-pk/"
+        ],
+        "sourceDetails": [
+          "tsukitama-blog（ブログ）",
+          "2026-07-27",
+          "無課金。9日目Tier2 Wave100、11日目Tier4 Wave100"
+        ],
+        "postedOn": "2026-07-27",
+        "checkedAt": "2026-12-13",
+        "platform": null,
+        "paymentStatus": "free",
+        "paidYen": null,
+        "totalPlayMinutes": null,
+        "dailyPlayMinutes": null,
+        "note": "期間限定のMIKOSHIの案件での記録（記事に載っているモッピーの条件はTier4 Wave100まで）。初回任意課金（303円分）は不要で赤字になると記載。2026-09-07にTier7 Wave100の条件が出ていた旨の追記あり。"
+      },
+      {
+        "id": "B",
+        "label": "プレイヤーB",
+        "status": "completed",
+        "summary": "無課金で20日でTier4 Wave100",
+        "milestones": [
+          {
+            "day": 10,
+            "label": "Tier2 Wave31（本人記載は「開始10日で」）"
+          },
+          {
+            "day": 20,
+            "label": "Tier4 Wave100（本人記載は「20日で」）"
+          }
+        ],
+        "sources": [
+          "https://www.hitoiki-blog.net/entry/2026/08/09/003317"
+        ],
+        "sourceDetails": [
+          "善吉ブログ（ブログ）",
+          "2026-08-09",
+          "無課金でTier4 Wave100。20日でTier4 Wave100まで達成"
+        ],
+        "postedOn": "2026-08-09",
+        "checkedAt": "2026-12-13",
+        "platform": null,
+        "paymentStatus": "free",
+        "paidYen": null,
+        "totalPlayMinutes": null,
+        "dailyPlayMinutes": null,
+        "note": "案件のポイントサイト名は記載なし。トゲ中心のビルド。ここまでの報酬を受けたあと課金するか迷っていると記載。"
+      },
+      {
+        "id": "C",
+        "label": "プレイヤーC",
+        "status": "completed",
+        "summary": "無課金で9日でTier7 Wave100",
+        "milestones": [
+          {
+            "day": 7,
+            "label": "Tier4 Wave100（本人記載は「7日間」）"
+          },
+          {
+            "day": 9,
+            "label": "Tier7 Wave100（Tier4から2日）"
+          }
+        ],
+        "sources": [
+          "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210116&sort=new"
+        ],
+        "sourceDetails": [
+          "羊たち（ワラウ口コミ・男性・50代）",
+          "2026-09-12",
+          "無課金9日でtier7wave100達成"
+        ],
+        "postedOn": "2026-09-12",
+        "checkedAt": "2026-12-13",
+        "platform": null,
+        "paymentStatus": "free",
+        "paidYen": null,
+        "totalPlayMinutes": null,
+        "dailyPlayMinutes": null,
+        "note": "序盤にキャッシュを伸ばす方針。Tier1の周回が主な作業になるため、作業メインが苦でないとキツいかもと記載。"
+      },
+      {
+        "id": "D",
+        "label": "プレイヤーD",
+        "status": "completed",
+        "summary": "11日目にTier7 Wave100",
+        "milestones": [
+          {
+            "day": 11,
+            "label": "Tier7 Wave100（本人記載は「11日目で」）"
+          }
+        ],
+        "sources": [
+          "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210116&sort=new"
+        ],
+        "sourceDetails": [
+          "かくたす（ワラウ口コミ・男性・40代）",
+          "2026-09-12",
+          "11日目でティア7の100wクリア"
+        ],
+        "postedOn": "2026-09-12",
+        "checkedAt": "2026-12-13",
+        "platform": null,
+        "paymentStatus": "unknown",
+        "paidYen": null,
+        "totalPlayMinutes": null,
+        "dailyPlayMinutes": null,
+        "note": "Tier2から一気に厳しくなったと記載。途中から達成が承認されず保証待ちとして星4。"
+      },
+      {
+        "id": "E",
+        "label": "プレイヤーE",
+        "status": "completed",
+        "summary": "13日でTier7 Wave100",
+        "milestones": [
+          {
+            "day": 13,
+            "label": "Tier7 Wave100（本人記載は「13日で」）"
+          }
+        ],
+        "sources": [
+          "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210116&sort=new"
+        ],
+        "sourceDetails": [
+          "ナナピー（ワラウ口コミ・男性・30代）",
+          "2026-11-09",
+          "13日でTier7 Wave100まで到達"
+        ],
+        "postedOn": "2026-11-09",
+        "checkedAt": "2026-12-13",
+        "platform": null,
+        "paymentStatus": "unknown",
+        "paidYen": null,
+        "totalPlayMinutes": null,
+        "dailyPlayMinutes": null,
+        "note": "最初の1週間はデイリー消化程度で手を付けていなかったと記載。Tier2のWave100を抜ければ後は簡単だったと記載。"
+      },
+      {
+        "id": "F",
+        "label": "プレイヤーF",
+        "status": "completed",
+        "summary": "開始9日目にステージ7-100",
+        "milestones": [
+          {
+            "day": 9,
+            "label": "ステージ7-100（本人記載は「開始9日目にて」）"
+          }
+        ],
+        "sources": [
+          "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210116&sort=new"
+        ],
+        "sourceDetails": [
+          "みょ（ワラウ口コミ・男性・30代）",
+          "2026-11-04",
+          "開始9日目にてステージ7-100を達成"
+        ],
+        "postedOn": "2026-11-04",
+        "checkedAt": "2026-12-13",
+        "platform": null,
+        "paymentStatus": "unknown",
+        "paidYen": null,
+        "totalPlayMinutes": null,
+        "dailyPlayMinutes": null,
+        "note": "8日目にWave2から6までを一気に進めた判定が反映されず、安心補償を申請中と記載。ゴールデンタワーが早期攻略の助けと記載。"
+      },
+      {
+        "id": "G",
+        "label": "プレイヤーG",
+        "status": "completed",
+        "summary": "25日ほどでクリア（本人記載）",
+        "milestones": [
+          {
+            "day": null,
+            "label": "25日ほどでクリア（本人記載。どのStepかは明記なし）"
+          }
+        ],
+        "sources": [
+          "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210116&sort=new"
+        ],
+        "sourceDetails": [
+          "くもくも（ワラウ口コミ・男性・20代）",
+          "2026-09-30",
+          "毎日はやらずに25日ほどでクリア"
+        ],
+        "postedOn": "2026-09-30",
+        "checkedAt": "2026-12-13",
+        "platform": null,
+        "paymentStatus": "unknown",
+        "paidYen": null,
+        "totalPlayMinutes": null,
+        "dailyPlayMinutes": null,
+        "note": "毎日はやらなかったと記載。Tier2が最初のつまずきどころと記載。"
+      },
+      {
+        "id": "H",
+        "label": "プレイヤーH",
+        "status": "retired",
+        "summary": "Tier2 Wave41まで約25時間で撤退",
+        "milestones": [
+          {
+            "day": null,
+            "label": "Tier2 Wave41（本人記載の所要時間は約25時間、Tier1は2.5時間程）"
+          }
+        ],
+        "sources": [
+          "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210116&sort=new"
+        ],
+        "sourceDetails": [
+          "らーさん（ワラウ口コミ・男性・20代）",
+          "2026-09-05",
+          "撤退決定 でも面白い&良案件"
+        ],
+        "postedOn": "2026-09-05",
+        "checkedAt": "2026-12-13",
+        "platform": null,
+        "paymentStatus": "unknown",
+        "paidYen": null,
+        "totalPlayMinutes": null,
+        "dailyPlayMinutes": null,
+        "note": "ゴールデンタワー（究極の武器）を引けず撤退と記載。ゲーム自体は面白いと評価。"
+      },
+      {
+        "id": "I",
+        "label": "プレイヤーI",
+        "status": "retired",
+        "summary": "Tier1クリアで撤退",
+        "milestones": [
+          {
+            "day": null,
+            "label": "Tier1クリア（本人記載。Tier2に時間がかかると記載）"
+          }
+        ],
+        "sources": [
+          "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210116&sort=new"
+        ],
+        "sourceDetails": [
+          "ねむ（ワラウ口コミ・女性・40代）",
+          "2026-11-23",
+          "ティア1はすぐクリアできましたが、ティア..."
+        ],
+        "postedOn": "2026-11-23",
+        "checkedAt": "2026-12-13",
+        "platform": null,
+        "paymentStatus": "unknown",
+        "paidYen": null,
+        "totalPlayMinutes": null,
+        "dailyPlayMinutes": null,
+        "note": "Tier1の周回に飽きて辞めたと記載。評価は1点。"
+      }
+    ]
+  }
+}

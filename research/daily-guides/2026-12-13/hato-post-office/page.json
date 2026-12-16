@@ -1,0 +1,36 @@
+{
+  "heroStats": [
+    {
+      "label": "期限",
+      "value": "30日以内"
+    },
+    {
+      "label": "表示報酬",
+      "value": "ワラウ290pt／アメフリ287円"
+    },
+    {
+      "label": "公開記録の到達",
+      "value": "5日くらい〜15日（記録4件）"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（Android・171529）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=171529&pl=pc_categoryService"
+    },
+    {
+      "label": "ワラウの案件ページ（iOS・171528）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=171528&pl=pc_categoryService"
+    },
+    {
+      "label": "アメフリの案件ページ（iOS・121693）",
+      "url": "https://www.amefri.net/detail/id/121693"
+    }
+  ],
+  "contextLabel": "ワラウの現在の案件ページを見る →",
+  "related": [],
+  "registry": {
+    "label": "周回数31到達の攻略を読む →",
+    "description": "ワラウ290pt・アメフリ287円の周回数31到達案件（期限30日）の条件を整理し、5日くらい〜15日でクリアした実例、1周目の進め方、広告と仕様変更の注意をまとめています。"
+  }
+}
