@@ -101,34 +101,6 @@
       "id": "D",
       "label": "プレイヤーD",
       "status": "completed",
-      "summary": "「毎度広告みて5日ほど」でクリア",
-      "milestones": [
-        {
-          "day": null,
-          "label": "クリア（本人記載は「毎度広告みて5日ほどでクリア」）"
-        }
-      ],
-      "sources": [
-        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=169673"
-      ],
-      "sourceDetails": [
-        "くぅ（ワラウ口コミ・女性・30代）",
-        "2026-02-01",
-        "自分は毎度広告みて5日ほどでクリアしました"
-      ],
-      "postedOn": "2026-02-01",
-      "checkedAt": "2026-12-13",
-      "platform": null,
-      "paymentStatus": "unknown",
-      "paidYen": null,
-      "totalPlayMinutes": null,
-      "dailyPlayMinutes": null,
-      "note": "広告を見ずにクリアするのはかなり時間がかかりそうと記載。評価5点。"
-    },
-    {
-      "id": "E",
-      "label": "プレイヤーE",
-      "status": "completed",
       "summary": "約16時間で到達（日数の記載なし）",
       "milestones": [
         {
