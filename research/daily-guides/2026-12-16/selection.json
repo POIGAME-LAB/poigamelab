@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "productionDate": "2026-12-16",
+  "timezone": "Asia/Tokyo",
+  "inputs": {
+    "checkedDateJst": "2026-12-16",
+    "mainCommit": "2d7ef55",
+    "candidatesFile": "research/daily-guides/2026-12-16/candidates.json",
+    "triageFile": null,
+    "note": "Routine（定期実行）で、Muse（口コミ集計担当のAI）の2026-12-16の集計（Google Drive「口コミ集計_2026-12-16」）から手動方式で記事化した。triage.jsonは作っていない。"
+  },
+  "dedupe": {
+    "openPullRequestsChecked": [
+      "#398",
+      "#396",
+      "#394",
+      "#393",
+      "#391",
+      "#389",
+      "#388"
+    ],
+    "remoteBranchGuidePagesScanned": true,
+    "notionControlRoomChecked": false,
+    "overlapNote": "集計の5ゲームは、guide_catalog.json・games.csv・origin全ブランチ・open PRのどれにも既存記事がない。ディズニーソリティアは別アプリ。"
+  },
+  "targetMax": 5,
+  "completedCount": 1,
+  "publicationAuthorized": false,
+  "decisions": [
+    {
+      "game": "クラシックソリティア",
+      "decision": "completed",
+      "slug": "classic-solitaire",
+      "reason": "ワラウAndroid205738・iOS207033を当日取得で確認（StepUp・勝利回数、25日以内、課金Stepなし）。口コミ欄（全5件・1ページ）を自分で取得して原文を読み、具体的な結果を書いた独立3人（1000回クリア、100回クリア、250ゲームで断念）を採用。感想・助言のみの2件は人数に入れていない。日数を数字で書いた人は0人。",
+      "playerSearch": {
+        "queries": [
+          "ワラウ口コミ欄（案件205738・207033、新着順）"
+        ],
+        "recordsFound": 3,
+        "independentPlayers": 3
+      }
+    },
+    {
+      "game": "辞書乱闘",
+      "decision": "held",
+      "reason": "Museの実例2人は、どちらもX（旧Twitter）の投稿。この環境からXを開いて原文を確認できないため使えない。ワラウの案件ページはMuseも特定できていない。",
+      "playerSearch": {
+        "queries": [
+          "Muse集計（X内検索）"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "石垣職人",
+      "decision": "held",
+      "reason": "Museの集計で実例0人、ワラウの案件ページも未特定。",
+      "playerSearch": {
+        "queries": [
+          "Muse集計"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "鬼たおし",
+      "decision": "held",
+      "reason": "実例1人（X、4月の投稿）のみで、この環境からXを確認できない。ワラウ案件も未特定。",
+      "playerSearch": {
+        "queries": [
+          "Muse集計（X内検索）"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "商人サーガ「魔王城でお店開けって言われた」（フロア550階クリア）",
+      "decision": "held",
+      "reason": "ワラウiOS198230の口コミは0件。実例1人（X、7月30日）のみで、この環境からXを確認できず、独立2人以上に届かない。",
+      "playerSearch": {
+        "queries": [
+          "ワラウ口コミ欄（案件198230）"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    }
+  ],
+  "manualBatch": {
+    "operatorRequested": true,
+    "reason": "ササの指示（2026-12-15）で、Muse集計から毎日記事化。10ゲーム検索ルールの対象外"
+  }
+}
