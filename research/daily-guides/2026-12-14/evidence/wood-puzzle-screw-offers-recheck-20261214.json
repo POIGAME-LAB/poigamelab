@@ -1,0 +1,455 @@
+{
+  "schemaVersion": 2,
+  "slug": "wood-puzzle-screw",
+  "site": "multi",
+  "sites": [
+    "amefuri",
+    "moppy",
+    "warau"
+  ],
+  "checkedAtJst": "2026-12-14T16:38:34+09:00",
+  "checks": [
+    {
+      "pointId": "204639",
+      "offerKey": "warau:204639",
+      "site": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639",
+      "retrievedAt": "2026-12-14T07:38:26+00:00",
+      "httpStatus": 200,
+      "responseSha256": "76ad879563183890587d4a7c9585999f64fc48a25d81fcfa74e4a9c2c2cc7db0",
+      "title": "ウッドパズル：Screw ネジ外すゲーム - 人気 脳トレ（StepUp）でポイントを貯める",
+      "live": true,
+      "deadlineIfInstalledToday": "2027年1月12日",
+      "condition": "新規アプリインストール後、インストール日から起算して30日以内にStepUpミッションの各達成条件をクリア",
+      "steps": [
+        {
+          "condition": "レベル250クリア",
+          "rewardPt": 280
+        },
+        {
+          "condition": "レベル850クリア",
+          "rewardPt": 1370
+        }
+      ],
+      "totalPt": 1650,
+      "stepSum": 1650,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": {
+        "regularPt": 1500,
+        "increasedPt": 1650,
+        "until": null,
+        "endDateStated": false
+      },
+      "os": "iOS",
+      "advertiser": "LifePulse Puzzle Game Studio",
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "他条件の広告をご利用の場合「StepUpミッション」のポイントは対象外となりますのでご注意ください。",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動をしてください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "アプリ起動時に「Appにトラッキングしないように要求」をタップした",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証",
+        "アプリを起動→ホーム画面",
+        "アプリ起動→ホーム画面→レベルをタップ→プレイ画面",
+        "「adjust Insights」を起動→表示された「IDFA」を記載"
+      ],
+      "reviewIndex": [
+        {
+          "name": "まーと",
+          "attribute": "男性・40代",
+          "date": "2026-11-15",
+          "title": "広告ありきのゲーム設計の為、広告見るのが..."
+        },
+        {
+          "name": "おにまじょ",
+          "attribute": "女性・50代",
+          "date": "2026-10-06",
+          "title": "とにかく広告が多い"
+        },
+        {
+          "name": "ちるっち",
+          "attribute": "女性・30代",
+          "date": "2026-10-05",
+          "title": "800は時間のある方向けかも…"
+        },
+        {
+          "name": "おとみん",
+          "attribute": "女性・30代",
+          "date": "2026-09-24",
+          "title": "難しい。。。"
+        },
+        {
+          "name": "たくあん",
+          "attribute": "男性・40代",
+          "date": "2026-09-11",
+          "title": "楽しい"
+        },
+        {
+          "name": "タコティー",
+          "attribute": "男性・30代",
+          "date": "2026-09-09",
+          "title": "少し稼ぎたいなら"
+        },
+        {
+          "name": "わらわら",
+          "attribute": "女性・40代",
+          "date": "2026-09-07",
+          "title": "大変"
+        },
+        {
+          "name": "かか",
+          "attribute": "男性・40代",
+          "date": "2026-09-05",
+          "title": "時間かかる"
+        },
+        {
+          "name": "なーちゃん",
+          "attribute": "女性・30代",
+          "date": "2026-09-04",
+          "title": "難しくはないけど"
+        },
+        {
+          "name": "となりのトロロ",
+          "attribute": "男性・40代",
+          "date": "2026-08-25",
+          "title": "わからないときはヒントを使う"
+        },
+        {
+          "name": "クサケン",
+          "attribute": "男性・50代",
+          "date": "2026-04-07",
+          "title": "爽快感が得られるゲームでした"
+        },
+        {
+          "name": "はる",
+          "attribute": "女性・30代",
+          "date": "2026-03-27",
+          "title": "コツコツできない自分には厳しかった"
+        },
+        {
+          "name": "ＭＩＫＩ",
+          "attribute": "女性・40代",
+          "date": "2026-03-04",
+          "title": "レベル800を狙うと時間勝負になります"
+        },
+        {
+          "name": "秋桜音女",
+          "attribute": "女性・30代",
+          "date": "2026-03-03",
+          "title": "難易度ちょうど良くて楽しい"
+        },
+        {
+          "name": "なおくん",
+          "attribute": "男性・40代",
+          "date": "2026-03-02",
+          "title": "着実にできる人向け"
+        },
+        {
+          "name": "にゃにゃ",
+          "attribute": "女性・20代",
+          "date": "2026-02-22",
+          "title": "大変だけど良かった"
+        },
+        {
+          "name": "スプーン",
+          "attribute": "女性・40代",
+          "date": "2026-02-17",
+          "title": "広告が多い"
+        }
+      ]
+    },
+    {
+      "pointId": "204640",
+      "offerKey": "warau:204640",
+      "site": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204640",
+      "retrievedAt": "2026-12-14T07:38:28+00:00",
+      "httpStatus": 200,
+      "responseSha256": "4cab662b204433694f200c4cb045469af32ec3a7cab8645ca492a6c8c8c12b04",
+      "title": "ウッドパズル：Screw ネジ外すゲーム - 人気 脳トレ（StepUp）でポイントを貯める",
+      "live": true,
+      "deadlineIfInstalledToday": "2027年1月12日",
+      "condition": "新規アプリインストール後、インストール日から起算して30日以内にStepUpミッションの各達成条件をクリア",
+      "steps": [
+        {
+          "condition": "レベル200クリア",
+          "rewardPt": 280
+        },
+        {
+          "condition": "レベル800クリア",
+          "rewardPt": 1370
+        }
+      ],
+      "totalPt": 1650,
+      "stepSum": 1650,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "os": "Android",
+      "advertiser": "LifePulse Puzzle Game Studio",
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "他条件の広告をご利用の場合「StepUpミッション」のポイントは対象外となりますのでご注意ください。",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動をしてください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証",
+        "アプリを起動→ホーム画面",
+        "アプリ起動→ホーム画面→レベルをタップ→プレイ画面",
+        "「adjust Insights」を起動→表示された「Google Advertising ID」を記載"
+      ],
+      "reviewIndex": [
+        {
+          "name": "まーと",
+          "attribute": "男性・40代",
+          "date": "2026-11-15",
+          "title": "広告ありきのゲーム設計の為、広告見るのが..."
+        },
+        {
+          "name": "おにまじょ",
+          "attribute": "女性・50代",
+          "date": "2026-10-06",
+          "title": "とにかく広告が多い"
+        },
+        {
+          "name": "ちるっち",
+          "attribute": "女性・30代",
+          "date": "2026-10-05",
+          "title": "800は時間のある方向けかも…"
+        },
+        {
+          "name": "おとみん",
+          "attribute": "女性・30代",
+          "date": "2026-09-24",
+          "title": "難しい。。。"
+        },
+        {
+          "name": "たくあん",
+          "attribute": "男性・40代",
+          "date": "2026-09-11",
+          "title": "楽しい"
+        },
+        {
+          "name": "タコティー",
+          "attribute": "男性・30代",
+          "date": "2026-09-09",
+          "title": "少し稼ぎたいなら"
+        },
+        {
+          "name": "わらわら",
+          "attribute": "女性・40代",
+          "date": "2026-09-07",
+          "title": "大変"
+        },
+        {
+          "name": "かか",
+          "attribute": "男性・40代",
+          "date": "2026-09-05",
+          "title": "時間かかる"
+        },
+        {
+          "name": "なーちゃん",
+          "attribute": "女性・30代",
+          "date": "2026-09-04",
+          "title": "難しくはないけど"
+        },
+        {
+          "name": "となりのトロロ",
+          "attribute": "男性・40代",
+          "date": "2026-08-25",
+          "title": "わからないときはヒントを使う"
+        },
+        {
+          "name": "クサケン",
+          "attribute": "男性・50代",
+          "date": "2026-04-07",
+          "title": "爽快感が得られるゲームでした"
+        },
+        {
+          "name": "はる",
+          "attribute": "女性・30代",
+          "date": "2026-03-27",
+          "title": "コツコツできない自分には厳しかった"
+        },
+        {
+          "name": "ＭＩＫＩ",
+          "attribute": "女性・40代",
+          "date": "2026-03-04",
+          "title": "レベル800を狙うと時間勝負になります"
+        },
+        {
+          "name": "秋桜音女",
+          "attribute": "女性・30代",
+          "date": "2026-03-03",
+          "title": "難易度ちょうど良くて楽しい"
+        },
+        {
+          "name": "なおくん",
+          "attribute": "男性・40代",
+          "date": "2026-03-02",
+          "title": "着実にできる人向け"
+        },
+        {
+          "name": "にゃにゃ",
+          "attribute": "女性・20代",
+          "date": "2026-02-22",
+          "title": "大変だけど良かった"
+        },
+        {
+          "name": "スプーン",
+          "attribute": "女性・40代",
+          "date": "2026-02-17",
+          "title": "広告が多い"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "amefuri:131916",
+      "site": "amefuri",
+      "siteLabel": "アメフリ",
+      "offerId": "131916",
+      "url": "https://www.amefri.net/detail/id/131916",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "ウッドパズル：Screw ネジ外すゲーム - 人気 脳トレ（多段階）【iOS】",
+      "gameName": "ウッドパズル：Screw ネジ外すゲーム - 人気 脳トレ",
+      "os": "iOS",
+      "osSource": "page",
+      "kind": "stepup",
+      "pointUnit": "pt",
+      "yenPerPoint": 0.1,
+      "rateVerified": true,
+      "conditionText": "条件達成",
+      "deadlineDays": 30,
+      "deadlineBasis": "install",
+      "steps": [
+        {
+          "condition": "レベル200クリア",
+          "rewardPt": 1480,
+          "rewardYen": 148,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル800クリア",
+          "rewardPt": 8420,
+          "rewardYen": 842,
+          "deadlineDays": 30
+        }
+      ],
+      "totalPt": 9900,
+      "totalYen": 990,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": {
+        "regularYen": 604,
+        "increasedYen": 990,
+        "until": null,
+        "endDateStated": false
+      },
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-14T07:38:30+00:00",
+      "responseSha256": "a42f10bfe485545d341f69c0d1a00e10030ecfb7b0983a1e4d90cb532f65b8dc"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "amefuri:141929",
+      "site": "amefuri",
+      "siteLabel": "アメフリ",
+      "offerId": "141929",
+      "url": "https://www.amefri.net/detail/id/141929",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "ウッドパズル：Screw ネジ外すゲーム - 人気 脳トレ",
+      "gameName": "ウッドパズル：Screw ネジ外すゲーム - 人気 脳トレ",
+      "os": "Android",
+      "osSource": "page",
+      "kind": "single",
+      "pointUnit": "pt",
+      "yenPerPoint": 0.1,
+      "rateVerified": true,
+      "conditionText": "新規アプリインストール後、30日以内にレベル800クリアで条件達成となります。",
+      "deadlineDays": 30,
+      "deadlineBasis": "install",
+      "steps": [
+        {
+          "condition": "新規アプリインストール後、30日以内にレベル800クリアで条件達成となります。",
+          "rewardPt": 14400,
+          "rewardYen": 1440,
+          "deadlineDays": 30
+        }
+      ],
+      "totalPt": 14400,
+      "totalYen": 1440,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": {
+        "regularYen": 900,
+        "increasedYen": 1440,
+        "until": null,
+        "endDateStated": false
+      },
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-14T07:38:32+00:00",
+      "responseSha256": "f0414f49a2a2f586c3504b9cb0898f279602eaa078f3a1c15c9e050ce6125a64"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "moppy:161639",
+      "site": "moppy",
+      "siteLabel": "モッピー",
+      "offerId": "161639",
+      "url": "https://pc.moppy.jp/ad/detail.php?site_id=161639",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "ウッドパズル：Screw ネジ外すゲーム(レベル800)_Android",
+      "gameName": "ウッドパズル：Screw ネジ外すゲーム(レベル800)",
+      "os": "Android",
+      "osSource": "title",
+      "kind": "single",
+      "pointUnit": "P",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "新規アプリインストール後、30日以内にレベル800クリア",
+      "deadlineDays": 30,
+      "deadlineBasis": "install",
+      "steps": [
+        {
+          "condition": "新規アプリインストール後、30日以内にレベル800クリア",
+          "rewardPt": 1800,
+          "rewardYen": 1800,
+          "deadlineDays": 30
+        }
+      ],
+      "totalPt": 1800,
+      "totalYen": 1800,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "reviewCount": 0,
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-14T07:38:34+00:00",
+      "responseSha256": "b508a9d21eb1bbbf471f1cd0804f6302e14c58559bde59bca444270562d4c004"
+    }
+  ]
+}

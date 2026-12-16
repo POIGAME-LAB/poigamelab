@@ -1,7 +1,7 @@
 {
   "phase": "DIRECT_COMPARISON_REFRESH_V1",
-  "startedAt": "2026-12-12T15:34:36+00:00",
-  "finishedAt": "2026-12-12T15:34:36+00:00",
+  "startedAt": "2026-12-15T20:18:16+00:00",
+  "finishedAt": "2026-12-15T20:18:16+00:00",
   "enabledGames": [
     "メメントモリ",
     "きのこ伝説",
@@ -60,7 +60,10 @@
     "大家さんになろう！",
     "ザ・グランドマフィア",
     "Bingo Blitz",
-    "Heroes vs Crazy Wiggler"
+    "Heroes vs Crazy Wiggler",
+    "ブレードウォー三国",
+    "ウッドパズル：Screw ネジ外すゲーム - 人気 脳トレ",
+    "フェイトウォー"
   ],
   "results": [
     {
@@ -458,10 +461,10 @@
     {
       "game": "ラストアサイラム：プレイグ",
       "returncode": 0,
-      "publishableCount": 3,
+      "publishableCount": 6,
       "collectionComplete": true,
       "degradedReasons": [],
-      "standardConfirmed": 2,
+      "standardConfirmed": 4,
       "standardTotal": 10
     },
     {
@@ -549,10 +552,12 @@
     {
       "game": "ハローキティ：マイドリームストア",
       "returncode": 0,
-      "publishableCount": 4,
-      "collectionComplete": true,
-      "degradedReasons": [],
-      "standardConfirmed": 2,
+      "publishableCount": 0,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 0,
       "standardTotal": 10
     },
     {
@@ -653,6 +658,35 @@
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 2,
+      "standardTotal": 10
+    },
+    {
+      "game": "ブレードウォー三国",
+      "returncode": 0,
+      "publishableCount": 5,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 2,
+      "standardTotal": 10
+    },
+    {
+      "game": "ウッドパズル：Screw ネジ外すゲーム - 人気 脳トレ",
+      "returncode": 0,
+      "publishableCount": 8,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 4,
+      "standardTotal": 10
+    },
+    {
+      "game": "フェイトウォー",
+      "returncode": 0,
+      "publishableCount": 0,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 1,
       "standardTotal": 10
     }
   ],

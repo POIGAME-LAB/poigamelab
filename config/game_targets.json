@@ -408,6 +408,31 @@
       }
     },
     {
+      "game": "ブレードウォー三国",
+      "aliases": ["ブレードウォー三国", "ブレードウォー三国（StepUp）"],
+      "known_urls_by_source": {
+        "amefuri": ["https://www.amefri.net/detail/id/142366"],
+        "moppy": ["https://pc.moppy.jp/ad/detail.php?s_id=162426", "https://pc.moppy.jp/ad/detail.php?s_id=162427"],
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207971"]
+      }
+    },
+    {
+      "game": "ウッドパズル：Screw ネジ外すゲーム - 人気 脳トレ",
+      "aliases": ["ウッドパズル：Screw ネジ外すゲーム - 人気 脳トレ", "ウッドパズル Screw"],
+      "known_urls_by_source": {
+        "amefuri": ["https://www.amefri.net/detail/id/131916", "https://www.amefri.net/detail/id/141929"],
+        "moppy": ["https://pc.moppy.jp/ad/detail.php?site_id=161639"],
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204640"]
+      }
+    },
+    {
+      "game": "フェイトウォー",
+      "aliases": ["フェイトウォー", "フェイトウォー（StepUp）"],
+      "known_urls_by_source": {
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=208338", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208340"]
+      }
+    },
+    {
       "game": "君の目的はボクを殺すこと3",
       "aliases": ["君の目的はボクを殺すこと3", "君の目的はボクを殺すこと３"],
       "known_urls_by_source": {

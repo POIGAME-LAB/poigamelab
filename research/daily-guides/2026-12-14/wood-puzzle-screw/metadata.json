@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "game": "ウッドパズル：Screw ネジ外すゲーム - 人気 脳トレ",
+  "aliases": [
+    "ウッドパズル：Screw ネジ外すゲーム - 人気 脳トレ（StepUp）",
+    "ウッドパズル Screw"
+  ],
+  "slug": "wood-puzzle-screw",
+  "title": "ウッドパズル Screw ポイ活攻略｜レベル800まで30日の実例と条件",
+  "seoTitle": "ウッドパズル Screw ポイ活攻略｜レベル800まで30日の実例と条件",
+  "metaDescription": "ウッドパズル：Screwのポイ活案件を攻略。ワラウ・アメフリ・モッピーの条件と報酬、レベル800に12〜28日で届いた実例、撤退した例、反映の注意をまとめます。",
+  "os": [
+    "iOS",
+    "Android"
+  ],
+  "researchDate": "2026-12-14",
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "wood-puzzle-screw-guide.html",
+  "canonical": "https://poigamelab.com/wood-puzzle-screw-guide.html",
+  "identity": {
+    "advertiserOnOfferPage": "LifePulse Puzzle Game Studio（ワラウ案件ページの表示）"
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "offerKey": "warau:204639",
+      "kind": "stepup",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 1650,
+      "temporaryIncrease": {
+        "regularPt": 1500,
+        "increasedPt": 1650,
+        "until": null,
+        "endDateStated": false
+      },
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "レベル250クリア",
+          "rewardPt": 280,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル850クリア",
+          "rewardPt": 1370,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 1650,
+      "guaranteeApplicationDays": 35,
+      "verifiedAt": "2026-12-14T06:47:39+00:00",
+      "sumIsNotPredictedEarnings": true,
+      "pointId": "204639"
+    },
+    {
+      "site": "warau",
+      "offerKey": "warau:204640",
+      "kind": "stepup",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204640",
+      "os": "Android",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 1650,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "レベル200クリア",
+          "rewardPt": 280,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル800クリア",
+          "rewardPt": 1370,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 1650,
+      "guaranteeApplicationDays": 35,
+      "verifiedAt": "2026-12-14T06:47:51+00:00",
+      "sumIsNotPredictedEarnings": true,
+      "pointId": "204640"
+    },
+    {
+      "site": "amefuri",
+      "offerKey": "amefuri:131916",
+      "kind": "stepup",
+      "url": "https://www.amefri.net/detail/id/131916",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 0.1,
+      "totalDisplayedPt": 9900,
+      "temporaryIncrease": {
+        "regularYen": 604,
+        "increasedYen": 990,
+        "until": null,
+        "endDateStated": false
+      },
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "レベル200クリア",
+          "rewardPt": 1480,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル800クリア",
+          "rewardPt": 8420,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 9900,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-14T06:48:04+00:00",
+      "sumIsNotPredictedEarnings": true
+    },
+    {
+      "site": "amefuri",
+      "offerKey": "amefuri:141929",
+      "kind": "single",
+      "url": "https://www.amefri.net/detail/id/141929",
+      "os": "Android",
+      "currency": "pt",
+      "yenPerPoint": 0.1,
+      "totalDisplayedPt": 14400,
+      "temporaryIncrease": {
+        "regularYen": 900,
+        "increasedYen": 1440,
+        "until": null,
+        "endDateStated": false
+      },
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "新規アプリインストール後、30日以内にレベル800クリアで条件達成となります。",
+          "rewardPt": 14400,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 14400,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-14T06:48:06+00:00",
+      "sumIsNotPredictedEarnings": true
+    },
+    {
+      "site": "moppy",
+      "offerKey": "moppy:161639",
+      "kind": "single",
+      "url": "https://pc.moppy.jp/ad/detail.php?site_id=161639",
+      "os": "Android",
+      "currency": "P",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 1800,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "新規アプリインストール後、30日以内にレベル800クリア",
+          "rewardPt": 1800,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 1800,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-14T06:48:08+00:00",
+      "sumIsNotPredictedEarnings": true
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "ストアのアプリID・開発元・内課金の中身は今回の直接確認ができておらず、本文では扱わない",
+    "ワラウの口コミは案件ページ2つに同じ一覧が表示され、各投稿者がどちらの条件で挑戦したかは分からない",
+    "レベル250・850を条件とするワラウiOS案件の実例は0件",
+    "モッピーiOS・COINCOMEの案件は確認できていない（掲載なしとは断定しない）"
+  ],
+  "previousOffers": []
+}

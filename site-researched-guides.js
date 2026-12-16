@@ -258,6 +258,27 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
       { label: "レベル40・20日の攻略を読む →", href: "gourmet-journey-guide.html" }
     ]
   },
+  "ブレードウォー三国": {
+    title: "ブレードウォー三国 ポイ活攻略",
+    description: "ワラウ12Stepとアメフリ・モッピーの条件、課金Stepの金額、火炉レベル25に14〜30日で届いた実例と23で止まった例、同盟選びの注意をまとめています。",
+    links: [
+      { label: "火炉レベル25・30日の攻略を読む →", href: "blade-war-three-kingdoms-guide.html" }
+    ]
+  },
+  "ウッドパズル：Screw ネジ外すゲーム - 人気 脳トレ": {
+    title: "ウッドパズル：Screw ネジ外すゲーム - 人気 脳トレ ポイ活攻略",
+    description: "ワラウ・アメフリ・モッピーの案件条件と報酬、レベル800に12〜28日で届いた実例と撤退した例、反映の注意をまとめています。",
+    links: [
+      { label: "レベル800・30日の攻略を読む →", href: "wood-puzzle-screw-guide.html" }
+    ]
+  },
+  "フェイトウォー": {
+    title: "フェイトウォー ポイ活攻略",
+    description: "ワラウ8Stepの条件、課金Stepの金額、館レベル25に10〜21日で届いた実例とレベル20で止まった例、資源と同盟の注意をまとめています。",
+    links: [
+      { label: "首領の館レベル25・30日の攻略を読む →", href: "fate-war-guide.html" }
+    ]
+  },
   "君の目的はボクを殺すこと3": {
     title: "君の目的はボクを殺すこと3 ポイ活攻略",
     description: "ワラウAndroid案件（期限60日・表示合計1,900pt）の全3Stepを整理し、第4000の魔神まで17日・23日で進んだ実例と第4500に届いた別案件の記録、課金の扱いをまとめています。",

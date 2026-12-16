@@ -1,0 +1,57 @@
+{
+  "heroStats": [
+    {
+      "label": "期限（インストールから）",
+      "value": "30日"
+    },
+    {
+      "label": "表示合計の最高額（円換算）",
+      "value": "1,800円"
+    },
+    {
+      "label": "レベル800に届いた実例",
+      "value": "12人"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（iOS・204639）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+    },
+    {
+      "label": "ワラウの案件ページ（Android・204640）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204640"
+    },
+    {
+      "label": "アメフリの案件ページ（iOS多段階）",
+      "url": "https://www.amefri.net/detail/id/131916"
+    },
+    {
+      "label": "アメフリの案件ページ（Android単発）",
+      "url": "https://www.amefri.net/detail/id/141929"
+    },
+    {
+      "label": "モッピーの案件ページ（Android単発）",
+      "url": "https://pc.moppy.jp/ad/detail.php?site_id=161639"
+    }
+  ],
+  "contextLabel": "ワラウの現在の案件ページを見る →",
+  "related": [
+    {
+      "label": "ミステリータウン ポイ活攻略",
+      "href": "mystery-town-guide.html"
+    },
+    {
+      "label": "Merge Help ポイ活攻略",
+      "href": "merge-help-guide.html"
+    },
+    {
+      "label": "ファミリーファームの冒険 ポイ活攻略",
+      "href": "family-farm-adventure-guide.html"
+    }
+  ],
+  "registry": {
+    "label": "レベル800・30日の攻略を読む →",
+    "description": "ワラウ・アメフリ・モッピーの案件条件と報酬、レベル800に12〜28日で届いた実例と撤退した例、反映の注意をまとめています。"
+  }
+}

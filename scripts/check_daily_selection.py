@@ -54,6 +54,19 @@ def _presearched_games(batch: Path) -> set[str]:
             and any(isinstance(q, str) and q.strip() for q in r["queries"]) and isinstance(r.get("recordsFound"), int)}
 
 
+def _is_manual_batch(sel: dict, completed: list[dict]) -> bool:
+    """A batch the operator asked for by hand (operator decision 2026-12-14): a few named games, not the daily sweep.
+
+    ``selection.json`` carries ``"manualBatch": {"operatorRequested": true, "reason": "..."}``. The "search at least
+    10 games" minimum and the "account for every verified game" rule are for the daily sweep and do not apply, but
+    every completed article must still record its own player search (queries + counts)."""
+    mb = sel.get("manualBatch")
+    if not (isinstance(mb, dict) and mb.get("operatorRequested") is True and str(mb.get("reason") or "").strip() and completed):
+        return False
+    return all(isinstance(d.get("playerSearch"), dict) and d["playerSearch"].get("queries") and isinstance(d["playerSearch"].get("recordsFound"), int)
+               for d in completed)
+
+
 def problems(batch: Path) -> list[str]:
     date = batch.name
     if date < RULE_FROM:
@@ -65,6 +78,8 @@ def problems(batch: Path) -> list[str]:
     decisions = sel.get("decisions", [])
     completed = [d for d in decisions if d.get("decision") == "completed"]
     if len(completed) >= MAX_ARTICLES_PER_DAY:
+        return []
+    if _is_manual_batch(sel, completed):
         return []
     verified = None
     verified_names: set[str] = set()

@@ -1,0 +1,57 @@
+{
+  "heroStats": [
+    {
+      "label": "期限（ワラウ・インストールから）",
+      "value": "30日"
+    },
+    {
+      "label": "表示合計（ワラウ・課金Step含む）",
+      "value": "8,300pt"
+    },
+    {
+      "label": "火炉レベル25に届いた実例",
+      "value": "21人"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（iOS・207966）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966"
+    },
+    {
+      "label": "ワラウの案件ページ（Android・207971）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207971"
+    },
+    {
+      "label": "アメフリの案件ページ（iOS多段階）",
+      "url": "https://www.amefri.net/detail/id/142366"
+    },
+    {
+      "label": "モッピーの案件ページ（162426）",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162426"
+    },
+    {
+      "label": "モッピーの案件ページ（162427）",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162427"
+    }
+  ],
+  "contextLabel": "ワラウの現在の案件ページを見る →",
+  "related": [
+    {
+      "label": "ミステリータウン ポイ活攻略",
+      "href": "mystery-town-guide.html"
+    },
+    {
+      "label": "Merge Help ポイ活攻略",
+      "href": "merge-help-guide.html"
+    },
+    {
+      "label": "ファミリーファームの冒険 ポイ活攻略",
+      "href": "family-farm-adventure-guide.html"
+    }
+  ],
+  "registry": {
+    "label": "火炉レベル25・30日の攻略を読む →",
+    "description": "ワラウ12Stepとアメフリ・モッピーの条件、課金Stepの金額、火炉レベル25に14〜30日で届いた実例と23で止まった例、同盟選びの注意をまとめています。"
+  }
+}

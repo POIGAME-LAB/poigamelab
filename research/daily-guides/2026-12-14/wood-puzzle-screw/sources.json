@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-14",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "ワラウ iOS案件204639（レベル250／850・口コミ一覧）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639",
+      "type": "point_site",
+      "checkedAt": "2026-12-14",
+      "bodyConfirmed": true,
+      "claims": [
+        "レベル250クリア280pt・レベル850クリア1,370pt、表示合計1,650pt（通常1,500ptから増額、終了日の記載なし）",
+        "インストール日から30日以内、課金Stepなし",
+        "口コミ一覧（実例の根拠）"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-14T06:47:39+00:00",
+      "responseSha256": "42da51b4ee59deb46cf28d76fdcde8a0bf7501379055ba24e71448068ee79333"
+    },
+    {
+      "id": "M2",
+      "title": "ワラウ Android案件204640（レベル200／800・口コミ一覧）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204640",
+      "type": "point_site",
+      "checkedAt": "2026-12-14",
+      "bodyConfirmed": true,
+      "claims": [
+        "レベル200クリア280pt・レベル800クリア1,370pt、表示合計1,650pt",
+        "インストール日から30日以内、課金Stepなし",
+        "口コミ一覧（M1と同じ内容）"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-14T06:47:51+00:00",
+      "responseSha256": "65a5afb4c1686f5ce1b91f069365798f5b07ba90c1d171de266b1cb6016adb7c"
+    },
+    {
+      "id": "M3",
+      "title": "アメフリ iOS多段階案件131916",
+      "url": "https://www.amefri.net/detail/id/131916",
+      "type": "point_site",
+      "checkedAt": "2026-12-14",
+      "bodyConfirmed": true,
+      "claims": [
+        "レベル200クリア1,480pt・レベル800クリア8,420pt、合計9,900pt（990円分）",
+        "30日以内、増額の終了日の記載なし",
+        "10pt＝1円"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-14T06:48:04+00:00",
+      "responseSha256": "a7cfa143e508bd29a2e94266618cb08425cf17c84db5b111bba0b4d002c92193"
+    },
+    {
+      "id": "M4",
+      "title": "アメフリ Android案件141929（レベル800単発）",
+      "url": "https://www.amefri.net/detail/id/141929",
+      "type": "point_site",
+      "checkedAt": "2026-12-14",
+      "bodyConfirmed": true,
+      "claims": [
+        "レベル800クリアで14,400pt（1,440円分）",
+        "30日以内（720時間）、増額の終了日の記載なし"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-14T06:48:06+00:00",
+      "responseSha256": "52e9c5316ee8a201b3601a61720956ee693e36f1e2aebfb9d97c808adbb36bfc"
+    },
+    {
+      "id": "M5",
+      "title": "モッピー Android案件161639（レベル800単発）",
+      "url": "https://pc.moppy.jp/ad/detail.php?site_id=161639",
+      "type": "point_site",
+      "checkedAt": "2026-12-14",
+      "bodyConfirmed": true,
+      "claims": [
+        "レベル800クリアで1,800P（1,800円分）",
+        "30日以内（720時間）"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-14T06:48:08+00:00",
+      "responseSha256": "c6e3a08eb01e240ef434b4f533e1cf1957e5678fc4cf7be6dd108340d9894c9d"
+    }
+  ]
+}

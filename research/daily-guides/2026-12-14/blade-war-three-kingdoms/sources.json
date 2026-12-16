@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-14",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "ワラウ iOS案件207966（StepUp12Step・口コミ一覧）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207966",
+      "type": "point_site",
+      "checkedAt": "2026-12-14",
+      "bodyConfirmed": true,
+      "claims": [
+        "全12Step・表示合計8,300pt、課金Step4件",
+        "インストール日から30日以内",
+        "口コミ一覧（実例の根拠）"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-14T06:52:41+00:00",
+      "responseSha256": "7c7b63555b1ed306f34f8ec91451f6d5e5f72078f4e3d71c37376004760f09a7"
+    },
+    {
+      "id": "M2",
+      "title": "ワラウ Android案件207971（StepUp12Step）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207971",
+      "type": "point_site",
+      "checkedAt": "2026-12-14",
+      "bodyConfirmed": true,
+      "claims": [
+        "全12Step・表示合計8,300pt（M1と同じ内容）",
+        "インストール日から30日以内",
+        "口コミ一覧（M1と同じ内容）"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-14T06:52:53+00:00",
+      "responseSha256": "8ea13568d0bc3222f5f0e3cdcfa36df8af066b509a29f8fe0da82acadd486092"
+    },
+    {
+      "id": "M3",
+      "title": "アメフリ iOS多段階案件142366（5Step）",
+      "url": "https://www.amefri.net/detail/id/142366",
+      "type": "point_site",
+      "checkedAt": "2026-12-14",
+      "bodyConfirmed": true,
+      "claims": [
+        "5Step・合計17,910pt（1,791円分）、課金Step2件",
+        "30日以内、通常1,094円分から増額、終了日の記載なし",
+        "10pt＝1円"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-14T06:53:06+00:00",
+      "responseSha256": "33b62d9d80399bb51459fc552729ee30fc1f9433e39031a0d0026d0ee4d0a07f"
+    },
+    {
+      "id": "M4",
+      "title": "モッピー 単発案件162426（火炉レベル25）",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162426",
+      "type": "point_site",
+      "checkedAt": "2026-12-14",
+      "bodyConfirmed": true,
+      "claims": [
+        "火炉レベル25達成で5,225P",
+        "OSの記載なし。成果受付期限は広告クリックから20日以内"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-14T06:53:14+00:00",
+      "responseSha256": "a8bf8c42ab73404b9ee77891ef8b112fe0760a9021a0db8c1c6ef779c24caf73"
+    },
+    {
+      "id": "M5",
+      "title": "モッピー 単発案件162427（火炉レベル25）",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=162427",
+      "type": "point_site",
+      "checkedAt": "2026-12-14",
+      "bodyConfirmed": true,
+      "claims": [
+        "火炉レベル25達成で5,225P",
+        "OSの記載なし。成果受付期限は広告クリックから20日以内"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-14T06:53:17+00:00",
+      "responseSha256": "5ab60d103ae493f040e7c07fcba0efd1474b81a73cbf78884e8a98741edfb2a1"
+    }
+  ]
+}

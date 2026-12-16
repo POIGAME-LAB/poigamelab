@@ -1,0 +1,1002 @@
+{
+  "slug": "wood-puzzle-screw",
+  "game": "ウッドパズル：Screw ネジ外すゲーム - 人気 脳トレ",
+  "file": "wood-puzzle-screw-guide.html",
+  "title": "ウッドパズル Screw ポイ活攻略｜レベル800まで30日の実例と条件",
+  "description": "ウッドパズル：Screwのポイ活案件を攻略。ワラウ・アメフリ・モッピーの条件と報酬、レベル800に12〜28日で届いた実例、撤退した例、反映の注意をまとめます。",
+  "lead": "「ウッドパズル：Screw ネジ外すゲーム - 人気 脳トレ」は、ワラウ・アメフリ・モッピーで、レベル到達を条件にした案件が出ているパズルゲームです。確認できた案件はどれもインストールから30日以内が期限で、課金Stepはありません。条件はサイトとOSで違い、ワラウiOSはレベル250・850、ワラウAndroidとアメフリiOSはレベル200・800、アメフリAndroidとモッピーAndroidはレベル800の単発です。[M1][M2][M3][M4][M5]",
+  "heroStats": [
+    {
+      "label": "期限（インストールから）",
+      "value": "30日"
+    },
+    {
+      "label": "表示合計の最高額（円換算）",
+      "value": "1,800円"
+    },
+    {
+      "label": "レベル800に届いた実例",
+      "value": "12人"
+    }
+  ],
+  "heroNote": "2026年12月14日に案件ページを取り直し、ワラウの口コミ一覧から21人分の記録を拾いました。レベル800まで届いた人は12人で、日数が数字で書かれていた5人は12日から28日（中央値21日）でした。一方、レベル200前後で断念した人も6人います。レベル250・850の案件を使った人の記録は見つからず、そのペースは不明です。これは個人の自己申告であり、達成を保証するものではありません。[M1][M2]",
+  "toc": [
+    {
+      "id": "condition",
+      "label": "案件条件と報酬"
+    },
+    {
+      "id": "pace",
+      "label": "実際の到達ペース"
+    },
+    {
+      "id": "records",
+      "label": "到達記録の比較表"
+    },
+    {
+      "id": "early",
+      "label": "序盤：レベル200まで"
+    },
+    {
+      "id": "middle",
+      "label": "中盤：レベル500前後"
+    },
+    {
+      "id": "late",
+      "label": "終盤：レベル800前後と850の見通し"
+    },
+    {
+      "id": "stop",
+      "label": "課金の損得と撤退ライン"
+    },
+    {
+      "id": "tracking",
+      "label": "ポイント反映と注意"
+    },
+    {
+      "id": "faq",
+      "label": "よくある質問"
+    },
+    {
+      "id": "sources",
+      "label": "出典"
+    }
+  ],
+  "sections": [
+    {
+      "id": "condition",
+      "h2": "案件条件と報酬",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "単位は、ワラウが1pt＝1円、モッピーが1P＝1円、アメフリが10pt＝1円です。表の「円換算」はこの換算で書いています。どの案件にも課金Stepはなく、表示合計がそのまま課金なしで届く上限です。ただし、これは達成の見込みではなく、条件をすべて満たしたときの表示額です。[M1][M2][M3][M4][M5]"
+        },
+        {
+          "t": "table",
+          "head": [
+            "サイト・OS",
+            "条件（各30日以内）",
+            "報酬",
+            "円換算",
+            "出典"
+          ],
+          "rows": [
+            [
+              "ワラウ iOS（204639）",
+              "レベル250クリア／レベル850クリア",
+              "280pt／1,370pt、合計1,650pt",
+              "1,650円",
+              "[M1]"
+            ],
+            [
+              "ワラウ Android（204640）",
+              "レベル200クリア／レベル800クリア",
+              "280pt／1,370pt、合計1,650pt",
+              "1,650円",
+              "[M2]"
+            ],
+            [
+              "アメフリ iOS（多段階）",
+              "レベル200クリア／レベル800クリア",
+              "1,480pt／8,420pt、合計9,900pt",
+              "990円",
+              "[M3]"
+            ],
+            [
+              "アメフリ Android（単発）",
+              "レベル800クリア",
+              "14,400pt",
+              "1,440円",
+              "[M4]"
+            ],
+            [
+              "モッピー Android（単発）",
+              "レベル800クリア",
+              "1,800P",
+              "1,800円",
+              "[M5]"
+            ]
+          ]
+        },
+        {
+          "t": "key",
+          "x": "2026年12月14日（日本時間）に上表の案件ページを直接取得し、全Stepの条件・個別報酬・合計が上表と同じであることを確認しました。参加時の画面に表示される条件が優先されます。"
+        },
+        {
+          "t": "p",
+          "x": "ワラウiOSの案件ページは、通常1,500ptから1,650ptへの増額を表示していて、増額の終了日は書かれていません。アメフリも増額表示があり、iOSの多段階案件は通常604円分から990円分、Androidの単発案件は通常900円分から1,440円分で、どちらも増額の終了日の記載はありません。増額は一時的なもので、終了日が不明のため、開始前に案件ページで金額を確かめてください。[M1][M3][M4]"
+        },
+        {
+          "t": "p",
+          "x": "円換算で比べると、モッピーAndroidの1,800円が最高額で、次がワラウの1,650円、アメフリAndroidの1,440円、アメフリiOSの990円です。ただし条件のレベルと途中報酬の有無が違うので、金額だけでは優劣を決められません。ワラウiOSだけ条件がレベル250・850で、実例が見つかっていない点にも注意してください。[M1][M2][M3][M4][M5]"
+        },
+        {
+          "t": "p",
+          "x": "モッピーのiOS案件とCOINCOMEの案件は、今回は確認できていません。掲載がない、または終了したとは言えず、「未確認」です。"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "h2": "到達記録の比較表",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "ワラウの口コミ一覧（M1とM2は同じ一覧を表示）から、レベルや日数を本人が書いている21人を選びました。投稿は2025年12月16日から2026年8月25日までで、同じ人は1回だけ数えています。口コミの総数と、ここで使った人数は別です。課金の有無は21人とも書かれていません。[M1][M2]"
+        },
+        {
+          "t": "table",
+          "head": [
+            "結果",
+            "人数",
+            "日数の記載"
+          ],
+          "rows": [
+            [
+              "レベル800（または800面の条件）に到達",
+              "12人",
+              "数字で書かれていたのは5人（12日、16日、21日目、27日、28日目）"
+            ],
+            [
+              "レベル200に到達（800への挑戦は不明）",
+              "1人",
+              "4日"
+            ],
+            [
+              "レベル500で進捗を報告",
+              "2人",
+              "7日目、15日"
+            ],
+            [
+              "レベル200前後または750で断念",
+              "6人",
+              "日数の記載なし"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "[編集部計算] レベル800に数字の日数がある5人は、12日、16日、21日、27日、28日で、中央値は21日です。期限の30日に近い27日と28日の人もいるため、余裕のある人ばかりではありません。「3週間ほど」「27日くらい」「2週間」のように表現があいまいな4人は、日数を数値にしていません。[M1][M2]"
+        },
+        {
+          "t": "p",
+          "x": "[編集部判断] 口コミに書かれた条件はレベル200・800が中心で、ワラウAndroid、アメフリiOS、レベル800の単発案件と同じ言葉です。ただし、どの投稿者がどの案件で挑戦したかは書かれていません。ワラウiOSのレベル250・850案件で同じペースになるかは分からず、レベル850の実例は0件です。[M1][M2][M3]"
+        }
+      ]
+    },
+    {
+      "id": "early",
+      "h2": "序盤：レベル200まで",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "ゲームは、ネジを外して同じ色のネジを箱に収めていく単純なパズルです。口コミによると、開始時のネジ箱は2つで、広告の視聴かアイテムで最大4つまで増やせます。詰まっても、広告を見れば先へ進めるという声が多くあります。[M1][M2]"
+        },
+        {
+          "t": "p",
+          "x": "レベル200までは速い、という報告が目立ちます。憂哉さん（2025年12月16日）は3日、ゆきだるまさん（2026年2月11日）は4日で届き、ゆきだるまさんは「かなり張り付いて」と書いています。スプーンさん（2026年2月17日）は、楽しければ3日以内に200へ行けると書いています。[M1][M2]"
+        },
+        {
+          "t": "p",
+          "x": "アイテムは、ドリル（置き場を追加）、ハンマー（板を壊してネジを回収）、磁石（置き場のネジを回収）の3種類が、ＭＩＫＩさん（2026年3月4日）となおくんさん（2026年3月2日）の口コミで紹介されています。ストックが切れたときは200コインで買えるとも書かれています。序盤はイベントでコインやアイテムが貯まるので、惜しまず使ってよいという意見があります。[M1][M2]"
+        },
+        {
+          "t": "p",
+          "x": "広告については、時期で報告が変わります。2025年12月30日のファー助さんは「強制広告が入らない」と書きましたが、2026年1月以降は、クリア後に広告が出るようになったという声（ゆさん、2026年1月26日）や、レベル200付近からクリアのたびに10〜15秒の広告が出るという声（まゆみんさん、2026年1月30日）があります。広告の量は人や時期で違う可能性があります。[M1][M2]"
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "h2": "中盤：レベル500前後",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "中盤の数字が残っているのは2人です。みみっぴさん（2026年2月26日）は15日でレベル500、スプーンさん（2026年2月17日）は7日目で500という進捗報告です。2人とも最終結果は書かれていないため、レベル800までの日数は分かりません。[M1][M2]"
+        },
+        {
+          "t": "p",
+          "x": "レベル帯の変化は、秋桜音女さん（2026年3月3日）が「400ステージ頃から1ステージにかかる時間が増え、後半のクリアペースは遅くなる」と書いています。ただしこれは1人の口コミで、全体の傾向とまでは言えません。ゆゆさんは1日2〜3時間、ＭＩＫＩさんは1日2時間半〜3時間半、マリポーさんは毎日2時間と、プレイ時間を書いています。人によって差が大きいので、自分が1日に使える時間を先に決めておくと目安になります。[M1][M2]"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "h2": "終盤：レベル800前後と850の見通し",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "レベル800に届いた12人は、広告とアイテムをかなり使ったと書く人が多くいます。もりちゃんさん（2026年6月28日）は「700あたりからアイテムを使っていかないと難しい」と書き、はるさん（2026年3月27日）は「必ず広告を見ないとクリアできない面があった」と書いています。はるさんは1日26ステージ前後を目安に計算して進めたとも書いています。[M1][M2]"
+        },
+        {
+          "t": "p",
+          "x": "ケウタさん（2026年1月19日）は750で断念しました。「毎日コンスタントにできる人か、まとまった時間が取れる人でないと800は厳しい」という趣旨です。マリポーさんは28日目に条件を満たしており、期限の30日まで2日の余裕でした。[M1][M2]"
+        },
+        {
+          "t": "p",
+          "x": "レベル850まで届いた実例は0件でした。そのため、ワラウiOSのレベル850案件の到達日数や難しさは不明です。レベル800のペースから850の日数を推定することはしません。[M1]"
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "h2": "課金の損得と撤退ライン",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "どの案件にも課金Stepはなく、課金しなくても条件は成立します。ただし、21人の記録には課金の有無が書かれておらず、「課金なしでレベル800まで届く」とは言えません。あき☆さんとゆうかさん（2026年3月21日）は「手詰まりでも広告を見れば進めるので課金などなしでクリアできる」と書いていますが、レベル800に届いたかどうかは書かれていません。[M1][M2]"
+        },
+        {
+          "t": "p",
+          "x": "撤退したのは6人で、ケイティさんは「途中で時間が足りなくなり、レベル200までのポイントを受け取った」と書いています。途中Stepがある案件では、レベル200まで進めば、ワラウは280pt、アメフリiOSは1,480pt（148円分）が表示上の受け取り額になります。レベル250・850のワラウiOS案件では、同じ位置のStepはレベル250で280ptです。[M1][M2][M3]"
+        },
+        {
+          "t": "p",
+          "x": "アメフリAndroidとモッピーAndroidはレベル800単発で、途中のStep報酬はありません。レベル800に届かなければ、受け取れない前提で考えてください。[M4][M5]"
+        },
+        {
+          "t": "p",
+          "x": "[編集部判断] 続けるかどうかは、期限までの日数と1日に使える時間で決めるのが現実的です。はるさんの「1日26ステージ前後」やマリポーさんの「1面5分」は、それぞれの本人の感覚であり、誰にでも当てはまる基準ではありません。口コミでは「800は時間がある人向け」という意見が複数あります。時間が足りないと感じたら、レベル200で一度立ち止まる判断も選べます。[M1][M2]"
+        }
+      ]
+    },
+    {
+      "id": "tracking",
+      "h2": "ポイント反映と注意",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "ワラウは、ポイント通帳への記載が起動後の最短30分、判定期間が条件達成後24時間以内と案件ページに書かれています。あんしん保証の申請期限は、インストール日から数えて35日以内です。となりのトロロさん（2026年8月25日）は、達成から10分待つとポイント加算が反映されたと書いています。[M1][M2]"
+        },
+        {
+          "t": "p",
+          "x": "アメフリiOS案件は「反映目安：反映なし」「承認目安：即時〜1日」の表示で、条件達成後、報酬の反映に最大24時間かかる場合があると書かれています。アメフリAndroid案件は、承認目安が「即時反映」と書かれています。モッピーAndroid案件は、予定反映が30分程度という表示です。いずれも目安で、反映時期を保証するものではありません。[M3][M4][M5]"
+        },
+        {
+          "t": "p",
+          "x": "共通の注意として、広告をクリックしてからアプリを起動するまでに通信環境を変えたり、他の端末へデータを移したりすると、対象外になることがあります。ワラウは、通帳の判定状態に「判定中」と出ているか必ず確認してから進めるよう書いています。[M1][M2][M4]"
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "h2": "よくある質問",
+      "blocks": [
+        {
+          "t": "h3",
+          "x": "レベル800まで何日かかりますか"
+        },
+        {
+          "t": "p",
+          "x": "数字で日数を書いた5人は、12日、16日、21日、27日、28日でした。中央値は21日です。表現があいまいな4人は、3週間ほど、27日くらい、27日ぐらい、2週間と書いています。期限は30日以内です。[M1][M2]"
+        },
+        {
+          "t": "h3",
+          "x": "レベル850までは何日かかりますか"
+        },
+        {
+          "t": "p",
+          "x": "レベル850に届いた記録は0件で、不明です。レベル800の日数を850の日数として扱うことはしません。[M1]"
+        },
+        {
+          "t": "h3",
+          "x": "課金なしで達成できますか"
+        },
+        {
+          "t": "p",
+          "x": "課金Stepはありませんが、21人の記録には課金の有無が書かれていないため、「課金なしで達成できる」とは言えません。広告を見れば進めるという意見は多くあります。[M1][M2]"
+        },
+        {
+          "t": "h3",
+          "x": "途中でやめるとポイントは受け取れますか"
+        },
+        {
+          "t": "p",
+          "x": "多段階案件では、届いたStepの報酬を受け取れます（ワラウは280pt、アメフリiOSは1,480ptなど）。レベル800の単発案件には途中の報酬がありません。[M1][M2][M3][M4][M5]"
+        },
+        {
+          "t": "h3",
+          "x": "どのサイトが一番高いですか"
+        },
+        {
+          "t": "p",
+          "x": "円換算の表示では、モッピーAndroidの1,800円が最高額です。ただし条件のレベルと増額の有無、OSが違うので、開始前に案件ページで最新の金額を確認してください。[M1][M2][M3][M4][M5]"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "M1",
+      "label": "M1：ワラウ iOS案件204639（レベル250／850・口コミ一覧）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+    },
+    {
+      "id": "M2",
+      "label": "M2：ワラウ Android案件204640（レベル200／800・口コミ一覧）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204640"
+    },
+    {
+      "id": "M3",
+      "label": "M3：アメフリ iOS多段階案件131916",
+      "url": "https://www.amefri.net/detail/id/131916"
+    },
+    {
+      "id": "M4",
+      "label": "M4：アメフリ Android案件141929（レベル800単発）",
+      "url": "https://www.amefri.net/detail/id/141929"
+    },
+    {
+      "id": "M5",
+      "label": "M5：モッピー Android案件161639（レベル800単発）",
+      "url": "https://pc.moppy.jp/ad/detail.php?site_id=161639"
+    }
+  ],
+  "sourceNote": "2026年12月14日（日本時間）に案件ページと口コミ一覧を直接取得して確認しました。口コミは投稿者の自己申告で、削除・変更される可能性があります。当サイトは実際にプレイして確かめたものではありません。",
+  "context": {
+    "href": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639",
+    "label": "ワラウの現在の案件ページを見る →"
+  },
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（iOS・204639）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+    },
+    {
+      "label": "ワラウの案件ページ（Android・204640）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204640"
+    },
+    {
+      "label": "アメフリの案件ページ（iOS多段階）",
+      "url": "https://www.amefri.net/detail/id/131916"
+    },
+    {
+      "label": "アメフリの案件ページ（Android単発）",
+      "url": "https://www.amefri.net/detail/id/141929"
+    },
+    {
+      "label": "モッピーの案件ページ（Android単発）",
+      "url": "https://pc.moppy.jp/ad/detail.php?site_id=161639"
+    }
+  ],
+  "related": [
+    {
+      "label": "ミステリータウン ポイ活攻略",
+      "href": "mystery-town-guide.html"
+    },
+    {
+      "label": "Merge Help ポイ活攻略",
+      "href": "merge-help-guide.html"
+    },
+    {
+      "label": "ファミリーファームの冒険 ポイ活攻略",
+      "href": "family-farm-adventure-guide.html"
+    }
+  ],
+  "registry": {
+    "title": "ウッドパズル：Screw ネジ外すゲーム - 人気 脳トレ ポイ活攻略",
+    "label": "レベル800・30日の攻略を読む →",
+    "description": "ワラウ・アメフリ・モッピーの案件条件と報酬、レベル800に12〜28日で届いた実例と撤退した例、反映の注意をまとめています。"
+  },
+  "experience": {
+    "updatedAt": "2026-12-14",
+    "title": "実際の到達ペース",
+    "notice": "ワラウの口コミは同じ一覧が案件ページ2つ（iOS・Android）に表示されます。投稿時の案件条件や報酬額は今回と異なる可能性があります。日数は本人の記載どおりで、「くらい」「ほど」などの表現は数値化していません。",
+    "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-14。",
+    "intro": "独立した公開記録の個別実例です。達成保証ではありません。",
+    "players": [
+      {
+        "id": "A",
+        "label": "プレイヤーA",
+        "status": "completed",
+        "summary": "12日でレベル800到達",
+        "milestones": [
+          {
+            "day": 3,
+            "label": "Lv200"
+          },
+          {
+            "day": 12,
+            "label": "Lv800（全StepUpクリア）"
+          }
+        ],
+        "sources": [
+          "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+        ],
+        "sourceDetails": [
+          "憂哉さん（ワラウ口コミ・女性・30代）",
+          "2025-12-16",
+          "12日でレベル800到達"
+        ],
+        "postedOn": "2025-12-16",
+        "checkedAt": "2026-12-14",
+        "platform": null,
+        "paymentStatus": "unknown",
+        "paidYen": null,
+        "totalPlayMinutes": null,
+        "dailyPlayMinutes": null,
+        "note": "本人の記載は「レベル200→3日」「レベル800→12日」。課金の記載なし。"
+      },
+      {
+        "id": "B",
+        "label": "プレイヤーB",
+        "status": "completed",
+        "summary": "16日でレベル800到達",
+        "milestones": [
+          {
+            "day": 16,
+            "label": "Lv800クリア"
+          }
+        ],
+        "sources": [
+          "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+        ],
+        "sourceDetails": [
+          "ゆゆさん（ワラウ口コミ・男性・30代）",
+          "2026-02-06",
+          "16日でレベル800到達"
+        ],
+        "postedOn": "2026-02-06",
+        "checkedAt": "2026-12-14",
+        "platform": null,
+        "paymentStatus": "unknown",
+        "paidYen": null,
+        "totalPlayMinutes": null,
+        "dailyPlayMinutes": null,
+        "note": "1日2〜3時間と本人が記載（「やっていた気がします」）。課金の記載なし。"
+      },
+      {
+        "id": "C",
+        "label": "プレイヤーC",
+        "status": "completed",
+        "summary": "21日目でレベル800到達",
+        "milestones": [
+          {
+            "day": 21,
+            "label": "Lv800クリア"
+          }
+        ],
+        "sources": [
+          "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+        ],
+        "sourceDetails": [
+          "ファー助さん（ワラウ口コミ・男性・30代）",
+          "2025-12-30",
+          "21日目でレベル800到達"
+        ],
+        "postedOn": "2025-12-30",
+        "checkedAt": "2026-12-14",
+        "platform": null,
+        "paymentStatus": "unknown",
+        "paidYen": null,
+        "totalPlayMinutes": null,
+        "dailyPlayMinutes": null,
+        "note": "課金の記載なし。"
+      },
+      {
+        "id": "D",
+        "label": "プレイヤーD",
+        "status": "completed",
+        "summary": "27日でレベル800到達",
+        "milestones": [
+          {
+            "day": 27,
+            "label": "Lv800クリア"
+          }
+        ],
+        "sources": [
+          "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+        ],
+        "sourceDetails": [
+          "みかんさん（ワラウ口コミ・女性・40代）",
+          "2026-02-27",
+          "27日でレベル800到達"
+        ],
+        "postedOn": "2026-02-27",
+        "checkedAt": "2026-12-14",
+        "platform": null,
+        "paymentStatus": "unknown",
+        "paidYen": null,
+        "totalPlayMinutes": null,
+        "dailyPlayMinutes": null,
+        "note": "課金の記載なし。"
+      },
+      {
+        "id": "E",
+        "label": "プレイヤーE",
+        "status": "completed",
+        "summary": "28日目で条件クリア",
+        "milestones": [
+          {
+            "day": 28,
+            "label": "条件クリア（800面の案件）"
+          }
+        ],
+        "sources": [
+          "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+        ],
+        "sourceDetails": [
+          "マリポーさん（ワラウ口コミ・男性・40代）",
+          "2026-08-16",
+          "28日目で条件クリア"
+        ],
+        "postedOn": "2026-08-16",
+        "checkedAt": "2026-12-14",
+        "platform": null,
+        "paymentStatus": "unknown",
+        "paidYen": null,
+        "totalPlayMinutes": null,
+        "dailyPlayMinutes": null,
+        "note": "仕事中の空き時間で毎日2時間使えたと記載。課金の記載なし。"
+      },
+      {
+        "id": "F",
+        "label": "プレイヤーF",
+        "status": "completed",
+        "summary": "3週間ほどでレベル800到達",
+        "milestones": [
+          {
+            "day": null,
+            "label": "Lv800到達（3週間ほどと記載。日数は数値化しない）"
+          }
+        ],
+        "sources": [
+          "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+        ],
+        "sourceDetails": [
+          "祐子さん（ワラウ口コミ・女性・40代）",
+          "2026-01-18",
+          "3週間ほどでレベル800到達"
+        ],
+        "postedOn": "2026-01-18",
+        "checkedAt": "2026-12-14",
+        "platform": null,
+        "paymentStatus": "unknown",
+        "paidYen": null,
+        "totalPlayMinutes": null,
+        "dailyPlayMinutes": null,
+        "note": "フルタイム勤務と家事育児のスキマ時間でプレイしたと記載。課金の記載なし。"
+      },
+      {
+        "id": "G",
+        "label": "プレイヤーG",
+        "status": "completed",
+        "summary": "27日くらいでレベル800到達",
+        "milestones": [
+          {
+            "day": null,
+            "label": "Lv800到達（27日くらいと記載。日数は数値化しない）"
+          }
+        ],
+        "sources": [
+          "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+        ],
+        "sourceDetails": [
+          "かれんさん（ワラウ口コミ・女性・20代）",
+          "2026-03-30",
+          "27日くらいでレベル800到達"
+        ],
+        "postedOn": "2026-03-30",
+        "checkedAt": "2026-12-14",
+        "platform": null,
+        "paymentStatus": "unknown",
+        "paidYen": null,
+        "totalPlayMinutes": null,
+        "dailyPlayMinutes": null,
+        "note": "課金の記載なし。"
+      },
+      {
+        "id": "H",
+        "label": "プレイヤーH",
+        "status": "completed",
+        "summary": "レベル800クリア（27日ぐらいと記載）",
+        "milestones": [
+          {
+            "day": null,
+            "label": "Lv800クリア（27日ぐらいと記載。日数は数値化しない）"
+          }
+        ],
+        "sources": [
+          "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+        ],
+        "sourceDetails": [
+          "もりちゃんさん（ワラウ口コミ・女性・40代）",
+          "2026-06-28",
+          "レベル800クリア（27日ぐらいと記載）"
+        ],
+        "postedOn": "2026-06-28",
+        "checkedAt": "2026-12-14",
+        "platform": null,
+        "paymentStatus": "unknown",
+        "paidYen": null,
+        "totalPlayMinutes": null,
+        "dailyPlayMinutes": null,
+        "note": "「７００あたりからアイテムを使っていかないと難しい」と記載。課金の記載なし。"
+      },
+      {
+        "id": "I",
+        "label": "プレイヤーI",
+        "status": "completed",
+        "summary": "2週間で最後までクリア",
+        "milestones": [
+          {
+            "day": null,
+            "label": "最後までクリア（2週間と記載。日数は数値化しない）"
+          }
+        ],
+        "sources": [
+          "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+        ],
+        "sourceDetails": [
+          "となりのトロロさん（ワラウ口コミ・男性・40代）",
+          "2026-08-25",
+          "2週間で最後までクリア"
+        ],
+        "postedOn": "2026-08-25",
+        "checkedAt": "2026-12-14",
+        "platform": null,
+        "paymentStatus": "unknown",
+        "paidYen": null,
+        "totalPlayMinutes": null,
+        "dailyPlayMinutes": null,
+        "note": "ポイント加算は達成から10分待つと反映されたと記載。課金の記載なし。"
+      },
+      {
+        "id": "J",
+        "label": "プレイヤーJ",
+        "status": "completed",
+        "summary": "レベル800到達（日数の記載なし）",
+        "milestones": [
+          {
+            "day": null,
+            "label": "Lv800到達（日数の記載なし）"
+          }
+        ],
+        "sources": [
+          "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+        ],
+        "sourceDetails": [
+          "はるさん（ワラウ口コミ・女性・30代）",
+          "2026-03-27",
+          "レベル800到達（日数の記載なし）"
+        ],
+        "postedOn": "2026-03-27",
+        "checkedAt": "2026-12-14",
+        "platform": null,
+        "paymentStatus": "unknown",
+        "paidYen": null,
+        "totalPlayMinutes": null,
+        "dailyPlayMinutes": null,
+        "note": "「一日あたり26くらいやれば800に到達できます」と記載。課金の記載なし。"
+      },
+      {
+        "id": "K",
+        "label": "プレイヤーK",
+        "status": "completed",
+        "summary": "期間内にレベル800到達（日数の記載なし）",
+        "milestones": [
+          {
+            "day": null,
+            "label": "Lv800到達（日数の記載なし）"
+          }
+        ],
+        "sources": [
+          "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+        ],
+        "sourceDetails": [
+          "ＭＩＫＩさん（ワラウ口コミ・女性・40代）",
+          "2026-03-04",
+          "期間内にレベル800到達（日数の記載なし）"
+        ],
+        "postedOn": "2026-03-04",
+        "checkedAt": "2026-12-14",
+        "platform": null,
+        "paymentStatus": "unknown",
+        "paidYen": null,
+        "totalPlayMinutes": null,
+        "dailyPlayMinutes": null,
+        "note": "1日2時間半〜3時間半を費やしたと記載。課金の記載なし。"
+      },
+      {
+        "id": "L",
+        "label": "プレイヤーL",
+        "status": "completed",
+        "summary": "レベル800までプレイ（日数の記載なし）",
+        "milestones": [
+          {
+            "day": null,
+            "label": "Lv800までプレイ（日数の記載なし）"
+          }
+        ],
+        "sources": [
+          "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+        ],
+        "sourceDetails": [
+          "とらまるさん（ワラウ口コミ・女性・40代）",
+          "2026-02-13",
+          "レベル800までプレイ（日数の記載なし）"
+        ],
+        "postedOn": "2026-02-13",
+        "checkedAt": "2026-12-14",
+        "platform": null,
+        "paymentStatus": "unknown",
+        "paidYen": null,
+        "totalPlayMinutes": null,
+        "dailyPlayMinutes": null,
+        "note": "広告視聴の多さへの不満を記載。課金の記載なし。"
+      },
+      {
+        "id": "M",
+        "label": "プレイヤーM",
+        "status": "completed",
+        "summary": "4日でレベル200到達",
+        "milestones": [
+          {
+            "day": 4,
+            "label": "Lv200到達"
+          }
+        ],
+        "sources": [
+          "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+        ],
+        "sourceDetails": [
+          "ゆきだるまさん（ワラウ口コミ・女性・50代）",
+          "2026-02-11",
+          "4日でレベル200到達"
+        ],
+        "postedOn": "2026-02-11",
+        "checkedAt": "2026-12-14",
+        "platform": null,
+        "paymentStatus": "unknown",
+        "paidYen": null,
+        "totalPlayMinutes": null,
+        "dailyPlayMinutes": null,
+        "note": "「かなり張り付いて」と記載。レベル800への挑戦の有無は記載なし。課金の記載なし。"
+      },
+      {
+        "id": "N",
+        "label": "プレイヤーN",
+        "status": "in_progress",
+        "summary": "15日でレベル500（進捗報告）",
+        "milestones": [
+          {
+            "day": 15,
+            "label": "レベル500到達時点の報告"
+          }
+        ],
+        "sources": [
+          "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+        ],
+        "sourceDetails": [
+          "みみっぴさん（ワラウ口コミ・女性・30代）",
+          "2026-02-26",
+          "15日でレベル500（進捗報告）"
+        ],
+        "postedOn": "2026-02-26",
+        "checkedAt": "2026-12-14",
+        "platform": null,
+        "paymentStatus": "unknown",
+        "paidYen": null,
+        "totalPlayMinutes": null,
+        "dailyPlayMinutes": null,
+        "note": "「結構はりついてやりました」と記載。最終結果は記載なし。"
+      },
+      {
+        "id": "O",
+        "label": "プレイヤーO",
+        "status": "in_progress",
+        "summary": "7日目でレベル500（進捗報告）",
+        "milestones": [
+          {
+            "day": 7,
+            "label": "レベル500到達時点の報告"
+          }
+        ],
+        "sources": [
+          "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+        ],
+        "sourceDetails": [
+          "スプーンさん（ワラウ口コミ・女性・40代）",
+          "2026-02-17",
+          "7日目でレベル500（進捗報告）"
+        ],
+        "postedOn": "2026-02-17",
+        "checkedAt": "2026-12-14",
+        "platform": null,
+        "paymentStatus": "unknown",
+        "paidYen": null,
+        "totalPlayMinutes": null,
+        "dailyPlayMinutes": null,
+        "note": "「3日以内に200は行ける」とも記載。最終結果は記載なし。"
+      },
+      {
+        "id": "P",
+        "label": "プレイヤーP",
+        "status": "retired",
+        "summary": "レベル750で断念",
+        "milestones": [
+          {
+            "day": null,
+            "label": "レベル750で断念（日数の記載なし）"
+          }
+        ],
+        "sources": [
+          "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+        ],
+        "sourceDetails": [
+          "ケウタさん（ワラウ口コミ・女性・30代）",
+          "2026-01-19",
+          "レベル750で断念"
+        ],
+        "postedOn": "2026-01-19",
+        "checkedAt": "2026-12-14",
+        "platform": null,
+        "paymentStatus": "unknown",
+        "paidYen": null,
+        "totalPlayMinutes": null,
+        "dailyPlayMinutes": null,
+        "note": "毎日コンスタントにできるか、まとまった時間が取れないと800は厳しいと記載。"
+      },
+      {
+        "id": "Q",
+        "label": "プレイヤーQ",
+        "status": "retired",
+        "summary": "レベル200までで終了",
+        "milestones": [
+          {
+            "day": null,
+            "label": "レベル200までのポイントを受け取り、その先は断念（日数の記載なし）"
+          }
+        ],
+        "sources": [
+          "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+        ],
+        "sourceDetails": [
+          "ケイティさん（ワラウ口コミ・女性・50代）",
+          "2026-06-01",
+          "レベル200までで終了"
+        ],
+        "postedOn": "2026-06-01",
+        "checkedAt": "2026-12-14",
+        "platform": null,
+        "paymentStatus": "unknown",
+        "paidYen": null,
+        "totalPlayMinutes": null,
+        "dailyPlayMinutes": null,
+        "note": "途中で時間が足りなくなったと記載。"
+      },
+      {
+        "id": "R",
+        "label": "プレイヤーR",
+        "status": "retired",
+        "summary": "レベル200までで終了",
+        "milestones": [
+          {
+            "day": null,
+            "label": "レベル200までで終了（日数の記載なし）"
+          }
+        ],
+        "sources": [
+          "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+        ],
+        "sourceDetails": [
+          "こぐまさん（ワラウ口コミ・女性・40代）",
+          "2026-05-10",
+          "レベル200までで終了"
+        ],
+        "postedOn": "2026-05-10",
+        "checkedAt": "2026-12-14",
+        "platform": null,
+        "paymentStatus": "unknown",
+        "paidYen": null,
+        "totalPlayMinutes": null,
+        "dailyPlayMinutes": null,
+        "note": "「800はかなり時間かかる」と記載。"
+      },
+      {
+        "id": "S",
+        "label": "プレイヤーS",
+        "status": "retired",
+        "summary": "レベル200で断念",
+        "milestones": [
+          {
+            "day": null,
+            "label": "レベル200で断念（日数の記載なし）"
+          }
+        ],
+        "sources": [
+          "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+        ],
+        "sourceDetails": [
+          "きゅんおさん（ワラウ口コミ・女性・30代）",
+          "2026-04-13",
+          "レベル200で断念"
+        ],
+        "postedOn": "2026-04-13",
+        "checkedAt": "2026-12-14",
+        "platform": null,
+        "paymentStatus": "unknown",
+        "paidYen": null,
+        "totalPlayMinutes": null,
+        "dailyPlayMinutes": null,
+        "note": "800までは時間と根気が必要と記載。"
+      },
+      {
+        "id": "T",
+        "label": "プレイヤーT",
+        "status": "retired",
+        "summary": "レベル200でリタイア",
+        "milestones": [
+          {
+            "day": null,
+            "label": "レベル200でリタイア（日数の記載なし）"
+          }
+        ],
+        "sources": [
+          "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+        ],
+        "sourceDetails": [
+          "Ｌｅｏさん（ワラウ口コミ・女性・30代）",
+          "2026-03-13",
+          "レベル200でリタイア"
+        ],
+        "postedOn": "2026-03-13",
+        "checkedAt": "2026-12-14",
+        "platform": null,
+        "paymentStatus": "unknown",
+        "paidYen": null,
+        "totalPlayMinutes": null,
+        "dailyPlayMinutes": null,
+        "note": "広告動画が長いと記載。"
+      },
+      {
+        "id": "U",
+        "label": "プレイヤーU",
+        "status": "retired",
+        "summary": "レベル200でストップ",
+        "milestones": [
+          {
+            "day": null,
+            "label": "レベル200でストップ（日数の記載なし）"
+          }
+        ],
+        "sources": [
+          "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204639"
+        ],
+        "sourceDetails": [
+          "茶子さん（ワラウ口コミ・女性・40代）",
+          "2026-02-12",
+          "レベル200でストップ"
+        ],
+        "postedOn": "2026-02-12",
+        "checkedAt": "2026-12-14",
+        "platform": null,
+        "paymentStatus": "unknown",
+        "paidYen": null,
+        "totalPlayMinutes": null,
+        "dailyPlayMinutes": null,
+        "note": "ステップアップ案件で良かったと記載。"
+      }
+    ]
+  }
+}
