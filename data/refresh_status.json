@@ -1,7 +1,7 @@
 {
   "phase": "DIRECT_COMPARISON_REFRESH_V1",
-  "startedAt": "2026-12-16T23:06:23+00:00",
-  "finishedAt": "2026-12-16T23:06:23+00:00",
+  "startedAt": "2026-12-17T20:37:02+00:00",
+  "finishedAt": "2026-12-17T20:37:02+00:00",
   "enabledGames": [
     "メメントモリ",
     "きのこ伝説",
@@ -67,7 +67,8 @@
     "君の目的はボクを殺すこと3",
     "The Tower - Idle Tower Defense",
     "ハチミツコレクション",
-    "ハト郵便局"
+    "ハト郵便局",
+    "クラシックソリティア"
   ],
   "results": [
     {
@@ -82,7 +83,7 @@
     {
       "game": "きのこ伝説",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -646,7 +647,7 @@
     {
       "game": "ザ・グランドマフィア",
       "returncode": 0,
-      "publishableCount": 3,
+      "publishableCount": 1,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 2,
@@ -673,10 +674,12 @@
     {
       "game": "ブレードウォー三国",
       "returncode": 0,
-      "publishableCount": 5,
-      "collectionComplete": true,
-      "degradedReasons": [],
-      "standardConfirmed": 2,
+      "publishableCount": 3,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
@@ -702,7 +705,7 @@
     {
       "game": "君の目的はボクを殺すこと3",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 5,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 3,
@@ -711,7 +714,7 @@
     {
       "game": "The Tower - Idle Tower Defense",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -722,7 +725,7 @@
     {
       "game": "ハチミツコレクション",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 7,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 3,
@@ -731,10 +734,21 @@
     {
       "game": "ハト郵便局",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 7,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 3,
+      "standardTotal": 10
+    },
+    {
+      "game": "クラシックソリティア",
+      "returncode": 0,
+      "publishableCount": 0,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 1,
       "standardTotal": 10
     }
   ],
