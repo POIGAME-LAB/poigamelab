@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "game": "LINE：ジグソーパズル",
+  "updatedAt": "2026-12-17",
+  "title": "実際の到達ペース",
+  "intro": "独立した公開記録の個別実例です。達成保証ではありません。",
+  "notice": "ワラウの口コミは同じ一覧が案件ページ2つ（iOS・Android）に表示されます。投稿時の案件条件や報酬額は今回と異なる可能性があります。日数は本人の記載どおりで、「ほど」「くらい」などの表現は数値化していません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-17。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "completed",
+      "summary": "トータル4時間ほどでクリア",
+      "milestones": [
+        {
+          "day": null,
+          "label": "全ピース数クリア（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=177178"
+      ],
+      "sourceDetails": [
+        "ほくさいさん（ワラウ口コミ・男性・40代）",
+        "2026-12-12",
+        "トータル4時間ほどでクリア"
+      ],
+      "postedOn": "2026-12-12",
+      "checkedAt": "2026-12-17",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「トータルで4時間ほど」はプレイ時間で、日数は書かれていない。強制広告が多いと記載。課金の記載なし。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "completed",
+      "summary": "1日で達成",
+      "milestones": [
+        {
+          "day": 1,
+          "label": "全ピース数クリア"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=177178"
+      ],
+      "sourceDetails": [
+        "憂哉さん（ワラウ口コミ・女性・30代）",
+        "2026-11-29",
+        "1日で達成"
+      ],
+      "postedOn": "2026-11-29",
+      "checkedAt": "2026-12-17",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "同じ絵で全ピース数を繰り返したと記載。576ピースは分割なし約2時間40分・分割あり約50分と本人が記載。課金の記載なし。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "completed",
+      "summary": "1つのイラストで全てのピース数をクリア",
+      "milestones": [
+        {
+          "day": null,
+          "label": "全ピース数クリア（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=177178"
+      ],
+      "sourceDetails": [
+        "みちひろさん（ワラウ口コミ・男性・70代）",
+        "2026-11-26",
+        "1つのイラストで全てのピース数をクリア"
+      ],
+      "postedOn": "2026-11-26",
+      "checkedAt": "2026-12-17",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "同じイラストで進めたと記載。課金の記載なし。"
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "completed",
+      "summary": "最大ピース数も3時間以上かけてクリア",
+      "milestones": [
+        {
+          "day": null,
+          "label": "最大ピース数のパズルまで進行（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=177178"
+      ],
+      "sourceDetails": [
+        "チーズナンさん（ワラウ口コミ・女性・50代）",
+        "2026-11-24",
+        "最大ピース数も3時間以上かけてクリア"
+      ],
+      "postedOn": "2026-11-24",
+      "checkedAt": "2026-12-17",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "一番多いものは3時間以上と記載。ヒント（コイン）を使用。課金の記載なし。"
+    },
+    {
+      "id": "E",
+      "label": "プレイヤーE",
+      "status": "completed",
+      "summary": "全てのピース数を4時間ほどでクリア",
+      "milestones": [
+        {
+          "day": null,
+          "label": "全ピース数クリア（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=177178"
+      ],
+      "sourceDetails": [
+        "あ！さん（ワラウ口コミ・女性・20代）",
+        "2026-11-18",
+        "全てのピース数を4時間ほどでクリア"
+      ],
+      "postedOn": "2026-11-18",
+      "checkedAt": "2026-12-17",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「4時間ほど」はプレイ時間と読める表現で、日数は書かれていない。課金の記載なし。"
+    },
+    {
+      "id": "F",
+      "label": "プレイヤーF",
+      "status": "completed",
+      "summary": "3日で達成",
+      "milestones": [
+        {
+          "day": 3,
+          "label": "全ピース数クリア"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=177178"
+      ],
+      "sourceDetails": [
+        "あかつきさん（ワラウ口コミ・女性・30代）",
+        "2026-08-28",
+        "3日で達成"
+      ],
+      "postedOn": "2026-08-28",
+      "checkedAt": "2026-12-17",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "仕事の休憩や空き時間に進めて3日と記載。課金の記載なし。"
+    },
+    {
+      "id": "G",
+      "label": "プレイヤーG",
+      "status": "completed",
+      "summary": "楽しくクリア",
+      "milestones": [
+        {
+          "day": null,
+          "label": "全ピース数クリア（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=177178"
+      ],
+      "sourceDetails": [
+        "あかさん（ワラウ口コミ・女性・20代）",
+        "2026-05-27",
+        "楽しくクリア"
+      ],
+      "postedOn": "2026-05-27",
+      "checkedAt": "2026-12-17",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「1日か2日でクリアできる」と記載（日数は数値化していない）。課金の記載なし。"
+    },
+    {
+      "id": "H",
+      "label": "プレイヤーH",
+      "status": "in_progress",
+      "summary": "526ピースが辛く、気長に続ける（進行中）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "526ピースで進行中（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=177178"
+      ],
+      "sourceDetails": [
+        "かれんさん（ワラウ口コミ・女性・20代）",
+        "2026-04-06",
+        "526ピースが辛く、気長に続ける（進行中）"
+      ],
+      "postedOn": "2026-04-06",
+      "checkedAt": "2026-12-17",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「526ピース」は本人の表記のまま。課金の記載なし。"
+    },
+    {
+      "id": "I",
+      "label": "プレイヤーI",
+      "status": "completed",
+      "summary": "ポイントは即時で付与された",
+      "milestones": [
+        {
+          "day": null,
+          "label": "条件達成・ポイント付与（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=177178"
+      ],
+      "sourceDetails": [
+        "ば子さん（ワラウ口コミ・女性・40代）",
+        "2026-03-26",
+        "ポイントは即時で付与された"
+      ],
+      "postedOn": "2026-03-26",
+      "checkedAt": "2026-12-17",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "得意な人なら1日でクリアできると記載（本人の経験ではなく一般論）。課金の記載なし。"
+    },
+    {
+      "id": "J",
+      "label": "プレイヤーJ",
+      "status": "completed",
+      "summary": "最後まで完遂",
+      "milestones": [
+        {
+          "day": null,
+          "label": "全ピース数クリア（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=177178"
+      ],
+      "sourceDetails": [
+        "さばだいこんさん（ワラウ口コミ・男性・40代）",
+        "2026-01-29",
+        "最後まで完遂"
+      ],
+      "postedOn": "2026-01-29",
+      "checkedAt": "2026-12-17",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "広告が頻繁に入るが完遂したと記載。課金の記載なし。"
+    },
+    {
+      "id": "K",
+      "label": "プレイヤーK",
+      "status": "completed",
+      "summary": "最大ピースも含めてクリア",
+      "milestones": [
+        {
+          "day": null,
+          "label": "全ピース数クリア（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=177178"
+      ],
+      "sourceDetails": [
+        "キングさん（ワラウ口コミ・男性・50代）",
+        "2025-12-24",
+        "最大ピースも含めてクリア"
+      ],
+      "postedOn": "2025-12-24",
+      "checkedAt": "2026-12-17",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "多いピース数から徐々に減らして進めたと記載。課金の記載なし。"
+    }
+  ]
+}

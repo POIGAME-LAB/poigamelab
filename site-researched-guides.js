@@ -306,5 +306,12 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
     links: [
       { label: "StepUp全9Stepの攻略を読む →", href: "the-tower-guide.html" }
     ]
+  },
+  "LINE：ジグソーパズル": {
+    title: "LINE：ジグソーパズル ポイ活攻略",
+    description: "ワラウの条件（7日以内に全8種のピース数をクリアで100pt）、1日・3日で達成した実例、広告と「分割あり」設定の注意をまとめています。",
+    links: [
+      { label: "全8種のピース数・7日の攻略を読む →", href: "line-jigsaw-puzzle-guide.html" }
+    ]
   }
 });

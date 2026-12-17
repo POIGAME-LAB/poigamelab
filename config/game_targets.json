@@ -461,6 +461,13 @@
         "amefuri": ["https://www.amefri.net/detail/id/121693"],
         "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=171529&pl=pc_categoryService", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=171528&pl=pc_categoryService"]
       }
+    },
+    {
+      "game": "LINE：ジグソーパズル",
+      "aliases": ["LINE：ジグソーパズル", "LINE ジグソーパズル"],
+      "known_urls_by_source": {
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=177178", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=177179"]
+      }
     }
   ]
 }
