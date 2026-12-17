@@ -82,6 +82,7 @@ ROOT_FILES = (
     "honey-collection-guide.html",
     "the-tower-guide.html",
     "line-jigsaw-puzzle-guide.html",
+    "splash-sort-tub-tidy-guide.html",
     "data-status.html",
     "new-game-status.html",
     "existing-game-status.html",

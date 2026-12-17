@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "game": "スプラッシュソート：お風呂のおもちゃ3つそろえ（Splash Sort: Tub Tidy 3D）",
+  "aliases": [
+    "スプラッシュソート：お風呂のおもちゃ3つそろえ",
+    "Splash Sort: Tub Tidy 3D",
+    "スプラッシュソート"
+  ],
+  "slug": "splash-sort-tub-tidy",
+  "title": "スプラッシュソート ポイ活攻略｜レベル40前後で止まる声と30日のStepUp条件",
+  "seoTitle": "スプラッシュソート ポイ活攻略｜レベル40前後で止まる声と30日のStepUp条件",
+  "metaDescription": "スプラッシュソートのポイ活案件を攻略。ワラウ・アメフリの30日StepUp条件と報酬、レベル40・80・400で止まった口コミ、広告とポイント反映の注意をまとめます。",
+  "os": [
+    "iOS",
+    "Android"
+  ],
+  "researchDate": "2026-12-17",
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "splash-sort-tub-tidy-guide.html",
+  "canonical": "https://poigamelab.com/splash-sort-tub-tidy-guide.html",
+  "identity": {
+    "advertiserOnOfferPage": "Vicapp Game（ワラウ案件ページの表示）"
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "offerKey": "warau:206457",
+      "kind": "stepup",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206457",
+      "os": "Android",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 8000,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "レベル10クリア",
+          "rewardPt": 7,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル20クリア",
+          "rewardPt": 10,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル40クリア",
+          "rewardPt": 40,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル80クリア",
+          "rewardPt": 80,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル140クリア",
+          "rewardPt": 120,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル260クリア",
+          "rewardPt": 153,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル400クリア",
+          "rewardPt": 210,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル560クリア",
+          "rewardPt": 330,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル760クリア",
+          "rewardPt": 650,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル1000クリア",
+          "rewardPt": 1900,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル2000クリア",
+          "rewardPt": 4500,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 8000,
+      "verifiedAt": "2026-12-17T07:06:09+00:00",
+      "sumIsNotPredictedEarnings": true,
+      "pointId": "206457",
+      "guaranteeApplicationDays": 50
+    },
+    {
+      "site": "warau",
+      "offerKey": "warau:206459",
+      "kind": "stepup",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206459",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 4650,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "レベル10クリア",
+          "rewardPt": 7,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル20クリア",
+          "rewardPt": 10,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル40クリア",
+          "rewardPt": 40,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル80クリア",
+          "rewardPt": 80,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル140クリア",
+          "rewardPt": 120,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル260クリア",
+          "rewardPt": 153,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル400クリア",
+          "rewardPt": 210,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル560クリア",
+          "rewardPt": 330,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル760クリア",
+          "rewardPt": 650,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル1000クリア",
+          "rewardPt": 1250,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル2000クリア",
+          "rewardPt": 1800,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 4650,
+      "verifiedAt": "2026-12-17T07:06:12+00:00",
+      "sumIsNotPredictedEarnings": true,
+      "pointId": "206459",
+      "guaranteeApplicationDays": 50
+    },
+    {
+      "site": "amefuri",
+      "offerKey": "amefuri:143483",
+      "kind": "stepup",
+      "url": "https://www.amefri.net/detail/id/143483",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 0.1,
+      "totalDisplayedPt": 109490,
+      "temporaryIncrease": {
+        "regularYen": 6681,
+        "increasedYen": 10949,
+        "until": null,
+        "endDateStated": false
+      },
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "レベル5クリア",
+          "rewardPt": 50,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル10クリア",
+          "rewardPt": 50,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル20クリア",
+          "rewardPt": 200,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル40クリア",
+          "rewardPt": 420,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル80クリア",
+          "rewardPt": 640,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル140クリア",
+          "rewardPt": 960,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル260クリア",
+          "rewardPt": 1290,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル400クリア",
+          "rewardPt": 1610,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル560クリア",
+          "rewardPt": 3230,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル760クリア",
+          "rewardPt": 6470,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル1000クリア",
+          "rewardPt": 16840,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル2000クリア",
+          "rewardPt": 25910,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル4000クリア",
+          "rewardPt": 19430,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル8000クリア",
+          "rewardPt": 32390,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 109490,
+      "verifiedAt": "2026-12-17T07:06:19+00:00",
+      "sumIsNotPredictedEarnings": true,
+      "offerId": "143483"
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "ストアのアプリID・開発元・内課金の中身は今回の直接確認ができておらず、本文では扱わない",
+    "ワラウの口コミは10件だけで、iOS・Android両ページに同じ一覧が表示され、各投稿者がどちらのOSで挑戦したかは分からない",
+    "レベル1000以上に届いた実例は0件",
+    "ワラウのSKYFLAG版（210288・210289）は案件ページを公開で読めず、金額を扱っていない",
+    "アメフリAndroid版・モッピー・COINCOMEの案件は今回確認していない（掲載なしとは断定しない）",
+    "アメフリiOSは増額表示で、終了日の記載がない"
+  ],
+  "previousOffers": []
+}

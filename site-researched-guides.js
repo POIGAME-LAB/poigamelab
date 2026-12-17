@@ -313,5 +313,12 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
     links: [
       { label: "全8種のピース数・7日の攻略を読む →", href: "line-jigsaw-puzzle-guide.html" }
     ]
+  },
+  "スプラッシュソート：お風呂のおもちゃ3つそろえ（Splash Sort: Tub Tidy 3D）": {
+    title: "スプラッシュソート：お風呂のおもちゃ3つそろえ（Splash Sort: Tub Tidy 3D） ポイ活攻略",
+    description: "ワラウ・アメフリの30日StepUp条件と報酬、レベル40・80・400で止まった口コミ、広告とポイント反映の注意をまとめています。",
+    links: [
+      { label: "30日のStepUp条件と口コミを読む →", href: "splash-sort-tub-tidy-guide.html" }
+    ]
   }
 });

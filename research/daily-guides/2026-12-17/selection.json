@@ -7,7 +7,7 @@
     "mainCommit": "f356016",
     "candidatesFile": "research/daily-guides/2026-12-17/candidates.json",
     "triageFile": null,
-    "note": "Muse（口コミ集計担当のAI）の2026-12-17集計（Googleドライブ「口コミ集計_2026-12-17」）の5ゲームを検討。triage.jsonは作っていない。"
+    "note": "Muse（口コミ集計担当のAI）の2026-12-17集計（Googleドライブ「口コミ集計_2026-12-17」）の5ゲームを検討。triage.jsonは作っていない。 12:00頃にMuseが追加した「口コミ集計_スプラッシュソート_2026-12-17」も検討した。"
   },
   "dedupe": {
     "openPullRequestsChecked": [
@@ -24,7 +24,7 @@
     "overlapNote": "config/guide_catalog.json・games.csv・originの全ブランチ・open PRに、LINE：ジグソーパズル、Game Talk Talk、Crazy Kart Puzzle、Cat Garden Merge、すみっコぐらし 農園つくるんですの記事はなかった（マジックジグソーパズルは別ゲーム）。"
   },
   "targetMax": 5,
-  "completedCount": 1,
+  "completedCount": 2,
   "publicationAuthorized": false,
   "decisions": [
     {
@@ -38,6 +38,20 @@
         ],
         "recordsFound": 11,
         "independentPlayers": 11
+      }
+    },
+    {
+      "game": "スプラッシュソート：お風呂のおもちゃ3つそろえ",
+      "decision": "completed",
+      "slug": "splash-sort-tub-tidy",
+      "reason": "ワラウAndroid206457（最大8,000pt）・iOS206459（最大4,650pt）とアメフリiOS143483（109,490pt・増額表示）を当日取得で確認。ワラウ口コミ欄（10件）を原文で読み、結果が具体的な5人（レベル40まで2人、40前後でやめた1人、80でやめると書いた1人、400が限界1人）を採用。Xの感想1件（人数外）は引用のみ。レベル1000以上の実例は0件。SKYFLAG版（210288・210289）は案件ページが公開で読めず金額を扱っていない。",
+      "playerSearch": {
+        "queries": [
+          "ワラウ口コミ欄（案件206457・206459・新着順 page=1、10件）",
+          "X：Museの集計（感想1件・結果なし）"
+        ],
+        "recordsFound": 5,
+        "independentPlayers": 5
       }
     },
     {
@@ -67,7 +81,7 @@
     {
       "game": "Cat Garden Merge",
       "decision": "held",
-      "reason": "ワラウの4案件（207895・207896・205461・205457）を取得したが案件ページとして読めなかった。実例はXの3人のみで、この環境から開けず確認できない。",
+      "reason": "Museの追記で案件URL（アメフリ140437・139326、ゆるポ10471・10044）は分かったが、実例はXの3人（課金が多いという感想・開始・インストールのみ）で、達成・撤退の結果が書かれた記録は0件。ワラウ4案件は読めず、モッピーは未確認。実例の条件（3件・独立2人）を満たさないため保留。",
       "playerSearch": {
         "queries": [
           "Muse集計＋ワラウpoint_id 4件の取得"
