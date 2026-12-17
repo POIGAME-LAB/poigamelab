@@ -307,6 +307,13 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
       { label: "StepUp全9Stepの攻略を読む →", href: "the-tower-guide.html" }
     ]
   },
+  "クラシックソリティア": {
+    title: "クラシックソリティア ポイ活攻略",
+    description: "ワラウのAndroid（100勝・750勝）とiOS（250勝・1000勝）の条件と報酬、1000回クリアした例と250ゲームで断念した例、反映の注意をまとめています。",
+    links: [
+      { label: "勝利回数の条件と実例を読む →", href: "classic-solitaire-guide.html" }
+    ]
+  },
   "LINE：ジグソーパズル": {
     title: "LINE：ジグソーパズル ポイ活攻略",
     description: "ワラウの条件（7日以内に全8種のピース数をクリアで100pt）、1日・3日で達成した実例、広告と「分割あり」設定の注意をまとめています。",

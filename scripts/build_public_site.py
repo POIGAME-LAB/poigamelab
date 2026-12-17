@@ -81,6 +81,7 @@ ROOT_FILES = (
     "hato-post-office-guide.html",
     "honey-collection-guide.html",
     "the-tower-guide.html",
+    "classic-solitaire-guide.html",
     "line-jigsaw-puzzle-guide.html",
     "splash-sort-tub-tidy-guide.html",
     "data-status.html",

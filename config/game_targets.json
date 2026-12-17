@@ -463,6 +463,13 @@
       }
     },
     {
+      "game": "クラシックソリティア",
+      "aliases": ["クラシックソリティア", "クラシックソリティア（StepUp）"],
+      "known_urls_by_source": {
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=205738", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207033"]
+      }
+    },
+    {
       "game": "LINE：ジグソーパズル",
       "aliases": ["LINE：ジグソーパズル", "LINE ジグソーパズル"],
       "known_urls_by_source": {

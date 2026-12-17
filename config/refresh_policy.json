@@ -340,6 +340,11 @@
       "supplementalSources": [],
       "adoptedBy": "GUIDE_2026_12_13"
     },
+    "クラシックソリティア": {
+      "enabled": true,
+      "supplementalSources": [],
+      "adoptedBy": "GUIDE_2026_12_16"
+    },
     "LINE：ジグソーパズル": {
       "enabled": true,
       "supplementalSources": [],
