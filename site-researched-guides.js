@@ -279,6 +279,34 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
       { label: "首領の館レベル25・30日の攻略を読む →", href: "fate-war-guide.html" }
     ]
   },
+  "君の目的はボクを殺すこと3": {
+    title: "君の目的はボクを殺すこと3 ポイ活攻略",
+    description: "ワラウAndroid案件（期限60日・表示合計1,900pt）の全3Stepを整理し、第4000の魔神まで17日・23日で進んだ実例と第4500に届いた別案件の記録、課金の扱いをまとめています。",
+    links: [
+      { label: "StepUp全3Stepの攻略を読む →", href: "boku-wo-korosu-3-guide.html" }
+    ]
+  },
+  "ハト郵便局": {
+    title: "ハト郵便局 ポイ活攻略",
+    description: "ワラウ290pt・アメフリ287円の周回数31到達案件（期限30日）の条件を整理し、5日くらい〜15日でクリアした実例、1周目の進め方、広告と仕様変更の注意をまとめています。",
+    links: [
+      { label: "周回数31到達の攻略を読む →", href: "hato-post-office-guide.html" }
+    ]
+  },
+  "ハチミツコレクション": {
+    title: "ハチミツコレクション ポイ活攻略",
+    description: "ワラウ290pt・アメフリ287円（増額中）の周回数31到達案件（期限30日）の条件を整理し、3日・7日・16日で到達した実例、周回ごとの進め方と撤退の目安をまとめています。",
+    links: [
+      { label: "周回数31到達の攻略を読む →", href: "honey-collection-guide.html" }
+    ]
+  },
+  "The Tower - Idle Tower Defense": {
+    title: "The Tower - Idle Tower Defense ポイ活攻略",
+    description: "ワラウiOS案件（期限30日・表示合計3,300pt）の全9Stepと課金Stepを整理し、無課金でTier4・Tier7のWave100まで進んだ実例と撤退例、育成の型の切り替え、課金の損得をまとめています。",
+    links: [
+      { label: "StepUp全9Stepの攻略を読む →", href: "the-tower-guide.html" }
+    ]
+  },
   "クラシックソリティア": {
     title: "クラシックソリティア ポイ活攻略",
     description: "ワラウのAndroid（100勝・750勝）とiOS（250勝・1000勝）の条件と報酬、1000回クリアした例と250ゲームで断念した例、反映の注意をまとめています。",

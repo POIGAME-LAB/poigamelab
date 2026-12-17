@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "game": "ハト郵便局",
+  "aliases": ["ハト郵便局", "ハト郵便局（訓練所のリセット数31回(周回数31)到達）", "ハト郵便局（周回数31到達）"],
+  "slug": "hato-post-office",
+  "title": "ハト郵便局 ポイ活攻略｜周回数31到達の所要日数と進め方",
+  "seoTitle": "ハト郵便局 ポイ活攻略｜周回数31到達の所要日数と進め方",
+  "metaDescription": "ハト郵便局の周回数31到達案件を攻略。ワラウ290pt・アメフリ287円の条件と期限30日、5日くらい〜15日でクリアした実例、1周目の進め方と広告の扱いを出典つきで紹介。",
+  "os": ["Android", "iOS"],
+  "researchDate": "2026-12-13",
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "hato-post-office-guide.html",
+  "canonical": "https://poigamelab.com/hato-post-office-guide.html",
+  "identity": {
+    "developer": "EAGLE, K.K.",
+    "appStoreId": "6462999395",
+    "androidPackage": "com.eagle_developers.hato",
+    "advertiserOnOfferPage": "EAGLE, K.K."
+  },
+  "offers": [
+    {
+      "site": "warau", "offerKey": "warau:171529", "pointId": "171529", "kind": "single",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=171529&pl=pc_categoryService",
+      "os": "Android", "currency": "pt", "yenPerPoint": 1, "totalDisplayedPt": 290, "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [{"condition": "訓練所のリセット数31回(周回数31)到達", "rewardPt": 290, "requiresPayment": false, "deadlineDays": 30}],
+      "sumWithoutPurchaseStepsPt": 290, "guaranteeApplicationDays": 50,
+      "verifiedAt": "2026-12-13T03:17:03+00:00", "sumIsNotPredictedEarnings": true
+    },
+    {
+      "site": "warau", "offerKey": "warau:171528", "pointId": "171528", "kind": "single",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=171528&pl=pc_categoryService",
+      "os": "iOS", "currency": "pt", "yenPerPoint": 1, "totalDisplayedPt": 290, "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [{"condition": "訓練所のリセット数31回(周回数31)到達", "rewardPt": 290, "requiresPayment": false, "deadlineDays": 30}],
+      "sumWithoutPurchaseStepsPt": 290, "guaranteeApplicationDays": 50,
+      "verifiedAt": "2026-12-13T03:17:05+00:00", "sumIsNotPredictedEarnings": true
+    },
+    {
+      "site": "amefuri", "offerKey": "amefuri:121693", "kind": "single",
+      "url": "https://www.amefri.net/detail/id/121693",
+      "os": "iOS", "currency": "pt", "yenPerPoint": 0.1, "totalDisplayedPt": 2870,
+      "temporaryIncrease": {"regularYen": 175, "increasedYen": 287, "until": null, "endDateStated": false},
+      "deadlineBase": "click_day",
+      "steps": [{"condition": "訓練所のリセット数31回(周回数31)到達", "rewardPt": 2870, "requiresPayment": false, "deadlineDays": 30}],
+      "sumWithoutPurchaseStepsPt": 2870, "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-13T03:17:07+00:00", "sumIsNotPredictedEarnings": true
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "対象はワラウのAndroid（171529）・iOS（171528）とアメフリのiOS（121693）のみ。他のポイントサイトの案件は読める形で確認できていない",
+    "アメフリ121693は増額表示（通常175円→287円）で、増額の終了日はページに記載がない",
+    "ポイ活モンスターの記事にえさのグレードアップ数が倍になる仕様変更の注意書きがあるが、変更の時期は確認できていない。古い記録は現在より楽だった可能性がある",
+    "yumatti.comの記事は更新日2026年6月11日だが、金額比較は2023年12月31日時点と書かれており、記録の初出日は確認できていない",
+    "Google Playのアプリ内購入の有無は今回の取得では確認できていない",
+    "ワラウ口コミは投稿時期の案件条件で書かれており、当時の報酬額は今回と異なる可能性がある"
+  ]
+}

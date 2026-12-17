@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "game": "ハト郵便局",
+  "updatedAt": "2026-12-13",
+  "title": "実際の到達ペース",
+  "intro": "独立した公開記録の個別実例です。平均や達成保証ではありません。",
+  "notice": "投稿時期の案件条件・ポイント額に差があります。日数は本人の記載どおりで、幅のある書き方の日数は推定していません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-13。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "completed",
+      "summary": "9/21にインストールし10/3に周回数31到達（12日後、編集部計算）",
+      "milestones": [
+        {
+          "day": 12,
+          "label": "周回数31到達（9/21インストール、10/3クリア。日数は日付から編集部が計算）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=171529&pl=pc_categoryService"
+      ],
+      "sourceDetails": [
+        "あつを（ワラウ口コミ・女性・40代）",
+        "2026-10-05",
+        "9/21インストール→10/3クリア→即ポイント反映"
+      ],
+      "postedOn": "2026-10-05",
+      "checkedAt": "2026-12-13",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "毎日数時間ずつ遊び、3周目以降は鳩舎を買わずほぼ放置したと記載。広告は5秒〜2分以上とまちまち、端末が熱くなったと記載。評価5点。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "completed",
+      "summary": "「5日くらい」でミッション達成",
+      "milestones": [
+        {
+          "day": null,
+          "label": "周回数31到達（本人記載は「確か僕は5日くらいでミッション達成」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=171529&pl=pc_categoryService"
+      ],
+      "sourceDetails": [
+        "ゆゆ（ワラウ口コミ・男性・30代）",
+        "2026-03-02",
+        "確か僕は5日くらいでミッション達成できましたが、かなりの時間を画面に張り付く必要もあります"
+      ],
+      "postedOn": "2026-03-02",
+      "checkedAt": "2026-12-13",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "広告を見ないと普通に大変で、かなりの時間画面に張り付く必要があったと記載。評価4点。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "completed",
+      "summary": "総日数の記載なし、1周3日から1日2〜3周へ",
+      "milestones": [
+        {
+          "day": null,
+          "label": "周回数31到達（総日数の記載なし。最初は1周に3日位、最後の方は1日に2、3周）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=171529&pl=pc_categoryService"
+      ],
+      "sourceDetails": [
+        "そら（ワラウ口コミ・女性・10代）",
+        "2026-07-17",
+        "最初は１周に3日位かかってたんですけど、最後の方とかは１日に２、３周ほど進みました"
+      ],
+      "postedOn": "2026-07-17",
+      "checkedAt": "2026-12-13",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "題名は「ゆっくりやってたらギリギリに笑」。承認はすぐだったと記載。評価5点。"
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "completed",
+      "summary": "15日でクリア",
+      "milestones": [
+        {
+          "day": 15,
+          "label": "周回数31到達（本人記載は「15日でクリア」）"
+        }
+      ],
+      "sources": [
+        "https://www.yumatti.com/poikatsu-hato-post-office/"
+      ],
+      "sourceDetails": [
+        "yumatti.comの記事（ブログ）",
+        "2026-06-11（更新日）",
+        "ハト郵便局、訓練所のリセット数31回(周回数31)到達を15日でクリア"
+      ],
+      "postedOn": "2026-06-11",
+      "checkedAt": "2026-12-13",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ポイントインカム経由。記事はプレイ時間の目安を11〜13時間と記載。金額比較は2023年12月31日時点で、記録の初出日は確認できていない。",
+      "recordCondition": "訓練所のリセット数31回(周回数31)到達",
+      "conditionUnchanged": true
+    }
+  ]
+}

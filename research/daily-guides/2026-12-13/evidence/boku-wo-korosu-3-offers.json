@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 1,
+  "slug": "boku-wo-korosu-3",
+  "site": "warau",
+  "sites": [
+    "warau"
+  ],
+  "checkedAtJst": "2026-12-13T12:21:44+09:00",
+  "checks": [
+    {
+      "schemaVersion": 2,
+      "offerKey": "warau:189771",
+      "site": "warau",
+      "siteLabel": "ワラウ",
+      "offerId": "189771",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=189771",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "君の目的はボクを殺すこと3（StepUp）でポイントを貯める",
+      "gameName": "君の目的はボクを殺すこと3",
+      "os": "Android",
+      "osSource": "page",
+      "kind": "stepup",
+      "pointUnit": "pt",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "新規アプリインストール後、インストール日から起算して60日以内にStepUpミッションの各達成条件をクリア",
+      "deadlineDays": 60,
+      "deadlineBasis": "install",
+      "steps": [
+        {
+          "condition": "第3500の魔神クリア",
+          "rewardPt": 200
+        },
+        {
+          "condition": "第4000の魔神クリア",
+          "rewardPt": 450
+        },
+        {
+          "condition": "第4500の魔神クリア",
+          "rewardPt": 1250
+        }
+      ],
+      "totalPt": 1900,
+      "totalYen": 1900,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": {
+        "regularPt": 1450,
+        "increasedPt": 1900,
+        "until": null,
+        "endDateStated": false
+      },
+      "advertiser": "FUNDOSHI PARADE K.K.",
+      "reviewIndex": [
+        {
+          "name": "てぃーくん",
+          "attribute": "男性・20代",
+          "date": "2025-08-04",
+          "title": "50日程度で4000の魔神を達成しました..."
+        },
+        {
+          "name": "さかな",
+          "attribute": "女性・10代",
+          "date": "2025-03-15",
+          "title": "ゲームが好きな方、コツコツできる方お勧め"
+        },
+        {
+          "name": "らび",
+          "attribute": "女性・40代",
+          "date": "2024-11-27",
+          "title": "ゲーム自体は面白いのですが、案件としては..."
+        },
+        {
+          "name": "みか",
+          "attribute": "女性・30代",
+          "date": "2024-05-14",
+          "title": "楽しいです。基本は放置ゲームです。でもち..."
+        },
+        {
+          "name": "弥市",
+          "attribute": "男性・40代",
+          "date": "2024-04-30",
+          "title": "3500達成していま4000試みてます、..."
+        },
+        {
+          "name": "ポンコツちゃん",
+          "attribute": "女性・20代",
+          "date": "2024-04-03",
+          "title": "step2までクリア。step3は諦めま..."
+        },
+        {
+          "name": "曹",
+          "attribute": "男性・20代",
+          "date": "2024-03-10",
+          "title": "基本的に放置するだけで気軽に遊べるアプリ..."
+        },
+        {
+          "name": "まなみん",
+          "attribute": "女性・20代",
+          "date": "2023-12-16",
+          "title": "7日目でステップ2までクリアしました。ス..."
+        },
+        {
+          "name": "ののの",
+          "attribute": "男性・20代",
+          "date": "2023-11-14",
+          "title": "ゲームの内容が面白く、かなりガチャも引け..."
+        },
+        {
+          "name": "かずかず",
+          "attribute": "男性・30代",
+          "date": "2023-10-01",
+          "title": "内容は面白い。また目標までは結構トオい。..."
+        },
+        {
+          "name": "遥輝",
+          "attribute": "男性・10代",
+          "date": "2023-09-08",
+          "title": "ゲームはすごく楽しいです、ですがポイ活達..."
+        },
+        {
+          "name": "なんなん",
+          "attribute": "女性・30代",
+          "date": "2023-08-29",
+          "title": "4000は時間かかるとのことだったので3..."
+        },
+        {
+          "name": "健太郎",
+          "attribute": "男性・30代",
+          "date": "2023-05-23",
+          "title": "可愛いねこちゃんと一緒に遊べて良い案件で..."
+        },
+        {
+          "name": "ユイ",
+          "attribute": "女性・20代",
+          "date": "2023-04-07",
+          "title": "とにかく時間がかかる印象です 放置の時..."
+        },
+        {
+          "name": "マーコリン",
+          "attribute": "女性・60代",
+          "date": "2023-02-02",
+          "title": "とても単純なゲームですが、レベルアップに..."
+        },
+        {
+          "name": "ちさ",
+          "attribute": "女性・20代",
+          "date": "2022-10-27",
+          "title": "ゲームとしては単純ですごくハマったのです..."
+        },
+        {
+          "name": "さんまま",
+          "attribute": "女性・40代",
+          "date": "2022-09-05",
+          "title": "少しずつレベルアップするのが楽しめた。ス..."
+        },
+        {
+          "name": "てぃーくん",
+          "attribute": "男性・20代",
+          "date": "2025-08-04",
+          "title": "50日程度で4000の魔神を達成しました..."
+        },
+        {
+          "name": "さかな",
+          "attribute": "女性・10代",
+          "date": "2025-03-15",
+          "title": "ゲームが好きな方、コツコツできる方お勧め"
+        },
+        {
+          "name": "らび",
+          "attribute": "女性・40代",
+          "date": "2024-11-27",
+          "title": "ゲーム自体は面白いのですが、案件としては..."
+        },
+        {
+          "name": "みか",
+          "attribute": "女性・30代",
+          "date": "2024-05-14",
+          "title": "楽しいです。基本は放置ゲームです。でもち..."
+        },
+        {
+          "name": "弥市",
+          "attribute": "男性・40代",
+          "date": "2024-04-30",
+          "title": "3500達成していま4000試みてます、..."
+        },
+        {
+          "name": "ポンコツちゃん",
+          "attribute": "女性・20代",
+          "date": "2024-04-03",
+          "title": "step2までクリア。step3は諦めま..."
+        },
+        {
+          "name": "曹",
+          "attribute": "男性・20代",
+          "date": "2024-03-10",
+          "title": "基本的に放置するだけで気軽に遊べるアプリ..."
+        },
+        {
+          "name": "まなみん",
+          "attribute": "女性・20代",
+          "date": "2023-12-16",
+          "title": "7日目でステップ2までクリアしました。ス..."
+        },
+        {
+          "name": "ののの",
+          "attribute": "男性・20代",
+          "date": "2023-11-14",
+          "title": "ゲームの内容が面白く、かなりガチャも引け..."
+        },
+        {
+          "name": "かずかず",
+          "attribute": "男性・30代",
+          "date": "2023-10-01",
+          "title": "内容は面白い。また目標までは結構トオい。..."
+        }
+      ],
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "判定中の記載なし",
+        "判定期間",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動をしてください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "■あんしん保証制度",
+        "あんしん保証制度",
+        "判定期間保証"
+      ],
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-13T03:21:44+00:00",
+      "responseSha256": "196fae545877e560c7a5f9ab7feff1cd9e0a5e7965412cf7064ed191ea55f6be"
+    }
+  ],
+  "yenPerPoint": 1,
+  "yenPerPointSource": "https://www.warau.jp/help/qa/1475/"
+}

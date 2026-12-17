@@ -433,6 +433,36 @@
       }
     },
     {
+      "game": "君の目的はボクを殺すこと3",
+      "aliases": ["君の目的はボクを殺すこと3", "君の目的はボクを殺すこと３"],
+      "known_urls_by_source": {
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=189771"]
+      }
+    },
+    {
+      "game": "The Tower - Idle Tower Defense",
+      "aliases": ["The Tower - Idle Tower Defense", "The Tower", "The Tower（StepUp）"],
+      "known_urls_by_source": {
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=210116", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210116&sort=new"]
+      }
+    },
+    {
+      "game": "ハチミツコレクション",
+      "aliases": ["ハチミツコレクション", "ハチミツコレクション（お花畑のリセット数31回(周回数31)到達）"],
+      "known_urls_by_source": {
+        "amefuri": ["https://www.amefri.net/detail/id/121259"],
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=169673", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=169672"]
+      }
+    },
+    {
+      "game": "ハト郵便局",
+      "aliases": ["ハト郵便局", "ハト郵便局（訓練所のリセット数31回(周回数31)到達）"],
+      "known_urls_by_source": {
+        "amefuri": ["https://www.amefri.net/detail/id/121693"],
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=171529&pl=pc_categoryService", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=171528&pl=pc_categoryService"]
+      }
+    },
+    {
       "game": "クラシックソリティア",
       "aliases": ["クラシックソリティア", "クラシックソリティア（StepUp）"],
       "known_urls_by_source": {

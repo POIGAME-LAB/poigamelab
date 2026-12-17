@@ -1,7 +1,7 @@
 {
   "phase": "DIRECT_COMPARISON_REFRESH_V1",
-  "startedAt": "2026-12-15T20:18:16+00:00",
-  "finishedAt": "2026-12-15T20:18:16+00:00",
+  "startedAt": "2026-12-16T23:06:23+00:00",
+  "finishedAt": "2026-12-16T23:06:23+00:00",
   "enabledGames": [
     "メメントモリ",
     "きのこ伝説",
@@ -63,7 +63,11 @@
     "Heroes vs Crazy Wiggler",
     "ブレードウォー三国",
     "ウッドパズル：Screw ネジ外すゲーム - 人気 脳トレ",
-    "フェイトウォー"
+    "フェイトウォー",
+    "君の目的はボクを殺すこと3",
+    "The Tower - Idle Tower Defense",
+    "ハチミツコレクション",
+    "ハト郵便局"
   ],
   "results": [
     {
@@ -78,7 +82,7 @@
     {
       "game": "きのこ伝説",
       "returncode": 0,
-      "publishableCount": 2,
+      "publishableCount": 0,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -100,12 +104,12 @@
     {
       "game": "ワーキングヒーロー",
       "returncode": 0,
-      "publishableCount": 1,
+      "publishableCount": 0,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 1,
+      "standardConfirmed": 0,
       "standardTotal": 10
     },
     {
@@ -142,10 +146,10 @@
     {
       "game": "キングショット",
       "returncode": 0,
-      "publishableCount": 5,
+      "publishableCount": 4,
       "collectionComplete": true,
       "degradedReasons": [],
-      "standardConfirmed": 3,
+      "standardConfirmed": 2,
       "standardTotal": 10
     },
     {
@@ -352,10 +356,12 @@
     {
       "game": "ドゥームズデイ：ラストサバイバー",
       "returncode": 0,
-      "publishableCount": 2,
-      "collectionComplete": true,
-      "degradedReasons": [],
-      "standardConfirmed": 2,
+      "publishableCount": 1,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
@@ -414,21 +420,23 @@
     {
       "game": "モーマンタイム",
       "returncode": 0,
-      "publishableCount": 3,
-      "collectionComplete": true,
-      "degradedReasons": [],
-      "standardConfirmed": 2,
-      "standardTotal": 10
-    },
-    {
-      "game": "ヒーローウォーズ：アライアンス",
-      "returncode": 0,
-      "publishableCount": 1,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
       "standardConfirmed": 1,
+      "standardTotal": 10
+    },
+    {
+      "game": "ヒーローウォーズ：アライアンス",
+      "returncode": 0,
+      "publishableCount": 0,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 0,
       "standardTotal": 10
     },
     {
@@ -452,19 +460,21 @@
     {
       "game": "杖と剣の伝説",
       "returncode": 0,
-      "publishableCount": 3,
-      "collectionComplete": true,
-      "degradedReasons": [],
-      "standardConfirmed": 2,
+      "publishableCount": 2,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
       "game": "ラストアサイラム：プレイグ",
       "returncode": 0,
-      "publishableCount": 6,
+      "publishableCount": 5,
       "collectionComplete": true,
       "degradedReasons": [],
-      "standardConfirmed": 4,
+      "standardConfirmed": 3,
       "standardTotal": 10
     },
     {
@@ -681,12 +691,50 @@
     {
       "game": "フェイトウォー",
       "returncode": 0,
+      "publishableCount": 2,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 1,
+      "standardTotal": 10
+    },
+    {
+      "game": "君の目的はボクを殺すこと3",
+      "returncode": 0,
+      "publishableCount": 0,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 3,
+      "standardTotal": 10
+    },
+    {
+      "game": "The Tower - Idle Tower Defense",
+      "returncode": 0,
       "publishableCount": 0,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
       "standardConfirmed": 1,
+      "standardTotal": 10
+    },
+    {
+      "game": "ハチミツコレクション",
+      "returncode": 0,
+      "publishableCount": 0,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 3,
+      "standardTotal": 10
+    },
+    {
+      "game": "ハト郵便局",
+      "returncode": 0,
+      "publishableCount": 0,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 3,
       "standardTotal": 10
     }
   ],

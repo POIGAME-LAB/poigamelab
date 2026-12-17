@@ -1,0 +1,28 @@
+{
+  "heroStats": [
+    {
+      "label": "期限（インストール日から）",
+      "value": "60日以内"
+    },
+    {
+      "label": "表示合計（Android）",
+      "value": "1,900pt"
+    },
+    {
+      "label": "公開記録の到達",
+      "value": "第4000の魔神まで17日・23日"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（Android・189771）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=189771"
+    }
+  ],
+  "contextLabel": "ワラウの現在の案件ページを見る →",
+  "related": [],
+  "registry": {
+    "label": "StepUp全3Stepの攻略を読む →",
+    "description": "ワラウAndroid案件（期限60日・表示合計1,900pt）の全3Stepを整理し、第4000の魔神まで17日・23日で進んだ実例と第4500に届いた別案件の記録、課金の扱いをまとめています。"
+  }
+}

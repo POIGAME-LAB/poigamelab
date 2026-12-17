@@ -1,0 +1,527 @@
+{
+  "schemaVersion": 2,
+  "slug": "hato-post-office",
+  "site": "multi",
+  "sites": [
+    "amefuri",
+    "warau"
+  ],
+  "checkedAtJst": "2026-12-13T12:17:07+09:00",
+  "checks": [
+    {
+      "schemaVersion": 2,
+      "offerKey": "warau:171529",
+      "site": "warau",
+      "siteLabel": "ワラウ",
+      "offerId": "171529",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=171529&pl=pc_categoryService",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "ハト郵便局（訓練所のリセット数31回(周回数31)到達）でポイントを貯める",
+      "gameName": "ハト郵便局（訓練所のリセット数31回(周回数31)到達）",
+      "os": "Android",
+      "osSource": "page",
+      "kind": "single",
+      "pointUnit": "pt",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "訓練所のリセット数31回(周回数31)到達",
+      "deadlineDays": 30,
+      "deadlineBasis": "install",
+      "steps": [
+        {
+          "condition": "訓練所のリセット数31回(周回数31)到達",
+          "rewardPt": 290,
+          "rewardYen": 290
+        }
+      ],
+      "totalPt": 290,
+      "totalYen": 290,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "advertiser": null,
+      "reviewIndex": [
+        {
+          "name": "あつを",
+          "attribute": "女性・40代",
+          "date": "2026-10-05",
+          "title": "毎度の31周回シリーズ、慣れたもんですわ"
+        },
+        {
+          "name": "そら",
+          "attribute": "女性・10代",
+          "date": "2026-07-17",
+          "title": "ゆっくりやってたらギリギリに笑 最初は..."
+        },
+        {
+          "name": "ゆゆ",
+          "attribute": "男性・30代",
+          "date": "2026-03-02",
+          "title": "結構やり込みました"
+        },
+        {
+          "name": "花丸街",
+          "attribute": "女性・30代",
+          "date": "2025-11-05",
+          "title": "操作は単調、広告を見るゲーム"
+        },
+        {
+          "name": "にくうどん",
+          "attribute": "男性・40代",
+          "date": "2025-09-01",
+          "title": "頑張れば1日で終わります"
+        },
+        {
+          "name": "さち",
+          "attribute": "女性・40代",
+          "date": "2025-08-30",
+          "title": "1周目が大変"
+        },
+        {
+          "name": "リョウマ",
+          "attribute": "男性・20代",
+          "date": "2025-07-20",
+          "title": "途中から飽きる"
+        },
+        {
+          "name": "ワラウリザベス",
+          "attribute": "女性・40代",
+          "date": "2024-11-06",
+          "title": "やることは簡単なんだけど、同じことの繰り..."
+        },
+        {
+          "name": "はなこ",
+          "attribute": "女性・30代",
+          "date": "2024-10-29",
+          "title": "このシリーズはコツをつかむと簡単です。と..."
+        },
+        {
+          "name": "チョコな",
+          "attribute": "女性・30代",
+          "date": "2024-10-03",
+          "title": "1週間くらいはまめにタップしたり動画を見..."
+        },
+        {
+          "name": "すさのおすさ",
+          "attribute": "男性・40代",
+          "date": "2024-10-01",
+          "title": "初めてこう言う育成ゲームをやりました1周..."
+        },
+        {
+          "name": "あいちゃん",
+          "attribute": "女性・30代",
+          "date": "2024-09-07",
+          "title": "1〜4周目ぐらいまでは時間がかかります。..."
+        },
+        {
+          "name": "せりか",
+          "attribute": "女性・40代",
+          "date": "2024-09-01",
+          "title": "皆さんの言われていたとお、１週目がすごく..."
+        },
+        {
+          "name": "まさ",
+          "attribute": "男性・50代",
+          "date": "2024-08-30",
+          "title": "やることは決まっていて、同じことを繰り返..."
+        },
+        {
+          "name": "ねおまる",
+          "attribute": "男性・20代",
+          "date": "2024-08-20",
+          "title": "他のコメントにもある通り1周目から5週目..."
+        },
+        {
+          "name": "はる",
+          "attribute": "女性・30代",
+          "date": "2024-08-11",
+          "title": "最初の1周が大変で時間がかかりました。や..."
+        },
+        {
+          "name": "かな",
+          "attribute": "女性・20代",
+          "date": "2024-07-31",
+          "title": "基本的に最初が1番時間がかかります。リセ..."
+        },
+        {
+          "name": "るるぽん",
+          "attribute": "女性・50代",
+          "date": "2024-07-20",
+          "title": "こういう系のゲームを初めてしました。皆さ..."
+        },
+        {
+          "name": "ゆっぴー",
+          "attribute": "女性・30代",
+          "date": "2024-07-20",
+          "title": "私は、2週間強ぐらいで終わりました！ちょ..."
+        },
+        {
+          "name": "憂哉",
+          "attribute": "女性・30代",
+          "date": "2024-07-08",
+          "title": "のんびりプレイで7日でクリアしました。「..."
+        },
+        {
+          "name": "あつを",
+          "attribute": "女性・40代",
+          "date": "2026-10-05",
+          "title": "毎度の31周回シリーズ、慣れたもんですわ"
+        },
+        {
+          "name": "そら",
+          "attribute": "女性・10代",
+          "date": "2026-07-17",
+          "title": "ゆっくりやってたらギリギリに笑 最初は..."
+        },
+        {
+          "name": "ゆゆ",
+          "attribute": "男性・30代",
+          "date": "2026-03-02",
+          "title": "結構やり込みました"
+        },
+        {
+          "name": "花丸街",
+          "attribute": "女性・30代",
+          "date": "2025-11-05",
+          "title": "操作は単調、広告を見るゲーム"
+        },
+        {
+          "name": "にくうどん",
+          "attribute": "男性・40代",
+          "date": "2025-09-01",
+          "title": "頑張れば1日で終わります"
+        },
+        {
+          "name": "さち",
+          "attribute": "女性・40代",
+          "date": "2025-08-30",
+          "title": "1周目が大変"
+        },
+        {
+          "name": "リョウマ",
+          "attribute": "男性・20代",
+          "date": "2025-07-20",
+          "title": "途中から飽きる"
+        },
+        {
+          "name": "ワラウリザベス",
+          "attribute": "女性・40代",
+          "date": "2024-11-06",
+          "title": "やることは簡単なんだけど、同じことの繰り..."
+        },
+        {
+          "name": "はなこ",
+          "attribute": "女性・30代",
+          "date": "2024-10-29",
+          "title": "このシリーズはコツをつかむと簡単です。と..."
+        },
+        {
+          "name": "チョコな",
+          "attribute": "女性・30代",
+          "date": "2024-10-03",
+          "title": "1週間くらいはまめにタップしたり動画を見..."
+        }
+      ],
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動をしてください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証"
+      ],
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-13T03:17:03+00:00",
+      "responseSha256": "903f2c9169cf64e7c04900319f8edf229597ae2586c998460ba042f0e8dbe369"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "warau:171528",
+      "site": "warau",
+      "siteLabel": "ワラウ",
+      "offerId": "171528",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=171528&pl=pc_categoryService",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "ハト郵便局（訓練所のリセット数31回(周回数31)到達）でポイントを貯める",
+      "gameName": "ハト郵便局（訓練所のリセット数31回(周回数31)到達）",
+      "os": "iOS",
+      "osSource": "page",
+      "kind": "single",
+      "pointUnit": "pt",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "訓練所のリセット数31回(周回数31)到達",
+      "deadlineDays": 30,
+      "deadlineBasis": "install",
+      "steps": [
+        {
+          "condition": "訓練所のリセット数31回(周回数31)到達",
+          "rewardPt": 290,
+          "rewardYen": 290
+        }
+      ],
+      "totalPt": 290,
+      "totalYen": 290,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "advertiser": null,
+      "reviewIndex": [
+        {
+          "name": "あつを",
+          "attribute": "女性・40代",
+          "date": "2026-10-05",
+          "title": "毎度の31周回シリーズ、慣れたもんですわ"
+        },
+        {
+          "name": "そら",
+          "attribute": "女性・10代",
+          "date": "2026-07-17",
+          "title": "ゆっくりやってたらギリギリに笑 最初は..."
+        },
+        {
+          "name": "ゆゆ",
+          "attribute": "男性・30代",
+          "date": "2026-03-02",
+          "title": "結構やり込みました"
+        },
+        {
+          "name": "花丸街",
+          "attribute": "女性・30代",
+          "date": "2025-11-05",
+          "title": "操作は単調、広告を見るゲーム"
+        },
+        {
+          "name": "にくうどん",
+          "attribute": "男性・40代",
+          "date": "2025-09-01",
+          "title": "頑張れば1日で終わります"
+        },
+        {
+          "name": "さち",
+          "attribute": "女性・40代",
+          "date": "2025-08-30",
+          "title": "1周目が大変"
+        },
+        {
+          "name": "リョウマ",
+          "attribute": "男性・20代",
+          "date": "2025-07-20",
+          "title": "途中から飽きる"
+        },
+        {
+          "name": "ワラウリザベス",
+          "attribute": "女性・40代",
+          "date": "2024-11-06",
+          "title": "やることは簡単なんだけど、同じことの繰り..."
+        },
+        {
+          "name": "はなこ",
+          "attribute": "女性・30代",
+          "date": "2024-10-29",
+          "title": "このシリーズはコツをつかむと簡単です。と..."
+        },
+        {
+          "name": "チョコな",
+          "attribute": "女性・30代",
+          "date": "2024-10-03",
+          "title": "1週間くらいはまめにタップしたり動画を見..."
+        },
+        {
+          "name": "すさのおすさ",
+          "attribute": "男性・40代",
+          "date": "2024-10-01",
+          "title": "初めてこう言う育成ゲームをやりました1周..."
+        },
+        {
+          "name": "あいちゃん",
+          "attribute": "女性・30代",
+          "date": "2024-09-07",
+          "title": "1〜4周目ぐらいまでは時間がかかります。..."
+        },
+        {
+          "name": "せりか",
+          "attribute": "女性・40代",
+          "date": "2024-09-01",
+          "title": "皆さんの言われていたとお、１週目がすごく..."
+        },
+        {
+          "name": "まさ",
+          "attribute": "男性・50代",
+          "date": "2024-08-30",
+          "title": "やることは決まっていて、同じことを繰り返..."
+        },
+        {
+          "name": "ねおまる",
+          "attribute": "男性・20代",
+          "date": "2024-08-20",
+          "title": "他のコメントにもある通り1周目から5週目..."
+        },
+        {
+          "name": "はる",
+          "attribute": "女性・30代",
+          "date": "2024-08-11",
+          "title": "最初の1周が大変で時間がかかりました。や..."
+        },
+        {
+          "name": "かな",
+          "attribute": "女性・20代",
+          "date": "2024-07-31",
+          "title": "基本的に最初が1番時間がかかります。リセ..."
+        },
+        {
+          "name": "るるぽん",
+          "attribute": "女性・50代",
+          "date": "2024-07-20",
+          "title": "こういう系のゲームを初めてしました。皆さ..."
+        },
+        {
+          "name": "ゆっぴー",
+          "attribute": "女性・30代",
+          "date": "2024-07-20",
+          "title": "私は、2週間強ぐらいで終わりました！ちょ..."
+        },
+        {
+          "name": "憂哉",
+          "attribute": "女性・30代",
+          "date": "2024-07-08",
+          "title": "のんびりプレイで7日でクリアしました。「..."
+        },
+        {
+          "name": "あつを",
+          "attribute": "女性・40代",
+          "date": "2026-10-05",
+          "title": "毎度の31周回シリーズ、慣れたもんですわ"
+        },
+        {
+          "name": "そら",
+          "attribute": "女性・10代",
+          "date": "2026-07-17",
+          "title": "ゆっくりやってたらギリギリに笑 最初は..."
+        },
+        {
+          "name": "ゆゆ",
+          "attribute": "男性・30代",
+          "date": "2026-03-02",
+          "title": "結構やり込みました"
+        },
+        {
+          "name": "花丸街",
+          "attribute": "女性・30代",
+          "date": "2025-11-05",
+          "title": "操作は単調、広告を見るゲーム"
+        },
+        {
+          "name": "にくうどん",
+          "attribute": "男性・40代",
+          "date": "2025-09-01",
+          "title": "頑張れば1日で終わります"
+        },
+        {
+          "name": "さち",
+          "attribute": "女性・40代",
+          "date": "2025-08-30",
+          "title": "1周目が大変"
+        },
+        {
+          "name": "リョウマ",
+          "attribute": "男性・20代",
+          "date": "2025-07-20",
+          "title": "途中から飽きる"
+        },
+        {
+          "name": "ワラウリザベス",
+          "attribute": "女性・40代",
+          "date": "2024-11-06",
+          "title": "やることは簡単なんだけど、同じことの繰り..."
+        },
+        {
+          "name": "はなこ",
+          "attribute": "女性・30代",
+          "date": "2024-10-29",
+          "title": "このシリーズはコツをつかむと簡単です。と..."
+        },
+        {
+          "name": "チョコな",
+          "attribute": "女性・30代",
+          "date": "2024-10-03",
+          "title": "1週間くらいはまめにタップしたり動画を見..."
+        }
+      ],
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動をしてください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "アプリ起動時に「Appにトラッキングしないように要求」をタップした",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証"
+      ],
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-13T03:17:05+00:00",
+      "responseSha256": "8ac4e1cda2d051ea81e0129bf79d005b933340239c1ea78e55ebaad1ef9a7b83"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "amefuri:121693",
+      "site": "amefuri",
+      "siteLabel": "アメフリ",
+      "offerId": "121693",
+      "url": "https://www.amefri.net/detail/id/121693",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "ハト郵便局（訓練所のリセット数31回(周回数31)到達）（iOS）",
+      "gameName": "ハト郵便局（訓練所のリセット数31回(周回数31)到達）",
+      "os": "iOS",
+      "osSource": "page",
+      "kind": "single",
+      "pointUnit": "pt",
+      "yenPerPoint": 0.1,
+      "rateVerified": true,
+      "conditionText": "訓練所のリセット数31回(周回数31)到達",
+      "deadlineDays": 30,
+      "deadlineBasis": "click",
+      "steps": [
+        {
+          "condition": "訓練所のリセット数31回(周回数31)到達",
+          "rewardPt": 2870,
+          "rewardYen": 287,
+          "deadlineDays": 30
+        }
+      ],
+      "totalPt": 2870,
+      "totalYen": 287,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": {
+        "regularYen": 175,
+        "increasedYen": 287,
+        "until": null,
+        "endDateStated": false
+      },
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-13T03:17:07+00:00",
+      "responseSha256": "daeb75093e443162b214a55e4f5f6acf3abd0fd2c231e25f8fa05f50a5a94224"
+    }
+  ]
+}

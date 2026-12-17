@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "game": "君の目的はボクを殺すこと3",
+  "updatedAt": "2026-12-13",
+  "title": "実際の到達ペース",
+  "intro": "独立した公開記録の個別実例です。平均や達成保証ではありません。",
+  "notice": "投稿時期のポイントサイト・期限・報酬額が今回と違う記録を含みます。日数は本人の記載どおりで、記載のない日数は推定していません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-13。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "completed",
+      "summary": "第4000の魔神まで17日（無課金）",
+      "milestones": [
+        {
+          "day": 17,
+          "label": "第4000の魔神クリア"
+        }
+      ],
+      "sources": [
+        "https://hisoclog.com/%E3%80%90%E3%83%9D%E3%82%A4%E6%B4%BB%E3%80%91%E5%90%9B%E3%81%AE%E7%9B%AE%E7%9A%84%E3%81%AF%E3%83%9C%E3%82%AF%E3%82%92%E6%AE%BA%E3%81%99%E3%81%93%E3%81%A83-%E7%AC%AC4000%EF%BC%884500%EF%BC%89%E3%81%AE/"
+      ],
+      "sourceDetails": [
+        "hisoclog（トリマ経由）",
+        "2025-01-14",
+        "第4000の魔神まで17日・無課金"
+      ],
+      "postedOn": "2025-01-14",
+      "checkedAt": "2026-12-13",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "当時の目標は第4500で、第4000で終了。第4000は秒間攻撃力1360万でぎりぎり。第3500までは詰まったら時空再起動で周回。",
+      "recordCondition": "第4000の魔神",
+      "conditionUnchanged": true
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "completed",
+      "summary": "第4000の魔神に23日目、30日で4309体まで",
+      "milestones": [
+        {
+          "day": 23,
+          "label": "第4000の魔神クリア"
+        },
+        {
+          "day": 30,
+          "label": "4309体まで（目標の第4500には届かず）"
+        }
+      ],
+      "sources": [
+        "https://ameblo.jp/poijal/entry-12854495699.html"
+      ],
+      "sourceDetails": [
+        "poijal（Ameba・トリマ経由）",
+        "2024-06-06",
+        "第4000の魔神に23日目、30日で4309体まで"
+      ],
+      "postedOn": "2024-06-06",
+      "checkedAt": "2026-12-13",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "投稿日は本文になくページのメタデータによる。30日以内の案件。課金の記載なし。",
+      "recordCondition": "第4000の魔神",
+      "conditionUnchanged": true
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "completed",
+      "summary": "25日目に第4500の魔神まで",
+      "milestones": [
+        {
+          "day": 25,
+          "label": "第4500の魔神殺害"
+        }
+      ],
+      "sources": [
+        "https://yuri98765.com/20251208-2/"
+      ],
+      "sourceDetails": [
+        "ゲームとポイ活+α（モッピー経由）",
+        "2024-12-08",
+        "25日目に第4500の魔神まで"
+      ],
+      "postedOn": "2024-12-08",
+      "checkedAt": "2026-12-13",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "モッピーの別案件（45日以内）。ガチャと素材のためを優先。課金の有無は記載なし。2025.01.15の表示もあり。",
+      "recordCondition": "第4500の魔神",
+      "conditionUnchanged": true
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "completed",
+      "summary": "50日程度で第4000の魔神",
+      "milestones": [
+        {
+          "day": null,
+          "label": "第4000の魔神クリア（本人記載は「50日程度」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=189771"
+      ],
+      "sourceDetails": [
+        "てぃーくん（ワラウ口コミ・男性20代）",
+        "2025-08-04",
+        "50日程度で第4000の魔神"
+      ],
+      "postedOn": "2025-08-04",
+      "checkedAt": "2026-12-13",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「4500は60日で達成できる代物ではない」、第4000は秒間攻撃力1500万以上ないと厳しいと記載。",
+      "recordCondition": "第4000の魔神",
+      "conditionUnchanged": true
+    },
+    {
+      "id": "E",
+      "label": "プレイヤーE",
+      "status": "completed",
+      "summary": "第4000体目のクリアで期限ぎりぎり",
+      "milestones": [
+        {
+          "day": null,
+          "label": "第4000体目クリア（期限ぎりぎり、日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=189771"
+      ],
+      "sourceDetails": [
+        "さかな（ワラウ口コミ・女性10代）",
+        "2025-03-15",
+        "第4000体目のクリアで期限ぎりぎり"
+      ],
+      "postedOn": "2025-03-15",
+      "checkedAt": "2026-12-13",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "第4500は到達せず終了。広告を見て進める方がよいと記載。",
+      "recordCondition": "第4000の魔神",
+      "conditionUnchanged": true
+    },
+    {
+      "id": "F",
+      "label": "プレイヤーF",
+      "status": "retired",
+      "summary": "第3500体まで2週間、第4000は倒せず期限切れ",
+      "milestones": [
+        {
+          "day": null,
+          "label": "第3500体まで2週間（本人記載）"
+        },
+        {
+          "day": 45,
+          "label": "45日目から第4000に挑戦"
+        },
+        {
+          "day": null,
+          "label": "第4000は倒せず期限切れ"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=189771"
+      ],
+      "sourceDetails": [
+        "らび（ワラウ口コミ・女性40代）",
+        "2024-11-27",
+        "第3500体まで2週間、第4000は倒せず期限切れ"
+      ],
+      "postedOn": "2024-11-27",
+      "checkedAt": "2026-12-13",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "第3500以降は100体につき1週間。案件とは考えず160円の初心者ガチャかパックを負担と考えるのがよいと記載。",
+      "recordCondition": "第3500の魔神",
+      "conditionUnchanged": true
+    }
+  ]
+}
