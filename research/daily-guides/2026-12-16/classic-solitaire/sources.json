@@ -33,6 +33,34 @@
       "retrieval": "direct_http_200",
       "retrievedAt": "2026-12-16T01:24:08+00:00",
       "responseSha256": "02ce91ba4aba82860c0efcb26e93b57af965f8392a8bce7e09002466faf1f346"
+    },
+    {
+      "id": "M3",
+      "title": "Google Play クラシックソリティア（Big Cake Apps）",
+      "url": "https://play.google.com/store/apps/details?id=com.solitaire.card&hl=ja",
+      "type": "official",
+      "checkedAt": "2026-12-16",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名クラシックソリティア、提供元Big Cake Apps、パッケージcom.solitaire.card、最終更新2026/12/11",
+        "説明：クロンダイク、1枚／3枚めくり、無制限のアンドゥとヒント、デイリーチャレンジでトロフィーとコイン、背景・カード柄のカスタマイズ、広告あり"
+      ],
+      "retrievedAt": "2026-12-16T16:35:00+00:00",
+      "retrievalNote": "日本時間では2026-12-17未明の確認"
+    },
+    {
+      "id": "M4",
+      "title": "App Store クラシックソリティア．（蕾 郭）",
+      "url": "https://apps.apple.com/jp/app/id1522667579",
+      "type": "official",
+      "checkedAt": "2026-12-16",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名クラシックソリティア．、販売元「蕾 郭」、アプリID 1522667579、無料",
+        "説明：1枚／3枚めくり、無制限のアンドゥとヒント、デイリーチャレンジでトロフィーとコイン、背景・カード柄のカスタマイズ"
+      ],
+      "retrievedAt": "2026-12-16T16:35:00+00:00",
+      "retrievalNote": "日本時間では2026-12-17未明の確認"
     }
   ]
 }

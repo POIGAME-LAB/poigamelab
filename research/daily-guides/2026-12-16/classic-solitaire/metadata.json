@@ -5,8 +5,8 @@
     "クラシックソリティア（StepUp）"
   ],
   "slug": "classic-solitaire",
-  "title": "クラシックソリティア ポイ活攻略｜1000勝まで25日の実例と条件",
-  "seoTitle": "クラシックソリティア ポイ活攻略｜1000勝まで25日の実例と条件",
+  "title": "クラシックソリティア ポイ活攻略｜1000勝・計30時間の実例と条件",
+  "seoTitle": "クラシックソリティア ポイ活攻略｜1000勝・計30時間の実例と条件",
   "metaDescription": "クラシックソリティアのワラウ案件を攻略。Androidは100勝・750勝、iOSは250勝・1000勝の条件と報酬、口コミから分かる1回あたりの時間、断念した例、反映の注意をまとめます。",
   "os": [
     "iOS",
@@ -18,7 +18,23 @@
   "proposedPage": "classic-solitaire-guide.html",
   "canonical": "https://poigamelab.com/classic-solitaire-guide.html",
   "identity": {
-    "advertiserOnOfferPage": "Android: Big Cake Apps／iOS: 蕾郭（ワラウ案件ページの表示。同名の別アプリがあるため、ストアの開発元・アプリIDは未確認）"
+    "advertiserOnOfferPage": "Android: Big Cake Apps／iOS: 蕾郭（ワラウ案件ページの表示）",
+    "android": {
+      "store": "Google Play",
+      "name": "クラシックソリティア",
+      "developer": "Big Cake Apps",
+      "package": "com.solitaire.card",
+      "source": "M3"
+    },
+    "ios": {
+      "store": "App Store",
+      "name": "クラシックソリティア．",
+      "seller": "蕾 郭",
+      "appId": "1522667579",
+      "source": "M4"
+    },
+    "sameApp": "unconfirmed",
+    "note": "広告主名とストアの提供元名はOSごとに一致。説明文の特徴は同じだが提供元の名前が違うため、同じ会社のアプリとは断定しない。ストアは2026-12-16T16:3xZ（日本時間12月17日未明）に確認"
   },
   "offers": [
     {
@@ -86,7 +102,7 @@
   ],
   "limitations": [
     "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
-    "ストアのアプリID・開発元は今回の直接確認ができておらず、本文では扱わない（同名の別アプリが複数ある）",
+    "AndroidとiOSで提供元の名前が違い（Big Cake Apps／蕾 郭）、同じ会社のアプリかは未確認",
     "ワラウの口コミ5件はAndroid・iOSの案件ページに同じ一覧が表示され、各投稿者がどちらの条件で挑戦したか、投稿時の条件が今回と同じかは分からない",
     "日数を数字で書いた実例は0件",
     "アメフリ・モッピー・COINCOMEなどワラウ以外の案件は確認していない"
