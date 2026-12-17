@@ -306,5 +306,12 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
     links: [
       { label: "StepUp全9Stepの攻略を読む →", href: "the-tower-guide.html" }
     ]
+  },
+  "クラシックソリティア": {
+    title: "クラシックソリティア ポイ活攻略",
+    description: "ワラウのAndroid（100勝・750勝）とiOS（250勝・1000勝）の条件と報酬、1000回クリアした例と250ゲームで断念した例、反映の注意をまとめています。",
+    links: [
+      { label: "勝利回数の条件と実例を読む →", href: "classic-solitaire-guide.html" }
+    ]
   }
 });

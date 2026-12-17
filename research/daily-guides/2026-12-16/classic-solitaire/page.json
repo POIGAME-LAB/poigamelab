@@ -1,0 +1,37 @@
+{
+  "heroStats": [
+    {
+      "label": "期限（インストールから）",
+      "value": "25日"
+    },
+    {
+      "label": "表示合計の最高額（円換算）",
+      "value": "900円"
+    },
+    {
+      "label": "口コミで結果が分かる人",
+      "value": "3人"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（Android・205738）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205738"
+    },
+    {
+      "label": "ワラウの案件ページ（iOS・207033）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207033"
+    }
+  ],
+  "contextLabel": "ワラウの現在の案件ページを見る →",
+  "related": [
+    {
+      "label": "ディズニーソリティア ポイ活攻略",
+      "href": "disney-solitaire-guide.html"
+    }
+  ],
+  "registry": {
+    "label": "勝利回数の条件と実例を読む →",
+    "description": "ワラウのAndroid（100勝・750勝）とiOS（250勝・1000勝）の条件と報酬、1000回クリアした例と250ゲームで断念した例、反映の注意をまとめています。"
+  }
+}

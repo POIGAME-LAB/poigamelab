@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-16",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "ワラウ Android案件205738（ゲーム100回／750回勝利・口コミ一覧）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205738",
+      "type": "point_site",
+      "checkedAt": "2026-12-16",
+      "bodyConfirmed": true,
+      "claims": [
+        "ゲーム100回勝利80pt・ゲーム750回勝利670pt、合計750pt",
+        "インストール日から25日以内、課金Stepなし",
+        "口コミ一覧（実例の根拠）"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-16T01:24:04+00:00",
+      "responseSha256": "b7a41f3a980e4917f5b4ff9be6d2495f53482f685c8c88804e495eb4a7f97a7c"
+    },
+    {
+      "id": "M2",
+      "title": "ワラウ iOS案件207033（ゲーム250回／1000回勝利・口コミ一覧）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207033",
+      "type": "point_site",
+      "checkedAt": "2026-12-16",
+      "bodyConfirmed": true,
+      "claims": [
+        "ゲーム250回勝利130pt・ゲーム1000回勝利770pt、合計900pt",
+        "インストール日から25日以内、課金Stepなし",
+        "口コミ一覧（M1と同じ内容）"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-16T01:24:08+00:00",
+      "responseSha256": "02ce91ba4aba82860c0efcb26e93b57af965f8392a8bce7e09002466faf1f346"
+    },
+    {
+      "id": "M3",
+      "title": "Google Play クラシックソリティア（Big Cake Apps）",
+      "url": "https://play.google.com/store/apps/details?id=com.solitaire.card&hl=ja",
+      "type": "official",
+      "checkedAt": "2026-12-16",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名クラシックソリティア、提供元Big Cake Apps、パッケージcom.solitaire.card、最終更新2026/12/11",
+        "説明：クロンダイク、1枚／3枚めくり、無制限のアンドゥとヒント、デイリーチャレンジでトロフィーとコイン、背景・カード柄のカスタマイズ、広告あり"
+      ],
+      "retrievedAt": "2026-12-16T16:35:00+00:00",
+      "retrievalNote": "日本時間では2026-12-17未明の確認"
+    },
+    {
+      "id": "M4",
+      "title": "App Store クラシックソリティア．（蕾 郭）",
+      "url": "https://apps.apple.com/jp/app/id1522667579",
+      "type": "official",
+      "checkedAt": "2026-12-16",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名クラシックソリティア．、販売元「蕾 郭」、アプリID 1522667579、無料",
+        "説明：1枚／3枚めくり、無制限のアンドゥとヒント、デイリーチャレンジでトロフィーとコイン、背景・カード柄のカスタマイズ"
+      ],
+      "retrievedAt": "2026-12-16T16:35:00+00:00",
+      "retrievalNote": "日本時間では2026-12-17未明の確認"
+    }
+  ]
+}
