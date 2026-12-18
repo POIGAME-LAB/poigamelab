@@ -1,0 +1,45 @@
+{
+  "heroStats": [
+    {
+      "label": "期限（インストールから）",
+      "value": "7日"
+    },
+    {
+      "label": "表示報酬（円換算）",
+      "value": "100円"
+    },
+    {
+      "label": "条件を達成した実例",
+      "value": "10人"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（iOS・177178）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=177178"
+    },
+    {
+      "label": "ワラウの案件ページ（Android・177179）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=177179"
+    }
+  ],
+  "contextLabel": "ワラウの現在の案件ページを見る →",
+  "related": [
+    {
+      "label": "ミステリータウン ポイ活攻略",
+      "href": "mystery-town-guide.html"
+    },
+    {
+      "label": "Merge Help ポイ活攻略",
+      "href": "merge-help-guide.html"
+    },
+    {
+      "label": "ファミリーファームの冒険 ポイ活攻略",
+      "href": "family-farm-adventure-guide.html"
+    }
+  ],
+  "registry": {
+    "label": "全8種のピース数・7日の攻略を読む →",
+    "description": "ワラウの条件（7日以内に全8種のピース数をクリアで100pt）、1日・3日で達成した実例、広告と「分割あり」設定の注意をまとめています。"
+  }
+}
