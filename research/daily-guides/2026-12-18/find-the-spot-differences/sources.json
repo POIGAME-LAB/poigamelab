@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-18",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "ワラウ iOS案件209023（レベル700クリア・口コミ一覧）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209023",
+      "type": "point_site",
+      "checkedAt": "2026-12-18",
+      "bodyConfirmed": true,
+      "claims": [
+        "レベル700クリアで680pt、インストール日から30日以内、課金Stepなし",
+        "口コミ一覧（19件）を最後のページまで取得"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-18T01:27:08+00:00",
+      "responseSha256": "5d2a0edd78773dad378e88bed7b0c57835468f68f7fe51678bf39515441d25b3"
+    },
+    {
+      "id": "M2",
+      "title": "ワラウ案件198109（レベル700クリア・口コミ一覧）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198109",
+      "type": "point_site",
+      "checkedAt": "2026-12-18",
+      "bodyConfirmed": true,
+      "claims": [
+        "条件は「30日以内にレベル700をクリア」と読めたが、報酬額は読み取れず金額の根拠にしていない",
+        "口コミ一覧（78件）を最後のページまで取得"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-18T01:27:10+00:00",
+      "responseSha256": "40274bef3cb7bfa4aa0a1bb29d98114ba8134bda6df30770115260b871a1cbeb"
+    },
+    {
+      "id": "M3",
+      "title": "アメフリ iOS案件135247（レベル700クリア）",
+      "url": "https://www.amefri.net/detail/id/135247",
+      "type": "point_site",
+      "checkedAt": "2026-12-18",
+      "bodyConfirmed": true,
+      "claims": [
+        "レベル700クリアで6,560pt（656円分）、30日以内、増額中（通常400円分、終了日の記載なし）",
+        "10pt＝1円"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-18T01:27:12+00:00",
+      "responseSha256": "bce3e5074a241bd97d3d0ff5f7d035b414e812fed38fa3704abe91448d15981f"
+    },
+    {
+      "id": "M4",
+      "title": "X・あくび＠ポイ活さんの投稿（2026年3月1日）",
+      "url": "https://x.com/_akubi_san_/status/2028072995856814158",
+      "type": "player",
+      "checkedAt": "2026-12-18",
+      "bodyConfirmed": true,
+      "claims": [
+        "ポイントインカム経由、7日で条件のレベル700達成"
+      ],
+      "retrieval": "direct_http_200"
+    },
+    {
+      "id": "M5",
+      "title": "X・あかりんさんの投稿（2025年7月29日）",
+      "url": "https://x.com/poi_akarin/status/1950152905362694222",
+      "type": "player",
+      "checkedAt": "2026-12-18",
+      "bodyConfirmed": true,
+      "claims": [
+        "7/29（5日目）レベル700クリア、4時間たってもポイントがつかない"
+      ],
+      "retrieval": "direct_http_200"
+    },
+    {
+      "id": "M6",
+      "title": "X・仮面ライダー＠ポイ活さんの投稿（2025年7月12日）",
+      "url": "https://x.com/pVDuSfnLE8BQoI7/status/1943951623115747651",
+      "type": "player",
+      "checkedAt": "2026-12-18",
+      "bodyConfirmed": true,
+      "claims": [
+        "モッピー経由、新規インストール後30日以内にレベル700クリア、500P、4日でクリア"
+      ],
+      "retrieval": "direct_http_200"
+    },
+    {
+      "id": "M7",
+      "title": "X・いぬいぬーーーんさんの投稿（2025年7月22日）",
+      "url": "https://x.com/inuinuuuun9lb/status/1947538098579247241",
+      "type": "player",
+      "checkedAt": "2026-12-18",
+      "bodyConfirmed": true,
+      "claims": [
+        "14日目でレベル700クリア、ポイント500円、即承認"
+      ],
+      "retrieval": "direct_http_200"
+    },
+    {
+      "id": "M8",
+      "title": "X・ポポイのポイ活さんの投稿（2025年7月16日）",
+      "url": "https://x.com/popoinopoikatsu/status/1945425927762235840",
+      "type": "player",
+      "checkedAt": "2026-12-18",
+      "bodyConfirmed": true,
+      "claims": [
+        "30日以内にレベル700、総プレイ時間8時間で達成"
+      ],
+      "retrieval": "direct_http_200"
+    },
+    {
+      "id": "M9",
+      "title": "X・ナナさんの投稿（2026年2月12日）",
+      "url": "https://x.com/poikatu_na777/status/2021822267928494272",
+      "type": "player",
+      "checkedAt": "2026-12-18",
+      "bodyConfirmed": true,
+      "claims": [
+        "30日以内にレベル700クリア、ワラウで370円、プレイ期間8日、ヒントは1個900コイン、1ステージ5回までタップミスOK"
+      ],
+      "retrieval": "direct_http_200"
+    }
+  ]
+}

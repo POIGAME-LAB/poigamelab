@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-18",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "ワラウ iOS案件202914（StepUp・口コミ一覧）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202914",
+      "type": "point_site",
+      "checkedAt": "2026-12-18",
+      "bodyConfirmed": true,
+      "claims": [
+        "レベル25・50・100・250・500クリアと初回課金の6Step、表示合計1,080pt（課金を除く930pt）、インストール日から30日以内",
+        "口コミ一覧（6件）を最後のページまで取得"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-18T01:26:29+00:00",
+      "responseSha256": "e93f9d6f0b5da14211a3b865b897008c07153d20483ac91130df30d22eb9f9f8"
+    },
+    {
+      "id": "M2",
+      "title": "ワラウ Android案件202915（StepUp）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202915",
+      "type": "point_site",
+      "checkedAt": "2026-12-18",
+      "bodyConfirmed": true,
+      "claims": [
+        "iOSと同じ6Step・表示合計1,080pt",
+        "口コミ一覧はM1と同じ6件"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-18T01:26:31+00:00",
+      "responseSha256": "012900fdaab5cbf27e660b8635799d7a4fbecf4fb23eddea7843df200826e325"
+    },
+    {
+      "id": "M3",
+      "title": "アメフリ iOS案件137923（多段階）",
+      "url": "https://www.amefri.net/detail/id/137923",
+      "type": "point_site",
+      "checkedAt": "2026-12-18",
+      "bodyConfirmed": true,
+      "claims": [
+        "レベル25・50・100・250・500クリアと初回課金の6Step、合計16,330pt（1,633円分）、課金を除くと15,040pt（1,504円分）",
+        "増額中（通常997円分、終了日の記載なし）、10pt＝1円"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-18T01:26:33+00:00",
+      "responseSha256": "0960792d6b4bc2b2fe859ddadfa0d3ced5e8beb956b5e7792119d1099b3ecccc"
+    },
+    {
+      "id": "M4",
+      "title": "X・ranranさんの投稿（2026年11月9日）",
+      "url": "https://x.com/ranran_poipoi/status/2119758215231782987",
+      "type": "player",
+      "checkedAt": "2026-12-18",
+      "bodyConfirmed": true,
+      "claims": [
+        "数学ソリティアを始めたが強制広告が入るのでやめた、レベル3で終わり"
+      ],
+      "retrieval": "direct_http_200"
+    }
+  ]
+}

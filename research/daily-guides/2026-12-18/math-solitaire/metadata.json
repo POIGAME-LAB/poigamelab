@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "game": "数学ソリティア",
+  "aliases": [
+    "数学ソリティア（StepUp）",
+    "Math Solitaire"
+  ],
+  "slug": "math-solitaire",
+  "title": "数学ソリティア ポイ活攻略｜レベル500まで30日・手数不足で止まった実例",
+  "seoTitle": "数学ソリティア ポイ活攻略｜レベル500まで30日・手数不足で止まった実例",
+  "metaDescription": "数学ソリティアのポイ活案件を攻略。ワラウ・アメフリの6Stepの条件と報酬、課金Step、レベル500に3週間ほどで届いた例と手数不足で止まった例、反映の注意をまとめます。",
+  "os": [
+    "iOS",
+    "Android"
+  ],
+  "researchDate": "2026-12-18",
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "math-solitaire-guide.html",
+  "canonical": "https://poigamelab.com/math-solitaire-guide.html",
+  "identity": {
+    "advertiserOnOfferPage": "UNICO STUDIO LLC（ワラウ案件ページの表示）"
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "offerKey": "warau:202914",
+      "kind": "stepup",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202914",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 1080,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "レベル25クリア",
+          "rewardPt": 3,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル50クリア",
+          "rewardPt": 18,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル100クリア",
+          "rewardPt": 59,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル250クリア",
+          "rewardPt": 250,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "【高難易度】レベル500クリア",
+          "rewardPt": 600,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "初回課金完了",
+          "rewardPt": 150,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 930,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-18T01:26:29+00:00",
+      "sumIsNotPredictedEarnings": true,
+      "pointId": "202914"
+    },
+    {
+      "site": "warau",
+      "offerKey": "warau:202915",
+      "kind": "stepup",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202915",
+      "os": "Android",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 1080,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "レベル25クリア",
+          "rewardPt": 3,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル50クリア",
+          "rewardPt": 18,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル100クリア",
+          "rewardPt": 59,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル250クリア",
+          "rewardPt": 250,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "【高難易度】レベル500クリア",
+          "rewardPt": 600,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "初回課金完了",
+          "rewardPt": 150,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 930,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-18T01:26:31+00:00",
+      "sumIsNotPredictedEarnings": true,
+      "pointId": "202915"
+    },
+    {
+      "site": "amefuri",
+      "offerKey": "amefuri:137923",
+      "kind": "stepup",
+      "url": "https://www.amefri.net/detail/id/137923",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 0.1,
+      "totalDisplayedPt": 16330,
+      "temporaryIncrease": {
+        "regularYen": 997,
+        "increasedYen": 1633,
+        "until": null,
+        "endDateStated": false
+      },
+      "deadlineBase": "click_day",
+      "steps": [
+        {
+          "condition": "30日以内にレベル25をクリア",
+          "rewardPt": 270,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル50をクリア",
+          "rewardPt": 380,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に初回課金",
+          "rewardPt": 1290,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル100をクリア",
+          "rewardPt": 1440,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル250をクリア",
+          "rewardPt": 4530,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル500をクリア",
+          "rewardPt": 8420,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 15040,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-18T01:26:33+00:00",
+      "sumIsNotPredictedEarnings": true
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "ストアのアプリID・開発元は今回の環境からストアページを開けず確認できていないため、本文では扱わない（ワラウ案件ページに表示された広告主のみ記載）",
+    "アメフリ案件137923はページに開発元の表示がなく、ワラウ案件と同じアプリとは断定していない",
+    "ワラウの口コミは2つの案件ページに同じ一覧が表示され、各投稿者がどちらのOSで挑戦したかは分からない",
+    "レベル250の実例は0件、レベル500は1人のみ",
+    "モッピー・COINCOMEの案件は今回確認していない（掲載なしとは断定しない）"
+  ],
+  "previousOffers": []
+}
