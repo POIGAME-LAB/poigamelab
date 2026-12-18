@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "game": "間違い探し-見つけてスポット",
+  "aliases": [
+    "間違い探し - 見つけてスポット",
+    "間違い探し-見つけてスポット（レベル700クリア）",
+    "間違い探し 見つけてスポット"
+  ],
+  "slug": "find-the-spot-differences",
+  "title": "間違い探し見つけてスポット ポイ活攻略｜レベル700まで30日・3〜9日の実例",
+  "seoTitle": "間違い探し見つけてスポット ポイ活攻略｜レベル700まで30日・3〜9日の実例",
+  "metaDescription": "間違い探し-見つけてスポットのポイ活案件を攻略。ワラウ・アメフリのiOS案件の条件と報酬、レベル700に3〜9日で届いた実例、ポイントがつかないときの注意をまとめます。",
+  "os": [
+    "iOS"
+  ],
+  "researchDate": "2026-12-18",
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "find-the-spot-differences-guide.html",
+  "canonical": "https://poigamelab.com/find-the-spot-differences-guide.html",
+  "identity": {
+    "advertiserOnOfferPage": "Guru Smart Holding Limited（ワラウ案件ページの表示）"
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "offerKey": "warau:209023",
+      "kind": "single",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209023",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 680,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "レベル700クリア",
+          "rewardPt": 680,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 680,
+      "guaranteeApplicationDays": 50,
+      "verifiedAt": "2026-12-18T01:27:08+00:00",
+      "sumIsNotPredictedEarnings": true,
+      "pointId": "209023"
+    },
+    {
+      "site": "amefuri",
+      "offerKey": "amefuri:135247",
+      "kind": "single",
+      "url": "https://www.amefri.net/detail/id/135247",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 0.1,
+      "totalDisplayedPt": 6560,
+      "temporaryIncrease": {
+        "regularYen": 400,
+        "increasedYen": 656,
+        "until": null,
+        "endDateStated": false
+      },
+      "deadlineBase": "click_day",
+      "steps": [
+        {
+          "condition": "レベル700クリア",
+          "rewardPt": 6560,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 6560,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-18T01:27:12+00:00",
+      "sumIsNotPredictedEarnings": true
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "ストアのアプリID・開発元は今回の環境からストアページを開けず確認できていないため、本文では扱わない（ワラウ案件ページに表示された広告主のみ記載）",
+    "ワラウ案件198109は条件の文言を読めたが報酬額を取得できず、金額の根拠にしていない",
+    "ワラウの口コミは2つの案件ページに分かれて表示され、各投稿者がどちらの条件・OSで挑戦したかは分からない",
+    "モッピー・COINCOMEの案件は今回確認していない（掲載なしとは断定しない）"
+  ],
+  "previousOffers": []
+}
