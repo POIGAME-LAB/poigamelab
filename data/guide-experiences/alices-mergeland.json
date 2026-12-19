@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "game": "Alice's Mergeland",
+  "updatedAt": "2026-12-19",
+  "title": "実際の到達ペース",
+  "intro": "独立した公開記録の個別実例です。平均や達成保証ではありません。",
+  "notice": "ワラウの口コミは同じ一覧が案件ページ2つ（iOS・Android）に表示されます。投稿時の案件条件や報酬額は今回と異なる可能性があります。日数は本人の記載どおりです。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-19。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "retired",
+      "summary": "level15まで12日、25日目でlevel18のため撤退",
+      "milestones": [
+        {
+          "day": null,
+          "label": "level8まで約1時間半（本人記載）"
+        },
+        {
+          "day": 12,
+          "label": "level15（StepUp2）まで12日（本人記載）"
+        },
+        {
+          "day": 25,
+          "label": "25日を過ぎた時点でlevel18、撤退（本人記載）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208490&sort=new"
+      ],
+      "sourceDetails": [
+        "憂哉（ワラウ口コミ・女性・30代）",
+        "2026-12-13",
+        "12日でStepUpの2まで達成し、撤退しました…チャレンジ25日を過ぎた時点でレベルが18"
+      ],
+      "postedOn": "2026-12-13",
+      "checkedAt": "2026-12-19",
+      "platform": null,
+      "paymentStatus": "paid",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "level8まで約1時間半。ルーキーの島を課金で購入（金額の記載なし）。強制動画広告はなかったと記載。評価2点。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "completed",
+      "summary": "29日目にlevel21到達",
+      "milestones": [
+        {
+          "day": 29,
+          "label": "level21到達（本人記載は「29日目に21レベ到達」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208490&sort=new"
+      ],
+      "sourceDetails": [
+        "ながいも（ワラウ口コミ・女性・20代）",
+        "2026-11-29",
+        "29日目に21レベ到達できました"
+      ],
+      "postedOn": "2026-11-29",
+      "checkedAt": "2026-12-19",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "仕事中は基本操作できなかったと記載。「無課金でもいけるかと」は見込みの記載。評価3点。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "retired",
+      "summary": "無課金で期限内にlevel16まで、level21は届かず",
+      "milestones": [
+        {
+          "day": null,
+          "label": "level16まで到達（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208490&sort=new"
+      ],
+      "sourceDetails": [
+        "ヴェシア（ワラウ口コミ・女性・50代）",
+        "2026-12-10",
+        "無課金で期限までに16まではいけました。21はちょっときついかな？"
+      ],
+      "postedOn": "2026-12-10",
+      "checkedAt": "2026-12-19",
+      "platform": null,
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ポイント目的でなくても続けていると記載。評価4点。"
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "retired",
+      "summary": "level8まで1日、level15まで13日で撤退",
+      "milestones": [
+        {
+          "day": 1,
+          "label": "level8まで1日（本人記載）"
+        },
+        {
+          "day": 13,
+          "label": "level15まで13日、撤退（本人記載）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208490&sort=new"
+      ],
+      "sourceDetails": [
+        "ギンラン（ワラウ口コミ・女性・30代）",
+        "2026-11-20",
+        "頻繁にインしてレベル8までは1日、レベル15まで13日かかりました…ここでやめます"
+      ],
+      "postedOn": "2026-11-20",
+      "checkedAt": "2026-12-19",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ピースが小さめで誤タップしやすいと記載。評価2点。"
+    },
+    {
+      "id": "E",
+      "label": "プレイヤーE",
+      "status": "retired",
+      "summary": "2日目で最初のStepを達成し、撤退",
+      "milestones": [
+        {
+          "day": 2,
+          "label": "最初のStep（level8）を2日目で達成（本人記載）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208490&sort=new"
+      ],
+      "sourceDetails": [
+        "どろぼうたろう（ワラウ口コミ・男性・10代）",
+        "2026-11-11",
+        "2日目で最初のやつできました。途中から全く上がらないのでやめます"
+      ],
+      "postedOn": "2026-11-11",
+      "checkedAt": "2026-12-19",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "level15までに何日かかるのかと記載。評価1点。"
+    },
+    {
+      "id": "F",
+      "label": "プレイヤーF",
+      "status": "retired",
+      "summary": "最初のStepでリタイア",
+      "milestones": [
+        {
+          "day": null,
+          "label": "最初のStepでリタイア（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208490&sort=new"
+      ],
+      "sourceDetails": [
+        "ていあら（ワラウ口コミ・女性・40代）",
+        "2026-11-14",
+        "全然進まなくて、最初のステップでリタイアしました"
+      ],
+      "postedOn": "2026-11-14",
+      "checkedAt": "2026-12-19",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ゲームは可愛くて楽しかったと記載。評価2点。"
+    },
+    {
+      "id": "G",
+      "label": "プレイヤーG",
+      "status": "retired",
+      "summary": "最初のミッションで撤退",
+      "milestones": [
+        {
+          "day": null,
+          "label": "最初のミッションで撤退（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208490&sort=new"
+      ],
+      "sourceDetails": [
+        "さい（ワラウ口コミ・女性・40代）",
+        "2026-11-30",
+        "私はひとつめのミッションで諦めました"
+      ],
+      "postedOn": "2026-11-30",
+      "checkedAt": "2026-12-19",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "レベルアップに恐ろしく時間がかかると記載。評価2点。"
+    }
+  ]
+}

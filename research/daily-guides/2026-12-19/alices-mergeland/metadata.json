@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "game": "Alice's Mergeland",
+  "aliases": [
+    "Alice's Mergeland",
+    "Alice's Mergeland（StepUp）",
+    "アリスマージランド"
+  ],
+  "slug": "alices-mergeland",
+  "title": "Alice’s Mergeland ポイ活攻略｜レベル21までの所要日数と進め方",
+  "seoTitle": "Alice’s Mergeland ポイ活攻略｜レベル21までの所要日数と進め方",
+  "metaDescription": "Alice’s MergelandのStepUp案件を攻略。ワラウ2,250pt・アメフリ2,263円の条件と期限30日、level15まで12〜13日などの実例、進め方と撤退ラインを出典つきで紹介。",
+  "os": [
+    "Android",
+    "iOS"
+  ],
+  "researchDate": "2026-12-19",
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "alices-mergeland-guide.html",
+  "canonical": "https://poigamelab.com/alices-mergeland-guide.html",
+  "identity": {
+    "advertiserOnOfferPage": "HiPlay Games",
+    "storeVerified": false,
+    "note": "App Store・Google Playのページはこの環境から開けず、開発元とアプリIDは確認できていない"
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "offerKey": "warau:208490",
+      "pointId": "208490",
+      "kind": "stepup",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208490",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 2250,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "level8をクリアする",
+          "rewardPt": 30,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "level15をクリアする",
+          "rewardPt": 120,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "level21をクリアする",
+          "rewardPt": 620,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "level30をクリアする",
+          "rewardPt": 1300,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ルーキーの島を購入(level4に到達後)",
+          "rewardPt": 180,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 2070,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-19T01:24:42+00:00",
+      "sumIsNotPredictedEarnings": true
+    },
+    {
+      "site": "warau",
+      "offerKey": "warau:208496",
+      "pointId": "208496",
+      "kind": "stepup",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208496",
+      "os": "Android",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 2250,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "level8をクリアする",
+          "rewardPt": 30,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "level15をクリアする",
+          "rewardPt": 120,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "level21をクリアする",
+          "rewardPt": 620,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "level30をクリアする",
+          "rewardPt": 1300,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ルーキーの島を購入(level4に到達後)",
+          "rewardPt": 180,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 2070,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-19T01:24:46+00:00",
+      "sumIsNotPredictedEarnings": true
+    },
+    {
+      "site": "amefuri",
+      "offerKey": "amefuri:141943",
+      "kind": "stepup",
+      "url": "https://www.amefri.net/detail/id/141943",
+      "os": "Android",
+      "currency": "pt",
+      "yenPerPoint": 0.1,
+      "totalDisplayedPt": 22630,
+      "temporaryIncrease": {
+        "regularYen": 1382,
+        "increasedYen": 2263,
+        "until": null,
+        "endDateStated": false
+      },
+      "deadlineBase": "click_day",
+      "steps": [
+        {
+          "condition": "30日以内にlevel8を達成する",
+          "rewardPt": 310,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にlevel15を達成する",
+          "rewardPt": 1290,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にlevel21を達成する",
+          "rewardPt": 6470,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にlevel30を達成する",
+          "rewardPt": 12950,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にルーキーの島を購入(level4に到達後)",
+          "rewardPt": 1610,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 21020,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-19T01:24:50+00:00",
+      "sumIsNotPredictedEarnings": true
+    },
+    {
+      "site": "amefuri",
+      "offerKey": "amefuri:140892",
+      "kind": "stepup",
+      "url": "https://www.amefri.net/detail/id/140892",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 0.1,
+      "totalDisplayedPt": 22630,
+      "temporaryIncrease": {
+        "regularYen": 1382,
+        "increasedYen": 2263,
+        "until": null,
+        "endDateStated": false
+      },
+      "deadlineBase": "click_day",
+      "steps": [
+        {
+          "condition": "30日以内にlevel8を達成する",
+          "rewardPt": 310,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にlevel15を達成する",
+          "rewardPt": 1290,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にlevel21を達成する",
+          "rewardPt": 6470,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にlevel30を達成する",
+          "rewardPt": 12950,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にルーキーの島を購入(level4に到達後)",
+          "rewardPt": 1610,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 21020,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-19T01:24:53+00:00",
+      "sumIsNotPredictedEarnings": true
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "対象はワラウのiOS（208490）・Android（208496）とアメフリのAndroid（141943）・iOS（140892）のみ。モッピー・COINCOME・ポイントインカム等の案件は読める形で確認できていない",
+    "アメフリは増額表示（通常1,382円→2,263円）で、増額の終了日はページに記載がない",
+    "App Store・Google Playのページはこの環境から開けず、開発元・アプリIDは確認できていない",
+    "1年より前のX投稿（2023〜2024年）は、当時の案件構成が現在のStepUpと同じと確認できないため人数に数えていない",
+    "ワラウ口コミは投稿時期の案件条件で書かれており、当時の報酬額は今回と異なる可能性がある"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "game": "サバイバルアイランド――放置型ストラテジーゲーム",
+  "aliases": [
+    "サバイバルアイランド",
+    "サバイバルアイランド――放置型ストラテジーゲーム",
+    "サバイバルアイランド――放置型ストラテジーゲーム（凍てつく島の船LV.6到達）"
+  ],
+  "slug": "survivor-island",
+  "title": "サバイバルアイランド ポイ活攻略｜凍てつく島の船LV.6到達の所要日数",
+  "seoTitle": "サバイバルアイランド ポイ活攻略｜凍てつく島の船LV.6到達の所要日数",
+  "metaDescription": "サバイバルアイランド（放置型ストラテジー）の凍てつく島の船LV.6到達案件を攻略。ワラウ360pt・期限20日の条件と、4〜5日〜10日位の実例、島ごとの進め方を出典つきで紹介。",
+  "os": [
+    "Android"
+  ],
+  "researchDate": "2026-12-19",
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "survivor-island-guide.html",
+  "canonical": "https://poigamelab.com/survivor-island-guide.html",
+  "identity": {
+    "storeVerified": false,
+    "note": "App Store・Google Playのページはこの環境から開けず、開発元とアプリIDは確認できていない"
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "offerKey": "warau:200255",
+      "pointId": "200255",
+      "kind": "single",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200255",
+      "os": "Android",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 360,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "凍てつく島の船LV.6到達",
+          "rewardPt": 360,
+          "requiresPayment": false,
+          "deadlineDays": 20
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 360,
+      "guaranteeApplicationDays": 50,
+      "verifiedAt": "2026-12-19T01:30:10+00:00",
+      "sumIsNotPredictedEarnings": true
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "対象はワラウのAndroid（200255・船LV.6到達）のみ。iOS版LV.6、船LV.9案件（176283・176284、条件を読み取れず）、アメフリ・モッピー・COINCOMEは読める形で確認できていない",
+    "App Store・Google Playのページはこの環境から開けず、開発元・アプリIDは確認できていない",
+    "船LV.9案件ページの口コミは別の到達地点の記録で、人数に数えていない",
+    "ワラウ口コミは投稿時期の案件条件で書かれており、当時の報酬額は今回と異なる可能性がある"
+  ]
+}

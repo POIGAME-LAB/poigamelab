@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "game": "Double Number Merging",
+  "updatedAt": "2026-12-19",
+  "title": "実際の到達ペース",
+  "intro": "独立した公開記録の個別実例です。平均や達成保証ではありません。",
+  "notice": "投稿時期の案件条件・ポイント額に差があります。日数は本人の記載どおりで、幅のある書き方の日数は推定していません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-19。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "completed",
+      "summary": "レベル10で条件達成（日数の記載なし）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル10到達（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=192382&sort=new"
+      ],
+      "sourceDetails": [
+        "まろん（ワラウ口コミ・女性・30代）",
+        "2026-02-15",
+        "マージした回数の分、経験値が貯まって、レベル10で条件達成でした"
+      ],
+      "postedOn": "2026-02-15",
+      "checkedAt": "2026-12-19",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "強制広告が頻繁に入ると記載（条件は不明と記載）。評価4点。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "completed",
+      "summary": "「1週間でクリアできました」",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル10到達（本人記載は「1週間でクリアできました」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=192382&sort=new"
+      ],
+      "sourceDetails": [
+        "くれは（ワラウ口コミ・女性・20代）",
+        "2026-04-04",
+        "空き時間や移動時間にコツコツ続けて1週間でクリアできました"
+      ],
+      "postedOn": "2026-04-04",
+      "checkedAt": "2026-12-19",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "充電の減りが早く、スマホの発熱が多かったと記載。評価4点。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "completed",
+      "summary": "プレイ時間「多分15時間くらい」でポイント反映",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル10到達（日数の記載なし、プレイ時間は「多分15時間くらい」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=192382&sort=new"
+      ],
+      "sourceDetails": [
+        "ゆゆ（ワラウ口コミ・男性・30代）",
+        "2026-03-02",
+        "スクリーンタイムは見ていませんが、多分15時間くらいはやってたと思います。ポイントはすぐに反映されました"
+      ],
+      "postedOn": "2026-03-02",
+      "checkedAt": "2026-12-19",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「ゲーム自体は簡単だけど、とにかく時間がかかる」と記載。評価3点。"
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "completed",
+      "summary": "モッピーでレベル10到達（「約10日」）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル10到達（本人記載は「(約10日)」）"
+        }
+      ],
+      "sources": [
+        "https://x.com/sensyafuchan/status/2103678133463609690"
+      ],
+      "sourceDetails": [
+        "しゅふちゃん（X・@sensyafuchan）",
+        "2026-09-26",
+        "レベル10到達でポイントゲット…致死量のナンバーマージを経験しました(約10日)"
+      ],
+      "postedOn": "2026-09-26",
+      "checkedAt": "2026-12-19",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "レベル5を超えたあたりから全くレベルが上がらなくなると記載。モッピー経由。"
+    },
+    {
+      "id": "E",
+      "label": "プレイヤーE",
+      "status": "completed",
+      "summary": "モッピーの承認一覧にレベル10到達",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル10到達（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://x.com/hawaii2027jal/status/2070154267772760197"
+      ],
+      "sourceDetails": [
+        "モピたび（X・@hawaii2027jal）",
+        "2026-06-25",
+        "Double Number Merging（レベル10到達）：620P"
+      ],
+      "postedOn": "2026-06-25",
+      "checkedAt": "2026-12-19",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "月間の承認ポイントの報告の一部。モッピー経由。"
+    },
+    {
+      "id": "F",
+      "label": "プレイヤーF",
+      "status": "in_progress",
+      "summary": "1日目でレベル4",
+      "milestones": [
+        {
+          "day": 1,
+          "label": "1日目でレベル4"
+        }
+      ],
+      "sources": [
+        "https://x.com/ranran_poipoi/status/2003308013088825721"
+      ],
+      "sourceDetails": [
+        "ranran（X・@ranran_poipoi）",
+        "2025-12-23",
+        "1マージで1exp貯まる…強制広告（短）あり…1日目Lv4"
+      ],
+      "postedOn": "2025-12-23",
+      "checkedAt": "2026-12-19",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "進行中の記録。その後の結果は確認できていない。"
+    }
+  ]
+}

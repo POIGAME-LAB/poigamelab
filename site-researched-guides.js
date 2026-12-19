@@ -313,5 +313,33 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
     links: [
       { label: "勝利回数の条件と実例を読む →", href: "classic-solitaire-guide.html" }
     ]
+  },
+  "Alice's Mergeland": {
+    title: "Alice's Mergeland ポイ活攻略",
+    description: "ワラウ2,250pt・アメフリ2,263円のStepUp案件（期限30日）の条件を整理し、level15まで12〜13日の実例、撤退ライン、反映の注意をまとめています。",
+    links: [
+      { label: "StepUpの攻略を読む →", href: "alices-mergeland-guide.html" }
+    ]
+  },
+  "Double Number Merging": {
+    title: "Double Number Merging ポイ活攻略",
+    description: "ワラウ530pt（iOS・期限14日）のレベル10到達案件の条件を整理し、1週間〜約10日の実例、レベルごとの進み方、広告の扱いをまとめています。",
+    links: [
+      { label: "レベル10到達の攻略を読む →", href: "double-number-merging-guide.html" }
+    ]
+  },
+  "Idle Food Bar": {
+    title: "Idle Food Bar ポイ活攻略",
+    description: "ワラウ160pt（iOS・Android・期限7日）のマップ3アンロック案件の条件を整理し、3日〜5、6日位の実例、ステージの進め方、広告の扱いをまとめています。",
+    links: [
+      { label: "マップ3アンロックの攻略を読む →", href: "idle-food-bar-guide.html" }
+    ]
+  },
+  "サバイバルアイランド――放置型ストラテジーゲーム": {
+    title: "サバイバルアイランド――放置型ストラテジーゲーム ポイ活攻略",
+    description: "ワラウ360pt（Android・期限20日）の凍てつく島の船LV.6到達案件の条件を整理し、4〜5日〜10日位の実例、島ごとの進め方、撤退ラインをまとめています。",
+    links: [
+      { label: "船LV.6到達の攻略を読む →", href: "survivor-island-guide.html" }
+    ]
   }
 });

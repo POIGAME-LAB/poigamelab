@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "productionDate": "2026-12-19",
+  "timezone": "Asia/Tokyo",
+  "inputs": {
+    "checkedDateJst": "2026-12-19",
+    "mainCommit": "054a9c6",
+    "candidatesFile": "research/daily-guides/2026-12-19/candidates.json",
+    "triageFile": null,
+    "note": "Routine（定期実行）で、Muse（口コミ集計担当のAI）の2026-12-19の集計（Google Drive「口コミ集計_2026-12-19」）から手動方式で記事化した。triage.jsonは作っていない。"
+  },
+  "dedupe": {
+    "openPullRequestsChecked": [
+      "#401",
+      "#400",
+      "#398",
+      "#396",
+      "#394",
+      "#393",
+      "#389",
+      "#388"
+    ],
+    "remoteBranchGuidePagesScanned": true,
+    "notionControlRoomChecked": false,
+    "overlapNote": "集計の5ゲームは、guide_catalog.json・games.csv・origin全ブランチ・open PRのどれにも既存記事がない。サバイバルアイランドとHappy Chef Maniaは過去の候補メモ（2026-11-24・2026-11-05）に保留の記録があるが、記事はない。"
+  },
+  "targetMax": 5,
+  "completedCount": 4,
+  "publicationAuthorized": false,
+  "decisions": [
+    {
+      "game": "Double Number Merging",
+      "decision": "completed",
+      "slug": "double-number-merging",
+      "reason": "ワラウiOS192382（レベル10到達・530pt・14日以内）を当日取得で確認。口コミ欄13件を最後のページまで自分で読み、直近1年以内で結果を書いた独立3人（まろん・くれは・ゆゆ）と、X投稿3人（しゅふちゃん・モピたび・ranran。投稿URLを開いて本文を確認、投稿日はURLの投稿IDから計算）を採用。Museの表のワラウ投稿者名・日付は原文と食い違っていたため、自分で読んだ原文を使った。のんさん（Xの2025年4月）はレベル8の旧条件のため使っていない。アメフリ案件は金額を読み取れず根拠にしていない。ストアのページはこの環境から開けず、開発元・アプリIDは記載していない。",
+      "playerSearch": {
+        "queries": [
+          "ワラウ口コミ欄（案件192382、新着順）",
+          "X投稿URL4件を直接取得して確認（Museの集計）"
+        ],
+        "recordsFound": 6,
+        "independentPlayers": 6
+      }
+    },
+    {
+      "game": "Alice's Mergeland",
+      "decision": "completed",
+      "slug": "alices-mergeland",
+      "reason": "ワラウiOS208490・Android208496、アメフリAndroid141943・iOS140892を当日取得で確認（StepUp・30日以内、ルーキーの島購入のみ課金Step）。ワラウの口コミ欄11件を最後のページまで読み、2026年11〜12月に結果を書いた独立7人を採用（感想のみ4人は除外）。X投稿の2023〜2024年の記録は、案件の構成が現在のStepUpと同じと確認できないため人数に数えず、参考として本文で触れた。ストアのページはこの環境から開けず、開発元・アプリIDは記載していない。",
+      "playerSearch": {
+        "queries": [
+          "ワラウ口コミ欄（案件208490、新着順）",
+          "X投稿URL8件を直接取得して確認（Museの集計）"
+        ],
+        "recordsFound": 7,
+        "independentPlayers": 7
+      }
+    },
+    {
+      "game": "サバイバルアイランド――放置型ストラテジーゲーム",
+      "decision": "completed",
+      "slug": "survivor-island",
+      "reason": "ワラウAndroid200255（凍てつく島の船LV.6到達・360pt・20日以内）を当日取得で確認。口コミ欄5件を自分で読み、2026年に結果を書いた独立3人を採用。船LV.9の案件ページ（176283・176284）は今回条件と金額を読み取れず、LV.9の口コミと2024年のX投稿は現在の条件と違うため人数に数えていない。Museの表にあった2024年の投稿者名・日付は原文と食い違っていた。ストアのページはこの環境から開けず、開発元・アプリIDは記載していない。",
+      "playerSearch": {
+        "queries": [
+          "ワラウ口コミ欄（案件200255、新着順）",
+          "ワラウ口コミ欄（案件176283、船LV.9・参考）",
+          "X投稿URL1件を直接取得して確認（Museの集計）"
+        ],
+        "recordsFound": 3,
+        "independentPlayers": 3
+      }
+    },
+    {
+      "game": "Idle Food Bar",
+      "decision": "completed",
+      "slug": "idle-food-bar",
+      "reason": "ワラウiOS180770・Android180771（マップ3アンロック・160pt・7日以内）を当日取得で確認。iOS版の口コミ欄32件を最後のページまで読み、2026年の独立2人（憂哉・レモンモ）と、条件が同じと本人が書いた2025年9月の記録（あみる、recordCondition付き）を採用。同文面の口コミ（ジン／となりのトロロ）は実例にしていない。X投稿は開始報告のるぅさんのみ採用。Android版の口コミ欄は個別に読んでいない。ストアのページはこの環境から開けず、開発元・アプリIDは記載していない。",
+      "playerSearch": {
+        "queries": [
+          "ワラウ口コミ欄（案件180770、新着順）",
+          "X投稿URL2件を直接取得して確認（Museの集計）"
+        ],
+        "recordsFound": 4,
+        "independentPlayers": 4
+      }
+    },
+    {
+      "game": "Happy Chef Mania: Cooking Game",
+      "decision": "held",
+      "reason": "ワラウの案件ページはMuseも特定できておらず、口コミは未読。実例はX投稿2人（かめこ・ぽこ）で、独立2人は満たすが実例3件に届かない。アメフリiOS142257・COINCOME案件のURLはあるが、金額を根拠にできる形で確認していない。ワラウの案件が見つかり口コミが読めれば再検討する。",
+      "playerSearch": {
+        "queries": [
+          "X投稿URL2件を直接取得して確認（Museの集計）"
+        ],
+        "recordsFound": 2,
+        "independentPlayers": 2
+      }
+    }
+  ],
+  "manualBatch": {
+    "operatorRequested": true,
+    "reason": "ササの指示（2026-12-15）で、Muse集計から毎日記事化。10ゲーム検索ルールの対象外"
+  }
+}
