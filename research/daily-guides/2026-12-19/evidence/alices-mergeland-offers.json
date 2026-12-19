@@ -1,0 +1,406 @@
+{
+  "schemaVersion": 2,
+  "slug": "alices-mergeland",
+  "site": "multi",
+  "sites": [
+    "amefuri",
+    "warau"
+  ],
+  "checkedAtJst": "2026-12-19T10:24:53+09:00",
+  "checks": [
+    {
+      "pointId": "208490",
+      "offerKey": "warau:208490",
+      "site": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208490",
+      "retrievedAt": "2026-12-19T01:24:42+00:00",
+      "httpStatus": 200,
+      "responseSha256": "3d45345731ef7fb257a4a3429c93a1a394eba5bf43876474fbdf4d9d9344c531",
+      "title": "Alice's Mergeland（StepUp）でポイントを貯める",
+      "live": true,
+      "deadlineIfInstalledToday": "2027年1月17日",
+      "condition": "新規アプリインストール後、インストール日から起算して30日以内にStepUpミッションの各達成条件をクリア",
+      "steps": [
+        {
+          "condition": "level8をクリアする",
+          "rewardPt": 30
+        },
+        {
+          "condition": "level15をクリアする",
+          "rewardPt": 120
+        },
+        {
+          "condition": "level21をクリアする",
+          "rewardPt": 620
+        },
+        {
+          "condition": "level30をクリアする",
+          "rewardPt": 1300
+        },
+        {
+          "condition": "ルーキーの島を購入(level4に到達後)",
+          "rewardPt": 180
+        }
+      ],
+      "totalPt": 2250,
+      "stepSum": 2250,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "os": "iOS",
+      "advertiser": "HiPlay Games",
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "ルーキーの島を購入(level4に到達後)",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動をしてください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "アプリ起動時に「Appにトラッキングしないように要求」をタップした",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証",
+        "［アプリを起動］⇒［ホーム画面］",
+        "［アプリを起動］⇒［ホーム画面］⇒歯車マークタップ⇒［設定画面］",
+        "［アプリを起動］⇒［ホーム画面］⇒歯車マークタップ⇒［設定画面］の［ID］"
+      ],
+      "reviewIndex": [
+        {
+          "name": "憂哉",
+          "attribute": "女性・30代",
+          "date": "2026-12-13",
+          "title": "レベルが上がりにくいため途中撤退です。"
+        },
+        {
+          "name": "ヴェシア",
+          "attribute": "女性・50代",
+          "date": "2026-12-10",
+          "title": "ゲーム自体は楽しい！条件達成は難しい"
+        },
+        {
+          "name": "さい",
+          "attribute": "女性・40代",
+          "date": "2026-11-30",
+          "title": "レベルアップに時間がかかりすぎる"
+        },
+        {
+          "name": "ながいも",
+          "attribute": "女性・20代",
+          "date": "2026-11-29",
+          "title": "時間はかかる"
+        },
+        {
+          "name": "ｓ",
+          "attribute": "女性・40代",
+          "date": "2026-11-28",
+          "title": "アリスの世界観が好きな人に！"
+        },
+        {
+          "name": "ｐｐｍ",
+          "attribute": "女性・50代",
+          "date": "2026-11-21",
+          "title": "絵がとてもキレイで音楽も良いけど、ゆった..."
+        },
+        {
+          "name": "ギンラン",
+          "attribute": "女性・30代",
+          "date": "2026-11-20",
+          "title": "よくあるマージゲームです。 ピースが小..."
+        },
+        {
+          "name": "まーと",
+          "attribute": "男性・40代",
+          "date": "2026-11-15",
+          "title": "めちゃくちゃ操作しづらいしポイントも低い..."
+        },
+        {
+          "name": "ていあら",
+          "attribute": "女性・40代",
+          "date": "2026-11-14",
+          "title": "コツコツ進める"
+        },
+        {
+          "name": "どろぼうたろう",
+          "attribute": "男性・10代",
+          "date": "2026-11-11",
+          "title": "全く進まない"
+        },
+        {
+          "name": "なな",
+          "attribute": "女性・40代",
+          "date": "2026-11-09",
+          "title": "絵が綺麗"
+        }
+      ]
+    },
+    {
+      "pointId": "208496",
+      "offerKey": "warau:208496",
+      "site": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208496",
+      "retrievedAt": "2026-12-19T01:24:46+00:00",
+      "httpStatus": 200,
+      "responseSha256": "fea0c6dcc7afcb068bcb78f862cc935dc8d225a0b66dd375478ef2bf2419c54f",
+      "title": "Alice's Mergeland（StepUp）でポイントを貯める",
+      "live": true,
+      "deadlineIfInstalledToday": "2027年1月17日",
+      "condition": "新規アプリインストール後、インストール日から起算して30日以内にStepUpミッションの各達成条件をクリア",
+      "steps": [
+        {
+          "condition": "level8をクリアする",
+          "rewardPt": 30
+        },
+        {
+          "condition": "level15をクリアする",
+          "rewardPt": 120
+        },
+        {
+          "condition": "level21をクリアする",
+          "rewardPt": 620
+        },
+        {
+          "condition": "level30をクリアする",
+          "rewardPt": 1300
+        },
+        {
+          "condition": "ルーキーの島を購入(level4に到達後)",
+          "rewardPt": 180
+        }
+      ],
+      "totalPt": 2250,
+      "stepSum": 2250,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "os": "Android",
+      "advertiser": "HiPlay Games",
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "ルーキーの島を購入(level4に到達後)",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動をしてください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証",
+        "［アプリを起動］⇒［ホーム画面］",
+        "［アプリを起動］⇒［ホーム画面］⇒歯車マークタップ⇒［設定画面］",
+        "［アプリを起動］⇒［ホーム画面］⇒歯車マークタップ⇒［設定画面］の［ID］",
+        "『〇〇を購入(〇〇に到達後)』の場合"
+      ],
+      "reviewIndex": [
+        {
+          "name": "憂哉",
+          "attribute": "女性・30代",
+          "date": "2026-12-13",
+          "title": "レベルが上がりにくいため途中撤退です。"
+        },
+        {
+          "name": "ヴェシア",
+          "attribute": "女性・50代",
+          "date": "2026-12-10",
+          "title": "ゲーム自体は楽しい！条件達成は難しい"
+        },
+        {
+          "name": "さい",
+          "attribute": "女性・40代",
+          "date": "2026-11-30",
+          "title": "レベルアップに時間がかかりすぎる"
+        },
+        {
+          "name": "ながいも",
+          "attribute": "女性・20代",
+          "date": "2026-11-29",
+          "title": "時間はかかる"
+        },
+        {
+          "name": "ｓ",
+          "attribute": "女性・40代",
+          "date": "2026-11-28",
+          "title": "アリスの世界観が好きな人に！"
+        },
+        {
+          "name": "ｐｐｍ",
+          "attribute": "女性・50代",
+          "date": "2026-11-21",
+          "title": "絵がとてもキレイで音楽も良いけど、ゆった..."
+        },
+        {
+          "name": "ギンラン",
+          "attribute": "女性・30代",
+          "date": "2026-11-20",
+          "title": "よくあるマージゲームです。 ピースが小..."
+        },
+        {
+          "name": "まーと",
+          "attribute": "男性・40代",
+          "date": "2026-11-15",
+          "title": "めちゃくちゃ操作しづらいしポイントも低い..."
+        },
+        {
+          "name": "ていあら",
+          "attribute": "女性・40代",
+          "date": "2026-11-14",
+          "title": "コツコツ進める"
+        },
+        {
+          "name": "どろぼうたろう",
+          "attribute": "男性・10代",
+          "date": "2026-11-11",
+          "title": "全く進まない"
+        },
+        {
+          "name": "なな",
+          "attribute": "女性・40代",
+          "date": "2026-11-09",
+          "title": "絵が綺麗"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "amefuri:141943",
+      "site": "amefuri",
+      "siteLabel": "アメフリ",
+      "offerId": "141943",
+      "url": "https://www.amefri.net/detail/id/141943",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "Alice's Mergeland（多段階）【Android】",
+      "gameName": "Alice's Mergeland",
+      "os": "Android",
+      "osSource": "page",
+      "kind": "stepup",
+      "pointUnit": "pt",
+      "yenPerPoint": 0.1,
+      "rateVerified": true,
+      "conditionText": "条件達成",
+      "deadlineDays": 30,
+      "deadlineBasis": "click",
+      "steps": [
+        {
+          "condition": "30日以内にlevel8を達成する",
+          "rewardPt": 310,
+          "rewardYen": 31,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にlevel15を達成する",
+          "rewardPt": 1290,
+          "rewardYen": 129,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にlevel21を達成する",
+          "rewardPt": 6470,
+          "rewardYen": 647,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にlevel30を達成する",
+          "rewardPt": 12950,
+          "rewardYen": 1295,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にルーキーの島を購入(level4に到達後)",
+          "rewardPt": 1610,
+          "rewardYen": 161,
+          "deadlineDays": 30
+        }
+      ],
+      "totalPt": 22630,
+      "totalYen": 2263,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": {
+        "regularYen": 1382,
+        "increasedYen": 2263,
+        "until": null,
+        "endDateStated": false
+      },
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-19T01:24:50+00:00",
+      "responseSha256": "e29412ff743986bf874f6f744e3a458f028b29e05fca68173539f2164e763270"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "amefuri:140892",
+      "site": "amefuri",
+      "siteLabel": "アメフリ",
+      "offerId": "140892",
+      "url": "https://www.amefri.net/detail/id/140892",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "Alice's Mergeland（多段階）【iOS】",
+      "gameName": "Alice's Mergeland",
+      "os": "iOS",
+      "osSource": "page",
+      "kind": "stepup",
+      "pointUnit": "pt",
+      "yenPerPoint": 0.1,
+      "rateVerified": true,
+      "conditionText": "条件達成",
+      "deadlineDays": 30,
+      "deadlineBasis": "click",
+      "steps": [
+        {
+          "condition": "30日以内にlevel8を達成する",
+          "rewardPt": 310,
+          "rewardYen": 31,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にlevel15を達成する",
+          "rewardPt": 1290,
+          "rewardYen": 129,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にlevel21を達成する",
+          "rewardPt": 6470,
+          "rewardYen": 647,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にlevel30を達成する",
+          "rewardPt": 12950,
+          "rewardYen": 1295,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にルーキーの島を購入(level4に到達後)",
+          "rewardPt": 1610,
+          "rewardYen": 161,
+          "deadlineDays": 30
+        }
+      ],
+      "totalPt": 22630,
+      "totalYen": 2263,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": {
+        "regularYen": 1382,
+        "increasedYen": 2263,
+        "until": null,
+        "endDateStated": false
+      },
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-19T01:24:53+00:00",
+      "responseSha256": "9bc73baec0b43f4f9eb80343a92adfdf19cd848b2726493ee6a8556295ef6085"
+    }
+  ]
+}
