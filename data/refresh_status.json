@@ -1,7 +1,7 @@
 {
   "phase": "DIRECT_COMPARISON_REFRESH_V1",
-  "startedAt": "2026-12-19T19:52:04+00:00",
-  "finishedAt": "2026-12-19T19:52:04+00:00",
+  "startedAt": "2026-12-20T20:09:06+00:00",
+  "finishedAt": "2026-12-20T20:09:06+00:00",
   "enabledGames": [
     "メメントモリ",
     "きのこ伝説",
@@ -74,12 +74,10 @@
     {
       "game": "メメントモリ",
       "returncode": 0,
-      "publishableCount": 2,
-      "collectionComplete": false,
-      "degradedReasons": [
-        "comparison_sources_below_minimum"
-      ],
-      "standardConfirmed": 1,
+      "publishableCount": 4,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 2,
       "standardTotal": 10
     },
     {
@@ -118,7 +116,7 @@
     {
       "game": "ホワイトアウト・サバイバル",
       "returncode": 0,
-      "publishableCount": 2,
+      "publishableCount": 0,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -152,7 +150,7 @@
       "publishableCount": 4,
       "collectionComplete": true,
       "degradedReasons": [],
-      "standardConfirmed": 2,
+      "standardConfirmed": 3,
       "standardTotal": 10
     },
     {
@@ -423,7 +421,7 @@
     {
       "game": "モーマンタイム",
       "returncode": 0,
-      "publishableCount": 2,
+      "publishableCount": 1,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -454,7 +452,7 @@
     {
       "game": "ザ・アンツ",
       "returncode": 0,
-      "publishableCount": 4,
+      "publishableCount": 2,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 3,
@@ -543,7 +541,7 @@
     {
       "game": "ロードモバイル",
       "returncode": 0,
-      "publishableCount": 1,
+      "publishableCount": 0,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -596,7 +594,7 @@
     {
       "game": "パズル＆コンクエスト",
       "returncode": 0,
-      "publishableCount": 2,
+      "publishableCount": 0,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -616,7 +614,7 @@
     {
       "game": "グルメ・ジャーニー",
       "returncode": 0,
-      "publishableCount": 2,
+      "publishableCount": 0,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -647,7 +645,7 @@
     {
       "game": "ザ・グランドマフィア",
       "returncode": 0,
-      "publishableCount": 5,
+      "publishableCount": 3,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 2,
@@ -656,7 +654,7 @@
     {
       "game": "Bingo Blitz",
       "returncode": 0,
-      "publishableCount": 2,
+      "publishableCount": 4,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 2,
@@ -714,7 +712,7 @@
     {
       "game": "The Tower - Idle Tower Defense",
       "returncode": 0,
-      "publishableCount": 2,
+      "publishableCount": 0,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
