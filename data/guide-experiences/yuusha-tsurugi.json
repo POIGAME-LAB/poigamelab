@@ -9,13 +9,13 @@
   "players": [
     {
       "id": "A",
-      "label": "プレイヤーA",
+      "label": "参考記録A",
       "status": "completed",
-      "summary": "剣を買って強化しリタイアを繰り返してクリア（日数の記載なし）",
+      "summary": "剣を買って強化しリタイアを繰り返してクリア（到達したステージ・日数の記載なし）",
       "milestones": [
         {
           "day": null,
-          "label": "ステージ8-3クリア（日数の記載なし。「すぐにクリアできました」）"
+          "label": "クリアと記載（到達したステージの記載なし。「すぐにクリアできました」）"
         }
       ],
       "sources": [
@@ -33,9 +33,8 @@
       "paidYen": null,
       "totalPlayMinutes": null,
       "dailyPlayMinutes": null,
-      "note": "広告は途中に入らなかったと記載。剣の購入コストを抑えられ、オフラインでも遊べたと記載。評価5点。",
-      "recordCondition": "ステージ8-3クリア",
-      "conditionUnchanged": true
+      "note": "投稿は1年より前で、本人が達成した条件（到達ステージ）の記載がなく、現在の案件条件と同じと確認できないため、件数には数えない参考記録。広告は途中に入らなかった、剣の購入コストを抑えられた、オフラインでも遊べたと記載。評価5点。",
+      "dateEligibility": "reference_only_no_record_condition"
     },
     {
       "id": "B",
