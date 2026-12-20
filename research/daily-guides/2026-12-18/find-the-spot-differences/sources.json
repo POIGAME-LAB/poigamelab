@@ -19,7 +19,7 @@
     },
     {
       "id": "M2",
-      "title": "ワラウ案件198109（レベル700クリア・口コミ一覧）",
+      "title": "ワラウ Android案件198109（レベル700クリア・口コミ一覧）",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198109",
       "type": "point_site",
       "checkedAt": "2026-12-18",
@@ -118,6 +118,34 @@
         "30日以内にレベル700クリア、ワラウで370円、プレイ期間8日、ヒントは1個900コイン、1ステージ5回までタップミスOK"
       ],
       "retrieval": "direct_http_200"
+    },
+    {
+      "id": "M10",
+      "title": "App Store 間違い探し - 見つけてスポット（Guru Smart Holding Limited）",
+      "url": "https://apps.apple.com/jp/app/id6504279468",
+      "type": "official",
+      "checkedAt": "2026-12-18",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名 間違い探し - 見つけてスポット、デベロッパ・販売元 Guru Smart Holding Limited、アプリID 6504279468、無料・アプリ内購入あり、バージョン2.28.0（12月10日）",
+        "説明：ほぼ同じ2枚の画像の違いを探す、2,000枚以上の画像、無限のヒント、拡大"
+      ],
+      "retrievedAt": "2026-12-20T17:00:00+00:00",
+      "retrievalNote": "日本時間では2026-12-21未明に確認（記事の作成日は2026-12-18）"
+    },
+    {
+      "id": "M11",
+      "title": "Google Play 間違い探し - 見つけてスポット（Guru Puzzle Game）",
+      "url": "https://play.google.com/store/apps/details?id=find.difference.spot.differences.hidden.puzzle.games.free&hl=ja",
+      "type": "official",
+      "checkedAt": "2026-12-18",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名 間違い探し - 見つけてスポット、提供元 Guru Puzzle Game、パッケージ find.difference.spot.differences.hidden.puzzle.games.free、広告あり、最終更新2026/12/08",
+        "説明文はApp Storeと同じ文、プライバシーポリシーの案内先も同じ"
+      ],
+      "retrievedAt": "2026-12-20T17:00:00+00:00",
+      "retrievalNote": "日本時間では2026-12-21未明に確認（記事の作成日は2026-12-18）"
     }
   ]
 }

@@ -58,6 +58,34 @@
         "数学ソリティアを始めたが強制広告が入るのでやめた、レベル3で終わり"
       ],
       "retrieval": "direct_http_200"
+    },
+    {
+      "id": "M5",
+      "title": "App Store 数学ソリティア（UNICO STUDIO）",
+      "url": "https://apps.apple.com/jp/app/id6760752188",
+      "type": "official",
+      "checkedAt": "2026-12-18",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名 数学ソリティア、デベロッパ UNICO STUDIO、販売元 UNICO STUDIO LLC、アプリID 6760752188、無料・アプリ内購入あり、バージョン1.1.14（11月30日）",
+        "説明：方程式や数字のカードを答えのグループに分類するソリティア"
+      ],
+      "retrievedAt": "2026-12-20T17:00:00+00:00",
+      "retrievalNote": "日本時間では2026-12-21未明に確認（記事の作成日は2026-12-18）"
+    },
+    {
+      "id": "M6",
+      "title": "Google Play Math Solitaire（Unico Studio）",
+      "url": "https://play.google.com/store/apps/details?id=com.unicostudio.mathsolitaire",
+      "type": "official",
+      "checkedAt": "2026-12-18",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名 Math Solitaire、提供元 Unico Studio、パッケージ com.unicostudio.mathsolitaire、広告あり・ゲーム内購入あり、最終更新2026/12/11",
+        "説明：計算の答えが同じカードを集める、手数の上限、マグネットやジョーカーなどのブースター"
+      ],
+      "retrievedAt": "2026-12-20T17:00:00+00:00",
+      "retrievalNote": "日本時間では2026-12-21未明に確認（記事の作成日は2026-12-18）"
     }
   ]
 }

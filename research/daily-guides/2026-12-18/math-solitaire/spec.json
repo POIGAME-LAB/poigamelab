@@ -130,7 +130,11 @@
         },
         {
           "t": "p",
-          "x": "アメフリの案件ページには開発元が書かれていません。ワラウの案件ページは広告主を「UNICO STUDIO LLC」と表示しています。アメフリの案件が同じアプリとは断定できませんが、Stepのレベルはワラウと同じ並びです。モッピーとCOINCOMEの案件は、今回は確認できていません。掲載がない、または終了したとは言えず、「未確認」です。[M1][M3]"
+          "x": "対象のアプリは、App Storeの「数学ソリティア」（デベロッパ UNICO STUDIO、販売元 UNICO STUDIO LLC、アプリID 6760752188、無料・アプリ内購入あり）と、Google Playの「Math Solitaire」（提供元 Unico Studio、パッケージ名 com.unicostudio.mathsolitaire、広告あり）です。ワラウの案件ページは広告主を「UNICO STUDIO LLC」と表示していて、App Storeの販売元と同じ名前です。[M1][M5][M6]"
+        },
+        {
+          "t": "p",
+          "x": "アメフリの案件ページには開発元が書かれていません。アメフリの案件が同じアプリとは断定できませんが、Stepのレベルはワラウと同じ並びです。モッピーとCOINCOMEの案件は、今回は確認できていません。掲載がない、または終了したとは言えず、「未確認」です。[M1][M3]"
         }
       ]
     },
@@ -328,6 +332,16 @@
       "id": "M4",
       "label": "M4：X・ranranさんの投稿（2026年11月9日）",
       "url": "https://x.com/ranran_poipoi/status/2119758215231782987"
+    },
+    {
+      "id": "M5",
+      "label": "M5：App Store 数学ソリティア（UNICO STUDIO）",
+      "url": "https://apps.apple.com/jp/app/id6760752188"
+    },
+    {
+      "id": "M6",
+      "label": "M6：Google Play Math Solitaire（Unico Studio）",
+      "url": "https://play.google.com/store/apps/details?id=com.unicostudio.mathsolitaire"
     }
   ],
   "sourceNote": "2026年12月18日（日本時間）に案件ページ、ワラウの口コミ一覧、Xの投稿ページを直接取得して確認しました。口コミと投稿は投稿者の自己申告で、削除・変更される可能性があります。当サイトは実際にプレイして確かめたものではありません。",

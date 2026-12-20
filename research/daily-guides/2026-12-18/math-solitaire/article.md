@@ -35,7 +35,9 @@
 
 [編集部計算] レベル100まで進んだ場合の表示額は、ワラウが80pt（3＋18＋59、80円）、アメフリが2,090pt（270＋380＋1,440、209円）です。口コミで止まった人が多いレベル帯では、サイトによって受け取れる額がかなり違います。[M1][M3]
 
-アメフリの案件ページには開発元が書かれていません。ワラウの案件ページは広告主を「UNICO STUDIO LLC」と表示しています。アメフリの案件が同じアプリとは断定できませんが、Stepのレベルはワラウと同じ並びです。モッピーとCOINCOMEの案件は、今回は確認できていません。掲載がない、または終了したとは言えず、「未確認」です。[M1][M3]
+対象のアプリは、App Storeの「数学ソリティア」（デベロッパ UNICO STUDIO、販売元 UNICO STUDIO LLC、アプリID 6760752188、無料・アプリ内購入あり）と、Google Playの「Math Solitaire」（提供元 Unico Studio、パッケージ名 com.unicostudio.mathsolitaire、広告あり）です。ワラウの案件ページは広告主を「UNICO STUDIO LLC」と表示していて、App Storeの販売元と同じ名前です。[M1][M5][M6]
+
+アメフリの案件ページには開発元が書かれていません。アメフリの案件が同じアプリとは断定できませんが、Stepのレベルはワラウと同じ並びです。モッピーとCOINCOMEの案件は、今回は確認できていません。掲載がない、または終了したとは言えず、「未確認」です。[M1][M3]
 
 <a id="pace"></a>
 ## 実際の到達ペース
@@ -121,5 +123,7 @@ X（旧Twitter）の投稿では、ranranさん（2026年11月9日）が、数�
 - [M2：ワラウ Android案件202915（StepUp）](https://www.warau.jp/contents/point/pointEntrance.php?point_id=202915)
 - [M3：アメフリ iOS案件137923（多段階）](https://www.amefri.net/detail/id/137923)
 - [M4：X・ranranさんの投稿（2026年11月9日）](https://x.com/ranran_poipoi/status/2119758215231782987)
+- [M5：App Store 数学ソリティア（UNICO STUDIO）](https://apps.apple.com/jp/app/id6760752188)
+- [M6：Google Play Math Solitaire（Unico Studio）](https://play.google.com/store/apps/details?id=com.unicostudio.mathsolitaire)
 
 2026年12月18日（日本時間）に案件ページ、ワラウの口コミ一覧、Xの投稿ページを直接取得して確認しました。口コミと投稿は投稿者の自己申告で、削除・変更される可能性があります。当サイトは実際にプレイして確かめたものではありません。
