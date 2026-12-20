@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "game": "The Tower - Idle Tower Defense",
+  "aliases": [
+    "The Tower",
+    "The Tower（StepUp）",
+    "The Tower - Idle Tower Defense",
+    "ザ・タワー"
+  ],
+  "slug": "the-tower",
+  "title": "The Tower ポイ活攻略｜Tier7 Wave100までの実例とStepUp全9Stepの進め方",
+  "seoTitle": "The Tower ポイ活攻略｜Tier7 Wave100までの実例とStepUp全9Stepの進め方",
+  "metaDescription": "The Towerのワラウ（iOS）StepUp案件を攻略。全9Stepと表示合計3,300pt、期限30日、Tier4・Tier7のWave100まで進んだ実例と撤退例、育成の型、課金Stepの損得を紹介。",
+  "os": [
+    "iOS"
+  ],
+  "researchDate": "2026-12-13",
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "the-tower-guide.html",
+  "canonical": "https://poigamelab.com/the-tower-guide.html",
+  "identity": {
+    "developer": "Tech Tree Games LLC",
+    "appStoreId": "1575590830",
+    "androidPackage": null,
+    "advertiserOnOfferPage": "Tech Tree Games LLC"
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "offerKey": "warau:210116",
+      "pointId": "210116",
+      "kind": "stepup",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210116",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 3300,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "Tier1 のWave 61に到達",
+          "rewardPt": 30,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "初回課金完了",
+          "rewardPt": 800,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "Tier2 のWave 71に到達",
+          "rewardPt": 100,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "Tier2 のWave 100に到達",
+          "rewardPt": 140,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "Tier3 のWave 31に到達",
+          "rewardPt": 150,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "Tier3 のWave 71に到達",
+          "rewardPt": 160,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "Tier3 のWave 100に到達",
+          "rewardPt": 270,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "Tier4 のWave 100に到達",
+          "rewardPt": 750,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "Tier7 のWave 100に到達",
+          "rewardPt": 900,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 2500,
+      "verifiedAt": "2026-12-13T03:16:45+00:00",
+      "sumIsNotPredictedEarnings": true
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "対象はワラウiOS案件210116のみ。同日のワラウAndroid案件210122（2,850pt）はこの記事の対象外",
+    "アメフリ141419は当日取得で条件・期限を解析できず（parse_failed）、根拠にしていない",
+    "Google Playの掲載ページは本文を確認できず、Android側の開発元・パッケージは未確認",
+    "課金Stepの対象商品・金額は案件ページに記載がない",
+    "口コミ・ブログの記録は投稿時期やポイントサイトの案件条件で書かれており、当時の報酬額は今回と異なる可能性がある"
+  ]
+}

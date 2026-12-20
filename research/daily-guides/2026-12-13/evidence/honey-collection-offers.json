@@ -1,0 +1,527 @@
+{
+  "schemaVersion": 2,
+  "slug": "honey-collection",
+  "site": "multi",
+  "sites": [
+    "amefuri",
+    "warau"
+  ],
+  "checkedAtJst": "2026-12-13T12:20:09+09:00",
+  "checks": [
+    {
+      "schemaVersion": 2,
+      "offerKey": "warau:169673",
+      "site": "warau",
+      "siteLabel": "ワラウ",
+      "offerId": "169673",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=169673&pl=pc_categoryService",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "ハチミツコレクション（お花畑のリセット数31回(周回数31)到達）でポイントを貯める",
+      "gameName": "ハチミツコレクション（お花畑のリセット数31回(周回数31)到達）",
+      "os": "Android",
+      "osSource": "page",
+      "kind": "single",
+      "pointUnit": "pt",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "お花畑のリセット数31回(周回数31)到達",
+      "deadlineDays": 30,
+      "deadlineBasis": "install",
+      "steps": [
+        {
+          "condition": "お花畑のリセット数31回(周回数31)到達",
+          "rewardPt": 290,
+          "rewardYen": 290
+        }
+      ],
+      "totalPt": 290,
+      "totalYen": 290,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "advertiser": null,
+      "reviewIndex": [
+        {
+          "name": "さいた",
+          "attribute": "女性・50代",
+          "date": "2026-02-13",
+          "title": "スマホが"
+        },
+        {
+          "name": "みこと",
+          "attribute": "女性・30代",
+          "date": "2026-06-14",
+          "title": "辛いのは最初だけ"
+        },
+        {
+          "name": "くぅ",
+          "attribute": "女性・30代",
+          "date": "2026-02-01",
+          "title": "簡単"
+        },
+        {
+          "name": "にくうどん",
+          "attribute": "男性・40代",
+          "date": "2025-09-18",
+          "title": "雑にプレイしてOK"
+        },
+        {
+          "name": "さち",
+          "attribute": "女性・40代",
+          "date": "2025-09-04",
+          "title": "ポイントアップ中に挑戦"
+        },
+        {
+          "name": "あつを",
+          "attribute": "女性・30代",
+          "date": "2025-01-16",
+          "title": "よくある31周回シリーズです。1〜5周目..."
+        },
+        {
+          "name": "せいま",
+          "attribute": "女性・60代",
+          "date": "2024-12-19",
+          "title": "シリーズ中で一番扱いやすい仕上げを感じま..."
+        },
+        {
+          "name": "ゆずはは",
+          "attribute": "女性・50代",
+          "date": "2024-11-28",
+          "title": "最初はすごく時間がかかって、こういうゲー..."
+        },
+        {
+          "name": "なち",
+          "attribute": "女性・30代",
+          "date": "2024-11-28",
+          "title": "プレイしてない日を除けば2週間程でクリア..."
+        },
+        {
+          "name": "ポン太",
+          "attribute": "男性・50代",
+          "date": "2024-11-27",
+          "title": "思ったより時間がかかり20日でクリアでし..."
+        },
+        {
+          "name": "麻衣子",
+          "attribute": "女性・30代",
+          "date": "2024-11-26",
+          "title": "一周するのもだんだん速くなるので、飽きず..."
+        },
+        {
+          "name": "Ｍ．",
+          "attribute": "女性・40代",
+          "date": "2024-11-25",
+          "title": "warauポイントが380ptにポイント..."
+        },
+        {
+          "name": "ゆゆゆ",
+          "attribute": "女性・10代",
+          "date": "2024-11-08",
+          "title": "週を 周回を重ねるごとに楽になります。..."
+        },
+        {
+          "name": "すさのおすさ",
+          "attribute": "男性・40代",
+          "date": "2024-10-01",
+          "title": "他の同じようなのと比べてちょっと時間がか..."
+        },
+        {
+          "name": "研人",
+          "attribute": "男性・30代",
+          "date": "2024-09-30",
+          "title": "五週くらいから楽になります。あとはひたす..."
+        },
+        {
+          "name": "かな",
+          "attribute": "女性・20代",
+          "date": "2024-09-23",
+          "title": "基本的にタップして、レベル上げを繰り返し..."
+        },
+        {
+          "name": "らぐーん",
+          "attribute": "男性・30代",
+          "date": "2024-09-21",
+          "title": "動画を見てボーナスコイン集めてちょこちょ..."
+        },
+        {
+          "name": "しゃん",
+          "attribute": "女性・20代",
+          "date": "2024-09-04",
+          "title": "初めての周回ゲームでした！とにかくタップ..."
+        },
+        {
+          "name": "まさ",
+          "attribute": "男性・50代",
+          "date": "2024-08-30",
+          "title": "同じ様なゲームが多々ありますが、全く同じ..."
+        },
+        {
+          "name": "憂哉",
+          "attribute": "女性・30代",
+          "date": "2024-08-19",
+          "title": "4日でクリアする事が出来ました。 お馴..."
+        },
+        {
+          "name": "みこと",
+          "attribute": "女性・30代",
+          "date": "2026-06-14",
+          "title": "辛いのは最初だけ"
+        },
+        {
+          "name": "さいた",
+          "attribute": "女性・50代",
+          "date": "2026-02-13",
+          "title": "スマホが"
+        },
+        {
+          "name": "くぅ",
+          "attribute": "女性・30代",
+          "date": "2026-02-01",
+          "title": "簡単"
+        },
+        {
+          "name": "にくうどん",
+          "attribute": "男性・40代",
+          "date": "2025-09-18",
+          "title": "雑にプレイしてOK"
+        },
+        {
+          "name": "さち",
+          "attribute": "女性・40代",
+          "date": "2025-09-04",
+          "title": "ポイントアップ中に挑戦"
+        },
+        {
+          "name": "あつを",
+          "attribute": "女性・30代",
+          "date": "2025-01-16",
+          "title": "よくある31周回シリーズです。1〜5周目..."
+        },
+        {
+          "name": "せいま",
+          "attribute": "女性・60代",
+          "date": "2024-12-19",
+          "title": "シリーズ中で一番扱いやすい仕上げを感じま..."
+        },
+        {
+          "name": "ゆずはは",
+          "attribute": "女性・50代",
+          "date": "2024-11-28",
+          "title": "最初はすごく時間がかかって、こういうゲー..."
+        },
+        {
+          "name": "なち",
+          "attribute": "女性・30代",
+          "date": "2024-11-28",
+          "title": "プレイしてない日を除けば2週間程でクリア..."
+        },
+        {
+          "name": "ポン太",
+          "attribute": "男性・50代",
+          "date": "2024-11-27",
+          "title": "思ったより時間がかかり20日でクリアでし..."
+        }
+      ],
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動をしてください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証"
+      ],
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-13T03:20:05+00:00",
+      "responseSha256": "d2a17a14be95deb34b7263aba45ac42cda8fdea7af343307c8146d93b3da5def"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "warau:169672",
+      "site": "warau",
+      "siteLabel": "ワラウ",
+      "offerId": "169672",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=169672&pl=pc_categoryService",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "ハチミツコレクション（お花畑のリセット数31回(周回数31)到達）でポイントを貯める",
+      "gameName": "ハチミツコレクション（お花畑のリセット数31回(周回数31)到達）",
+      "os": "iOS",
+      "osSource": "page",
+      "kind": "single",
+      "pointUnit": "pt",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "お花畑のリセット数31回(周回数31)到達",
+      "deadlineDays": 30,
+      "deadlineBasis": "install",
+      "steps": [
+        {
+          "condition": "お花畑のリセット数31回(周回数31)到達",
+          "rewardPt": 290,
+          "rewardYen": 290
+        }
+      ],
+      "totalPt": 290,
+      "totalYen": 290,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "advertiser": null,
+      "reviewIndex": [
+        {
+          "name": "さいた",
+          "attribute": "女性・50代",
+          "date": "2026-02-13",
+          "title": "スマホが"
+        },
+        {
+          "name": "みこと",
+          "attribute": "女性・30代",
+          "date": "2026-06-14",
+          "title": "辛いのは最初だけ"
+        },
+        {
+          "name": "くぅ",
+          "attribute": "女性・30代",
+          "date": "2026-02-01",
+          "title": "簡単"
+        },
+        {
+          "name": "にくうどん",
+          "attribute": "男性・40代",
+          "date": "2025-09-18",
+          "title": "雑にプレイしてOK"
+        },
+        {
+          "name": "さち",
+          "attribute": "女性・40代",
+          "date": "2025-09-04",
+          "title": "ポイントアップ中に挑戦"
+        },
+        {
+          "name": "あつを",
+          "attribute": "女性・30代",
+          "date": "2025-01-16",
+          "title": "よくある31周回シリーズです。1〜5周目..."
+        },
+        {
+          "name": "せいま",
+          "attribute": "女性・60代",
+          "date": "2024-12-19",
+          "title": "シリーズ中で一番扱いやすい仕上げを感じま..."
+        },
+        {
+          "name": "ゆずはは",
+          "attribute": "女性・50代",
+          "date": "2024-11-28",
+          "title": "最初はすごく時間がかかって、こういうゲー..."
+        },
+        {
+          "name": "なち",
+          "attribute": "女性・30代",
+          "date": "2024-11-28",
+          "title": "プレイしてない日を除けば2週間程でクリア..."
+        },
+        {
+          "name": "ポン太",
+          "attribute": "男性・50代",
+          "date": "2024-11-27",
+          "title": "思ったより時間がかかり20日でクリアでし..."
+        },
+        {
+          "name": "麻衣子",
+          "attribute": "女性・30代",
+          "date": "2024-11-26",
+          "title": "一周するのもだんだん速くなるので、飽きず..."
+        },
+        {
+          "name": "Ｍ．",
+          "attribute": "女性・40代",
+          "date": "2024-11-25",
+          "title": "warauポイントが380ptにポイント..."
+        },
+        {
+          "name": "ゆゆゆ",
+          "attribute": "女性・10代",
+          "date": "2024-11-08",
+          "title": "週を 周回を重ねるごとに楽になります。..."
+        },
+        {
+          "name": "すさのおすさ",
+          "attribute": "男性・40代",
+          "date": "2024-10-01",
+          "title": "他の同じようなのと比べてちょっと時間がか..."
+        },
+        {
+          "name": "研人",
+          "attribute": "男性・30代",
+          "date": "2024-09-30",
+          "title": "五週くらいから楽になります。あとはひたす..."
+        },
+        {
+          "name": "かな",
+          "attribute": "女性・20代",
+          "date": "2024-09-23",
+          "title": "基本的にタップして、レベル上げを繰り返し..."
+        },
+        {
+          "name": "らぐーん",
+          "attribute": "男性・30代",
+          "date": "2024-09-21",
+          "title": "動画を見てボーナスコイン集めてちょこちょ..."
+        },
+        {
+          "name": "しゃん",
+          "attribute": "女性・20代",
+          "date": "2024-09-04",
+          "title": "初めての周回ゲームでした！とにかくタップ..."
+        },
+        {
+          "name": "まさ",
+          "attribute": "男性・50代",
+          "date": "2024-08-30",
+          "title": "同じ様なゲームが多々ありますが、全く同じ..."
+        },
+        {
+          "name": "憂哉",
+          "attribute": "女性・30代",
+          "date": "2024-08-19",
+          "title": "4日でクリアする事が出来ました。 お馴..."
+        },
+        {
+          "name": "みこと",
+          "attribute": "女性・30代",
+          "date": "2026-06-14",
+          "title": "辛いのは最初だけ"
+        },
+        {
+          "name": "さいた",
+          "attribute": "女性・50代",
+          "date": "2026-02-13",
+          "title": "スマホが"
+        },
+        {
+          "name": "くぅ",
+          "attribute": "女性・30代",
+          "date": "2026-02-01",
+          "title": "簡単"
+        },
+        {
+          "name": "にくうどん",
+          "attribute": "男性・40代",
+          "date": "2025-09-18",
+          "title": "雑にプレイしてOK"
+        },
+        {
+          "name": "さち",
+          "attribute": "女性・40代",
+          "date": "2025-09-04",
+          "title": "ポイントアップ中に挑戦"
+        },
+        {
+          "name": "あつを",
+          "attribute": "女性・30代",
+          "date": "2025-01-16",
+          "title": "よくある31周回シリーズです。1〜5周目..."
+        },
+        {
+          "name": "せいま",
+          "attribute": "女性・60代",
+          "date": "2024-12-19",
+          "title": "シリーズ中で一番扱いやすい仕上げを感じま..."
+        },
+        {
+          "name": "ゆずはは",
+          "attribute": "女性・50代",
+          "date": "2024-11-28",
+          "title": "最初はすごく時間がかかって、こういうゲー..."
+        },
+        {
+          "name": "なち",
+          "attribute": "女性・30代",
+          "date": "2024-11-28",
+          "title": "プレイしてない日を除けば2週間程でクリア..."
+        },
+        {
+          "name": "ポン太",
+          "attribute": "男性・50代",
+          "date": "2024-11-27",
+          "title": "思ったより時間がかかり20日でクリアでし..."
+        }
+      ],
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動をしてください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "アプリ起動時に「Appにトラッキングしないように要求」をタップした",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証"
+      ],
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-13T03:20:07+00:00",
+      "responseSha256": "53f965bdf70661e19164f6c08639dc5f756bd6e2fc3e48f124e0c4a54b29f4e8"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "amefuri:121259",
+      "site": "amefuri",
+      "siteLabel": "アメフリ",
+      "offerId": "121259",
+      "url": "https://www.amefri.net/detail/id/121259",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "ハチミツコレクション（お花畑のリセット数31回(周回数31)到達）（iOS）",
+      "gameName": "ハチミツコレクション（お花畑のリセット数31回(周回数31)到達）",
+      "os": "iOS",
+      "osSource": "page",
+      "kind": "single",
+      "pointUnit": "pt",
+      "yenPerPoint": 0.1,
+      "rateVerified": true,
+      "conditionText": "お花畑のリセット数31回(周回数31)到達",
+      "deadlineDays": 30,
+      "deadlineBasis": "click",
+      "steps": [
+        {
+          "condition": "お花畑のリセット数31回(周回数31)到達",
+          "rewardPt": 2870,
+          "rewardYen": 287,
+          "deadlineDays": 30
+        }
+      ],
+      "totalPt": 2870,
+      "totalYen": 287,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": {
+        "regularYen": 175,
+        "increasedYen": 287,
+        "until": null,
+        "endDateStated": false
+      },
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-13T03:20:09+00:00",
+      "responseSha256": "406db669e2021d7b69f73e37dda4cb7ceef22fdd04d7679cbb6c44b0a4ba7f9d"
+    }
+  ]
+}

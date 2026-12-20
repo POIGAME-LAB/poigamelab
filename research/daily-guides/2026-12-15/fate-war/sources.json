@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-15",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "ワラウ iOS案件208338（StepUp8Step・口コミ一覧）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208338",
+      "type": "point_site",
+      "checkedAt": "2026-12-15",
+      "bodyConfirmed": true,
+      "claims": [
+        "全8Step・表示合計9,430pt、課金Step2件",
+        "インストール日から30日以内",
+        "口コミ一覧（実例の根拠）"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-15T14:56:11+00:00",
+      "responseSha256": "627acfd172995a69beb83e82e5b74049e86de84f7bb8276612ac27457c834430"
+    },
+    {
+      "id": "M2",
+      "title": "ワラウ Android案件208340（StepUp8Step）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208340",
+      "type": "point_site",
+      "checkedAt": "2026-12-15",
+      "bodyConfirmed": true,
+      "claims": [
+        "全8Step・表示合計9,430pt（M1と同じ内容）",
+        "インストール日から30日以内",
+        "口コミ一覧（M1と同じ内容）"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-15T14:56:05+00:00",
+      "responseSha256": "ed7ac23c51ef526a96cc84be18d9268ba7acceb184d1c38268e63e03f0ab213d"
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "schemaVersion": 1,
+  "slug": "the-tower",
+  "site": "warau",
+  "sites": [
+    "warau"
+  ],
+  "checkedAtJst": "2026-12-13T12:16:54+09:00",
+  "checks": [
+    {
+      "pointId": "210116",
+      "offerKey": "warau:210116",
+      "site": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210116",
+      "retrievedAt": "2026-12-13T03:16:45+00:00",
+      "httpStatus": 200,
+      "responseSha256": "0f0eeff14307c0535e2ef019d1558f53cd5e51100d6d0c8234c39e6109bb8efa",
+      "title": "The Tower（StepUp）でポイントを貯める",
+      "live": true,
+      "deadlineIfInstalledToday": "2027年1月11日",
+      "condition": "新規アプリインストール後、インストール日から起算して30日以内にStepUpミッションの各達成条件をクリア",
+      "steps": [
+        {
+          "condition": "Tier1 のWave 61に到達",
+          "rewardPt": 30
+        },
+        {
+          "condition": "初回課金完了",
+          "rewardPt": 800
+        },
+        {
+          "condition": "Tier2 のWave 71に到達",
+          "rewardPt": 100
+        },
+        {
+          "condition": "Tier2 のWave 100に到達",
+          "rewardPt": 140
+        },
+        {
+          "condition": "Tier3 のWave 31に到達",
+          "rewardPt": 150
+        },
+        {
+          "condition": "Tier3 のWave 71に到達",
+          "rewardPt": 160
+        },
+        {
+          "condition": "Tier3 のWave 100に到達",
+          "rewardPt": 270
+        },
+        {
+          "condition": "Tier4 のWave 100に到達",
+          "rewardPt": 750
+        },
+        {
+          "condition": "Tier7 のWave 100に到達",
+          "rewardPt": 900
+        }
+      ],
+      "totalPt": 3300,
+      "stepSum": 3300,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "os": "iOS",
+      "advertiser": "Tech Tree Games LLC",
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "初回課金完了",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動してください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "アプリ起動時に「Appにトラッキングしないように要求」をタップした",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証",
+        "「adjust Insights」を起動→表示された「IDFA」を記載",
+        "step『初回課金完了』の場合",
+        "キャプチャ：App Storeの購入履歴画面"
+      ],
+      "reviewIndex": [
+        {
+          "name": "しる",
+          "attribute": "男性・30代",
+          "date": "2026-12-06",
+          "title": "張り付ける人には向いてる"
+        },
+        {
+          "name": "ととやん",
+          "attribute": "男性・40代",
+          "date": "2026-11-28",
+          "title": "面白い"
+        },
+        {
+          "name": "京子",
+          "attribute": "女性・40代",
+          "date": "2026-11-28",
+          "title": "面白かったちょっとずつ鍛えて次はもう少し..."
+        },
+        {
+          "name": "ふぉる",
+          "attribute": "男性・40代",
+          "date": "2026-11-27",
+          "title": "最初が難しいけど、諦めないで"
+        },
+        {
+          "name": "エアマン",
+          "attribute": "男性・40代",
+          "date": "2026-11-25",
+          "title": "23日で報酬ゲット"
+        },
+        {
+          "name": "とまとまとまとま",
+          "attribute": "男性・30代",
+          "date": "2026-11-25",
+          "title": "だるい"
+        },
+        {
+          "name": "もっちん",
+          "attribute": "男性・20代",
+          "date": "2026-11-24",
+          "title": "単調周回作業が苦ではないなら良案件"
+        },
+        {
+          "name": "ねむ",
+          "attribute": "女性・40代",
+          "date": "2026-11-23",
+          "title": "ティア1はすぐクリアできましたが、ティア..."
+        },
+        {
+          "name": "さらち",
+          "attribute": "男性・20代",
+          "date": "2026-11-21",
+          "title": "ゲームは面白い"
+        },
+        {
+          "name": "ＳＯＭＥ",
+          "attribute": "女性・30代",
+          "date": "2026-11-19",
+          "title": "これが本当の｢作業ゲー｣"
+        },
+        {
+          "name": "Ｓｏｏ",
+          "attribute": "女性・30代",
+          "date": "2026-11-17",
+          "title": "放置は無理"
+        },
+        {
+          "name": "デコ",
+          "attribute": "男性・40代",
+          "date": "2026-11-11",
+          "title": "コツコツゲー"
+        },
+        {
+          "name": "こまめ",
+          "attribute": "女性・20代",
+          "date": "2026-11-10",
+          "title": "ティア7の100いけます"
+        },
+        {
+          "name": "ナナピー",
+          "attribute": "男性・30代",
+          "date": "2026-11-09",
+          "title": "Tier2の100が折り返し地点です"
+        },
+        {
+          "name": "みょ",
+          "attribute": "男性・30代",
+          "date": "2026-11-04",
+          "title": "攻略が大事です"
+        },
+        {
+          "name": "どようなみ",
+          "attribute": "男性・40代",
+          "date": "2026-11-02",
+          "title": "退屈なゲーム"
+        },
+        {
+          "name": "ねこまーる。",
+          "attribute": "女性・30代",
+          "date": "2026-11-02",
+          "title": "時間がある人向け"
+        },
+        {
+          "name": "雄太",
+          "attribute": "男性・30代",
+          "date": "2026-11-01",
+          "title": "強制広告なくてゲーム自体は暇つぶしに良か..."
+        },
+        {
+          "name": "ｓ",
+          "attribute": "女性・40代",
+          "date": "2026-10-30",
+          "title": "隙間時間でも遊べる"
+        },
+        {
+          "name": "ろず",
+          "attribute": "男性・20代",
+          "date": "2026-10-28",
+          "title": "かんたん"
+        },
+        {
+          "name": "ほくさい",
+          "attribute": "男性・40代",
+          "date": "2026-10-27",
+          "title": "とても良い案件でした。"
+        },
+        {
+          "name": "どろぼうたろう",
+          "attribute": "男性・10代",
+          "date": "2026-10-23",
+          "title": "攻略を見よう"
+        },
+        {
+          "name": "コロン",
+          "attribute": "男性・40代",
+          "date": "2026-10-22",
+          "title": "ティア1と2が大変"
+        },
+        {
+          "name": "た",
+          "attribute": "男性・20代",
+          "date": "2026-10-21",
+          "title": "序盤は時間がかかり、成果が見えにくい"
+        },
+        {
+          "name": "キリンクビナガイ",
+          "attribute": "男性・40代",
+          "date": "2026-10-09",
+          "title": "精神的な鬼門はティア１序盤かなと"
+        },
+        {
+          "name": "月森こぼね",
+          "attribute": "女性・30代",
+          "date": "2026-10-08",
+          "title": "ゲーム内容は面白いし難しくは無い"
+        },
+        {
+          "name": "良太",
+          "attribute": "男性・30代",
+          "date": "2026-10-06",
+          "title": "ゲームは面白い"
+        },
+        {
+          "name": "フェイト",
+          "attribute": "男性・40代",
+          "date": "2026-10-02",
+          "title": "おんもしろかったぁ〜"
+        },
+        {
+          "name": "くもくも",
+          "attribute": "男性・20代",
+          "date": "2026-09-30",
+          "title": "サボっても取りきれなくはない"
+        },
+        {
+          "name": "にくうどん",
+          "attribute": "男性・40代",
+          "date": "2026-09-25",
+          "title": "無課金5日ぐらいでした"
+        },
+        {
+          "name": "たぬーきー",
+          "attribute": "男性・30代",
+          "date": "2026-09-25",
+          "title": "長い"
+        },
+        {
+          "name": "ヤマル",
+          "attribute": "男性・20代",
+          "date": "2026-09-25",
+          "title": "条件付きでおすすめ"
+        },
+        {
+          "name": "こむらがえり",
+          "attribute": "男性・40代",
+          "date": "2026-09-24",
+          "title": "認証が…"
+        },
+        {
+          "name": "わったくん",
+          "attribute": "男性・30代",
+          "date": "2026-09-23",
+          "title": "コツがいります"
+        },
+        {
+          "name": "かかかか",
+          "attribute": "男性・40代",
+          "date": "2026-09-16",
+          "title": "おすすめです"
+        },
+        {
+          "name": "羊たち",
+          "attribute": "男性・50代",
+          "date": "2026-09-12",
+          "title": "無課金9日でtier7wave100達成"
+        },
+        {
+          "name": "かくたす",
+          "attribute": "男性・40代",
+          "date": "2026-09-12",
+          "title": "全stepクリアはそこまで難しくない"
+        },
+        {
+          "name": "たくあん",
+          "attribute": "男性・40代",
+          "date": "2026-09-11",
+          "title": "キツイ"
+        },
+        {
+          "name": "スイ",
+          "attribute": "女性・30代",
+          "date": "2026-09-07",
+          "title": "多分スルメゲーの類い"
+        },
+        {
+          "name": "らーさん",
+          "attribute": "男性・20代",
+          "date": "2026-09-05",
+          "title": "撤退決定 でも面白い&良案件"
+        },
+        {
+          "name": "ひろ",
+          "attribute": "男性・30代",
+          "date": "2026-06-22",
+          "title": "タワーディフェンス"
+        }
+      ]
+    }
+  ],
+  "yenPerPoint": 1,
+  "yenPerPointSource": "https://www.warau.jp/help/qa/1475/"
+}

@@ -1,0 +1,122 @@
+{
+ "schemaVersion": 1,
+ "checkedAt": "2026-12-13",
+ "sources": [
+  {
+   "id": "M1",
+   "title": "ワラウ Android案件171529",
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=171529&pl=pc_categoryService",
+   "type": "point_site",
+   "checkedAt": "2026-12-13",
+   "bodyConfirmed": true,
+   "claims": [
+    "単一条件：訓練所のリセット数31回(周回数31)到達、290pt、インストール日から30日以内、増額表示なし、広告主EAGLE, K.K.",
+    "あんしん保証（判定期間保証）は申請期限インストール日から50日以内。獲得対象外条件"
+   ],
+   "retrieval": "direct_http_200",
+   "retrievedAt": "2026-12-13T03:17:03+00:00",
+   "responseSha256": "903f2c9169cf64e7c04900319f8edf229597ae2586c998460ba042f0e8dbe369"
+  },
+  {
+   "id": "M2",
+   "title": "ワラウ iOS案件171528",
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=171528&pl=pc_categoryService",
+   "type": "point_site",
+   "checkedAt": "2026-12-13",
+   "bodyConfirmed": true,
+   "claims": [
+    "単一条件：訓練所のリセット数31回(周回数31)到達、290pt、インストール日から30日以内、増額表示なし"
+   ],
+   "retrieval": "direct_http_200",
+   "retrievedAt": "2026-12-13T03:17:05+00:00",
+   "responseSha256": "8ac4e1cda2d051ea81e0129bf79d005b933340239c1ea78e55ebaad1ef9a7b83"
+  },
+  {
+   "id": "M3",
+   "title": "アメフリ iOS案件121693",
+   "url": "https://www.amefri.net/detail/id/121693",
+   "type": "point_site",
+   "checkedAt": "2026-12-13",
+   "bodyConfirmed": true,
+   "claims": [
+    "単一条件：訓練所のリセット数31回(周回数31)到達、2,870pt（10pt＝1円で287円）、クリック日から30日以内",
+    "通常175円から287円への増額表示（終了日の記載なし）"
+   ],
+   "retrieval": "direct_http_200",
+   "retrievedAt": "2026-12-13T03:17:07+00:00",
+   "responseSha256": "daeb75093e443162b214a55e4f5f6acf3abd0fd2c231e25f8fa05f50a5a94224"
+  },
+  {
+   "id": "M4",
+   "title": "App Store ハト郵便局（EAGLE, K.K.）",
+   "url": "https://apps.apple.com/jp/app/%E3%83%8F%E3%83%88%E9%83%B5%E4%BE%BF%E5%B1%80/id6462999395",
+   "type": "official",
+   "checkedAt": "2026-12-13",
+   "bodyConfirmed": true,
+   "claims": [
+    "アプリ名ハト郵便局、デベロッパEAGLE, K.K.、アプリID 6462999395、無料・アプリ内購入あり（養成ギブス160円など）、年齢9+",
+    "説明：えさのレベルアップで訓練所生産力が上がる、交配は1日1回、外敵はふくろう（サボテン）かタップで対処"
+   ]
+  },
+  {
+   "id": "M5",
+   "title": "Google Play ハト郵便局（EAGLE, K.K.）",
+   "url": "https://play.google.com/store/apps/details?id=com.eagle_developers.hato&hl=ja",
+   "type": "official",
+   "checkedAt": "2026-12-13",
+   "bodyConfirmed": true,
+   "claims": [
+    "提供元EAGLE, K.K.、パッケージcom.eagle_developers.hato、説明「訓練所で可愛いハトを育てよう」"
+   ]
+  },
+  {
+   "id": "M6",
+   "title": "ワラウ案件ページの口コミ（複数投稿者）",
+   "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=171529&pl=pc_categoryService",
+   "type": "player",
+   "checkedAt": "2026-12-13",
+   "bodyConfirmed": true,
+   "claims": [
+    "口コミ総数113件（評価4.0）。ページに表示された20人の投稿のうち、直近1年以内で日数・進行を書いた3人を実例に採用"
+   ],
+   "retrieval": "direct_http_200",
+   "individualSourceDetailsRequired": true,
+   "reviewIndexFile": "research/daily-guides/2026-12-13/evidence/hato-post-office-offers.json"
+  },
+  {
+   "id": "M7",
+   "title": "yumatti.com ハト郵便局の攻略記事",
+   "url": "https://www.yumatti.com/poikatsu-hato-post-office/",
+   "type": "player",
+   "checkedAt": "2026-12-13",
+   "bodyConfirmed": true,
+   "claims": [
+    "「訓練所のリセット数31回(周回数31)到達」を15日でクリア（2026.06.11更新、ポイントインカム）。目安12〜15日・プレイ時間11〜13時間",
+    "えさのグレードアップ（星4）でリセット、周回ボーナス1.5倍、交配は1日1回、広告の使いどころ"
+   ]
+  },
+  {
+   "id": "M8",
+   "title": "ポイ活モンスター ハト郵便局の攻略記事",
+   "url": "https://poikatsu.monster/hato-yubinkyoku/",
+   "type": "guide",
+   "checkedAt": "2026-12-13",
+   "bodyConfirmed": true,
+   "claims": [
+    "筆者実測9時間57分、1周目1時間48分・5周目25分・30周目7分・31周目8分",
+    "えさのグレードアップ数が倍になる改悪の注意書き（時期は未確認）。課金ミッションは赤字になるため無視が普通と記載"
+   ]
+  },
+  {
+   "id": "M9",
+   "title": "ワラウポイント換算",
+   "url": "https://www.warau.jp/help/qa/1475/",
+   "type": "official",
+   "checkedAt": "2026-12-13",
+   "bodyConfirmed": true,
+   "claims": [
+    "1pt＝1円"
+   ]
+  }
+ ]
+}

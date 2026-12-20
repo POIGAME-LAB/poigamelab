@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "game": "クラシックソリティア",
+  "updatedAt": "2026-12-16",
+  "title": "実際の到達ペース",
+  "intro": "独立した公開記録の個別実例です。達成保証ではありません。",
+  "notice": "ワラウの口コミは同じ一覧が案件ページ2つ（Android・iOS）に表示され、どちらのアプリの記録かは分かりません。投稿時の案件条件や報酬額は今回と異なる可能性があります。日数を数字で書いた人はいないため、日数は載せていません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-16。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "completed",
+      "summary": "計30時間で1000回クリア",
+      "milestones": [
+        {
+          "day": null,
+          "label": "1000回クリア（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207033"
+      ],
+      "sourceDetails": [
+        "しきさん（ワラウ口コミ・男性・30代）",
+        "2026-12-12",
+        "計30時間で1000回クリア"
+      ],
+      "postedOn": "2026-12-12",
+      "checkedAt": "2026-12-16",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": 1800,
+      "dailyPlayMinutes": null,
+      "note": "「計30時間」はプレイ時間の合計で、日数ではない。慣れると1回50秒〜1分半と記載。課金の記載なし。1000回は今のiOS案件の条件と同じ数。OSの記載なし。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "retired",
+      "summary": "250ゲームで断念",
+      "milestones": [
+        {
+          "day": null,
+          "label": "250ゲームで断念（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207033"
+      ],
+      "sourceDetails": [
+        "にくきゅうさん（ワラウ口コミ・女性・30代）",
+        "2026-10-20",
+        "250ゲームで断念"
+      ],
+      "postedOn": "2026-10-20",
+      "checkedAt": "2026-12-16",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "1ゲーム約3分、1時間で15〜20ゲームと記載。目標はその倍以上の回数だった。課金の記載なし。250は今のiOS案件の最初のStepと同じ数。OSの記載なし。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "completed",
+      "summary": "100回クリア（最初のStep相当）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "100回クリア（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205738"
+      ],
+      "sourceDetails": [
+        "こまちゃんさん（ワラウ口コミ・女性・30代）",
+        "2026-09-26",
+        "100回クリア（最初のStep相当）"
+      ],
+      "postedOn": "2026-09-26",
+      "checkedAt": "2026-12-16",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「一〇〇回クリアするだけなので簡単」と記載。ポイントはすぐ反映されたと記載。100回は今のAndroid案件の最初のStepと同じ数だが、OSと投稿時の案件条件は書かれていない。課金の記載なし。"
+    }
+  ]
+}

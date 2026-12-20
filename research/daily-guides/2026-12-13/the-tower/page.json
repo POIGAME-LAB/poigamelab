@@ -1,0 +1,28 @@
+{
+  "heroStats": [
+    {
+      "label": "期限（インストール日から）",
+      "value": "30日以内"
+    },
+    {
+      "label": "表示合計（iOS）",
+      "value": "3,300pt"
+    },
+    {
+      "label": "課金Stepを除く合計",
+      "value": "2,500pt"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（iOS・210116）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210116"
+    }
+  ],
+  "contextLabel": "ワラウの現在の案件ページを見る →",
+  "related": [],
+  "registry": {
+    "label": "StepUp全9Stepの攻略を読む →",
+    "description": "ワラウiOS案件（期限30日・表示合計3,300pt）の全9Stepと課金Stepを整理し、無課金でTier4・Tier7のWave100まで進んだ実例と撤退例、育成の型の切り替え、課金の損得をまとめています。"
+  }
+}
