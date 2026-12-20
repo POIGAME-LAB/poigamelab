@@ -33,6 +33,34 @@
       "retrieval": "direct_http_200",
       "retrievedAt": "2026-12-17T01:24:22+00:00",
       "responseSha256": "c8f924e392ccf8e7964ba568de19f590e5caa3321b51a6f089c64b15e1dbfe61"
+    },
+    {
+      "id": "M3",
+      "title": "App Store LINE：ジグソーパズル（LINE Corporation）",
+      "url": "https://apps.apple.com/jp/app/id6457203479",
+      "type": "official",
+      "checkedAt": "2026-12-17",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名LINE：ジグソーパズル、デベロッパLINE Corporation、販売元LY Corporation、アプリID 6457203479、無料、バージョン3.7.0",
+        "説明：ドラッグ&ドロップ、お助け機能（ヒント・画面ロック・背景色・完成図）、クリアタイムで称号、本日のパズル、コイン、スクラッチ"
+      ],
+      "retrievedAt": "2026-12-20T17:05:00+00:00",
+      "retrievalNote": "日本時間では2026-12-21未明に確認（記事の作成日は2026-12-17）"
+    },
+    {
+      "id": "M4",
+      "title": "Google Play LINE：ジグソーパズル（LINE (LY Corporation)）",
+      "url": "https://play.google.com/store/apps/details?id=com.linecorp.LGSJS14&hl=ja",
+      "type": "official",
+      "checkedAt": "2026-12-17",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名LINE：ジグソーパズル、提供元LINE (LY Corporation)、パッケージcom.linecorp.LGSJS14、広告あり、最終更新2026/04/20",
+        "説明はApp Storeと同じ文"
+      ],
+      "retrievedAt": "2026-12-20T17:05:00+00:00",
+      "retrievalNote": "日本時間では2026-12-21未明に確認（記事の作成日は2026-12-17）"
     }
   ]
 }

@@ -14,3 +14,10 @@
 - 実例：ワラウ口コミ欄10件を原文で読み、結果が具体的な5人（レベル40まで2人、40前後でやめた1人、80でやめると書いた1人、400が限界1人）。レベル1000以上は0件、日数が数字の人は0人。
 - X：ササの指示でXの投稿も確認できるようにした（x.comを許可）。この記事ではXの感想1件（結果なし）を引用のみ。LINE：ジグソーパズルのXは、結果つきの1件が2024年（1年超・当時の条件が不明）のため不使用。
 - Cat Garden Merge：Museが案件URLを追記したが、実例は開始・インストール・感想のみで結果が0件のため保留。
+
+## 追記（2026-12-21 未明 JST・ストア確認）
+- ササの指示（「3つとも直してから公開」）で、2本にストアの記載を追加。App Store・Google Playのページを日本時間2026-12-21未明に開いて確認した。
+- LINE：ジグソーパズル：App Store id6457203479（デベロッパ LINE Corporation／販売元 LY Corporation）、Google Play com.linecorp.LGSJS14（LINE (LY Corporation)）。ワラウの広告主はiOS・Androidとも「LINE株式会社」。
+- スプラッシュソート：Google Play com.vaqba.m3d06r.splash.sort.tidy（Vicapp Game）、App Store id6767481461（デベロッパ VicApp Game／販売元 Beijing Weikapo Technology Co., Ltd）。ワラウの広告主はAndroid「Vicapp Game」・iOS「VicApp Game」。
+- ワラウの金額は日本時間2026-12-20に案件ページを読んで、記事の表と同じことを確認（177178・177179 100pt、206457 8,000pt、206459 4,650pt）。アメフリ143483も同じ表示。daily_guide_evidence.py --recheck はこの作業環境からワラウへ直接つながらず未実行。
+- sources.json の checkedAt はゲートの都合で記事の作成日（2026-12-17）、実際の確認日時は retrievedAt と retrievalNote に記載。

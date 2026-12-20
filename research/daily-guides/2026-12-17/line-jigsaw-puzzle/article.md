@@ -31,6 +31,8 @@
 
 案件ページには、ほかにも条件があります。「ポイントを貯める」をタップしてから1時間以内にアプリを起動すること、その間に他のアプリを起動したりサイトを見たりしないこと、起動するまで通信環境（モバイル回線とWi-Fiの切り替えを含む）を変えないことです。ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外と書かれています。[M1][M2]
 
+対象のアプリは、App Storeの「LINE：ジグソーパズル」（デベロッパ LINE Corporation、販売元 LY Corporation、アプリID 6457203479、無料）と、Google Playの「LINE：ジグソーパズル」（提供元 LINE (LY Corporation)、パッケージ名 com.linecorp.LGSJS14、広告あり）です。ワラウの案件ページの広告主は、iOS・Androidとも「LINE株式会社」と表示されています。どちらのストアの説明にも、ブラウンたちのジグソーパズル、ヒントや完成図の確認ができるお助け機能、クリアタイムに応じた称号、「本日のパズル」が同じ文で書かれています。申し込むときは、案件ページから開いたストアの画面で、アプリ名と提供元を確かめてください。[M1][M2][M3][M4]
+
 アメフリ・モッピー・COINCOMEなどの案件は、今回は確認していません。掲載がない、または終了したとは言えず、「未確認」です。
 
 <a id="pace"></a>
@@ -119,5 +121,7 @@
 
 - [M1：ワラウ iOS案件177178（全ピース数クリア・口コミ一覧）](https://www.warau.jp/contents/point/pointEntrance.php?point_id=177178)
 - [M2：ワラウ Android案件177179（全ピース数クリア・口コミ一覧）](https://www.warau.jp/contents/point/pointEntrance.php?point_id=177179)
+- [M3：App Store LINE：ジグソーパズル（LINE Corporation）](https://apps.apple.com/jp/app/id6457203479)
+- [M4：Google Play LINE：ジグソーパズル（LINE (LY Corporation)）](https://play.google.com/store/apps/details?id=com.linecorp.LGSJS14&hl=ja)
 
 2026年12月17日（日本時間）に案件ページと口コミ一覧を直接取得して確認しました。口コミは投稿者の自己申告で、削除・変更される可能性があります。当サイトは実際にプレイして確かめたものではありません。

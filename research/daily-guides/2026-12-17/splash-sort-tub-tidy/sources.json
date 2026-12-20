@@ -62,6 +62,34 @@
       ],
       "retrieval": "direct_http_200",
       "retrievedAt": "2026-12-17T07:20:00+00:00"
+    },
+    {
+      "id": "M5",
+      "title": "Google Play スプラッシュソート：お風呂のおもちゃ3つそろえ（Vicapp Game）",
+      "url": "https://play.google.com/store/apps/details?id=com.vaqba.m3d06r.splash.sort.tidy&hl=ja",
+      "type": "official",
+      "checkedAt": "2026-12-17",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名スプラッシュソート：お風呂のおもちゃ3つそろえ、提供元Vicapp Game、パッケージcom.vaqba.m3d06r.splash.sort.tidy、広告あり、最終更新2026/08/26",
+        "説明：浮かぶバストイを3つ順にそろえて消す、ストックトレイが埋まるとゲームオーバー"
+      ],
+      "retrievedAt": "2026-12-20T17:05:00+00:00",
+      "retrievalNote": "日本時間では2026-12-21未明に確認（記事の作成日は2026-12-17）"
+    },
+    {
+      "id": "M6",
+      "title": "App Store Splash Sort: Tub Tidy 3D（VicApp Game）",
+      "url": "https://apps.apple.com/jp/app/id6767481461",
+      "type": "official",
+      "checkedAt": "2026-12-17",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名Splash Sort: Tub Tidy 3D、デベロッパVicApp Game、販売元Beijing Weikapo Technology Co., Ltd、アプリID 6767481461、無料、バージョン0.3.1",
+        "説明：木箱が求めるおもちゃを3つそろえる、下の5つの枠が埋まるとレベル終了"
+      ],
+      "retrievedAt": "2026-12-20T17:05:00+00:00",
+      "retrievalNote": "日本時間では2026-12-21未明に確認（記事の作成日は2026-12-17）"
     }
   ]
 }

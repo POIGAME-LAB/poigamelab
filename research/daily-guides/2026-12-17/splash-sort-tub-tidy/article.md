@@ -66,6 +66,8 @@
 
 [編集部計算] 口コミで名前の挙がったレベルまでの合計（表示額）は次のとおりです。レベル40までは、ワラウで57pt、アメフリで720pt（72円分）です。レベル80までは、ワラウで137pt、アメフリで1,360pt（136円分）です。レベル400までは、ワラウで620pt、アメフリで5,220pt（522円分）です。大きな報酬はレベル1000以降のStepに集中していて、ワラウのAndroidではレベル1000が1,900pt、レベル2000が4,500ptです。[M1][M2][M3]
 
+対象のアプリは、Google Playの「スプラッシュソート：お風呂のおもちゃ3つそろえ」（提供元 Vicapp Game、パッケージ名 com.vaqba.m3d06r.splash.sort.tidy、広告あり）と、App Storeの「Splash Sort: Tub Tidy 3D」（デベロッパ VicApp Game、アプリID 6767481461、無料）です。ワラウの案件ページの広告主は、Androidが「Vicapp Game」、iOSが「VicApp Game」で、ストアのデベロッパ名と同じです。App Storeでは販売元が「Beijing Weikapo Technology Co., Ltd」と表示されています。どちらのストアの説明も、水に浮かぶお風呂のおもちゃを3つそろえて消し、トレイ（枠）が埋まると失敗する内容です。申し込むときは、案件ページから開いたストアの画面で、アプリ名と提供元を確かめてください。[M1][M2][M5][M6]
+
 モッピーとCOINCOMEの案件は、今回は確認できていません。掲載がない、または終了したとは言えず、「未確認」です。ワラウのSKYFLAG版（210288・210289）は、案件ページを公開で読めなかったため、金額を扱っていません。アメフリのAndroid版も確認できていません。
 
 <a id="pace"></a>
@@ -160,5 +162,7 @@ StepUpなので、達成したStepごとに報酬が記載されると、ワラ�
 - [M2：ワラウ iOS案件206459（StepUp・口コミ一覧）](https://www.warau.jp/contents/point/pointEntrance.php?point_id=206459)
 - [M3：アメフリ iOS多段階案件143483](https://www.amefri.net/detail/id/143483)
 - [M4：X（T・A・JI@一般さんの投稿）](https://x.com/poipoi_ka_tsu/status/2116464655501856990)
+- [M5：Google Play スプラッシュソート：お風呂のおもちゃ3つそろえ（Vicapp Game）](https://play.google.com/store/apps/details?id=com.vaqba.m3d06r.splash.sort.tidy&hl=ja)
+- [M6：App Store Splash Sort: Tub Tidy 3D（VicApp Game）](https://apps.apple.com/jp/app/id6767481461)
 
 2026年12月17日（日本時間）に案件ページと口コミ一覧、Xの投稿を直接取得して確認しました。口コミは投稿者の自己申告で、削除・変更される可能性があります。当サイトは実際にプレイして確かめたものではありません。
