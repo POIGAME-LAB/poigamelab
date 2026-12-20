@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-20",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "ワラウ iOS案件208461（StepUp14Step・口コミ一覧）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208461",
+      "type": "point_site",
+      "checkedAt": "2026-12-20",
+      "bodyConfirmed": true,
+      "claims": [
+        "全14Step・表示合計5,830pt、課金Step3件",
+        "インストール日から30日以内",
+        "口コミ一覧（実例の根拠）"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-20T01:24:59+00:00",
+      "responseSha256": "f523845529db8cb65f9a02e142a4968bff34cc6af197ac7520a13438c6ec4dd9"
+    },
+    {
+      "id": "M2",
+      "title": "ワラウ Android案件208540（StepUp14Step）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208540",
+      "type": "point_site",
+      "checkedAt": "2026-12-20",
+      "bodyConfirmed": true,
+      "claims": [
+        "全14Step・表示合計5,830pt（M1と同じ内容）",
+        "インストール日から30日以内",
+        "口コミ一覧（M1と同じ内容）"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-20T01:25:03+00:00",
+      "responseSha256": "f4ad469f5d7ecb5b23ed136d819e45753f55212624610752a080e57d315eeeab"
+    },
+    {
+      "id": "M3",
+      "title": "アメフリ Android多段階案件141987（14Step）",
+      "url": "https://www.amefri.net/detail/id/141987",
+      "type": "point_site",
+      "checkedAt": "2026-12-20",
+      "bodyConfirmed": true,
+      "claims": [
+        "14Step・合計58,650pt（5,865円分）、課金Step3件",
+        "広告クリックから30日以内、通常3,581円分から増額、終了日の記載なし",
+        "10pt＝1円"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-20T01:25:07+00:00",
+      "responseSha256": "36ae08cf4e0ba1599afb75ca8a2645655ad7994f091f5e526bcbfa233ce49bf9"
+    },
+    {
+      "id": "M4",
+      "title": "アメフリ iOS多段階案件141986（14Step）",
+      "url": "https://www.amefri.net/detail/id/141986",
+      "type": "point_site",
+      "checkedAt": "2026-12-20",
+      "bodyConfirmed": true,
+      "claims": [
+        "14Step・合計58,650pt（5,865円分）、課金Step3件",
+        "広告クリックから30日以内、通常3,581円分から増額、終了日の記載なし",
+        "10pt＝1円"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-20T01:25:09+00:00",
+      "responseSha256": "d82c70264f5a70f8a4a902a1389ea39400a987c03259b06a7b1d208ff86379d2"
+    }
+  ]
+}
