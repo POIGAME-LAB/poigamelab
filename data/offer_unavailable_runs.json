@@ -2,40 +2,40 @@
   "schemaVersion": 1,
   "offers": {
     "hapitas:pathid:101349": {
-      "runs": 80,
-      "lastUnavailableAt": "2026-12-20T20:09:06+00:00"
+      "runs": 81,
+      "lastUnavailableAt": "2026-12-21T23:04:48+00:00"
     },
     "hapitas:pathid:101444": {
-      "runs": 63,
-      "lastUnavailableAt": "2026-12-20T20:09:06+00:00"
+      "runs": 64,
+      "lastUnavailableAt": "2026-12-21T23:04:48+00:00"
     },
     "hapitas:pathid:101445": {
-      "runs": 63,
-      "lastUnavailableAt": "2026-12-20T20:09:06+00:00"
+      "runs": 64,
+      "lastUnavailableAt": "2026-12-21T23:04:48+00:00"
     },
     "hapitas:pathid:101453": {
-      "runs": 80,
-      "lastUnavailableAt": "2026-12-20T20:09:06+00:00"
+      "runs": 81,
+      "lastUnavailableAt": "2026-12-21T23:04:48+00:00"
     },
     "hapitas:pathid:101454": {
-      "runs": 80,
-      "lastUnavailableAt": "2026-12-20T20:09:06+00:00"
+      "runs": 81,
+      "lastUnavailableAt": "2026-12-21T23:04:48+00:00"
     },
     "hapitas:pathid:102450": {
-      "runs": 72,
-      "lastUnavailableAt": "2026-12-20T20:09:06+00:00"
+      "runs": 73,
+      "lastUnavailableAt": "2026-12-21T23:04:48+00:00"
     },
     "hapitas:pathid:102451": {
-      "runs": 72,
-      "lastUnavailableAt": "2026-12-20T20:09:06+00:00"
+      "runs": 73,
+      "lastUnavailableAt": "2026-12-21T23:04:48+00:00"
     },
     "hapitas:pathid:99850": {
-      "runs": 80,
-      "lastUnavailableAt": "2026-12-20T20:09:06+00:00"
+      "runs": 81,
+      "lastUnavailableAt": "2026-12-21T23:04:48+00:00"
     },
     "moppy:url:https://pc.moppy.jp/timeerror.php": {
-      "runs": 34,
-      "lastUnavailableAt": "2026-12-20T20:09:06+00:00"
+      "runs": 35,
+      "lastUnavailableAt": "2026-12-21T23:04:48+00:00"
     },
     "warau:point_id:162175": {
       "runs": 28,
