@@ -2865,7 +2865,7 @@ def test_warau_paginated_discovery_configuration_and_stop_guards():
 
     script = (ROOT/'scripts/direct_offer_refresh.py').read_text(encoding='utf-8')
     assert 'def listing_detail_identity_signature(' in script
-    assert 'def paginated_listing_url(source, page):' in script
+    assert 'def paginated_listing_url(source, page, template=None):' in script
     assert 'if not signature:' in script
     assert 'if signature in seen_page_signatures:' in script
     assert '"incompleteSources"' in script
