@@ -17,18 +17,6 @@
     {
       "label": "ワラウの案件ページ（iOS・210172）",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210172"
-    },
-    {
-      "label": "ワラウの案件ページ（Android・210175）",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210175"
-    },
-    {
-      "label": "アメフリの案件ページ（iOS多段階）",
-      "url": "https://www.amefri.net/detail/id/143342"
-    },
-    {
-      "label": "アメフリの案件ページ（Android多段階）",
-      "url": "https://www.amefri.net/detail/id/143343"
     }
   ],
   "contextLabel": "ワラウの現在の案件ページを見る →",

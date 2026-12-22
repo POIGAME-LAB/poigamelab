@@ -60,11 +60,39 @@
       "claims": [
         "14Step・合計58,650pt（5,865円分）、課金Step3件",
         "広告クリックから30日以内、通常3,581円分から増額、終了日の記載なし",
-        "10pt＝1円"
+        "10pt＝1円",
+        "2026-12-22（日本時間）に開くと「この案件は掲載を終了しました。」と表示"
       ],
       "retrieval": "direct_http_200",
       "retrievedAt": "2026-12-20T01:25:09+00:00",
       "responseSha256": "d82c70264f5a70f8a4a902a1389ea39400a987c03259b06a7b1d208ff86379d2"
+    },
+    {
+      "id": "M5",
+      "title": "App Store Color Bus Trip（Voodoo）",
+      "url": "https://apps.apple.com/jp/app/id6748230755",
+      "type": "official",
+      "checkedAt": "2026-12-20",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名Color Bus Trip、デベロッパ・販売元Voodoo、著作権Tinkerbox Yazilim、アプリID 6748230755、無料・アプリ内課金あり",
+        "説明：バスをタップして駅に動かし、同じ色の乗客を乗せる色合わせパズル"
+      ],
+      "retrievedAt": "2026-12-22T04:30:00+00:00",
+      "retrievalNote": "日本時間2026-12-22にクラウドブラウザでストアのページを開いて確認（記事の作成日は2026-12-20）"
+    },
+    {
+      "id": "M6",
+      "title": "Google Play Color Bus Trip（VOODOO）",
+      "url": "https://play.google.com/store/apps/details?id=com.Tinkerbox.ColorTrip&hl=ja",
+      "type": "official",
+      "checkedAt": "2026-12-20",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名Color Bus Trip、提供元VOODOO、パッケージcom.Tinkerbox.ColorTrip"
+      ],
+      "retrievedAt": "2026-12-22T04:30:00+00:00",
+      "retrievalNote": "日本時間2026-12-22にクラウドブラウザでストアのページを開いて確認（記事の作成日は2026-12-20）"
     }
   ]
 }
