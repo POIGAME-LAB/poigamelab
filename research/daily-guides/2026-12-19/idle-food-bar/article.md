@@ -32,7 +32,9 @@ Idle Food Bar（アイドル・フード・バー）は、飲食店を経営し�
 
 ワラウは1pt＝1円で、増額の表示はありません。起動後は最短30分、条件達成後24時間以内に判定され、あんしん保証の申請期限はインストール日から50日以内です。案件ページに表示されたiOS版の口コミは32件で、評価は4.2でした。[M1][M2][M5]
 
-アメフリ、モッピー、COINCOMEの案件は、今回は条件と金額を読める形で確認できていません。App StoreとGoogle Playのページもこの環境から開けなかったため、開発元とアプリIDは記載していません。名前の似たアプリがあるため、参加する前にストアの表示を確認してください。[M1]
+アメフリ、モッピー、COINCOMEの案件は、今回は条件と金額を読める形で確認できていません。[M1]
+
+iOSの対象アプリは、App Storeの「Idle Food Bar: Olivia ＆ Oliver」（デベロッパ・販売元 First Magic Co.,Ltd、アプリID 6465174507、無料・アプリ内課金あり）で、ワラウの広告主名と同じです。Google Playで同じ名前を探すと「Idle Food Bar: Idle Games」（提供元 MAGIC SEVEN CO., LIMITED、パッケージ名 com.idle.food.bar.tycoon）が出ます。アイコンと画面はよく似ていますが、提供元の名前がワラウの広告主（First Magic Co.,Ltd）と違うため、同じアプリとは断定していません。「Idle Food」で始まる別のゲームも多いので、申し込むときは、案件ページから開いたストアの画面で、アプリ名と提供元を確かめてください。[M1][M2][M6][M7]
 
 <a id="pace"></a>
 ## 実際の到達ペース
@@ -119,3 +121,5 @@ Idle Food Bar（アイドル・フード・バー）は、飲食店を経営し�
 - [M3：ワラウ案件ページの口コミ（複数投稿者）](https://www.warau.jp/contents/point/pointEntrance.php?point_id=180770&sort=new)
 - [M4：X るぅ（2026年2月6日）](https://x.com/poi____ru/status/2019559533333668131)
 - [M5：ワラウポイント換算](https://www.warau.jp/help/qa/1475/)
+- [M6：App Store Idle Food Bar: Olivia & Oliver（First Magic Co.,Ltd）](https://apps.apple.com/jp/app/id6465174507)
+- [M7：Google Play Idle Food Bar: Idle Games（MAGIC SEVEN CO., LIMITED）](https://play.google.com/store/apps/details?id=com.idle.food.bar.tycoon&hl=ja)

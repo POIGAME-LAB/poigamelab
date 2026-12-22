@@ -80,6 +80,20 @@
       "retrieval": "direct_http_200",
       "retrievedAt": "2026-12-19T01:40:00+00:00",
       "responseSha256": "b975608592562ea0572ee36d645bb69cd57144c6d70a1f897a18337d5543569d"
+    },
+    {
+      "id": "M7",
+      "title": "App Store Double Number Merging（puzzle studio）",
+      "url": "https://apps.apple.com/jp/app/id6736434801",
+      "type": "official",
+      "checkedAt": "2026-12-19",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名Double Number Merging、デベロッパpuzzle studio、販売元PUZZLE STUDIO COMPANY LIMITED、アプリID 6736434801、無料・アプリ内課金あり",
+        "説明：上から落ちてくる数字ブロックの列を選んで、同じ数字をマージしていくパズル"
+      ],
+      "retrievedAt": "2026-12-22T04:30:00+00:00",
+      "retrievalNote": "日本時間2026-12-22にクラウドブラウザでストアのページを開いて確認（記事の作成日は2026-12-19）"
     }
   ]
 }

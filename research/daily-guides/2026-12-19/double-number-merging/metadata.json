@@ -20,8 +20,13 @@
   "canonical": "https://poigamelab.com/double-number-merging-guide.html",
   "identity": {
     "advertiserOnOfferPage": "puzzle studio",
-    "storeVerified": false,
-    "note": "App Store・Google Playのページはこの環境から開けず、開発元とアプリIDは確認できていない"
+    "storeVerified": true,
+    "note": "App Storeのデベロッパ名が広告主表示と同じ（日本時間2026-12-22にストアのページを開いて確認）",
+    "appStore": {
+      "appId": "6736434801",
+      "developer": "puzzle studio",
+      "seller": "PUZZLE STUDIO COMPANY LIMITED"
+    }
   },
   "offers": [
     {
@@ -53,7 +58,6 @@
   "limitations": [
     "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
     "対象はワラウのiOS（192382）のみ。ワラウのAndroid版、アメフリ（読み取れず）、モッピー、COINCOMEの案件は条件と金額を読める形で確認できていない",
-    "App Store・Google Playのページはこの環境から開けず、開発元・アプリIDは確認できていない",
     "モッピーの620PはX投稿の記載で、現在の案件ページは確認していない",
     "ワラウ口コミは投稿時期の案件条件で書かれており、当時の報酬額は今回と異なる可能性がある"
   ]

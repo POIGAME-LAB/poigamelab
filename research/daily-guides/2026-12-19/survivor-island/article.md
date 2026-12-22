@@ -28,7 +28,9 @@
 
 ワラウは1pt＝1円で、増額の表示はありません。ページには、「サバイバルアイランド」の他の到達地点の案件を使った場合、ワラウのポイントはいずれか1つの到達地点だけが対象になると書かれています。起動後は最短30分、条件達成後24時間以内に判定され、あんしん保証の申請期限はインストール日から50日以内です。[M1][M4]
 
-同じゲームには、船LV.9到達の案件ページ（案件176283・176284）もありますが、今回は案件の条件と金額を読み取れず、現在の条件は確認できていません。iOS版のLV.6案件、アメフリ、モッピー、COINCOMEの案件も、読める形では確認できていません。App StoreとGoogle Playのページはこの環境から開けなかったため、開発元とアプリIDは記載していません。[M1][M5]
+同じゲームには、船LV.9到達の案件ページ（案件176283・176284）もありますが、今回は案件の条件と金額を読み取れず、現在の条件は確認できていません。iOS版のLV.6案件、アメフリ、モッピー、COINCOMEの案件も、読める形では確認できていません。[M1][M5]
+
+対象のアプリは、Google Playの「Survivor Island-Idle Game」（提供元 Longames、パッケージ名 com.jlyt.SurvivorIsland、広告あり）です。ワラウの案件ページの広告主「Longames」と、Google Playの提供元は同じです。App Storeでは「サバイバルアイランド――放置型ストラテジーゲーム」（アプリID 6451130382）として、デベロッパ・販売元 MOBIBRAIN TECHNOLOGY PTE. LTD.、著作権表示 Longames TEC Co.,Ltd で出ています。案件はAndroid版なので、申し込むときは、案件ページから開いたGoogle Playの画面で、アプリ名と提供元を確かめてください。[M1][M6][M7]
 
 <a id="pace"></a>
 ## 実際の到達ペース
@@ -116,3 +118,5 @@ LV.9の案件ページは、今回は条件と金額を読み取れませんで�
 - [M3：X クロまめ（2026年1月9日）](https://x.com/kuromame_vlog/status/2009631443153281327)
 - [M4：ワラウポイント換算](https://www.warau.jp/help/qa/1475/)
 - [M5：ワラウ 船LV.9案件ページの口コミ](https://www.warau.jp/contents/point/pointEntrance.php?point_id=176283&sort=new)
+- [M6：Google Play Survivor Island-Idle Game（Longames）](https://play.google.com/store/apps/details?id=com.jlyt.SurvivorIsland&hl=ja)
+- [M7：App Store サバイバルアイランド――放置型ストラテジーゲーム（MOBIBRAIN TECHNOLOGY）](https://apps.apple.com/jp/app/id6451130382)

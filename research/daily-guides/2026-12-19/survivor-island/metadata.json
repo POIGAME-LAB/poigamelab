@@ -19,8 +19,17 @@
   "proposedPage": "survivor-island-guide.html",
   "canonical": "https://poigamelab.com/survivor-island-guide.html",
   "identity": {
-    "storeVerified": false,
-    "note": "App Store・Google Playのページはこの環境から開けず、開発元とアプリIDは確認できていない"
+    "storeVerified": true,
+    "note": "Google Playの提供元が広告主表示と同じ（案件はAndroid）（日本時間2026-12-22にストアのページを開いて確認）",
+    "googlePlay": {
+      "package": "com.jlyt.SurvivorIsland",
+      "developer": "Longames"
+    },
+    "appStore": {
+      "appId": "6451130382",
+      "developer": "MOBIBRAIN TECHNOLOGY PTE. LTD.",
+      "copyright": "Longames TEC Co.,Ltd"
+    }
   },
   "offers": [
     {
@@ -52,7 +61,6 @@
   "limitations": [
     "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
     "対象はワラウのAndroid（200255・船LV.6到達）のみ。iOS版LV.6、船LV.9案件（176283・176284、条件を読み取れず）、アメフリ・モッピー・COINCOMEは読める形で確認できていない",
-    "App Store・Google Playのページはこの環境から開けず、開発元・アプリIDは確認できていない",
     "船LV.9案件ページの口コミは別の到達地点の記録で、人数に数えていない",
     "ワラウ口コミは投稿時期の案件条件で書かれており、当時の報酬額は今回と異なる可能性がある"
   ]

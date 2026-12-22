@@ -9,3 +9,13 @@
 7. **使わなかったもの**：のんさん（X・2025年4月）はレベル8の旧条件、Alice's Mergelandの2023〜2024年のX投稿は案件の構成が現在と同じと確認できない、サバイバルアイランドの船LV.9の口コミと2024年のX投稿は条件が違う、Idle Food Barの同文面の口コミ（ジン／となりのトロロ）は同一人物の可能性があるため、いずれも人数に数えていません。
 8. **未確認**：App Store・Google Playのページはこの環境から開けず、4本とも開発元・アプリIDを記載していません（案件ページの広告主表示のみ記載）。ワラウ以外の案件（アメフリのDouble Number Merging等は金額を読み取れず）、実機プレイ、実際のポイント付与も未確認です。
 9. **公開について**：このPRをマージするとサイトに公開されます。公開前に `--recheck` で金額を取り直します。Draftのままにしています。
+
+## 追記（2026-12-22 JST・ササの指示で直し）
+- ササの指示（「両方直す」）で、4本にストアの記載を追加。App Store・Google Playのページを日本時間2026-12-22にクラウドブラウザで開いて確認した。
+- Double Number Merging：App Store id6736434801（デベロッパ puzzle studio／販売元 PUZZLE STUDIO COMPANY LIMITED）。案件はiOSのみ。
+- Alice's Mergeland：Google Play com.hiplay.mergegames.mergeland.free（HiPlay Games）、App Store id1610319409（Xian Fu。デベロッパのサイトはHiPlay）。
+- サバイバルアイランド：Google Play com.jlyt.SurvivorIsland（Longames）、App Store id6451130382（MOBIBRAIN TECHNOLOGY PTE. LTD.、著作権 Longames TEC）。
+- Idle Food Bar：App Store id6465174507（First Magic Co.,Ltd）。Google Play com.idle.food.bar.tycoon（MAGIC SEVEN CO., LIMITED）は提供元名が広告主と違うため同一と断定していない。
+- Alice's Mergelandのアメフリ案件の期限を「クリック日から」→「インストール日から」に修正。案件ページには「獲得条件達成期限はインストール日から起算して30日以内」とある。guide_offer_sources.py の期限の読み取りが、Step名に「30日以内に」があると、ページ内の「広告クリックから1時間以内に起動」の文だけで起算日をクリック日と判断していた（スクリプトの修正は別途）。
+- ワラウ・アメフリの金額は日本時間2026-12-22に案件ページを読んで、記事の表と同じことを確認。daily_guide_evidence.py --recheck はこの作業環境からワラウ・アメフリへ直接つながらず未実行。
+- sources.json の checkedAt はゲートの都合で記事の作成日（2026-12-19）、実際の確認日時は retrievedAt と retrievalNote に記載。

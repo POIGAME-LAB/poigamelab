@@ -28,7 +28,9 @@ Double Number Merging（ダブルナンバーマージ）は、同じ数字の�
 
 ワラウは1pt＝1円で、増額の表示はありません。ページの案内では、起動後は最短30分で判定が始まり、条件達成後24時間以内に判定されます。広告主は「puzzle studio」と表示されていました。[M1][M6]
 
-案件ページに表示された口コミは13件で、評価は3.8でした。ワラウのAndroid版や、アメフリ・COINCOMEなど他のポイントサイトの案件は、今回は条件と金額を読める形で確認できていません。そのため、この記事の金額と期限はワラウiOS版のものだけです。ストア（App Store・Google Play）のページもこの環境から開けなかったため、開発元とアプリIDは記載していません。[M1]
+案件ページに表示された口コミは13件で、評価は3.8でした。ワラウのAndroid版や、アメフリ・COINCOMEなど他のポイントサイトの案件は、今回は条件と金額を読める形で確認できていません。そのため、この記事の金額と期限はワラウiOS版のものだけです。[M1]
+
+対象のアプリは、App Storeの「Double Number Merging」（デベロッパ puzzle studio、販売元 PUZZLE STUDIO COMPANY LIMITED、アプリID 6736434801、無料・アプリ内課金あり）です。ワラウの案件ページの広告主「puzzle studio」と、ストアのデベロッパ名は同じです。ストアの説明は、上から落ちてくる数字ブロックを置く列を選び、同じ数字を合わせていく内容です。案件はiOS版だけなので、Google Playのページは記載していません。申し込むときは、案件ページから開いたストアの画面で、アプリ名と提供元を確かめてください。[M1][M7]
 
 <a id="pace"></a>
 ## 実際の到達ペース
@@ -120,3 +122,4 @@ Double Number Merging（ダブルナンバーマージ）は、同じ数字の�
 - [M4：X モピたび（2026年6月25日）](https://x.com/hawaii2027jal/status/2070154267772760197)
 - [M5：X ranran（2025年12月23日）](https://x.com/ranran_poipoi/status/2003308013088825721)
 - [M6：ワラウポイント換算](https://www.warau.jp/help/qa/1475/)
+- [M7：App Store Double Number Merging（puzzle studio）](https://apps.apple.com/jp/app/id6736434801)

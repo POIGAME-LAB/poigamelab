@@ -21,8 +21,17 @@
   "canonical": "https://poigamelab.com/alices-mergeland-guide.html",
   "identity": {
     "advertiserOnOfferPage": "HiPlay Games",
-    "storeVerified": false,
-    "note": "App Store・Google Playのページはこの環境から開けず、開発元とアプリIDは確認できていない"
+    "storeVerified": true,
+    "note": "Google Playの提供元が広告主表示と同じ。App Storeは提供元名が違うが、デベロッパのサイトがHiPlayで説明文も同じ（日本時間2026-12-22にストアのページを開いて確認）",
+    "googlePlay": {
+      "package": "com.hiplay.mergegames.mergeland.free",
+      "developer": "HiPlay Games"
+    },
+    "appStore": {
+      "appId": "1610319409",
+      "developer": "Xian Fu",
+      "seller": "Xian Fu"
+    }
   },
   "offers": [
     {
@@ -138,7 +147,7 @@
         "until": null,
         "endDateStated": false
       },
-      "deadlineBase": "click_day",
+      "deadlineBase": "install_day",
       "steps": [
         {
           "condition": "30日以内にlevel8を達成する",
@@ -191,7 +200,7 @@
         "until": null,
         "endDateStated": false
       },
-      "deadlineBase": "click_day",
+      "deadlineBase": "install_day",
       "steps": [
         {
           "condition": "30日以内にlevel8を達成する",
@@ -234,7 +243,7 @@
     "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
     "対象はワラウのiOS（208490）・Android（208496）とアメフリのAndroid（141943）・iOS（140892）のみ。モッピー・COINCOME・ポイントインカム等の案件は読める形で確認できていない",
     "アメフリは増額表示（通常1,382円→2,263円）で、増額の終了日はページに記載がない",
-    "App Store・Google Playのページはこの環境から開けず、開発元・アプリIDは確認できていない",
+    "App Store版は提供元名（Xian Fu）が広告主表示（HiPlay Games）と違う。デベロッパのサイトと説明文から同じゲームと判断した",
     "1年より前のX投稿（2023〜2024年）は、当時の案件構成が現在のStepUpと同じと確認できないため人数に数えていない",
     "ワラウ口コミは投稿時期の案件条件で書かれており、当時の報酬額は今回と異なる可能性がある"
   ]

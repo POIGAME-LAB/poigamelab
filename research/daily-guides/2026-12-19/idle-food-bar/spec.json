@@ -119,7 +119,11 @@
         },
         {
           "t": "p",
-          "x": "アメフリ、モッピー、COINCOMEの案件は、今回は条件と金額を読める形で確認できていません。App StoreとGoogle Playのページもこの環境から開けなかったため、開発元とアプリIDは記載していません。名前の似たアプリがあるため、参加する前にストアの表示を確認してください。[M1]"
+          "x": "アメフリ、モッピー、COINCOMEの案件は、今回は条件と金額を読める形で確認できていません。[M1]"
+        },
+        {
+          "t": "p",
+          "x": "iOSの対象アプリは、App Storeの「Idle Food Bar: Olivia ＆ Oliver」（デベロッパ・販売元 First Magic Co.,Ltd、アプリID 6465174507、無料・アプリ内課金あり）で、ワラウの広告主名と同じです。Google Playで同じ名前を探すと「Idle Food Bar: Idle Games」（提供元 MAGIC SEVEN CO., LIMITED、パッケージ名 com.idle.food.bar.tycoon）が出ます。アイコンと画面はよく似ていますが、提供元の名前がワラウの広告主（First Magic Co.,Ltd）と違うため、同じアプリとは断定していません。「Idle Food」で始まる別のゲームも多いので、申し込むときは、案件ページから開いたストアの画面で、アプリ名と提供元を確かめてください。[M1][M2][M6][M7]"
         }
       ]
     },
@@ -315,6 +319,16 @@
       "id": "M5",
       "label": "M5：ワラウポイント換算",
       "url": "https://www.warau.jp/help/qa/1475/"
+    },
+    {
+      "id": "M6",
+      "label": "M6：App Store Idle Food Bar: Olivia & Oliver（First Magic Co.,Ltd）",
+      "url": "https://apps.apple.com/jp/app/id6465174507"
+    },
+    {
+      "id": "M7",
+      "label": "M7：Google Play Idle Food Bar: Idle Games（MAGIC SEVEN CO., LIMITED）",
+      "url": "https://play.google.com/store/apps/details?id=com.idle.food.bar.tycoon&hl=ja"
     }
   ],
   "sourceNote": "調査日：2026年12月19日。案件はワラウの公開ページを直接取得して確認しました。口コミ・投稿は投稿者本人の自己申告で、到達日数・プレイ時間には個人差があります。投稿時期の案件条件と今回の条件が違う可能性があります。",
