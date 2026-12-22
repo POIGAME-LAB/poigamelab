@@ -1,7 +1,7 @@
 {
   "phase": "DIRECT_COMPARISON_REFRESH_V1",
-  "startedAt": "2026-12-21T23:04:48+00:00",
-  "finishedAt": "2026-12-21T23:04:48+00:00",
+  "startedAt": "2026-12-22T21:31:53+00:00",
+  "finishedAt": "2026-12-22T21:31:53+00:00",
   "enabledGames": [
     "メメントモリ",
     "きのこ伝説",
@@ -85,23 +85,23 @@
     {
       "game": "きのこ伝説",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 0,
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
       "game": "Township",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 0,
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
@@ -118,12 +118,12 @@
     {
       "game": "ホワイトアウト・サバイバル",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 0,
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
@@ -140,19 +140,19 @@
     {
       "game": "パズル＆サバイバル",
       "returncode": 0,
-      "publishableCount": 11,
+      "publishableCount": 12,
       "collectionComplete": true,
       "degradedReasons": [],
-      "standardConfirmed": 4,
+      "standardConfirmed": 5,
       "standardTotal": 10
     },
     {
       "game": "キングショット",
       "returncode": 0,
-      "publishableCount": 4,
+      "publishableCount": 6,
       "collectionComplete": true,
       "degradedReasons": [],
-      "standardConfirmed": 2,
+      "standardConfirmed": 3,
       "standardTotal": 10
     },
     {
@@ -211,12 +211,12 @@
     {
       "game": "Merge Help: ホームデザインパズル",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 0,
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
@@ -233,12 +233,10 @@
     {
       "game": "マフィア・シティ-極道風雲",
       "returncode": 0,
-      "publishableCount": 1,
-      "collectionComplete": false,
-      "degradedReasons": [
-        "comparison_sources_below_minimum"
-      ],
-      "standardConfirmed": 1,
+      "publishableCount": 3,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 2,
       "standardTotal": 10
     },
     {
@@ -266,21 +264,21 @@
     {
       "game": "Wild Survival",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 0,
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
       "game": "Sea Block 1010",
       "returncode": 0,
-      "publishableCount": 7,
+      "publishableCount": 8,
       "collectionComplete": true,
       "degradedReasons": [],
-      "standardConfirmed": 4,
+      "standardConfirmed": 5,
       "standardTotal": 10
     },
     {
@@ -306,12 +304,12 @@
     {
       "game": "天地英雄伝",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 0,
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
@@ -339,23 +337,23 @@
     {
       "game": "Disney Solitaire - ディズニー ソリティア",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 0,
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
       "game": "トップウォー",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 0,
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
@@ -377,18 +375,18 @@
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 0,
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
       "game": "商人放浪記",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 0,
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
@@ -416,23 +414,21 @@
     {
       "game": "戦国布武：我が天下戦国編",
       "returncode": 0,
-      "publishableCount": 1,
-      "collectionComplete": false,
-      "degradedReasons": [
-        "comparison_sources_below_minimum"
-      ],
-      "standardConfirmed": 1,
+      "publishableCount": 3,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 2,
       "standardTotal": 10
     },
     {
       "game": "モーマンタイム",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 0,
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
@@ -449,30 +445,28 @@
     {
       "game": "ゾンビ・パニック",
       "returncode": 0,
-      "publishableCount": 2,
+      "publishableCount": 4,
       "collectionComplete": true,
       "degradedReasons": [],
-      "standardConfirmed": 2,
+      "standardConfirmed": 3,
       "standardTotal": 10
     },
     {
       "game": "ザ・アンツ",
       "returncode": 0,
-      "publishableCount": 2,
+      "publishableCount": 4,
       "collectionComplete": true,
       "degradedReasons": [],
-      "standardConfirmed": 2,
+      "standardConfirmed": 3,
       "standardTotal": 10
     },
     {
       "game": "杖と剣の伝説",
       "returncode": 0,
-      "publishableCount": 2,
-      "collectionComplete": false,
-      "degradedReasons": [
-        "comparison_sources_below_minimum"
-      ],
-      "standardConfirmed": 1,
+      "publishableCount": 4,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 2,
       "standardTotal": 10
     },
     {
@@ -481,7 +475,7 @@
       "publishableCount": 5,
       "collectionComplete": true,
       "degradedReasons": [],
-      "standardConfirmed": 2,
+      "standardConfirmed": 3,
       "standardTotal": 10
     },
     {
@@ -509,10 +503,10 @@
     {
       "game": "プリケツにゃー！放置で育成☆プリケツ猫（IGNITION M）",
       "returncode": 0,
-      "publishableCount": 4,
+      "publishableCount": 6,
       "collectionComplete": true,
       "degradedReasons": [],
-      "standardConfirmed": 2,
+      "standardConfirmed": 3,
       "standardTotal": 10
     },
     {
@@ -529,10 +523,10 @@
     {
       "game": "出荷ぶた",
       "returncode": 0,
-      "publishableCount": 2,
+      "publishableCount": 4,
       "collectionComplete": true,
       "degradedReasons": [],
-      "standardConfirmed": 2,
+      "standardConfirmed": 3,
       "standardTotal": 10
     },
     {
@@ -549,21 +543,21 @@
     {
       "game": "ロードモバイル",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 1,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 0,
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
       "game": "引っ越しペンギン",
       "returncode": 0,
-      "publishableCount": 6,
+      "publishableCount": 8,
       "collectionComplete": true,
       "degradedReasons": [],
-      "standardConfirmed": 3,
+      "standardConfirmed": 4,
       "standardTotal": 10
     },
     {
@@ -580,23 +574,23 @@
     {
       "game": "咲庭 ~ひとりの花商い~",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 0,
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
       "game": "Sand Loop：砂の仕分けパズル",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 0,
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
@@ -607,27 +601,27 @@
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 0,
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
       "game": "Wood Block Jam",
       "returncode": 0,
-      "publishableCount": 5,
+      "publishableCount": 7,
       "collectionComplete": true,
       "degradedReasons": [],
-      "standardConfirmed": 2,
+      "standardConfirmed": 3,
       "standardTotal": 10
     },
     {
       "game": "グルメ・ジャーニー",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 0,
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
@@ -638,7 +632,7 @@
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 0,
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
@@ -655,34 +649,28 @@
     {
       "game": "ザ・グランドマフィア",
       "returncode": 0,
-      "publishableCount": 1,
-      "collectionComplete": false,
-      "degradedReasons": [
-        "comparison_sources_below_minimum"
-      ],
-      "standardConfirmed": 1,
+      "publishableCount": 3,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 2,
       "standardTotal": 10
     },
     {
       "game": "Bingo Blitz",
       "returncode": 0,
-      "publishableCount": 2,
-      "collectionComplete": false,
-      "degradedReasons": [
-        "comparison_sources_below_minimum"
-      ],
-      "standardConfirmed": 1,
+      "publishableCount": 4,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 2,
       "standardTotal": 10
     },
     {
       "game": "Heroes vs Crazy Wiggler",
       "returncode": 0,
-      "publishableCount": 1,
-      "collectionComplete": false,
-      "degradedReasons": [
-        "comparison_sources_below_minimum"
-      ],
-      "standardConfirmed": 1,
+      "publishableCount": 3,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 2,
       "standardTotal": 10
     },
     {
@@ -699,41 +687,41 @@
     {
       "game": "ウッドパズル：Screw ネジ外すゲーム - 人気 脳トレ",
       "returncode": 0,
-      "publishableCount": 6,
+      "publishableCount": 8,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 4,
+      "standardTotal": 10
+    },
+    {
+      "game": "フェイトウォー",
+      "returncode": 0,
+      "publishableCount": 2,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 1,
+      "standardTotal": 10
+    },
+    {
+      "game": "君の目的はボクを殺すこと3",
+      "returncode": 0,
+      "publishableCount": 5,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 3,
       "standardTotal": 10
     },
     {
-      "game": "フェイトウォー",
-      "returncode": 0,
-      "publishableCount": 0,
-      "collectionComplete": false,
-      "degradedReasons": [
-        "comparison_sources_below_minimum"
-      ],
-      "standardConfirmed": 0,
-      "standardTotal": 10
-    },
-    {
-      "game": "君の目的はボクを殺すこと3",
-      "returncode": 0,
-      "publishableCount": 3,
-      "collectionComplete": true,
-      "degradedReasons": [],
-      "standardConfirmed": 2,
-      "standardTotal": 10
-    },
-    {
       "game": "The Tower - Idle Tower Defense",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 0,
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
@@ -757,12 +745,12 @@
     {
       "game": "クラシックソリティア",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 0,
+      "standardConfirmed": 1,
       "standardTotal": 10
     }
   ],
