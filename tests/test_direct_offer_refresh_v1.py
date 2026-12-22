@@ -2860,14 +2860,13 @@ def test_warau_paginated_discovery_configuration_and_stop_guards():
     assert warau['new_game_discovery_enabled'] is True
     assert '{page}' in warau['new_game_discovery_page_url_template']
     assert warau['new_game_discovery_max_pages'] == 60
-    assert warau['new_game_discovery_candidate_limit'] == 2000
+    assert warau['new_game_discovery_candidate_limit'] == 5000
     assert warau['new_game_discovery_scope'] == 'paginated_first_party_game_listing'
 
     script = (ROOT/'scripts/direct_offer_refresh.py').read_text(encoding='utf-8')
     assert 'def listing_detail_identity_signature(' in script
     assert 'def paginated_listing_url(source, page, template=None):' in script
-    assert 'if not signature:' in script
-    assert 'if signature in seen_page_signatures:' in script
+    assert 'if not signature or signature in seen_page_signatures:' in script
     assert '"incompleteSources"' in script
     assert 'pages_attempted >= page_cap' in script
 

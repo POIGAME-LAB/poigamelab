@@ -5326,9 +5326,13 @@ def main(after_scan=None):
                         listing_urls.append(url)
                         listing_groups[url] = group
         skipped_groups = set()
+        aborted_groups = set()
+        visited_groups = set()
+        group_fetch_errors = {}
+        multiple_groups = len(set(listing_groups.values())) > 1
 
         per_source_limit = max(
-            1, min(int(discovery_source.get("new_game_discovery_candidate_limit") or 500), 2000)
+            1, min(int(discovery_source.get("new_game_discovery_candidate_limit") or 500), 5000)
         )
         remaining = per_source_limit
         seen_page_signatures = set()
@@ -5345,8 +5349,11 @@ def main(after_scan=None):
         for listing_url in listing_urls:
             if remaining <= 0:
                 break
-            if listing_groups.get(listing_url) in skipped_groups:
+            group = listing_groups.get(listing_url)
+            if group in skipped_groups or group in aborted_groups:
                 continue
+            first_group_page = group not in visited_groups
+            visited_groups.add(group)
             pages_attempted += 1
             new_game_discovery_summary["listingPages"] += 1
             if not source_host_allowed(listing_url, discovery_source):
@@ -5366,8 +5373,13 @@ def main(after_scan=None):
                     new_game_discovery_summary["fetchErrors"] += 1
                     break
                 if use_pagination:
+                    group_fetch_errors[group] = 0
                     if not signature or signature in seen_page_signatures:
-                        skipped_groups.add(listing_groups.get(listing_url))
+                        # An extra corner that is empty (or echoes another
+                        # listing) on page 1 is a failed read, not exhaustion.
+                        if first_group_page and group:
+                            content_guard_failed = True
+                        skipped_groups.add(group)
                         if len(skipped_groups) >= len(set(listing_groups.values())):
                             source_complete = True
                         continue
@@ -5382,6 +5394,10 @@ def main(after_scan=None):
                 )
             except Exception:
                 new_game_discovery_summary["fetchErrors"] += 1
+                if multiple_groups:
+                    group_fetch_errors[group] = group_fetch_errors.get(group, 0) + 1
+                    if group_fetch_errors[group] >= 3:
+                        aborted_groups.add(group)
                 continue
 
             for candidate in candidates:

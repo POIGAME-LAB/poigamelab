@@ -72,7 +72,7 @@
         "https://www.warau.jp/contents/point/category?category_id=557&display_style=list&page={page}&point_group=6&sort=new"
       ],
       "new_game_discovery_max_pages": 60,
-      "new_game_discovery_candidate_limit": 2000,
+      "new_game_discovery_candidate_limit": 5000,
       "new_game_discovery_scope": "paginated_first_party_game_listing",
       "full_catalog_discovery_enabled": false,
       "coverage_first_party_listing_enabled": true,
