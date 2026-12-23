@@ -240,3 +240,11 @@
   script.src = 'assets/current-offers.js';
   document.body.appendChild(script);
 })();
+
+(() => {
+  "use strict";
+  if (!/(-guide|\/township-lv\d+)(\.html)?$/.test(location.pathname)) return;
+  const script = document.createElement('script');
+  script.src = 'assets/guide-referrals.js';
+  document.body.appendChild(script);
+})();
