@@ -90,6 +90,9 @@
   };
 
   const textOf = (el) => (el?.textContent || "").replace(/\s+/g, " ").trim().slice(0, 120);
+  // 攻略記事の本文に直接書かれた案件リンクには専用のクラスがないため、URLで見分ける。
+  const isOfferUrl = (url) => !!url &&
+    /^(www\.warau\.jp\/contents\/|pc\.moppy\.jp\/ad\/|www\.amefri\.net\/detail|web\.mikoshi\.jp\/)/.test(url.hostname + url.pathname);
   const gameFromPage = () => new URLSearchParams(location.search).get("game") || "";
 
   document.addEventListener("click", (event) => {
@@ -107,8 +110,12 @@
         game_name: gameFromPage()
       };
 
-      if (a.matches(".offer-button,.offer-link,.referral-button,.referral-link")) {
-        send("affiliate_click", params);
+      // 紹介リンク（会員登録［PR］）と案件リンク（ポイントサイトの案件ページ）は分けて数える。
+      // 2026-12-23 までは両方まとめて affiliate_click だった。
+      if (a.matches(".referral-button,.referral-link")) {
+        send("referral_click", params);
+      } else if (a.matches(".offer-button,.offer-link,#current-verified-offers a") || isOfferUrl(url)) {
+        send("offer_click", params);
       } else if (a.matches(".card-action") || /#comparison(?:$|\?)/.test(href) || /game\.html\?game=/.test(href)) {
         if (/comparison/.test(href) || textOf(a).includes("比較")) send("comparison_click", params);
         else send("game_detail_click", params);
