@@ -344,6 +344,11 @@
       "enabled": true,
       "supplementalSources": [],
       "adoptedBy": "GUIDE_2026_12_16"
+    },
+    "TikTok Lite": {
+      "enabled": true,
+      "supplementalSources": [],
+      "adoptedBy": "GUIDE_2026_12_23"
     }
   },
   "publication": {

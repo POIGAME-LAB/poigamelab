@@ -1,0 +1,767 @@
+{
+  "schemaVersion": 1,
+  "game": "TikTok Lite",
+  "updatedAt": "2026-12-23",
+  "title": "実際の達成ペース",
+  "intro": "独立した公開記録の個別実例です。達成保証ではありません。",
+  "notice": "ワラウの口コミは同じ一覧が案件ページ2つ（iOS・Android）に表示されます。投稿時の案件条件や報酬額は今回と異なる可能性があります。日数は本人の記載どおりで、「くらい」「ほど」などの表現は数値化していません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-23。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "completed",
+      "summary": "タスク達成（VPN設定に注意）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "タスク達成（VPN設定に注意）（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617"
+      ],
+      "sourceDetails": [
+        "みんぐーさん（ワラウ口コミ・女性・40代）",
+        "2026-11-25",
+        "タスク達成（VPN設定に注意）"
+      ],
+      "postedOn": "2026-11-25",
+      "checkedAt": "2026-12-23",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "NortonセキュリティーのVPNを一時的にオフにして達成したと本人が記載。日数の記載なし。課金の記載なし。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "completed",
+      "summary": "動画を見るだけで条件クリア",
+      "milestones": [
+        {
+          "day": null,
+          "label": "動画を見るだけで条件クリア（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617"
+      ],
+      "sourceDetails": [
+        "じんさん（ワラウ口コミ・男性・30代）",
+        "2026-11-01",
+        "動画を見るだけで条件クリア"
+      ],
+      "postedOn": "2026-11-01",
+      "checkedAt": "2026-12-23",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "初めてのポイ活で、動画を見るだけで条件をクリアできたと記載。日数の記載なし。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "completed",
+      "summary": "インストールから2日でポイント付与",
+      "milestones": [
+        {
+          "day": 2,
+          "label": "インストールから2日でポイント付与"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617"
+      ],
+      "sourceDetails": [
+        "みくさん（ワラウ口コミ・女性・30代）",
+        "2026-09-16",
+        "インストールから2日でポイント付与"
+      ],
+      "postedOn": "2026-09-16",
+      "checkedAt": "2026-12-23",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ワラウではポイント付与にインストールから2日かかったと本人が記載。"
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "completed",
+      "summary": "2日間でポイント獲得",
+      "milestones": [
+        {
+          "day": 2,
+          "label": "2日間でポイント獲得"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617"
+      ],
+      "sourceDetails": [
+        "マヨさん（ワラウ口コミ・男性・40代）",
+        "2026-09-12",
+        "2日間でポイント獲得"
+      ],
+      "postedOn": "2026-09-12",
+      "checkedAt": "2026-12-23",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "題名に「たった２日間でポイントget」と記載。"
+    },
+    {
+      "id": "E",
+      "label": "プレイヤーE",
+      "status": "completed",
+      "summary": "ステップ3まで3日で完了",
+      "milestones": [
+        {
+          "day": 3,
+          "label": "ステップ3まで3日で完了"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617"
+      ],
+      "sourceDetails": [
+        "あいのんさん（ワラウ口コミ・女性・40代）",
+        "2026-08-05",
+        "ステップ3まで3日で完了"
+      ],
+      "postedOn": "2026-08-05",
+      "checkedAt": "2026-12-23",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ポイントアップ中に挑戦。ステップ2はすぐ、ステップ1は2〜3日後、ステップ3は翌日ぐらいに承認と本人が記載。"
+    },
+    {
+      "id": "F",
+      "label": "プレイヤーF",
+      "status": "completed",
+      "summary": "ダウンロードとチェックインでミッションクリア",
+      "milestones": [
+        {
+          "day": null,
+          "label": "ダウンロードとチェックインでミッションクリア（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617"
+      ],
+      "sourceDetails": [
+        "らかこさん（ワラウ口コミ・女性・30代）",
+        "2026-09-14",
+        "ダウンロードとチェックインでミッションクリア"
+      ],
+      "postedOn": "2026-09-14",
+      "checkedAt": "2026-12-23",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "日数の記載なし。"
+    },
+    {
+      "id": "G",
+      "label": "プレイヤーG",
+      "status": "completed",
+      "summary": "アプリを起動して動画を見るだけで終了",
+      "milestones": [
+        {
+          "day": null,
+          "label": "アプリを起動して動画を見るだけで終了（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617"
+      ],
+      "sourceDetails": [
+        "いえいさん（ワラウ口コミ・男性・20代）",
+        "2026-08-12",
+        "アプリを起動して動画を見るだけで終了"
+      ],
+      "postedOn": "2026-08-12",
+      "checkedAt": "2026-12-23",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ポイントも意外とすぐ反映されたと記載。"
+    },
+    {
+      "id": "H",
+      "label": "プレイヤーH",
+      "status": "completed",
+      "summary": "ワラウからのポイントもすぐ付与",
+      "milestones": [
+        {
+          "day": null,
+          "label": "ワラウからのポイントもすぐ付与（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617"
+      ],
+      "sourceDetails": [
+        "ゴエモンさんさん（ワラウ口コミ・男性・40代）",
+        "2026-05-24",
+        "ワラウからのポイントもすぐ付与"
+      ],
+      "postedOn": "2026-05-24",
+      "checkedAt": "2026-12-23",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "アプリ内からもポイントがもらえると記載。"
+    },
+    {
+      "id": "I",
+      "label": "プレイヤーI",
+      "status": "completed",
+      "summary": "ポイントは即反映、ミッションは簡単",
+      "milestones": [
+        {
+          "day": null,
+          "label": "ポイントは即反映、ミッションは簡単（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617"
+      ],
+      "sourceDetails": [
+        "ＮＫＥＯさん（ワラウ口コミ・男性・30代）",
+        "2026-05-11",
+        "ポイントは即反映、ミッションは簡単"
+      ],
+      "postedOn": "2026-05-11",
+      "checkedAt": "2026-12-23",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "日数の記載なし。"
+    },
+    {
+      "id": "J",
+      "label": "プレイヤーJ",
+      "status": "completed",
+      "summary": "とても簡単に達成",
+      "milestones": [
+        {
+          "day": null,
+          "label": "とても簡単に達成（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617"
+      ],
+      "sourceDetails": [
+        "まひろさん（ワラウ口コミ・男性・20代）",
+        "2026-04-20",
+        "とても簡単に達成"
+      ],
+      "postedOn": "2026-04-20",
+      "checkedAt": "2026-12-23",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "達成後もアプリ内でポイントを貯めていると記載。"
+    },
+    {
+      "id": "K",
+      "label": "プレイヤーK",
+      "status": "completed",
+      "summary": "申請の手間なくポイントが反映",
+      "milestones": [
+        {
+          "day": null,
+          "label": "申請の手間なくポイントが反映（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617"
+      ],
+      "sourceDetails": [
+        "のりっぺさん（ワラウ口コミ・女性・60代）",
+        "2026-08-02",
+        "申請の手間なくポイントが反映"
+      ],
+      "postedOn": "2026-08-02",
+      "checkedAt": "2026-12-23",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "反映が遅い・問い合わせが必要と読んで不安だったが、申請なしで反映されたと記載。"
+    },
+    {
+      "id": "L",
+      "label": "プレイヤーL",
+      "status": "completed",
+      "summary": "案件としてはかなり楽に攻略",
+      "milestones": [
+        {
+          "day": null,
+          "label": "案件としてはかなり楽に攻略（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617"
+      ],
+      "sourceDetails": [
+        "ゆゆさん（ワラウ口コミ・男性・30代）",
+        "2026-03-02",
+        "案件としてはかなり楽に攻略"
+      ],
+      "postedOn": "2026-03-02",
+      "checkedAt": "2026-12-23",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "日数の記載なし。"
+    },
+    {
+      "id": "M",
+      "label": "プレイヤーM",
+      "status": "completed",
+      "summary": "ポイントは即反映、ミッションは簡単",
+      "milestones": [
+        {
+          "day": null,
+          "label": "ポイントは即反映、ミッションは簡単（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617"
+      ],
+      "sourceDetails": [
+        "わかめさん（ワラウ口コミ・女性・20代）",
+        "2026-05-03",
+        "ポイントは即反映、ミッションは簡単"
+      ],
+      "postedOn": "2026-05-03",
+      "checkedAt": "2026-12-23",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ミッション後もアプリ内ポイントのため続けていると記載。"
+    },
+    {
+      "id": "N",
+      "label": "プレイヤーN",
+      "status": "completed",
+      "summary": "保証申請のあと翌日に反映",
+      "milestones": [
+        {
+          "day": null,
+          "label": "保証申請のあと翌日に反映（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617"
+      ],
+      "sourceDetails": [
+        "彩子さん（ワラウ口コミ・女性・30代）",
+        "2026-04-05",
+        "保証申請のあと翌日に反映"
+      ],
+      "postedOn": "2026-04-05",
+      "checkedAt": "2026-12-23",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "4日以内に1つも反映されず保証を出したが、次の日には反映されたと記載。"
+    },
+    {
+      "id": "O",
+      "label": "プレイヤーO",
+      "status": "completed",
+      "summary": "一部の判定が遅く、問い合わせ後に付与",
+      "milestones": [
+        {
+          "day": null,
+          "label": "一部の判定が遅く、問い合わせ後に付与（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617"
+      ],
+      "sourceDetails": [
+        "ももんがももさん（ワラウ口コミ・女性・40代）",
+        "2026-09-08",
+        "一部の判定が遅く、問い合わせ後に付与"
+      ],
+      "postedOn": "2026-09-08",
+      "checkedAt": "2026-12-23",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ワラウの判定が一部遅れ、問い合わせたあとポイントがもらえたと記載。"
+    },
+    {
+      "id": "P",
+      "label": "プレイヤーP",
+      "status": "completed",
+      "summary": "1ミッションは保証申請で付与",
+      "milestones": [
+        {
+          "day": null,
+          "label": "1ミッションは保証申請で付与（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617"
+      ],
+      "sourceDetails": [
+        "なななさん（ワラウ口コミ・女性・30代）",
+        "2026-02-24",
+        "1ミッションは保証申請で付与"
+      ],
+      "postedOn": "2026-02-24",
+      "checkedAt": "2026-12-23",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "反映に少し時間がかかり、1ミッションは保証申請をした。対応は早かったと記載。題名の「3日あれば必ず終わる」は目安で、本人の達成日数としては使っていない。"
+    },
+    {
+      "id": "Q",
+      "label": "プレイヤーQ",
+      "status": "completed",
+      "summary": "条件達成内容はとても簡単",
+      "milestones": [
+        {
+          "day": null,
+          "label": "条件達成内容はとても簡単（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617"
+      ],
+      "sourceDetails": [
+        "りむるんさん（ワラウ口コミ・男性・30代）",
+        "2026-06-11",
+        "条件達成内容はとても簡単"
+      ],
+      "postedOn": "2026-06-11",
+      "checkedAt": "2026-12-23",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "実働は10分くらいではないか、と推測で書いている。日数としては使っていない。"
+    },
+    {
+      "id": "R",
+      "label": "プレイヤーR",
+      "status": "completed",
+      "summary": "アカウント作成は簡単、付与は遅い印象",
+      "milestones": [
+        {
+          "day": null,
+          "label": "アカウント作成は簡単、付与は遅い印象（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617"
+      ],
+      "sourceDetails": [
+        "きららさん（ワラウ口コミ・女性・10代）",
+        "2026-09-23",
+        "アカウント作成は簡単、付与は遅い印象"
+      ],
+      "postedOn": "2026-09-23",
+      "checkedAt": "2026-12-23",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ギフトの年齢確認を1日目にしないと1日目のログインが確認されないと注意を記載。"
+    },
+    {
+      "id": "S",
+      "label": "プレイヤーS",
+      "status": "in_progress",
+      "summary": "ポイント反映を問い合わせ中",
+      "milestones": [
+        {
+          "day": null,
+          "label": "ポイント反映を問い合わせ中（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617"
+      ],
+      "sourceDetails": [
+        "たいきさん（ワラウ口コミ・男性・30代）",
+        "2026-05-06",
+        "ポイント反映を問い合わせ中"
+      ],
+      "postedOn": "2026-05-06",
+      "checkedAt": "2026-12-23",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "StepUpのポイント反映を問い合わせ中と記載。アプリ内ポイントは楽天ポイントに交換したと記載。"
+    },
+    {
+      "id": "T",
+      "label": "プレイヤーT",
+      "status": "in_progress",
+      "summary": "保証を問い合わせ中",
+      "milestones": [
+        {
+          "day": null,
+          "label": "保証を問い合わせ中（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617"
+      ],
+      "sourceDetails": [
+        "うみちゃこさん（ワラウ口コミ・女性・40代）",
+        "2026-06-08",
+        "保証を問い合わせ中"
+      ],
+      "postedOn": "2026-06-08",
+      "checkedAt": "2026-12-23",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ステップ2はすぐ反映されたと記載。"
+    },
+    {
+      "id": "U",
+      "label": "プレイヤーU",
+      "status": "in_progress",
+      "summary": "達成したがポイント未付与",
+      "milestones": [
+        {
+          "day": null,
+          "label": "達成したがポイント未付与（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617"
+      ],
+      "sourceDetails": [
+        "ちよさん（ワラウ口コミ・男性・40代）",
+        "2026-07-10",
+        "達成したがポイント未付与"
+      ],
+      "postedOn": "2026-07-10",
+      "checkedAt": "2026-12-23",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "問い合わせても返答がないと記載。"
+    },
+    {
+      "id": "V",
+      "label": "プレイヤーV",
+      "status": "in_progress",
+      "summary": "10分視聴は問い合わせ後に付与、ログインは未付与",
+      "milestones": [
+        {
+          "day": null,
+          "label": "10分視聴は問い合わせ後に付与、ログインは未付与（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617"
+      ],
+      "sourceDetails": [
+        "はるさん（ワラウ口コミ・女性・30代）",
+        "2026-08-09",
+        "10分視聴は問い合わせ後に付与、ログインは未付与"
+      ],
+      "postedOn": "2026-08-09",
+      "checkedAt": "2026-12-23",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "本人は「きちんとやった」と記載。"
+    },
+    {
+      "id": "W",
+      "label": "プレイヤーW",
+      "status": "in_progress",
+      "summary": "全条件達成後も未承認",
+      "milestones": [
+        {
+          "day": null,
+          "label": "全条件達成後も未承認（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617"
+      ],
+      "sourceDetails": [
+        "かっずんさん（ワラウ口コミ・男性・30代）",
+        "2026-01-10",
+        "全条件達成後も未承認"
+      ],
+      "postedOn": "2026-01-10",
+      "checkedAt": "2026-12-23",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "問い合わせても回答期間まで放置だと思う、と記載。"
+    },
+    {
+      "id": "X",
+      "label": "プレイヤーX",
+      "status": "in_progress",
+      "summary": "2日ログインが反映されず保証申請",
+      "milestones": [
+        {
+          "day": null,
+          "label": "2日ログインが反映されず保証申請（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617"
+      ],
+      "sourceDetails": [
+        "えむにーにーろくさん（ワラウ口コミ・女性・30代）",
+        "2026-07-27",
+        "2日ログインが反映されず保証申請"
+      ],
+      "postedOn": "2026-07-27",
+      "checkedAt": "2026-12-23",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "保証申請が必要だったと記載。申請後の結果は書かれていない。"
+    },
+    {
+      "id": "Y",
+      "label": "プレイヤーY",
+      "status": "in_progress",
+      "summary": "いちばん下のミッションは申請が必要",
+      "milestones": [
+        {
+          "day": null,
+          "label": "いちばん下のミッションは申請が必要（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617"
+      ],
+      "sourceDetails": [
+        "たくあんさん（ワラウ口コミ・男性・10代）",
+        "2026-05-31",
+        "いちばん下のミッションは申請が必要"
+      ],
+      "postedOn": "2026-05-31",
+      "checkedAt": "2026-12-23",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "申請しないと取れなかったと記載。申請後の結果は書かれていない。"
+    },
+    {
+      "id": "Z",
+      "label": "プレイヤーZ",
+      "status": "retired",
+      "summary": "3つ目のStepを取り逃した",
+      "milestones": [
+        {
+          "day": null,
+          "label": "3つ目のStepを取り逃した（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617"
+      ],
+      "sourceDetails": [
+        "みぃさん（ワラウ口コミ・女性・30代）",
+        "2026-12-22",
+        "3つ目のStepを取り逃した"
+      ],
+      "postedOn": "2026-12-22",
+      "checkedAt": "2026-12-23",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "Step upの内容を理解しておらず3つ目をもらい損ねたと記載。アプリ自体は気に入っていると記載。"
+    },
+    {
+      "id": "A2",
+      "label": "プレイヤーA2",
+      "status": "retired",
+      "summary": "二日連続チェックインの方法が分からず、ポイントなし",
+      "milestones": [
+        {
+          "day": null,
+          "label": "二日連続チェックインの方法が分からず、ポイントなし（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617"
+      ],
+      "sourceDetails": [
+        "ままぴさん（ワラウ口コミ・女性・50代）",
+        "2026-09-26",
+        "二日連続チェックインの方法が分からず、ポイントなし"
+      ],
+      "postedOn": "2026-09-26",
+      "checkedAt": "2026-12-23",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "どこでどうするのか分からなかったと記載。"
+    }
+  ]
+}

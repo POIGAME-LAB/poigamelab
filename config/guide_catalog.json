@@ -478,6 +478,17 @@
       "difficulty": "難しさより時間（1回約3分の人は250ゲームで断念）",
       "overview": "定番のカードゲーム。ポイ活ではワラウに勝利回数を条件にしたStepUp案件。",
       "tips": "手詰まりは即やり直し、最初のStepで自分の1回あたりの時間を測って判断する、という声がある。"
+    },
+    {
+      "game": "TikTok Lite",
+      "guide": "tiktok-lite-guide.html",
+      "addedDate": "2026-12-23",
+      "aliases": ["TikTok Lite", "TikTok Lite（StepUp）", "TikTokライト"],
+      "condition": "新規ログイン・当日10分の動画視聴・2日連続チェックイン（ワラウAndroid合計2,000pt、iOS合計2,500pt、課金Stepなし）",
+      "days": "日数を書いた実例は3人（2日、2日、3日）",
+      "difficulty": "難しさより反映の遅れや申請（27人中11人が遅れ・未付与・申請の必要を記載）",
+      "overview": "動画アプリ。ポイ活ではワラウとアメフリに、ゲームではなく3つの条件を順にこなすStepUp案件。",
+      "tips": "既存のTikTokアカウントの引き継ぎや、直前のTikTok本体の起動があると対象外になる、と案件ページに書かれている。"
     }
   ]
 }
