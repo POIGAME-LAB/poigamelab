@@ -25,3 +25,4 @@
 - 案件は全件を `--recheck` で取り直した（`evidence/*-offers-recheck-20261224.json`）。ワラウの口コミは、当日に全ページを取得したものと照らし合わせた。
 - Alice’s Mergeland：アメフリ（141943・140892）の合計が22,630pt→26,520pt（2,652円、通常1,619円）に変わったため、level15・level21の報酬、合計、計算、FAQを直した。「ほかの6人」の内訳も原文に合わせた（level18で撤退1人、level16まで1人、level15までにやめた人4人）。
 - Double Number Merging・サバイバルアイランド：引用の書き方を原文に合わせた。Idle Food Bar を含む3本の条件と金額は変化なし。
+- Double Number Merging・Alice’s Mergeland・Idle Food Bar：ワラウiOSの「Appにトラッキングしないように要求」をタップすると対象外になる条件が抜けていたため、ポイント反映の注意に追記。
