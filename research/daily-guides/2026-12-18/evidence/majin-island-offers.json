@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 1,
+  "slug": "majin-island",
+  "site": "warau",
+  "sites": [
+    "warau"
+  ],
+  "checkedAtJst": "2026-12-18T10:26:37+09:00",
+  "checks": [
+    {
+      "schemaVersion": 2,
+      "offerKey": "warau:169869",
+      "site": "warau",
+      "siteLabel": "ワラウ",
+      "offerId": "169869",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=169869",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "マジンアイランド（9つ目の島クリア）でポイントを貯める",
+      "gameName": "マジンアイランド",
+      "os": "iOS",
+      "osSource": "page",
+      "kind": "single",
+      "pointUnit": "pt",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "9つ目の島クリア",
+      "deadlineDays": 30,
+      "deadlineBasis": "install",
+      "steps": [
+        {
+          "condition": "9つ目の島クリア",
+          "rewardPt": 600,
+          "rewardYen": 600
+        }
+      ],
+      "totalPt": 600,
+      "totalYen": 600,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "advertiser": null,
+      "reviewIndex": [
+        {
+          "name": "マル",
+          "attribute": "女性・30代",
+          "date": "2026-10-31",
+          "title": "パズル得意な人向け"
+        },
+        {
+          "name": "ショウ",
+          "attribute": "男性・40代",
+          "date": "2025-05-31",
+          "title": "それなりに時間が必要"
+        },
+        {
+          "name": "ふるふるふらら",
+          "attribute": "女性・30代",
+          "date": "2024-02-28",
+          "title": "日にちギリギリでクリアしました。パズル系..."
+        },
+        {
+          "name": "マル",
+          "attribute": "女性・30代",
+          "date": "2026-10-31",
+          "title": "パズル得意な人向け"
+        },
+        {
+          "name": "ショウ",
+          "attribute": "男性・40代",
+          "date": "2025-05-31",
+          "title": "それなりに時間が必要"
+        },
+        {
+          "name": "ふるふるふらら",
+          "attribute": "女性・30代",
+          "date": "2024-02-28",
+          "title": "日にちギリギリでクリアしました。パズル系..."
+        }
+      ],
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "※インストール中は他のアプリ起動や他の画面を閲覧しないでください。",
+        "※「ポイント貯める」タップから、初回アプリ起動までを1時間以内に完了させてください。",
+        "■獲得対象外",
+        "アプリ起動から1時間以内にポイント通帳の判定状態に「判定中」の",
+        "「ポイント貯める」タップから、初回起動までに通信環境を変更した場合",
+        "アプリをアンインストールして再インストールした場合",
+        "機種変更等を行いアプリを再インストールした場合",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証"
+      ],
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-18T01:26:35+00:00",
+      "responseSha256": "a5d8b1f4e7a08ee269132376fd2b0b335b4451e0be5b311b4eb36fd90a80748f"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "warau:169870",
+      "site": "warau",
+      "siteLabel": "ワラウ",
+      "offerId": "169870",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=169870",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "マジンアイランド（9つ目の島クリア）でポイントを貯める",
+      "gameName": "マジンアイランド",
+      "os": "Android",
+      "osSource": "page",
+      "kind": "single",
+      "pointUnit": "pt",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "9つ目の島クリア",
+      "deadlineDays": 30,
+      "deadlineBasis": "install",
+      "steps": [
+        {
+          "condition": "9つ目の島クリア",
+          "rewardPt": 600,
+          "rewardYen": 600
+        }
+      ],
+      "totalPt": 600,
+      "totalYen": 600,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "advertiser": null,
+      "reviewIndex": [
+        {
+          "name": "マル",
+          "attribute": "女性・30代",
+          "date": "2026-10-31",
+          "title": "パズル得意な人向け"
+        },
+        {
+          "name": "ショウ",
+          "attribute": "男性・40代",
+          "date": "2025-05-31",
+          "title": "それなりに時間が必要"
+        },
+        {
+          "name": "ふるふるふらら",
+          "attribute": "女性・30代",
+          "date": "2024-02-28",
+          "title": "日にちギリギリでクリアしました。パズル系..."
+        },
+        {
+          "name": "マル",
+          "attribute": "女性・30代",
+          "date": "2026-10-31",
+          "title": "パズル得意な人向け"
+        },
+        {
+          "name": "ショウ",
+          "attribute": "男性・40代",
+          "date": "2025-05-31",
+          "title": "それなりに時間が必要"
+        },
+        {
+          "name": "ふるふるふらら",
+          "attribute": "女性・30代",
+          "date": "2024-02-28",
+          "title": "日にちギリギリでクリアしました。パズル系..."
+        }
+      ],
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "※インストール中は他のアプリ起動や他の画面を閲覧しないでください。",
+        "※「ポイント貯める」タップから、初回アプリ起動までを1時間以内に完了させてください。",
+        "■獲得対象外",
+        "アプリ起動から1時間以内にポイント通帳の判定状態に「判定中」の",
+        "「ポイント貯める」タップから、初回起動までに通信環境を変更した場合",
+        "アプリをアンインストールして再インストールした場合",
+        "機種変更等を行いアプリを再インストールした場合",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証"
+      ],
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-18T01:26:37+00:00",
+      "responseSha256": "b374f9f144800359f1306eaeaae047068b8ba42c6794e51a5341f7cb52cf66cb"
+    }
+  ],
+  "yenPerPoint": 1,
+  "yenPerPointSource": "https://www.warau.jp/help/qa/1475/"
+}

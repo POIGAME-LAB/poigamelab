@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-24",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "ワラウ iOS案件202914（StepUp・口コミ一覧）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202914",
+      "type": "point_site",
+      "checkedAt": "2026-12-24",
+      "bodyConfirmed": true,
+      "claims": [
+        "レベル25・50・100・250・500クリアと初回課金の6Step、表示合計1,080pt（課金を除く930pt）、インストール日から30日以内",
+        "口コミ一覧（6件）を最後のページまで取得"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-24T08:05:02+00:00",
+      "responseSha256": "ef3429b30fe05607177a89df3dd086d0c8cf213974df9a7a8b040cccce7a873c"
+    },
+    {
+      "id": "M2",
+      "title": "ワラウ Android案件202915（StepUp）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202915",
+      "type": "point_site",
+      "checkedAt": "2026-12-24",
+      "bodyConfirmed": true,
+      "claims": [
+        "iOSと同じ6Step・表示合計1,080pt",
+        "口コミ一覧はM1と同じ6件"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-24T08:05:05+00:00",
+      "responseSha256": "0c112c16ee08515785cadaa29d836a5c1bd739a6466aff9c72ff6d0ac18a9c30"
+    },
+    {
+      "id": "M3",
+      "title": "アメフリ iOS案件137923（多段階）",
+      "url": "https://www.amefri.net/detail/id/137923",
+      "type": "point_site",
+      "checkedAt": "2026-12-24",
+      "bodyConfirmed": true,
+      "claims": [
+        "レベル25・50・100・250・500クリアと初回課金の6Step、合計16,330pt（1,633円分）、課金を除くと15,040pt（1,504円分）",
+        "増額中（通常997円分、終了日の記載なし）、10pt＝1円"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-24T08:05:07+00:00",
+      "responseSha256": "53b76878d50c4bbbd8499455c01df31d72ab63eac40b2b98f88404e90599752a"
+    },
+    {
+      "id": "M4",
+      "title": "X・ranranさんの投稿（2026年11月9日）",
+      "url": "https://x.com/ranran_poipoi/status/2119758215231782987",
+      "type": "player",
+      "checkedAt": "2026-12-18",
+      "bodyConfirmed": true,
+      "claims": [
+        "数学ソリティアを始めたが強制広告が入るのでやめた、レベル3で終わり"
+      ],
+      "retrieval": "direct_http_200"
+    },
+    {
+      "id": "M5",
+      "title": "App Store 数学ソリティア（UNICO STUDIO）",
+      "url": "https://apps.apple.com/jp/app/id6760752188",
+      "type": "official",
+      "checkedAt": "2026-12-18",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名 数学ソリティア、デベロッパ UNICO STUDIO、販売元 UNICO STUDIO LLC、アプリID 6760752188、無料・アプリ内購入あり、バージョン1.1.14（11月30日）",
+        "説明：方程式や数字のカードを答えのグループに分類するソリティア"
+      ],
+      "retrievedAt": "2026-12-20T17:00:00+00:00",
+      "retrievalNote": "日本時間では2026-12-21未明に確認（記事の作成日は2026-12-18）"
+    },
+    {
+      "id": "M6",
+      "title": "Google Play Math Solitaire（Unico Studio）",
+      "url": "https://play.google.com/store/apps/details?id=com.unicostudio.mathsolitaire",
+      "type": "official",
+      "checkedAt": "2026-12-18",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名 Math Solitaire、提供元 Unico Studio、パッケージ com.unicostudio.mathsolitaire、広告あり・ゲーム内購入あり、最終更新2026/12/11",
+        "説明：計算の答えが同じカードを集める、手数の上限、マグネットやジョーカーなどのブースター"
+      ],
+      "retrievedAt": "2026-12-20T17:00:00+00:00",
+      "retrievalNote": "日本時間では2026-12-21未明に確認（記事の作成日は2026-12-18）"
+    }
+  ]
+}

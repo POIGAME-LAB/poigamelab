@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "productionDate": "2026-12-18",
+  "timezone": "Asia/Tokyo",
+  "inputs": {
+    "checkedDateJst": "2026-12-18",
+    "mainCommit": "c4b02f0",
+    "candidatesFile": "research/daily-guides/2026-12-18/candidates.json",
+    "triageFile": null,
+    "note": "運営者（ササ）の依頼で、Muse（口コミ集計担当のAI）の2026-12-18の集計から手動で記事化した。triage.jsonは作っていない。"
+  },
+  "dedupe": {
+    "openPullRequestsChecked": [
+      "#400",
+      "#398",
+      "#396",
+      "#394",
+      "#393",
+      "#389",
+      "#388"
+    ],
+    "remoteBranchGuidePagesScanned": true,
+    "notionControlRoomChecked": false,
+    "overlapNote": "間違い探し・数学ソリティア・マジンアイランド・勇者「入部させてください…」の攻略記事・下書きPRは見当たらない。グッズソーティング3D（ワラウ204474）はPR #388の記事が既にある。"
+  },
+  "targetMax": 5,
+  "completedCount": 2,
+  "publicationAuthorized": false,
+  "decisions": [
+    {
+      "game": "間違い探し-見つけてスポット",
+      "decision": "completed",
+      "slug": "find-the-spot-differences",
+      "reason": "ワラウiOS209023（680pt）とアメフリiOS135247（6,560pt）を当日取得で確認。ワラウの口コミ（97件）を最後のページまで取得して原文を読み、Xの投稿は投稿ページを直接開いて確認した。ワラウ198109は報酬額を読み取れず金額の根拠にしていない。1年超のXは条件がレベル700で現在と同じものだけ使った。",
+      "playerSearch": {
+        "queries": [
+          "ワラウ口コミ欄（案件209023・198109を最後のページまで取得）",
+          "Xの投稿ページ（Museが集計した投稿を直接確認）"
+        ],
+        "recordsFound": 15,
+        "independentPlayers": 15
+      }
+    },
+    {
+      "game": "数学ソリティア",
+      "decision": "completed",
+      "slug": "math-solitaire",
+      "reason": "ワラウ202914・202915（6Step・合計1,080pt）とアメフリ137923（6Step・16,330pt）を当日取得で確認。ワラウ口コミ4人とXの1人を原文で確認して採用（5人）。レベル250の実例は0件、レベル500は1人。アメフリ案件は開発元の表示がなく、同じアプリとは断定していない。",
+      "playerSearch": {
+        "queries": [
+          "ワラウ口コミ欄（案件202914）",
+          "Xの投稿ページ（Museが集計した投稿を直接確認）"
+        ],
+        "recordsFound": 5,
+        "independentPlayers": 5
+      }
+    },
+    {
+      "game": "マジンアイランド（9つ目の島クリア）",
+      "decision": "held",
+      "reason": "ワラウ169869・169870（単一条件・600pt）は読めたが、口コミ3人のうち直近1年はマルさん1人だけ。2024〜2025年の記録は、条件が今の「9つ目の島クリア」と同じと確認できない（マルさんは「1491ステージ」と記載）。Xの2件は2022年で5年を超える。",
+      "playerSearch": {
+        "queries": [
+          "ワラウ口コミ欄（案件169869・169870）",
+          "Xの投稿（Muse集計）"
+        ],
+        "recordsFound": 5,
+        "independentPlayers": 5
+      }
+    },
+    {
+      "game": "勇者「入部させてください…」",
+      "decision": "held",
+      "reason": "ワラウ187729（ステージ10クリア・300pt）は読めたが、結果の書かれた口コミはたかさん1人だけ。Xの投稿は進捗の詳細がなく、実例として使える記録が足りない。",
+      "playerSearch": {
+        "queries": [
+          "ワラウ口コミ欄（案件187729）",
+          "Xの投稿（Muse集計）"
+        ],
+        "recordsFound": 7,
+        "independentPlayers": 1
+      }
+    },
+    {
+      "game": "グッズソーティング3D：マッチゲーム",
+      "decision": "excluded",
+      "reason": "ワラウ204474の攻略記事がPR #388（Daily guides 2026-12-11）に既にあるため。"
+    }
+  ],
+  "manualBatch": {
+    "operatorRequested": true,
+    "reason": "ササの指示（2026-12-15）で、Muse集計から毎日記事化。10ゲーム検索ルールの対象外"
+  }
+}
