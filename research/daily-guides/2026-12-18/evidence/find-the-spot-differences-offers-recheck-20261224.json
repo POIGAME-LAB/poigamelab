@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 2,
+  "slug": "find-the-spot-differences",
+  "site": "multi",
+  "sites": [
+    "amefuri",
+    "warau"
+  ],
+  "checkedAtJst": "2026-12-24T17:05:00+09:00",
+  "checks": [
+    {
+      "schemaVersion": 2,
+      "offerKey": "warau:210351",
+      "site": "warau",
+      "siteLabel": "ワラウ",
+      "offerId": "210351",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210351",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "間違い探し-見つけてスポット（レベル700クリア）でポイントを貯める",
+      "gameName": "間違い探し-見つけてスポット",
+      "os": "iOS",
+      "osSource": "page",
+      "kind": "single",
+      "pointUnit": "pt",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "レベル700クリア",
+      "deadlineDays": 30,
+      "deadlineBasis": "install",
+      "steps": [
+        {
+          "condition": "レベル700クリア",
+          "rewardPt": 750,
+          "rewardYen": 750
+        }
+      ],
+      "totalPt": 750,
+      "totalYen": 750,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": {
+        "regularPt": 680,
+        "increasedPt": 750,
+        "until": "2027年01月18日"
+      },
+      "advertiser": null,
+      "reviewIndex": [
+        {
+          "name": "ろろ",
+          "attribute": "女性・50代",
+          "date": "2026-11-04",
+          "title": "間違い探し自体はわかりやすい"
+        },
+        {
+          "name": "みちひろ",
+          "attribute": "男性・70代",
+          "date": "2026-12-21",
+          "title": "面白い"
+        },
+        {
+          "name": "わん",
+          "attribute": "女性・40代",
+          "date": "2026-12-03",
+          "title": "地味だけど"
+        },
+        {
+          "name": "ゆりりん",
+          "attribute": "女性・40代",
+          "date": "2026-11-16",
+          "title": "時間があれば"
+        },
+        {
+          "name": "朧月夜",
+          "attribute": "女性・50代",
+          "date": "2026-06-03",
+          "title": "簡単な間違い探し"
+        },
+        {
+          "name": "ハル",
+          "attribute": "女性・40代",
+          "date": "2026-05-21",
+          "title": "シンプル簡単"
+        },
+        {
+          "name": "憂哉",
+          "attribute": "女性・30代",
+          "date": "2026-05-13",
+          "title": "イラストも可愛く、難易度低めの間違い探し"
+        },
+        {
+          "name": "おもみ",
+          "attribute": "女性・30代",
+          "date": "2026-12-17",
+          "title": "隙間時間で進めて10日ほどで達成しました..."
+        },
+        {
+          "name": "てるめ",
+          "attribute": "女性・40代",
+          "date": "2026-10-16",
+          "title": "簡単"
+        },
+        {
+          "name": "りか",
+          "attribute": "女性・30代",
+          "date": "2026-09-23",
+          "title": "楽しかったです。数回に一回くらいの頻度で..."
+        },
+        {
+          "name": "みちひろ",
+          "attribute": "男性・70代",
+          "date": "2026-12-21",
+          "title": "面白い"
+        },
+        {
+          "name": "おもみ",
+          "attribute": "女性・30代",
+          "date": "2026-12-17",
+          "title": "隙間時間で進めて10日ほどで達成しました..."
+        },
+        {
+          "name": "わん",
+          "attribute": "女性・40代",
+          "date": "2026-12-03",
+          "title": "地味だけど"
+        },
+        {
+          "name": "ゆりりん",
+          "attribute": "女性・40代",
+          "date": "2026-11-16",
+          "title": "時間があれば"
+        },
+        {
+          "name": "ろろ",
+          "attribute": "女性・50代",
+          "date": "2026-11-04",
+          "title": "間違い探し自体はわかりやすい"
+        },
+        {
+          "name": "てるめ",
+          "attribute": "女性・40代",
+          "date": "2026-10-16",
+          "title": "簡単"
+        },
+        {
+          "name": "りか",
+          "attribute": "女性・30代",
+          "date": "2026-09-23",
+          "title": "楽しかったです。数回に一回くらいの頻度で..."
+        },
+        {
+          "name": "ろけっと",
+          "attribute": "女性・40代",
+          "date": "2026-09-09",
+          "title": "面白い！分かりやすい"
+        },
+        {
+          "name": "めえ",
+          "attribute": "女性・40代",
+          "date": "2026-09-05",
+          "title": "面白い"
+        },
+        {
+          "name": "ポンコツちゃん",
+          "attribute": "女性・30代",
+          "date": "2026-07-25",
+          "title": "結構むずかしかったです"
+        }
+      ],
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動をしてください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "アプリ起動時に「Appにトラッキングしないように要求」をタップした",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証",
+        "アプリを起動→設定画面→フィードバックをタップ→メール作成画面内に表示されているUID"
+      ],
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-24T08:04:54+00:00",
+      "responseSha256": "77b213ef76ac18c26435891de7b47188912ffe2e5b148c52e7879b006d76c098"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "warau:198109",
+      "site": "warau",
+      "siteLabel": "ワラウ",
+      "offerId": "198109",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198109",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "間違い探し - 見つけてスポット（レベル700クリア）でポイントを貯める",
+      "gameName": "間違い探し - 見つけてスポット",
+      "os": "Android",
+      "osSource": "page",
+      "kind": "single",
+      "pointUnit": "pt",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "レベル700クリア",
+      "deadlineDays": 30,
+      "deadlineBasis": "install",
+      "steps": [
+        {
+          "condition": "レベル700クリア",
+          "rewardPt": 420,
+          "rewardYen": 420
+        }
+      ],
+      "totalPt": 420,
+      "totalYen": 420,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": {
+        "regularPt": 320,
+        "increasedPt": 420,
+        "until": null,
+        "endDateStated": false
+      },
+      "advertiser": null,
+      "reviewIndex": [
+        {
+          "name": "クサケン",
+          "attribute": "男性・50代",
+          "date": "2026-12-18",
+          "title": "コツを掴めばサクサク！映画カットも楽しい"
+        },
+        {
+          "name": "ハピクレ",
+          "attribute": "女性・10代",
+          "date": "2026-12-04",
+          "title": "タイパは良くも悪くもない"
+        },
+        {
+          "name": "かさやん",
+          "attribute": "男性・50代",
+          "date": "2026-05-06",
+          "title": "強制広告ウザい"
+        },
+        {
+          "name": "ゆきだるま",
+          "attribute": "女性・50代",
+          "date": "2026-05-05",
+          "title": "4日間で達成出来ました"
+        },
+        {
+          "name": "あいろ",
+          "attribute": "男性・40代",
+          "date": "2026-02-11",
+          "title": "パターンゲー"
+        },
+        {
+          "name": "すなふきん",
+          "attribute": "女性・50代",
+          "date": "2026-01-03",
+          "title": "集中プレイで４日でクリア"
+        },
+        {
+          "name": "ノイン",
+          "attribute": "女性・40代",
+          "date": "2026-09-21",
+          "title": "絵が欧北風？だけど慣れる(笑)"
+        },
+        {
+          "name": "かかかか",
+          "attribute": "男性・40代",
+          "date": "2026-09-10",
+          "title": "おすすめです"
+        },
+        {
+          "name": "ゆりあ",
+          "attribute": "女性・50代",
+          "date": "2026-09-07",
+          "title": "楽しい！"
+        },
+        {
+          "name": "えーぶいえす",
+          "attribute": "男性・50代",
+          "date": "2026-09-01",
+          "title": "簡単です。"
+        },
+        {
+          "name": "クサケン",
+          "attribute": "男性・50代",
+          "date": "2026-12-18",
+          "title": "コツを掴めばサクサク！映画カットも楽しい"
+        },
+        {
+          "name": "ハピクレ",
+          "attribute": "女性・10代",
+          "date": "2026-12-04",
+          "title": "タイパは良くも悪くもない"
+        },
+        {
+          "name": "りん",
+          "attribute": "女性・20代",
+          "date": "2026-10-09",
+          "title": "楽しい"
+        },
+        {
+          "name": "ノイン",
+          "attribute": "女性・40代",
+          "date": "2026-09-21",
+          "title": "絵が欧北風？だけど慣れる(笑)"
+        },
+        {
+          "name": "かかかか",
+          "attribute": "男性・40代",
+          "date": "2026-09-10",
+          "title": "おすすめです"
+        },
+        {
+          "name": "ココナッツ",
+          "attribute": "女性・40代",
+          "date": "2026-09-08",
+          "title": "慣れてきたら結構さくさく見つけられる。期..."
+        },
+        {
+          "name": "ゆりあ",
+          "attribute": "女性・50代",
+          "date": "2026-09-07",
+          "title": "楽しい！"
+        },
+        {
+          "name": "のぴあ",
+          "attribute": "女性・50代",
+          "date": "2026-09-05",
+          "title": "おもしろい"
+        },
+        {
+          "name": "えーぶいえす",
+          "attribute": "男性・50代",
+          "date": "2026-09-01",
+          "title": "簡単です。"
+        },
+        {
+          "name": "まつとも子",
+          "attribute": "女性・40代",
+          "date": "2026-08-23",
+          "title": "楽しくできました！"
+        }
+      ],
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動をしてください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "インストール中は他のアプリ起動や他の画面を閲覧しないでください。",
+        "「ポイント貯める」タップから、初回起動までを1時間以内に完了させてください。",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証",
+        "アプリ起動→TOP画面",
+        "「adjust Insights」を起動→表示された「Google Advertising ID」を記載"
+      ],
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-24T08:04:56+00:00",
+      "responseSha256": "07e057efc1b6eaf822c7f29e78dc409d93f66b3c7794ded6766b8ca93af66bc8"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "warau:209023",
+      "site": "warau",
+      "siteLabel": "ワラウ",
+      "offerId": "209023",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209023",
+      "state": "ended",
+      "live": false,
+      "unavailableReason": "listing_end_notice_shown",
+      "title": "掲載終了のご案内",
+      "gameName": "掲載終了のご案内",
+      "os": null,
+      "osSource": null,
+      "kind": "unknown",
+      "pointUnit": "pt",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": null,
+      "deadlineDays": null,
+      "deadlineBasis": null,
+      "steps": [],
+      "totalPt": null,
+      "totalYen": null,
+      "stepSumMatchesTotal": false,
+      "temporaryIncrease": null,
+      "advertiser": null,
+      "reviewIndex": [],
+      "termNotes": [
+        "あんしん保証"
+      ],
+      "relatedPointIds": [
+        "210351"
+      ],
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-24T08:04:58+00:00",
+      "responseSha256": "c6a2e2f86dc467baf6f7459f9da3b46a9bdc27b26837f343709fabdb8d58eaef"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "amefuri:135247",
+      "site": "amefuri",
+      "siteLabel": "アメフリ",
+      "offerId": "135247",
+      "url": "https://www.amefri.net/detail/id/135247",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "間違い探し-見つけてスポット（レベル700クリア）（iOS）",
+      "gameName": "間違い探し-見つけてスポット",
+      "os": "iOS",
+      "osSource": "page",
+      "kind": "single",
+      "pointUnit": "pt",
+      "yenPerPoint": 0.1,
+      "rateVerified": true,
+      "conditionText": "レベル700クリア",
+      "deadlineDays": 30,
+      "deadlineBasis": "click",
+      "steps": [
+        {
+          "condition": "レベル700クリア",
+          "rewardPt": 6560,
+          "rewardYen": 656,
+          "deadlineDays": 30
+        }
+      ],
+      "totalPt": 6560,
+      "totalYen": 656,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": {
+        "regularYen": 400,
+        "increasedYen": 656,
+        "until": null,
+        "endDateStated": false
+      },
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-24T08:05:00+00:00",
+      "responseSha256": "cc0ca982149228e1d8fad190c167bfcccf1227168b128e572339ddd6f1f24c06"
+    }
+  ]
+}

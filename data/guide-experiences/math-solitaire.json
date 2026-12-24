@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "game": "数学ソリティア",
+  "updatedAt": "2026-12-24",
+  "title": "実際の到達ペース",
+  "intro": "独立した公開記録の個別実例です。達成保証ではありません。",
+  "notice": "ワラウの口コミは2つの案件ページ（iOS・Android）に同じ一覧が表示されます。投稿時の案件条件や報酬額は今回と異なる可能性があります。日数は本人の記載どおりで、「くらい」「ほど」などの表現は数値化していません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。ワラウの口コミは2026-12-24、Xの投稿は2026-12-18に確認。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "retired",
+      "summary": "4日でレベル50まで進んで撤退",
+      "milestones": [
+        {
+          "day": 1,
+          "label": "Lv25"
+        },
+        {
+          "day": 4,
+          "label": "Lv50で撤退"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202914"
+      ],
+      "sourceDetails": [
+        "憂哉さん（ワラウ口コミ・女性・30代）",
+        "2026-07-10",
+        "4日でStepUpの2まで達成し、撤退しました"
+      ],
+      "postedOn": "2026-07-10",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "手数が少なくクリアできないステージが多いと記載。StepUp1の付与後、あんしん保証で付与。課金の記載なし。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "in_progress",
+      "summary": "レベル100までクリア（その後の記載なし）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "Lv100までクリア（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202914"
+      ],
+      "sourceDetails": [
+        "あやさん（ワラウ口コミ・女性・30代）",
+        "2026-06-08",
+        "レベル100までクリアしました"
+      ],
+      "postedOn": "2026-06-08",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "手数ギリギリ、または不足で広告視聴による手数追加が必要と記載。その先の進み具合は書かれていない。課金の記載なし。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "retired",
+      "summary": "レベル199まで進んで撤退",
+      "milestones": [
+        {
+          "day": 3,
+          "label": "Lv100（3日目）"
+        },
+        {
+          "day": null,
+          "label": "Lv199で撤退（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202914"
+      ],
+      "sourceDetails": [
+        "あよしきさん（ワラウ口コミ・男性・30代）",
+        "2026-06-04",
+        "レベル199までやりましたが、クリア不可能なステージが出てきたので止めました"
+      ],
+      "postedOn": "2026-06-04",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "手数120に対し理論上最小129手のステージがあったと記載。課金の記載なし。"
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "completed",
+      "summary": "3週間ほどでレベル500に到達",
+      "milestones": [
+        {
+          "day": null,
+          "label": "Lv500（3週間ほど・本人の記載）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202914"
+      ],
+      "sourceDetails": [
+        "よっしーさん（ワラウ口コミ・男性・40代）",
+        "2026-06-21",
+        "3週間ほどでレベル500まで到達しました"
+      ],
+      "postedOn": "2026-06-21",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "手詰まり時は1,500コインで10手追加、動画で750コインと記載。日数は数値化していない。課金の記載なし。"
+    },
+    {
+      "id": "E",
+      "label": "プレイヤーE",
+      "status": "retired",
+      "summary": "レベル3でやめた",
+      "milestones": [
+        {
+          "day": null,
+          "label": "Lv3でやめた（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://x.com/ranran_poipoi/status/2119758215231782987"
+      ],
+      "sourceDetails": [
+        "ranranさん（X）",
+        "2026-11-09",
+        "レベル3終、やめた"
+      ],
+      "postedOn": "2026-11-09",
+      "checkedAt": "2026-12-18",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "強制広告が入るのでやめたと記載。課金の記載なし。"
+    }
+  ]
+}
