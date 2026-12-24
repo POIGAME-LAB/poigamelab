@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17",
+  "checkedAt": "2026-12-24",
   "sources": [
     {
       "id": "M1",
@@ -12,11 +12,11 @@
       "claims": [
         "全ピース数を1度以上クリアで100pt（単一条件・課金なし）",
         "インストール日から7日以内",
-        "口コミ一覧（実例の根拠）"
+        "口コミ一覧（実例の根拠・70件を最後のページまで取得）"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-12-24T08:21:40+00:00",
-      "responseSha256": "67281fb1dbe601ebd03d1c138b09d101bb9c42af8b1b70eb35838ab42f93e8ff"
+      "retrievedAt": "2026-12-24T07:49:20+00:00",
+      "responseSha256": "e64e241300e6197a013979c485827aa2ff3e6bf7e1ed35695a16b775b1dc54d4"
     },
     {
       "id": "M2",
@@ -28,11 +28,11 @@
       "claims": [
         "全ピース数を1度以上クリアで100pt（単一条件・課金なし）",
         "インストール日から7日以内",
-        "口コミ一覧（実例の根拠）"
+        "口コミ一覧（実例の根拠・70件を最後のページまで取得）"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-12-24T08:21:41+00:00",
-      "responseSha256": "ea7f65d497362e734f0c84ba004ca486739f7b445752171afa69e2db0e76ad37"
+      "retrievedAt": "2026-12-24T07:49:22+00:00",
+      "responseSha256": "6c0f4d04d3ecacec4f00a0f3c4d760e8bf1e785cc858409af64b2492100eda64"
     },
     {
       "id": "M3",

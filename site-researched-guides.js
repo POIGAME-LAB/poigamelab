@@ -328,6 +328,20 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
       { label: "レベル500・30日の攻略を読む →", href: "math-solitaire-guide.html" }
     ]
   },
+  "LINE：ジグソーパズル": {
+    title: "LINE：ジグソーパズル ポイ活攻略",
+    description: "ワラウの条件（7日以内に全8種のピース数をクリアで100pt）、1日・3日で達成した実例、広告と「分割あり」設定の注意をまとめています。",
+    links: [
+      { label: "全8種のピース数・7日の攻略を読む →", href: "line-jigsaw-puzzle-guide.html" }
+    ]
+  },
+  "スプラッシュソート：お風呂のおもちゃ3つそろえ（Splash Sort: Tub Tidy 3D）": {
+    title: "スプラッシュソート：お風呂のおもちゃ3つそろえ（Splash Sort: Tub Tidy 3D） ポイ活攻略",
+    description: "ワラウ・アメフリの30日StepUp条件と報酬、レベル40・80でやめる、400が限界という口コミ、広告とポイント反映の注意をまとめています。",
+    links: [
+      { label: "30日のStepUp条件と口コミを読む →", href: "splash-sort-tub-tidy-guide.html" }
+    ]
+  },
   "グッズソーティング3D：マッチゲーム": {
     title: "グッズソーティング3D：マッチゲーム ポイ活攻略",
     description: "モッピー・アメフリ・ワラウのレベル300クリア案件（期限30日）の条件と金額をサイト別に整理し、1週間たたず〜2〜3週間でクリアした実例、広告の扱い、反映の注意をまとめています。",
@@ -361,20 +375,6 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
     description: "モッピー370P・ワラウ250ptのステージ8-3クリア案件（期限30日）の条件をサイト別に整理し、口コミ5件の記録、ステージ5からの進め方、反映の注意をまとめています。",
     links: [
       { label: "ステージ8-3クリア攻略を読む →", href: "yuusha-tsurugi-guide.html" }
-    ]
-  },
-  "LINE：ジグソーパズル": {
-    title: "LINE：ジグソーパズル ポイ活攻略",
-    description: "ワラウの条件（7日以内に全8種のピース数をクリアで100pt）、1日・3日で達成した実例、広告と「分割あり」設定の注意をまとめています。",
-    links: [
-      { label: "全8種のピース数・7日の攻略を読む →", href: "line-jigsaw-puzzle-guide.html" }
-    ]
-  },
-  "スプラッシュソート：お風呂のおもちゃ3つそろえ（Splash Sort: Tub Tidy 3D）": {
-    title: "スプラッシュソート：お風呂のおもちゃ3つそろえ（Splash Sort: Tub Tidy 3D） ポイ活攻略",
-    description: "ワラウ・アメフリの30日StepUp条件と報酬、レベル40・80・400で止まった口コミ、広告とポイント反映の注意をまとめています。",
-    links: [
-      { label: "30日のStepUp条件と口コミを読む →", href: "splash-sort-tub-tidy-guide.html" }
     ]
   },
   "Alice's Mergeland": {

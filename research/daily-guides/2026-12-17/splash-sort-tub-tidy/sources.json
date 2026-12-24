@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17",
+  "checkedAt": "2026-12-24",
   "sources": [
     {
       "id": "M1",
@@ -15,8 +15,8 @@
         "口コミ一覧（実例の根拠・10件）"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-12-24T08:21:39+00:00",
-      "responseSha256": "ee6f7afcd6372a524d7064f0849a8baa65df4469e0bafce2b57d2e7f5cd2e898"
+      "retrievedAt": "2026-12-24T07:49:20+00:00",
+      "responseSha256": "c71b9ecdbda3565bc9f4e7480e4def06ec7c31b1c9186b3d7cac551e3dbe7c1b"
     },
     {
       "id": "M2",
@@ -31,8 +31,8 @@
         "口コミ一覧（M1と同じ内容）"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-12-24T08:21:40+00:00",
-      "responseSha256": "866e2171711f08c06b5088ee3cc70f11698db048d669666c8f236e0bba83c7d0"
+      "retrievedAt": "2026-12-24T07:49:22+00:00",
+      "responseSha256": "6d2321e7b325b536eeab30877dcbf7d99fc40d9c4e69c4933f1c1f9c1805c5e1"
     },
     {
       "id": "M3",
@@ -47,8 +47,8 @@
         "10pt＝1円"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-12-24T08:21:41+00:00",
-      "responseSha256": "ae6ad32e48e549061cddd236748e9e5b76db53084a56bfeb107d03ea60a46e92"
+      "retrievedAt": "2026-12-24T07:49:25+00:00",
+      "responseSha256": "219c9a0151f94f01f13ff0faac474dfdeed65bea09fa79308f1edf1fba4ebd1f"
     },
     {
       "id": "M4",
