@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 2,
+  "slug": "soul-shift-reborn",
+  "site": "multi",
+  "sites": [
+    "amefuri",
+    "warau"
+  ],
+  "checkedAtJst": "2026-12-24T17:22:46+09:00",
+  "checks": [
+    {
+      "schemaVersion": 2,
+      "offerKey": "warau:210172",
+      "site": "warau",
+      "siteLabel": "ワラウ",
+      "offerId": "210172",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210172",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "ソウルシフト RE:BORN（StepUp）でポイントを貯める",
+      "gameName": "ソウルシフト RE:BORN",
+      "os": "iOS",
+      "osSource": "page",
+      "kind": "stepup",
+      "pointUnit": "pt",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "新規アプリインストール後、インストール日から起算して30日以内にStepUpミッションの各達成条件をクリア",
+      "deadlineDays": 30,
+      "deadlineBasis": "install",
+      "steps": [
+        {
+          "condition": "ステージ41クリア",
+          "rewardPt": 10
+        },
+        {
+          "condition": "ステージ151クリア",
+          "rewardPt": 30
+        },
+        {
+          "condition": "ステージ551クリア",
+          "rewardPt": 100
+        },
+        {
+          "condition": "累計$50以上の購入",
+          "rewardPt": 1200
+        },
+        {
+          "condition": "ステージ2001クリア",
+          "rewardPt": 470
+        },
+        {
+          "condition": "累計$100以上の購入",
+          "rewardPt": 1600
+        },
+        {
+          "condition": "ステージ4001クリア",
+          "rewardPt": 800
+        },
+        {
+          "condition": "ステージ6001クリア",
+          "rewardPt": 2200
+        }
+      ],
+      "totalPt": 6410,
+      "totalYen": 6410,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "advertiser": "PLAYLINKS Corp.",
+      "reviewIndex": [
+        {
+          "name": "ちょこ",
+          "attribute": "女性・20代",
+          "date": "2026-12-09",
+          "title": "操作は難しくない"
+        },
+        {
+          "name": "のっぽ",
+          "attribute": "男性・30代",
+          "date": "2026-12-22",
+          "title": "1日1時間が効率的"
+        },
+        {
+          "name": "さみえ",
+          "attribute": "女性・50代",
+          "date": "2026-12-11",
+          "title": "なかなかしんどかった…"
+        },
+        {
+          "name": "ぽん",
+          "attribute": "男性・40代",
+          "date": "2026-12-08",
+          "title": "かなり悪い案件"
+        },
+        {
+          "name": "わったくん",
+          "attribute": "男性・30代",
+          "date": "2026-12-07",
+          "title": "キャラクターが可愛い"
+        },
+        {
+          "name": "ていあら",
+          "attribute": "女性・40代",
+          "date": "2026-12-06",
+          "title": "起動放置が必要"
+        },
+        {
+          "name": "すばらしい麦茶",
+          "attribute": "男性・50代",
+          "date": "2026-12-05",
+          "title": "きのこ伝説に似ている"
+        },
+        {
+          "name": "のっぽ",
+          "attribute": "男性・30代",
+          "date": "2026-12-22",
+          "title": "1日1時間が効率的"
+        },
+        {
+          "name": "さみえ",
+          "attribute": "女性・50代",
+          "date": "2026-12-11",
+          "title": "なかなかしんどかった…"
+        },
+        {
+          "name": "ちょこ",
+          "attribute": "女性・20代",
+          "date": "2026-12-09",
+          "title": "操作は難しくない"
+        },
+        {
+          "name": "ぽん",
+          "attribute": "男性・40代",
+          "date": "2026-12-08",
+          "title": "かなり悪い案件"
+        },
+        {
+          "name": "わったくん",
+          "attribute": "男性・30代",
+          "date": "2026-12-07",
+          "title": "キャラクターが可愛い"
+        },
+        {
+          "name": "ていあら",
+          "attribute": "女性・40代",
+          "date": "2026-12-06",
+          "title": "起動放置が必要"
+        },
+        {
+          "name": "すばらしい麦茶",
+          "attribute": "男性・50代",
+          "date": "2026-12-05",
+          "title": "きのこ伝説に似ている"
+        }
+      ],
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "累計$50以上の購入",
+        "累計$100以上の購入",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動をしてください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "アプリ起動時に「Appにトラッキングしないように要求」をタップした",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証",
+        "［アプリを起動］⇒［入学する］タップ⇒［ホーム画面］",
+        "［アプリを起動］⇒［入学する］タップ⇒［ホーム画面］を表示⇒画面左上のキャラクターアイコンをタップ⇒［個人情報画面］"
+      ],
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-24T08:22:41+00:00",
+      "responseSha256": "47fbf5441db1b41645e45b40c62e9d21d6f849bbb061b9809a5c0eac8deaa0b6"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "amefuri:143342",
+      "site": "amefuri",
+      "siteLabel": "アメフリ",
+      "offerId": "143342",
+      "url": "https://www.amefri.net/detail/id/143342",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "ソウルシフト RE:BORN（多段階）【iOS】",
+      "gameName": "ソウルシフト RE:BORN",
+      "os": "iOS",
+      "osSource": "page",
+      "kind": "stepup",
+      "pointUnit": "pt",
+      "yenPerPoint": 0.1,
+      "rateVerified": true,
+      "conditionText": "条件達成",
+      "deadlineDays": 30,
+      "deadlineBasis": "install",
+      "steps": [
+        {
+          "condition": "ステージ41クリア",
+          "rewardPt": 450,
+          "rewardYen": 45,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ステージ151クリア",
+          "rewardPt": 610,
+          "rewardYen": 61,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ステージ551クリア",
+          "rewardPt": 1160,
+          "rewardYen": 116,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "累計$50以上の購入",
+          "rewardPt": 11660,
+          "rewardYen": 1166,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ステージ2001クリア",
+          "rewardPt": 4650,
+          "rewardYen": 465,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "累計$100以上の購入",
+          "rewardPt": 15540,
+          "rewardYen": 1554,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ステージ4001クリア",
+          "rewardPt": 7770,
+          "rewardYen": 777,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ステージ6001クリア",
+          "rewardPt": 20980,
+          "rewardYen": 2098,
+          "deadlineDays": 30
+        }
+      ],
+      "totalPt": 62820,
+      "totalYen": 6282,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": {
+        "regularYen": 3833,
+        "increasedYen": 6282,
+        "until": null,
+        "endDateStated": false
+      },
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-24T08:22:43+00:00",
+      "responseSha256": "97cb625aa3cae6e1d2bb1fb86943139a1bdafb3e069c330ed49954438a852a7c"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "amefuri:143343",
+      "site": "amefuri",
+      "siteLabel": "アメフリ",
+      "offerId": "143343",
+      "url": "https://www.amefri.net/detail/id/143343",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "ソウルシフト RE:BORN（多段階）【Android】",
+      "gameName": "ソウルシフト RE:BORN",
+      "os": "Android",
+      "osSource": "page",
+      "kind": "stepup",
+      "pointUnit": "pt",
+      "yenPerPoint": 0.1,
+      "rateVerified": true,
+      "conditionText": "条件達成",
+      "deadlineDays": 30,
+      "deadlineBasis": "install",
+      "steps": [
+        {
+          "condition": "ステージ41クリア",
+          "rewardPt": 450,
+          "rewardYen": 45,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ステージ151クリア",
+          "rewardPt": 610,
+          "rewardYen": 61,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ステージ551クリア",
+          "rewardPt": 1160,
+          "rewardYen": 116,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "累計$50以上の購入",
+          "rewardPt": 11660,
+          "rewardYen": 1166,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ステージ2001クリア",
+          "rewardPt": 3880,
+          "rewardYen": 388,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "累計$100以上の購入",
+          "rewardPt": 15540,
+          "rewardYen": 1554,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ステージ4001クリア",
+          "rewardPt": 6210,
+          "rewardYen": 621,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ステージ6001クリア",
+          "rewardPt": 19430,
+          "rewardYen": 1943,
+          "deadlineDays": 30
+        }
+      ],
+      "totalPt": 58940,
+      "totalYen": 5894,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": {
+        "regularYen": 3596,
+        "increasedYen": 5894,
+        "until": null,
+        "endDateStated": false
+      },
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-24T08:22:45+00:00",
+      "responseSha256": "62493c42fe22bcece7c8116e7f46453afbcc26becf29d9bfb08c9661863a6439"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "warau:210175",
+      "site": "warau",
+      "siteLabel": "ワラウ",
+      "offerId": "210175",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210175",
+      "state": "ended",
+      "live": false,
+      "unavailableReason": "listing_end_notice_shown",
+      "title": "掲載終了のご案内",
+      "gameName": "掲載終了のご案内",
+      "os": null,
+      "osSource": null,
+      "kind": "unknown",
+      "pointUnit": "pt",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": null,
+      "deadlineDays": null,
+      "deadlineBasis": null,
+      "steps": [],
+      "totalPt": null,
+      "totalYen": null,
+      "stepSumMatchesTotal": false,
+      "temporaryIncrease": null,
+      "advertiser": null,
+      "reviewIndex": [],
+      "termNotes": [
+        "あんしん保証"
+      ],
+      "relatedPointIds": [
+        "210172"
+      ],
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-24T08:22:46+00:00",
+      "responseSha256": "87739e98ca2b3d69d03a2031ae0c505417cb5a8e926c25f754ae500967c92f05"
+    }
+  ]
+}

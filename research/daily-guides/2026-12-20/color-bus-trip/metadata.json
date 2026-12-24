@@ -1,0 +1,468 @@
+{
+  "schemaVersion": 1,
+  "game": "Color Bus Trip",
+  "aliases": [
+    "Color Bus Trip（StepUp）",
+    "Color Bus Trip（多段階）"
+  ],
+  "slug": "color-bus-trip",
+  "title": "Color Bus Trip ポイ活攻略｜レベル3000までの条件とレベル100前後の実例",
+  "seoTitle": "Color Bus Trip ポイ活攻略｜レベル3000までの条件とレベル100前後の実例",
+  "metaDescription": "Color Bus Tripのポイ活案件を攻略。ワラウ14Stepの条件と課金Step、レベル100まで進んだ口コミ、早めに撤退した例、広告の出方の注意をまとめます。",
+  "os": [
+    "iOS",
+    "Android"
+  ],
+  "researchDate": "2026-12-20",
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "color-bus-trip-guide.html",
+  "canonical": "https://poigamelab.com/color-bus-trip-guide.html",
+  "identity": {
+    "advertiserOnOfferPage": "VOODOO（ワラウ案件ページの表示）",
+    "storeVerified": true,
+    "appStore": {
+      "appId": "6748230755",
+      "developer": "Voodoo",
+      "seller": "Voodoo",
+      "copyright": "Tinkerbox Yazilim"
+    },
+    "googlePlay": {
+      "package": "com.Tinkerbox.ColorTrip",
+      "developer": "VOODOO"
+    },
+    "note": "両ストアの提供元が広告主表示と同じ（日本時間2026-12-22にストアのページを開いて確認）"
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "offerKey": "warau:208461",
+      "kind": "stepup",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208461",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 5830,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "レベル5クリア",
+          "rewardPt": 3,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル25クリア",
+          "rewardPt": 9,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル50クリア",
+          "rewardPt": 15,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル100クリア",
+          "rewardPt": 28,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル250クリア",
+          "rewardPt": 57,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル500クリア",
+          "rewardPt": 120,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル750クリア",
+          "rewardPt": 180,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル1000クリア",
+          "rewardPt": 300,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル1500クリア",
+          "rewardPt": 600,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル3000クリア",
+          "rewardPt": 3300,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "初回課金",
+          "rewardPt": 200,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "3回目の課金",
+          "rewardPt": 400,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "5回目の課金",
+          "rewardPt": 600,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "3000コインを獲得",
+          "rewardPt": 18,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 4630,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-24T08:22:41+00:00",
+      "sumIsNotPredictedEarnings": true,
+      "pointId": "208461"
+    },
+    {
+      "site": "warau",
+      "offerKey": "warau:208540",
+      "kind": "stepup",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208540",
+      "os": "Android",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 5830,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "レベル5クリア",
+          "rewardPt": 3,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル25クリア",
+          "rewardPt": 9,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル50クリア",
+          "rewardPt": 15,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル100クリア",
+          "rewardPt": 28,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル250クリア",
+          "rewardPt": 57,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル500クリア",
+          "rewardPt": 120,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル750クリア",
+          "rewardPt": 180,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル1000クリア",
+          "rewardPt": 300,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル1500クリア",
+          "rewardPt": 600,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル3000クリア",
+          "rewardPt": 3300,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "初回課金",
+          "rewardPt": 200,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "3回目の課金",
+          "rewardPt": 400,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "5回目の課金",
+          "rewardPt": 600,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "3000コインを獲得",
+          "rewardPt": 18,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 4630,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-24T08:22:43+00:00",
+      "sumIsNotPredictedEarnings": true,
+      "pointId": "208540"
+    },
+    {
+      "site": "amefuri",
+      "offerKey": "amefuri:141987",
+      "kind": "stepup",
+      "url": "https://www.amefri.net/detail/id/141987",
+      "os": "Android",
+      "currency": "pt",
+      "yenPerPoint": 0.1,
+      "totalDisplayedPt": 58650,
+      "temporaryIncrease": {
+        "regularYen": 3581,
+        "increasedYen": 5865,
+        "until": null,
+        "endDateStated": false
+      },
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "30日以内にレベル5クリア",
+          "rewardPt": 120,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル25クリア",
+          "rewardPt": 180,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル50クリア",
+          "rewardPt": 250,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル100クリア",
+          "rewardPt": 310,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル250クリア",
+          "rewardPt": 640,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル500クリア",
+          "rewardPt": 1290,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル750クリア",
+          "rewardPt": 1940,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル1000クリア",
+          "rewardPt": 3230,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル1500クリア",
+          "rewardPt": 6470,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル3000クリア",
+          "rewardPt": 32390,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に初回課金",
+          "rewardPt": 1940,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に3回目の課金",
+          "rewardPt": 3880,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に5回目の課金",
+          "rewardPt": 5830,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に3000コインを獲得",
+          "rewardPt": 180,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 47000,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-24T08:22:44+00:00",
+      "sumIsNotPredictedEarnings": true
+    },
+    {
+      "site": "amefuri",
+      "offerKey": "amefuri:141986",
+      "kind": "stepup",
+      "url": "https://www.amefri.net/detail/id/141986",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 0.1,
+      "totalDisplayedPt": 58650,
+      "temporaryIncrease": {
+        "regularYen": 3581,
+        "increasedYen": 5865,
+        "until": null,
+        "endDateStated": false
+      },
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "30日以内にレベル5クリア",
+          "rewardPt": 120,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル25クリア",
+          "rewardPt": 180,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル50クリア",
+          "rewardPt": 250,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル100クリア",
+          "rewardPt": 310,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル250クリア",
+          "rewardPt": 640,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル500クリア",
+          "rewardPt": 1290,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル750クリア",
+          "rewardPt": 1940,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル1000クリア",
+          "rewardPt": 3230,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル1500クリア",
+          "rewardPt": 6470,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル3000クリア",
+          "rewardPt": 32390,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に初回課金",
+          "rewardPt": 1940,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に3回目の課金",
+          "rewardPt": 3880,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に5回目の課金",
+          "rewardPt": 5830,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に3000コインを獲得",
+          "rewardPt": 180,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 47000,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-24T08:22:45+00:00",
+      "sumIsNotPredictedEarnings": true
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "課金Stepの課金額（初回・3回目・5回目の金額）は案件ページに記載がなく、本文では扱わない",
+    "ワラウの口コミは案件ページ2つに同じ一覧が表示され、各投稿者がどちらの条件・どのOSで挑戦したかは分からない",
+    "レベル250以上に届いた人の口コミは、ワラウでは確認できなかった（X等の投稿は環境から原文を開けず使っていない）",
+    "モッピー・ハピタス・ちょびリッチ・COINCOMEの案件は今回確認していない（掲載なしとは断定しない）",
+    "アメフリiOS（141986）は2026-12-22に掲載終了と表示されたが、2026-12-24には再び掲載されていた"
+  ],
+  "previousOffers": [],
+  "recheckedAt": "2026-12-24"
+}

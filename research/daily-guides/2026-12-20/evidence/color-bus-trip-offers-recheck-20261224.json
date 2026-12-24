@@ -1,0 +1,692 @@
+{
+  "schemaVersion": 2,
+  "slug": "color-bus-trip",
+  "site": "multi",
+  "sites": [
+    "amefuri",
+    "warau"
+  ],
+  "checkedAtJst": "2026-12-24T17:22:45+09:00",
+  "checks": [
+    {
+      "schemaVersion": 2,
+      "offerKey": "warau:208461",
+      "site": "warau",
+      "siteLabel": "ワラウ",
+      "offerId": "208461",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208461",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "Color Bus Trip（StepUp）でポイントを貯める",
+      "gameName": "Color Bus Trip",
+      "os": "iOS",
+      "osSource": "page",
+      "kind": "stepup",
+      "pointUnit": "pt",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "新規アプリインストール後、インストール日から起算して30日以内にStepUpミッションの各達成条件をクリア",
+      "deadlineDays": 30,
+      "deadlineBasis": "install",
+      "steps": [
+        {
+          "condition": "レベル5クリア",
+          "rewardPt": 3
+        },
+        {
+          "condition": "レベル25クリア",
+          "rewardPt": 9
+        },
+        {
+          "condition": "レベル50クリア",
+          "rewardPt": 15
+        },
+        {
+          "condition": "レベル100クリア",
+          "rewardPt": 28
+        },
+        {
+          "condition": "レベル250クリア",
+          "rewardPt": 57
+        },
+        {
+          "condition": "レベル500クリア",
+          "rewardPt": 120
+        },
+        {
+          "condition": "レベル750クリア",
+          "rewardPt": 180
+        },
+        {
+          "condition": "レベル1000クリア",
+          "rewardPt": 300
+        },
+        {
+          "condition": "レベル1500クリア",
+          "rewardPt": 600
+        },
+        {
+          "condition": "レベル3000クリア",
+          "rewardPt": 3300
+        },
+        {
+          "condition": "初回課金",
+          "rewardPt": 200
+        },
+        {
+          "condition": "3回目の課金",
+          "rewardPt": 400
+        },
+        {
+          "condition": "5回目の課金",
+          "rewardPt": 600
+        },
+        {
+          "condition": "3000コインを獲得",
+          "rewardPt": 18
+        }
+      ],
+      "totalPt": 5830,
+      "totalYen": 5830,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "advertiser": "VOODOO",
+      "reviewIndex": [
+        {
+          "name": "ていあら",
+          "attribute": "女性・40代",
+          "date": "2026-11-14",
+          "title": "楽しいゲーム"
+        },
+        {
+          "name": "ＰＰちゃん",
+          "attribute": "女性・50代",
+          "date": "2026-12-14",
+          "title": "面白い"
+        },
+        {
+          "name": "かいくん",
+          "attribute": "男性・50代",
+          "date": "2026-11-24",
+          "title": "結構大変"
+        },
+        {
+          "name": "ＴＢＫ",
+          "attribute": "男性・30代",
+          "date": "2026-11-24",
+          "title": "75レベルからステージクリア毎に広告が強..."
+        },
+        {
+          "name": "ナミちゃんちゃん",
+          "attribute": "女性・50代",
+          "date": "2026-11-20",
+          "title": "時間制限無いのが魅力"
+        },
+        {
+          "name": "ゆまいる",
+          "attribute": "男性・20代",
+          "date": "2026-12-17",
+          "title": "多少稼げる！"
+        },
+        {
+          "name": "れん",
+          "attribute": "女性・10代",
+          "date": "2026-12-02",
+          "title": "かなり厳しい"
+        },
+        {
+          "name": "まぁ。",
+          "attribute": "女性・30代",
+          "date": "2026-11-19",
+          "title": "レベル20を超えるとクリア毎に広告が出て..."
+        },
+        {
+          "name": "まーと",
+          "attribute": "男性・40代",
+          "date": "2026-11-15",
+          "title": "シンプルなゲームだか長時間やっていると気..."
+        },
+        {
+          "name": "ゆまいる",
+          "attribute": "男性・20代",
+          "date": "2026-12-17",
+          "title": "多少稼げる！"
+        },
+        {
+          "name": "ＰＰちゃん",
+          "attribute": "女性・50代",
+          "date": "2026-12-14",
+          "title": "面白い"
+        },
+        {
+          "name": "れん",
+          "attribute": "女性・10代",
+          "date": "2026-12-02",
+          "title": "かなり厳しい"
+        },
+        {
+          "name": "かいくん",
+          "attribute": "男性・50代",
+          "date": "2026-11-24",
+          "title": "結構大変"
+        },
+        {
+          "name": "ＴＢＫ",
+          "attribute": "男性・30代",
+          "date": "2026-11-24",
+          "title": "75レベルからステージクリア毎に広告が強..."
+        },
+        {
+          "name": "ナミちゃんちゃん",
+          "attribute": "女性・50代",
+          "date": "2026-11-20",
+          "title": "時間制限無いのが魅力"
+        },
+        {
+          "name": "まぁ。",
+          "attribute": "女性・30代",
+          "date": "2026-11-19",
+          "title": "レベル20を超えるとクリア毎に広告が出て..."
+        },
+        {
+          "name": "まーと",
+          "attribute": "男性・40代",
+          "date": "2026-11-15",
+          "title": "シンプルなゲームだか長時間やっていると気..."
+        },
+        {
+          "name": "ていあら",
+          "attribute": "女性・40代",
+          "date": "2026-11-14",
+          "title": "楽しいゲーム"
+        }
+      ],
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "初回課金",
+        "3回目の課金",
+        "5回目の課金",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動をしてください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "アプリ起動時に「Appにトラッキングしないように要求」をタップした",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証",
+        "［アプリを起動］⇒［プレイ画面］"
+      ],
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-24T08:22:41+00:00",
+      "responseSha256": "b30db32d6f0a12d91e391af8c577c7a437093f6b805a3a8fffe8b84485469680"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "warau:208540",
+      "site": "warau",
+      "siteLabel": "ワラウ",
+      "offerId": "208540",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208540",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "Color Bus Trip（StepUp）でポイントを貯める",
+      "gameName": "Color Bus Trip",
+      "os": "Android",
+      "osSource": "page",
+      "kind": "stepup",
+      "pointUnit": "pt",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "新規アプリインストール後、インストール日から起算して30日以内にStepUpミッションの各達成条件をクリア",
+      "deadlineDays": 30,
+      "deadlineBasis": "install",
+      "steps": [
+        {
+          "condition": "レベル5クリア",
+          "rewardPt": 3
+        },
+        {
+          "condition": "レベル25クリア",
+          "rewardPt": 9
+        },
+        {
+          "condition": "レベル50クリア",
+          "rewardPt": 15
+        },
+        {
+          "condition": "レベル100クリア",
+          "rewardPt": 28
+        },
+        {
+          "condition": "レベル250クリア",
+          "rewardPt": 57
+        },
+        {
+          "condition": "レベル500クリア",
+          "rewardPt": 120
+        },
+        {
+          "condition": "レベル750クリア",
+          "rewardPt": 180
+        },
+        {
+          "condition": "レベル1000クリア",
+          "rewardPt": 300
+        },
+        {
+          "condition": "レベル1500クリア",
+          "rewardPt": 600
+        },
+        {
+          "condition": "レベル3000クリア",
+          "rewardPt": 3300
+        },
+        {
+          "condition": "初回課金",
+          "rewardPt": 200
+        },
+        {
+          "condition": "3回目の課金",
+          "rewardPt": 400
+        },
+        {
+          "condition": "5回目の課金",
+          "rewardPt": 600
+        },
+        {
+          "condition": "3000コインを獲得",
+          "rewardPt": 18
+        }
+      ],
+      "totalPt": 5830,
+      "totalYen": 5830,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "advertiser": "VOODOO",
+      "reviewIndex": [
+        {
+          "name": "ていあら",
+          "attribute": "女性・40代",
+          "date": "2026-11-14",
+          "title": "楽しいゲーム"
+        },
+        {
+          "name": "ＰＰちゃん",
+          "attribute": "女性・50代",
+          "date": "2026-12-14",
+          "title": "面白い"
+        },
+        {
+          "name": "かいくん",
+          "attribute": "男性・50代",
+          "date": "2026-11-24",
+          "title": "結構大変"
+        },
+        {
+          "name": "ＴＢＫ",
+          "attribute": "男性・30代",
+          "date": "2026-11-24",
+          "title": "75レベルからステージクリア毎に広告が強..."
+        },
+        {
+          "name": "ナミちゃんちゃん",
+          "attribute": "女性・50代",
+          "date": "2026-11-20",
+          "title": "時間制限無いのが魅力"
+        },
+        {
+          "name": "ゆまいる",
+          "attribute": "男性・20代",
+          "date": "2026-12-17",
+          "title": "多少稼げる！"
+        },
+        {
+          "name": "れん",
+          "attribute": "女性・10代",
+          "date": "2026-12-02",
+          "title": "かなり厳しい"
+        },
+        {
+          "name": "まぁ。",
+          "attribute": "女性・30代",
+          "date": "2026-11-19",
+          "title": "レベル20を超えるとクリア毎に広告が出て..."
+        },
+        {
+          "name": "まーと",
+          "attribute": "男性・40代",
+          "date": "2026-11-15",
+          "title": "シンプルなゲームだか長時間やっていると気..."
+        },
+        {
+          "name": "ゆまいる",
+          "attribute": "男性・20代",
+          "date": "2026-12-17",
+          "title": "多少稼げる！"
+        },
+        {
+          "name": "ＰＰちゃん",
+          "attribute": "女性・50代",
+          "date": "2026-12-14",
+          "title": "面白い"
+        },
+        {
+          "name": "れん",
+          "attribute": "女性・10代",
+          "date": "2026-12-02",
+          "title": "かなり厳しい"
+        },
+        {
+          "name": "かいくん",
+          "attribute": "男性・50代",
+          "date": "2026-11-24",
+          "title": "結構大変"
+        },
+        {
+          "name": "ＴＢＫ",
+          "attribute": "男性・30代",
+          "date": "2026-11-24",
+          "title": "75レベルからステージクリア毎に広告が強..."
+        },
+        {
+          "name": "ナミちゃんちゃん",
+          "attribute": "女性・50代",
+          "date": "2026-11-20",
+          "title": "時間制限無いのが魅力"
+        },
+        {
+          "name": "まぁ。",
+          "attribute": "女性・30代",
+          "date": "2026-11-19",
+          "title": "レベル20を超えるとクリア毎に広告が出て..."
+        },
+        {
+          "name": "まーと",
+          "attribute": "男性・40代",
+          "date": "2026-11-15",
+          "title": "シンプルなゲームだか長時間やっていると気..."
+        },
+        {
+          "name": "ていあら",
+          "attribute": "女性・40代",
+          "date": "2026-11-14",
+          "title": "楽しいゲーム"
+        }
+      ],
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "初回課金",
+        "3回目の課金",
+        "5回目の課金",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動をしてください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証",
+        "［アプリを起動］⇒［プレイ画面］",
+        "『初回課金/〇〇回目の課金』の場合"
+      ],
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-24T08:22:43+00:00",
+      "responseSha256": "d00c943368f78c4c38bab3b8c1091fc6892ba7db40903504d97dd99d9ff832bd"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "amefuri:141987",
+      "site": "amefuri",
+      "siteLabel": "アメフリ",
+      "offerId": "141987",
+      "url": "https://www.amefri.net/detail/id/141987",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "Color Bus Trip（多段階）【Android】",
+      "gameName": "Color Bus Trip",
+      "os": "Android",
+      "osSource": "page",
+      "kind": "stepup",
+      "pointUnit": "pt",
+      "yenPerPoint": 0.1,
+      "rateVerified": true,
+      "conditionText": "条件達成",
+      "deadlineDays": 30,
+      "deadlineBasis": "click",
+      "steps": [
+        {
+          "condition": "30日以内にレベル5クリア",
+          "rewardPt": 120,
+          "rewardYen": 12,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル25クリア",
+          "rewardPt": 180,
+          "rewardYen": 18,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル50クリア",
+          "rewardPt": 250,
+          "rewardYen": 25,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル100クリア",
+          "rewardPt": 310,
+          "rewardYen": 31,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル250クリア",
+          "rewardPt": 640,
+          "rewardYen": 64,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル500クリア",
+          "rewardPt": 1290,
+          "rewardYen": 129,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル750クリア",
+          "rewardPt": 1940,
+          "rewardYen": 194,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル1000クリア",
+          "rewardPt": 3230,
+          "rewardYen": 323,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル1500クリア",
+          "rewardPt": 6470,
+          "rewardYen": 647,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル3000クリア",
+          "rewardPt": 32390,
+          "rewardYen": 3239,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に初回課金",
+          "rewardPt": 1940,
+          "rewardYen": 194,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に3回目の課金",
+          "rewardPt": 3880,
+          "rewardYen": 388,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に5回目の課金",
+          "rewardPt": 5830,
+          "rewardYen": 583,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に3000コインを獲得",
+          "rewardPt": 180,
+          "rewardYen": 18,
+          "deadlineDays": 30
+        }
+      ],
+      "totalPt": 58650,
+      "totalYen": 5865,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": {
+        "regularYen": 3581,
+        "increasedYen": 5865,
+        "until": null,
+        "endDateStated": false
+      },
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-24T08:22:44+00:00",
+      "responseSha256": "ed231fcecec690bdf7aa9db64f5fc0cc8f43a97506d22049276cd31bf9367429"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "amefuri:141986",
+      "site": "amefuri",
+      "siteLabel": "アメフリ",
+      "offerId": "141986",
+      "url": "https://www.amefri.net/detail/id/141986",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "Color Bus Trip（多段階）【iOS】",
+      "gameName": "Color Bus Trip",
+      "os": "iOS",
+      "osSource": "page",
+      "kind": "stepup",
+      "pointUnit": "pt",
+      "yenPerPoint": 0.1,
+      "rateVerified": true,
+      "conditionText": "条件達成",
+      "deadlineDays": 30,
+      "deadlineBasis": "click",
+      "steps": [
+        {
+          "condition": "30日以内にレベル5クリア",
+          "rewardPt": 120,
+          "rewardYen": 12,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル25クリア",
+          "rewardPt": 180,
+          "rewardYen": 18,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル50クリア",
+          "rewardPt": 250,
+          "rewardYen": 25,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル100クリア",
+          "rewardPt": 310,
+          "rewardYen": 31,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル250クリア",
+          "rewardPt": 640,
+          "rewardYen": 64,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル500クリア",
+          "rewardPt": 1290,
+          "rewardYen": 129,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル750クリア",
+          "rewardPt": 1940,
+          "rewardYen": 194,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル1000クリア",
+          "rewardPt": 3230,
+          "rewardYen": 323,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル1500クリア",
+          "rewardPt": 6470,
+          "rewardYen": 647,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル3000クリア",
+          "rewardPt": 32390,
+          "rewardYen": 3239,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に初回課金",
+          "rewardPt": 1940,
+          "rewardYen": 194,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に3回目の課金",
+          "rewardPt": 3880,
+          "rewardYen": 388,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に5回目の課金",
+          "rewardPt": 5830,
+          "rewardYen": 583,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に3000コインを獲得",
+          "rewardPt": 180,
+          "rewardYen": 18,
+          "deadlineDays": 30
+        }
+      ],
+      "totalPt": 58650,
+      "totalYen": 5865,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": {
+        "regularYen": 3581,
+        "increasedYen": 5865,
+        "until": null,
+        "endDateStated": false
+      },
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-24T08:22:45+00:00",
+      "responseSha256": "72a36dd2faaac8bd6a014724ca3a7cd7465ca3e8bd4649ddf35f87538b241e48"
+    }
+  ]
+}

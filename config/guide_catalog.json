@@ -524,10 +524,174 @@
       "tips": "レベル100を区切りに挙げる口コミが2人から出ている。課金Stepを除いた表示額はサイトで大きく違う。"
     },
     {
+      "game": "グッズソーティング3D：マッチゲーム",
+      "guide": "goods-sorting-3d-guide.html",
+      "addedDate": "2026-12-11",
+      "aliases": [
+        "グッズソーティング3D：マッチゲーム",
+        "グッズソーティング3D:マッチゲーム",
+        "グッズソーティング3D"
+      ],
+      "condition": "レベル300クリア（30日以内・単一条件）",
+      "days": "1週間たたず〜2〜3週間の実例あり",
+      "difficulty": "中程度（レベル30以降は広告あり）",
+      "overview": "棚のグッズを3つそろえて消すトリプルマッチ系パズル。ポイ活ではモッピー・アメフリ・ワラウにレベル300クリアの案件。",
+      "tips": "レベル30あたりからクリア後に広告が入る。詰んだら広告視聴のシャッフルやアイテムで進められると口コミに記載。"
+    },
+    {
+      "game": "Beads Out",
+      "guide": "beads-out-guide.html",
+      "addedDate": "2026-12-12",
+      "aliases": [
+        "Beads Out",
+        "Beads Out（StepUp）"
+      ],
+      "condition": "StepUp全12Step（レベル5〜2000クリアと課金Step・30日以内）",
+      "days": "レベル500まで9日の実例あり（レベル500前後での断念例が多い）",
+      "difficulty": "時間がかかる（待ち時間が長い）",
+      "overview": "ベルトコンベアで流れるボールを色ごとの箱に仕分けるパズル。ワラウのAndroid案件で最大4,000pt。",
+      "tips": "レベル100〜120あたりから広告が入るとの口コミ。レベル130から2倍速にできると記載。"
+    },
+    {
+      "game": "ガーデンスケイプ(Gardenscapes)",
+      "guide": "gardenscapes-guide.html",
+      "addedDate": "2026-12-12",
+      "aliases": [
+        "ガーデンスケイプ(Gardenscapes)",
+        "ガーデンスケイプ",
+        "ガーデンスケイプ - Gardenscapes",
+        "Gardenscapes"
+      ],
+      "condition": "StepUp全16Step（レベル2〜5000到達と初回課金・90日以内）",
+      "days": "約50日で達成した実例あり（2週間でLv700の途中記録も）",
+      "difficulty": "レベル50あたりから難しくなる",
+      "overview": "マッチ3パズルを解いて庭を修復するデザインゲーム。ワラウのAndroid案件で最大4,600pt。",
+      "tips": "チームやイベントでアイテムを補えると口コミに記載。強制広告はないとの記載。"
+    },
+    {
+      "game": "勇者「剣投げるしかねーか」",
+      "guide": "yuusha-tsurugi-guide.html",
+      "addedDate": "2026-12-15",
+      "aliases": [
+        "勇者「剣投げるしかねーか」",
+        "勇者「剣投げるしかねーか」（ステージ8-3クリア）"
+      ],
+      "condition": "ステージ8-3クリア（30日以内）",
+      "days": "口コミに日数の記載なし（約8時間の記録あり）",
+      "difficulty": "到達に基礎強化の周回が必要との口コミあり",
+      "overview": "剣を強化して進めるゲーム。モッピー370P・ワラウiOS250ptに単一条件の案件がある。",
+      "tips": "8-3到達で付与とクリアで付与の2通りの口コミがあり、案件ページの文言はクリア。"
+    },
+    {
+      "game": "ラズベリーマッシュ",
+      "guide": "raspberry-mash-guide.html",
+      "addedDate": "2026-12-15",
+      "aliases": [
+        "ラズベリーマッシュ",
+        "ラズベリーマッシュ（Normalステージを全クリア（フロア6クリア））"
+      ],
+      "condition": "Normalステージを全クリア（フロア6クリア）（30日以内）",
+      "days": "3日でクリアした口コミあり",
+      "difficulty": "全フロアの仕掛けの把握が必要",
+      "overview": "フロアを進めるゲーム。モッピー118P・ワラウiOS130ptに単一条件の案件がある。",
+      "tips": "到達日数の根拠は直近の口コミ1件のみ。"
+    },
+    {
+      "game": "Double Number Merging",
+      "guide": "double-number-merging-guide.html",
+      "addedDate": "2026-12-19",
+      "aliases": [
+        "Double Number Merging",
+        "Double Number Merging（レベル10到達）"
+      ],
+      "condition": "レベル10到達（ワラウiOS・14日以内、課金なし）",
+      "days": "1週間〜約10日の実例あり（プレイ時間は15〜20時間くらいとの記載）",
+      "difficulty": "難しさより時間と広告（強制広告が頻繁との記載）",
+      "overview": "数字をそろえて大きくしていくナンバーマージのパズル。ポイ活ではワラウに単一条件の案件がある。",
+      "tips": "レベル5を超えたあたりから上がりにくいとの声がある。7日目にレベル5へ届いているかを撤退の目安にする編集部提案つき。"
+    },
+    {
+      "game": "Alice's Mergeland",
+      "guide": "alices-mergeland-guide.html",
+      "addedDate": "2026-12-19",
+      "aliases": [
+        "Alice's Mergeland",
+        "Alice's Mergeland（StepUp）"
+      ],
+      "condition": "level8・15・21・30のStepUp＋ルーキーの島購入Step（30日以内、ワラウ・アメフリ）",
+      "days": "level15まで12〜13日、level21は29日目の1人（7人中）",
+      "difficulty": "経験値がたまりにくく、最初のStepで撤退した人もいる",
+      "overview": "不思議の国のアリスをモチーフに、マップ上でモチーフをマージして進めるゲーム。ポイ活ではワラウ・アメフリにStepUp案件がある。",
+      "tips": "5つ揃えてマージするとよいという声がある。アメフリは増額表示で終了日の記載なし。"
+    },
+    {
+      "game": "サバイバルアイランド――放置型ストラテジーゲーム",
+      "guide": "survivor-island-guide.html",
+      "addedDate": "2026-12-19",
+      "aliases": [
+        "サバイバルアイランド",
+        "サバイバルアイランド――放置型ストラテジーゲーム",
+        "サバイバルアイランド――放置型ストラテジーゲーム（凍てつく島の船LV.6到達）"
+      ],
+      "condition": "凍てつく島の船LV.6到達（ワラウAndroid・20日以内、課金なし）",
+      "days": "4〜5日〜10日位の実例あり（凍てつく島に着いてから2日の人も）",
+      "difficulty": "広告を見る時間が長い・放置しきれないとの声",
+      "overview": "遭難した島を開拓して育てる放置型のストラテジーゲーム。ポイ活ではワラウに単一条件の案件がある。",
+      "tips": "最初の島でチケット（地図）100枚を集めて凍てつく島へ移る。島を移ると建物や船は最初からになるという声がある。"
+    },
+    {
+      "game": "Idle Food Bar",
+      "guide": "idle-food-bar-guide.html",
+      "addedDate": "2026-12-19",
+      "aliases": [
+        "Idle Food Bar",
+        "Idle Food Bar（マップ3アンロック）"
+      ],
+      "condition": "マップ3アンロック（ワラウiOS・Android、7日以内、課金なし）",
+      "days": "3日〜5、6日位の実例あり（総プレイ時間29時間との記載）",
+      "difficulty": "放置でよいとの声と張り付きゲームとの声に分かれる",
+      "overview": "飲食店を経営して発展させていく放置・経営ゲーム。ポイ活ではワラウに単一条件の案件がある。",
+      "tips": "収益5分倍増の広告を途切らせない、レベルの区切りで収益が2倍になる、という声がある。"
+    },
+    {
+      "game": "ソウルシフト RE:BORN",
+      "guide": "soul-shift-reborn-guide.html",
+      "addedDate": "2026-12-20",
+      "aliases": [
+        "ソウルシフト RE:BORN",
+        "ソウルシフト RE:BORN（StepUp）",
+        "ソウルシフト RE:BORN（多段階）"
+      ],
+      "condition": "ステージ6001クリアまでの8Step（ワラウ30日以内、累計$50・$100の購入Stepが2件）",
+      "days": "ステージ2000まで約2週間程度の報告が1件（550〜600まで進んだ報告が2件）",
+      "difficulty": "放置では進まず、定期的なタップが必要という声。ステージ2000付近が限度という声も",
+      "overview": "オートバトル系のゲーム。ワラウ・アメフリにステージ数を条件にしたStepUp案件。",
+      "tips": "ステージ2001以上の到達記録は口コミで未確認。アメフリは増額表示で終了日の記載なし。"
+    },
+    {
+      "game": "Color Bus Trip",
+      "guide": "color-bus-trip-guide.html",
+      "addedDate": "2026-12-20",
+      "aliases": [
+        "Color Bus Trip",
+        "Color Bus Trip（StepUp）",
+        "Color Bus Trip（多段階）"
+      ],
+      "condition": "レベル3000クリアまでの14Step（ワラウ30日以内、課金Stepが3件）",
+      "days": "日数を数字で書いた実例は1件（1日目にステージ83で終了）",
+      "difficulty": "レベル20超から広告が増える。レベル100前後で止まる・離脱する例が多い",
+      "overview": "色つきの人を同じ色のバスに乗せるパズル。ワラウ・アメフリにレベル数を条件にしたStepUp案件。",
+      "tips": "レベル250以上の到達記録は口コミで未確認。アメフリは増額表示で終了日の記載なし。"
+    },
+    {
       "game": "TikTok Lite",
       "guide": "tiktok-lite-guide.html",
       "addedDate": "2026-12-23",
-      "aliases": ["TikTok Lite", "TikTok Lite（StepUp）", "TikTokライト"],
+      "aliases": [
+        "TikTok Lite",
+        "TikTok Lite（StepUp）",
+        "TikTokライト"
+      ],
       "condition": "新規ログイン・当日10分の動画視聴・2日連続チェックイン（ワラウAndroid合計2,000pt、iOS合計2,500pt、課金Stepなし）",
       "days": "日数を書いた実例は3人（2日、2日、3日）",
       "difficulty": "難しさより反映の遅れや申請（27人中11人が遅れ・未付与・申請の必要を記載）",

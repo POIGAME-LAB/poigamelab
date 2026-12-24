@@ -1,0 +1,32 @@
+{
+  "heroStats": [
+    {
+      "label": "期限",
+      "value": "7日以内"
+    },
+    {
+      "label": "表示報酬",
+      "value": "ワラウ160pt（iOS・Android）"
+    },
+    {
+      "label": "公開記録の到達",
+      "value": "3日〜5、6日位（記録4件）"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（iOS・180770）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=180770"
+    },
+    {
+      "label": "ワラウの案件ページ（Android・180771）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=180771"
+    }
+  ],
+  "contextLabel": "ワラウの現在の案件ページを見る →",
+  "related": [],
+  "registry": {
+    "label": "マップ3アンロックの攻略を読む →",
+    "description": "ワラウ160pt（iOS・Android・期限7日）のマップ3アンロック案件の条件を整理し、3日〜5、6日位の実例、ステージの進め方、広告の扱いをまとめています。"
+  }
+}

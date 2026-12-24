@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-15",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "モッピー 案件158866",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=158866&track_ref=category",
+      "type": "point_site",
+      "checkedAt": "2026-12-24",
+      "bodyConfirmed": true,
+      "claims": [
+        "単一条件：Normalステージを全クリア(フロア6クリア)、118P、クリック日から30日以内、1P＝1円、増額表示なし、OSの記載なし"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-24T08:21:38+00:00",
+      "responseSha256": "288f4cd2beb5e6c347ae91fcdb55b25fefd504e061b97e11cc60ddade8da458d"
+    },
+    {
+      "id": "M2",
+      "title": "ワラウ iOS案件181411",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=181411",
+      "type": "point_site",
+      "checkedAt": "2026-12-24",
+      "bodyConfirmed": true,
+      "claims": [
+        "単一条件：Normalステージを全クリア（フロア6クリア）、130pt、インストール日から30日以内、対象iOS、広告主IGNITION M、増額表示なし",
+        "あんしん保証（判定期間保証）は申請期限インストール日から50日以内。獲得対象外条件。申請情報に難度選択画面・タイトル画面の撮影"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-24T08:21:40+00:00",
+      "responseSha256": "a03cf1b39e1296a7b200aca83eff2639b0482f4232f03c29df6050d496e650cb"
+    },
+    {
+      "id": "M3",
+      "title": "App Store ラズベリーマッシュ（IGNITION M）",
+      "url": "https://apps.apple.com/jp/app/id1562630091",
+      "type": "official",
+      "checkedAt": "2026-12-15",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名ラズベリーマッシュ、提供元IGNITION M、アプリID 1562630091、無料、バンドルcom.ignm.raspberrymash.jp、最終更新2026-11-16",
+        "説明：ファンタジー＆兵器のピクセルアート・ローグライク、ドッジロール、ルートによる物語のトリガー、アーティファクトと武器"
+      ]
+    },
+    {
+      "id": "M4",
+      "title": "Google Play ラズベリーマッシュ（IGNITION M）",
+      "url": "https://play.google.com/store/apps/details?id=com.ignm.raspberrymash.jp&hl=ja",
+      "type": "official",
+      "checkedAt": "2026-12-15",
+      "bodyConfirmed": true,
+      "claims": [
+        "提供元IGNITION M、パッケージcom.ignm.raspberrymash.jp、説明「ファンタジー＆兵器のドット絵ゲーム！「ローグライク」アクション」、最終更新2026/11/13"
+      ]
+    },
+    {
+      "id": "M5",
+      "title": "暇つぶしスマホゲームブログ ラズベリーマッシュの攻略記事",
+      "url": "https://game-mix.com/raspberrymash-review/",
+      "type": "guide",
+      "checkedAt": "2026-12-15",
+      "bodyConfirmed": true,
+      "claims": [
+        "2022-08-03公開・2024-08-21更新。拠点（ディガンマの部屋）・エネミーソウル・ソウルブースト屋・3つの宝箱・ドッジロール・血の祭壇・ビッグピッグマン",
+        "全フロアのクリア手順（黒いコンセント→2-A鍵、ゲート→3-Bハート、4-Cでハートをはめる、最低4周）、エンディング後にHard〜Ultimate開放、無課金で遊べる"
+      ]
+    },
+    {
+      "id": "M6",
+      "title": "ワラウ案件ページの口コミ（複数投稿者）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=181411",
+      "type": "player",
+      "checkedAt": "2026-12-15",
+      "bodyConfirmed": true,
+      "claims": [
+        "口コミ表示7件（評価4.1）。直近1年以内の3人（かかかか・とっしい・すてるす）を実例に採用。1年超の4件は参考記録"
+      ],
+      "retrieval": "direct_http_200",
+      "individualSourceDetailsRequired": true,
+      "reviewIndexFile": "research/daily-guides/2026-12-15/evidence/raspberry-mash-offers.json"
+    },
+    {
+      "id": "M7",
+      "title": "ワラウポイント換算",
+      "url": "https://www.warau.jp/help/qa/1475/",
+      "type": "official",
+      "checkedAt": "2026-12-15",
+      "bodyConfirmed": true,
+      "claims": [
+        "1pt＝1円"
+      ]
+    },
+    {
+      "id": "M8",
+      "title": "スマホゲームノヴァ RASPBERRY MASH の序盤攻略記事",
+      "url": "https://noe-sis.jp/2024/02/20/raspberry-mash/",
+      "type": "guide",
+      "checkedAt": "2026-12-15",
+      "bodyConfirmed": true,
+      "claims": [
+        "2024-02-20。女神像で時間経過に応じてエネミーソウルを獲得、ソウルブースト屋でエネミーソウルと引き換えに能力を解放"
+      ]
+    }
+  ]
+}

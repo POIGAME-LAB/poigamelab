@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "game": "サバイバルアイランド――放置型ストラテジーゲーム",
+  "updatedAt": "2026-12-19",
+  "title": "実際の到達ペース",
+  "intro": "独立した公開記録の個別実例です。平均や達成保証ではありません。",
+  "notice": "投稿時期の案件条件・ポイント額に差があります。日数は本人の記載どおりで、幅のある書き方の日数は推定していません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-19。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "completed",
+      "summary": "「大体4〜5日でクリア」",
+      "milestones": [
+        {
+          "day": null,
+          "label": "船LV.6到達（本人記載は「大体4〜5日でクリア」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200255&sort=new"
+      ],
+      "sourceDetails": [
+        "月森こぼね（ワラウ口コミ・女性・30代）",
+        "2026-08-31",
+        "自分は大体4〜5日でクリアしました"
+      ],
+      "postedOn": "2026-08-31",
+      "checkedAt": "2026-12-19",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "広告を見るゲームで、端末が熱くなる、運が悪いと120秒広告が流れると記載。評価2点。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "completed",
+      "summary": "凍てつく島に着いてから2日で達成",
+      "milestones": [
+        {
+          "day": 2,
+          "label": "凍てつく島に着いてから2日で達成（全体の日数は記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200255&sort=new"
+      ],
+      "sourceDetails": [
+        "けねす（ワラウ口コミ・女性・40代）",
+        "2026-05-09",
+        "動画見まくって2日で達成できましたー"
+      ],
+      "postedOn": "2026-05-09",
+      "checkedAt": "2026-12-19",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "期限3日前に「20日以内」と気づいたと記載。評価4点。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "completed",
+      "summary": "「働きながらでも、10日位でクリア」",
+      "milestones": [
+        {
+          "day": null,
+          "label": "船LV.6到達（本人記載は「10日位でクリア」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200255&sort=new"
+      ],
+      "sourceDetails": [
+        "まぎゅ（ワラウ口コミ・女性・50代）",
+        "2026-03-21",
+        "働きながらでも、10日位でクリアできました"
+      ],
+      "postedOn": "2026-03-21",
+      "checkedAt": "2026-12-19",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "チケット100枚を集めて凍てつく島へ。評価4点。"
+    }
+  ]
+}

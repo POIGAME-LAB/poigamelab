@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "game": "ソウルシフト RE:BORN",
+  "updatedAt": "2026-12-24",
+  "title": "実際の到達ペース",
+  "intro": "独立した公開記録の個別実例です。達成保証ではありません。",
+  "notice": "ワラウの口コミは案件ページ2つ（iOS・Android）に同じ一覧が表示されます。日数は本人の記載どおりで、「くらい」などの表現は数値化していません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-24。",
+  "players": [
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "in_progress",
+      "summary": "ステージ2000まで到達（進捗報告）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "ステージ2000到達（本人記載は「約2週間程度」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210172"
+      ],
+      "sourceDetails": [
+        "のっぽさん（ワラウ口コミ・男性・30代）",
+        "2026-12-22",
+        "ステージ2000までは約2週間程度で到達しました"
+      ],
+      "postedOn": "2026-12-22",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ステージ2001のStepをクリアしたかは記載なし。途中に強制広告が入ることがあり、無課金だと倍速が1日1時間しか使えないと記載。"
+    },
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "in_progress",
+      "summary": "「現在4日目くらい」で600ステージ突破（進捗報告）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "600ステージ突破時点の報告"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210172"
+      ],
+      "sourceDetails": [
+        "ちょこさん（ワラウ口コミ・女性・20代）",
+        "2026-12-09",
+        "「現在4日目くらい」で600ステージ突破（進捗報告）"
+      ],
+      "postedOn": "2026-12-09",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「4日目くらい」は日数を数値にしていない。他のアプリと併用、すきま時間でのんびりと記載。2000ステージまでが限度かもと記載。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "in_progress",
+      "summary": "ステージ550まで達成",
+      "milestones": [
+        {
+          "day": null,
+          "label": "ステージ550達成"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210172"
+      ],
+      "sourceDetails": [
+        "すばらしい麦茶さん（ワラウ口コミ・男性・50代）",
+        "2026-12-05",
+        "ステージ550まで達成"
+      ],
+      "postedOn": "2026-12-05",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "次のステップ（1000）は継続するか考え中、1000までが限界かなと記載。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "retired",
+      "summary": "序盤で撤退",
+      "milestones": [
+        {
+          "day": null,
+          "label": "序盤で撤退"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210172"
+      ],
+      "sourceDetails": [
+        "ぽんさん（ワラウ口コミ・男性・40代）",
+        "2026-12-08",
+        "序盤で撤退"
+      ],
+      "postedOn": "2026-12-08",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "時間と報酬が釣り合わないと記載。無課金で6000ウェーブは厳しそうとも記載。"
+    }
+  ]
+}

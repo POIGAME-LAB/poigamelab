@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-24",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "ワラウ iOS案件210172（StepUp8Step・口コミ一覧）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210172",
+      "type": "point_site",
+      "checkedAt": "2026-12-24",
+      "bodyConfirmed": true,
+      "claims": [
+        "全8Step・表示合計6,410pt、課金Step2件",
+        "インストール日から30日以内",
+        "口コミ一覧（実例の根拠）"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-24T08:22:41+00:00",
+      "responseSha256": "47fbf5441db1b41645e45b40c62e9d21d6f849bbb061b9809a5c0eac8deaa0b6"
+    },
+    {
+      "id": "M2",
+      "title": "ワラウ Android案件210175（StepUp8Step）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210175",
+      "type": "point_site",
+      "checkedAt": "2026-12-24",
+      "bodyConfirmed": true,
+      "claims": [
+        "記事を作った2026-12-20はM1と同じ8Step・6,410pt。2026-12-24の確認で「掲載終了のご案内」"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-24T08:22:46+00:00",
+      "responseSha256": "87739e98ca2b3d69d03a2031ae0c505417cb5a8e926c25f754ae500967c92f05"
+    },
+    {
+      "id": "M3",
+      "title": "アメフリ iOS多段階案件143342（8Step）",
+      "url": "https://www.amefri.net/detail/id/143342",
+      "type": "point_site",
+      "checkedAt": "2026-12-24",
+      "bodyConfirmed": true,
+      "claims": [
+        "8Step・合計62,820pt（6,282円分）、課金Step2件",
+        "インストール日から30日以内、通常3,833円分から増額、終了日の記載なし",
+        "「2026/12/10以降にインストールされた方が条件適用」と記載",
+        "10pt＝1円"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-24T08:22:43+00:00",
+      "responseSha256": "97cb625aa3cae6e1d2bb1fb86943139a1bdafb3e069c330ed49954438a852a7c"
+    },
+    {
+      "id": "M4",
+      "title": "アメフリ Android多段階案件143343（8Step）",
+      "url": "https://www.amefri.net/detail/id/143343",
+      "type": "point_site",
+      "checkedAt": "2026-12-24",
+      "bodyConfirmed": true,
+      "claims": [
+        "8Step・合計58,940pt（5,894円分）、課金Step2件",
+        "インストール日から30日以内、通常3,596円分から増額、終了日の記載なし",
+        "10pt＝1円"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-24T08:22:45+00:00",
+      "responseSha256": "62493c42fe22bcece7c8116e7f46453afbcc26becf29d9bfb08c9661863a6439"
+    },
+    {
+      "id": "M5",
+      "title": "App Store ソウルシフト RE:BORN（PLAYLINKS Corp.）",
+      "url": "https://apps.apple.com/jp/app/id6784551416",
+      "type": "official",
+      "checkedAt": "2026-12-20",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名ソウルシフト RE:BORN、デベロッパ・販売元PLAYLINKS Corp.、アプリID 6784551416、無料・アプリ内課金あり",
+        "説明：大学生が異世界キャンパスで戦うAFK放置型RPG"
+      ],
+      "retrievedAt": "2026-12-22T04:30:00+00:00",
+      "retrievalNote": "日本時間2026-12-22にクラウドブラウザでストアのページを開いて確認（記事の作成日は2026-12-20）"
+    },
+    {
+      "id": "M6",
+      "title": "Google Play SOULSHIFT RE:BORN（PLAYLINKS Corp.）",
+      "url": "https://play.google.com/store/apps/details?id=com.playlinks.ogag.live&hl=ja",
+      "type": "official",
+      "checkedAt": "2026-12-20",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名SOULSHIFT RE:BORN、提供元PLAYLINKS Corp.、パッケージcom.playlinks.ogag.live"
+      ],
+      "retrievedAt": "2026-12-22T04:30:00+00:00",
+      "retrievalNote": "日本時間2026-12-22にクラウドブラウザでストアのページを開いて確認（記事の作成日は2026-12-20）"
+    }
+  ]
+}

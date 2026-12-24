@@ -1,0 +1,505 @@
+{
+  "schemaVersion": 1,
+  "productionDate": "2026-12-12",
+  "status": "ok",
+  "cooldownDays": 14,
+  "skippedWithinCooldown": 39,
+  "games": [
+    {
+      "game": "Rise of Kingdoms ―万国覚醒―",
+      "score": 10.0,
+      "sources": [
+        "gendama",
+        "moppy"
+      ],
+      "kindHints": [
+        "single",
+        "unknown"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Snake Away: Casual Puzzle",
+      "score": 9.54,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "moppy",
+        "warau"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Screw Out Factory Puzzle",
+      "score": 9.41,
+      "sources": [
+        "moppy",
+        "warau"
+      ],
+      "kindHints": [
+        "single",
+        "unknown"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Hamdoku:ハムスターのナンプレ・ロジックパズル",
+      "score": 9.35,
+      "sources": [
+        "amefuri",
+        "coincome",
+        "kurashiru_reward"
+      ],
+      "kindHints": [
+        "stepup"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "ColorSing",
+      "score": 8.9,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "moppy",
+        "trima"
+      ],
+      "kindHints": [
+        "unknown"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Bulldozer Master",
+      "score": 8.69,
+      "sources": [
+        "coincome",
+        "gendama",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [
+        "single",
+        "stepup",
+        "unknown"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "オリパワン -トレカのオリパ-",
+      "score": 8.68,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "moppy",
+        "trima"
+      ],
+      "kindHints": [
+        "unknown"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "イケメン戦国 時をかける恋-永縁-",
+      "score": 8.63,
+      "sources": [
+        "kurashiru_reward",
+        "moppy"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "LINE:ジグソーパズル",
+      "score": 8.08,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "moppy",
+        "trima"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": {
+        "date": "2026-11-30",
+        "reason": "モッピー158209は読めるが口コミ0件。検索で見えた体験談（約2時間など）は日付・投稿者を確認できず採用不可。"
+      }
+    },
+    {
+      "game": "オリパならポケパ365 オンラインオリパ・ポケカ",
+      "score": 8.06,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "trima",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "フェイトウォー",
+      "score": 7.99,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "moppy",
+        "warau"
+      ],
+      "kindHints": [
+        "stepup"
+      ],
+      "previouslyHeld": {
+        "date": "2026-11-05",
+        "reason": "モッピー162251の公開ページは合計8,007Pのみで、StepUpの内訳・期限を確認できず。"
+      }
+    },
+    {
+      "game": "Cat Garden Merge",
+      "score": 7.97,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Survival Defense:Zombie",
+      "score": 7.97,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "クラシックソリティア",
+      "score": 7.95,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "石垣職人",
+      "score": 7.95,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "trima",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "ゴールデンホイヤー",
+      "score": 7.93,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "ブレードウォー三国",
+      "score": 7.92,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "mikoshi",
+        "moppy",
+        "warau"
+      ],
+      "kindHints": [
+        "stepup"
+      ],
+      "previouslyHeld": {
+        "date": "2026-11-05",
+        "reason": "COINCOMEのみ。条件詳細と実例は未調査（当日の調査枠外）。"
+      }
+    },
+    {
+      "game": "鬼たおし",
+      "score": 7.92,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "trima",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "ロイヤルマッチ",
+      "score": 7.92,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "商人サーガ 「魔王城でお店開けって言われた」（フロア550階クリア）",
+      "score": 7.9,
+      "sources": [
+        "amefuri",
+        "hapitas",
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "ぼくとネコ",
+      "score": 7.9,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Goods Factory Sorting-Match",
+      "score": 7.9,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Hexa Escape: Tap Color slide",
+      "score": 7.9,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Sushi Spin: Triple Match",
+      "score": 7.89,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "3D Toys: Shadow Match",
+      "score": 7.88,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "キャットポップンマッチ",
+      "score": 7.85,
+      "sources": [
+        "kurashiru_reward",
+        "moppy"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Loop Sort",
+      "score": 7.84,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "間違い探し-見つけてスポット",
+      "score": 7.83,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "マジンアイランド（9つ目の島クリア）",
+      "score": 7.82,
+      "sources": [
+        "amefuri",
+        "hapitas",
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Yarn Fever! 毛糸を外すパズルゲーム",
+      "score": 7.82,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Sort Dash: Enchanted",
+      "score": 7.82,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "LUCK ROCK オンラインクレーンゲーム（ラックロック）",
+      "score": 7.79,
+      "sources": [
+        "amefuri",
+        "hapitas",
+        "kurashiru_reward",
+        "moppy"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "スーパーラッキーカジノ",
+      "score": 7.79,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Color Bus Trip",
+      "score": 7.78,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Worms Incoming",
+      "score": 7.78,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Dragon Down",
+      "score": 7.76,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "リヴリーアイランド",
+      "score": 7.75,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "マイナーファイターズ!",
+      "score": 7.74,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "moppy",
+        "warau"
+      ],
+      "kindHints": [
+        "stepup"
+      ],
+      "previouslyHeld": {
+        "date": "2026-11-05",
+        "reason": "モッピー161912の公開ページは合計6,075Pのみで、StepUpの内訳・期限を確認できず。"
+      }
+    },
+    {
+      "game": "Double Number Merging",
+      "score": 7.73,
+      "sources": [
+        "amefuri",
+        "ec_navi",
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "サバイバルアイランド――放置型ストラテジーゲーム（凍てつく島の船LV.9到達）",
+      "score": 7.73,
+      "sources": [
+        "amefuri",
+        "hapitas",
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    }
+  ]
+}

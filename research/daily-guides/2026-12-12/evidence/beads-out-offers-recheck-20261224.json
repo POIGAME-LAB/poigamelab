@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "slug": "beads-out",
+  "site": "warau",
+  "sites": [
+    "warau"
+  ],
+  "checkedAtJst": "2026-12-24T17:21:37+09:00",
+  "checks": [
+    {
+      "schemaVersion": 2,
+      "offerKey": "warau:205592",
+      "site": "warau",
+      "siteLabel": "ワラウ",
+      "offerId": "205592",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205592",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "Beads Out（StepUp）でポイントを貯める",
+      "gameName": "Beads Out",
+      "os": "Android",
+      "osSource": "page",
+      "kind": "stepup",
+      "pointUnit": "pt",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "新規アプリインストール後、インストール日から起算して30日以内にStepUpミッションの各達成条件をクリア",
+      "deadlineDays": 30,
+      "deadlineBasis": "install",
+      "steps": [
+        {
+          "condition": "レベル5クリア",
+          "rewardPt": 8
+        },
+        {
+          "condition": "レベル50クリア",
+          "rewardPt": 12
+        },
+        {
+          "condition": "レベル100クリア",
+          "rewardPt": 30
+        },
+        {
+          "condition": "レベル250クリア",
+          "rewardPt": 80
+        },
+        {
+          "condition": "レベル500クリア",
+          "rewardPt": 220
+        },
+        {
+          "condition": "レベル1000クリア",
+          "rewardPt": 470
+        },
+        {
+          "condition": "レベル1500クリア",
+          "rewardPt": 780
+        },
+        {
+          "condition": "レベル2000クリア",
+          "rewardPt": 1200
+        },
+        {
+          "condition": "「広告を見ずにプレイ」以外の課金アイテムを初回購入",
+          "rewardPt": 140
+        },
+        {
+          "condition": "「広告を見ずにプレイ」以外の課金アイテムを3回購入",
+          "rewardPt": 210
+        },
+        {
+          "condition": "「広告を見ずにプレイ」以外の課金アイテムを5回購入",
+          "rewardPt": 350
+        },
+        {
+          "condition": "「広告を見ずにプレイ」を購入",
+          "rewardPt": 500
+        }
+      ],
+      "totalPt": 4000,
+      "totalYen": 4000,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "advertiser": "VOODOO",
+      "reviewIndex": [
+        {
+          "name": "さぼてん",
+          "attribute": "女性・30代",
+          "date": "2026-11-10",
+          "title": "何かのながらで"
+        },
+        {
+          "name": "憂哉",
+          "attribute": "女性・30代",
+          "date": "2026-07-20",
+          "title": "面白いが時間がかかるため途中で断念です"
+        },
+        {
+          "name": "すーな",
+          "attribute": "女性・20代",
+          "date": "2026-05-07",
+          "title": "とにかく時間がある人向け"
+        },
+        {
+          "name": "そら",
+          "attribute": "女性・10代",
+          "date": "2026-05-03",
+          "title": "バスに人を乗せてくゲームに似た内容です。"
+        },
+        {
+          "name": "てぷくろ",
+          "attribute": "女性・40代",
+          "date": "2026-04-22",
+          "title": "時間が掛かる"
+        },
+        {
+          "name": "みやう",
+          "attribute": "女性・20代",
+          "date": "2026-04-12",
+          "title": "意外と難しいです"
+        },
+        {
+          "name": "しき",
+          "attribute": "女性・30代",
+          "date": "2026-04-05",
+          "title": "広告の多さとひとつクリアするのに時間がか..."
+        },
+        {
+          "name": "ゆゆん",
+          "attribute": "女性・20代",
+          "date": "2026-04-05",
+          "title": "時間はかかる"
+        },
+        {
+          "name": "ねむ",
+          "attribute": "女性・40代",
+          "date": "2026-08-24",
+          "title": "Lv300超えた辺りから、1つクリアして..."
+        },
+        {
+          "name": "マサ",
+          "attribute": "男性・30代",
+          "date": "2026-07-16",
+          "title": "1ステージあたりの時間がかかる"
+        },
+        {
+          "name": "さぼてん",
+          "attribute": "女性・30代",
+          "date": "2026-11-10",
+          "title": "何かのながらで"
+        },
+        {
+          "name": "イッチ",
+          "attribute": "男性・50代",
+          "date": "2026-09-29",
+          "title": "最近多いゲームです。同じ色の物を消してい..."
+        },
+        {
+          "name": "綾乃",
+          "attribute": "女性・40代",
+          "date": "2026-09-25",
+          "title": "1ステージに時間が掛かりすぎる。電池の減..."
+        },
+        {
+          "name": "こまちゃん",
+          "attribute": "女性・30代",
+          "date": "2026-08-29",
+          "title": "最初は楽しくさくさく進みますが、50超え..."
+        },
+        {
+          "name": "ねむ",
+          "attribute": "女性・40代",
+          "date": "2026-08-24",
+          "title": "Lv300超えた辺りから、1つクリアして..."
+        },
+        {
+          "name": "憂哉",
+          "attribute": "女性・30代",
+          "date": "2026-07-20",
+          "title": "面白いが時間がかかるため途中で断念です"
+        },
+        {
+          "name": "マサ",
+          "attribute": "男性・30代",
+          "date": "2026-07-16",
+          "title": "1ステージあたりの時間がかかる"
+        },
+        {
+          "name": "まっ",
+          "attribute": "男性・20代",
+          "date": "2026-07-11",
+          "title": "難しくて時間が"
+        },
+        {
+          "name": "こっこぴー",
+          "attribute": "女性・40代",
+          "date": "2026-07-03",
+          "title": "時間かかる"
+        },
+        {
+          "name": "おろち",
+          "attribute": "女性・50代",
+          "date": "2026-06-14",
+          "title": "自分だけ？"
+        }
+      ],
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "「広告を見ずにプレイ」以外の課金アイテムを初回購入",
+        "「広告を見ずにプレイ」以外の課金アイテムを3回購入",
+        "「広告を見ずにプレイ」以外の課金アイテムを5回購入",
+        "「広告を見ずにプレイ」を購入",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動をしてください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証",
+        "［アプリを起動］⇒［ホーム画面］の［プレイボタン］をタップ⇒［プレイ画面］"
+      ],
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-24T08:21:37+00:00",
+      "responseSha256": "370b2bd262c47e1c0b39c2253f5820fb2e465921b089ccfa61d76bf9c9cdfad8"
+    }
+  ],
+  "yenPerPoint": 1,
+  "yenPerPointSource": "https://www.warau.jp/help/qa/1475/"
+}

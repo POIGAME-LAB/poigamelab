@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "game": "ラズベリーマッシュ",
+  "aliases": [
+    "ラズベリーマッシュ",
+    "ラズベリーマッシュ（Normalステージを全クリア（フロア6クリア））",
+    "RASPBERRY MASH"
+  ],
+  "slug": "raspberry-mash",
+  "title": "ラズベリーマッシュ ポイ活攻略｜Normalステージ全クリアの所要日数と手順",
+  "seoTitle": "ラズベリーマッシュ ポイ活攻略｜Normalステージ全クリアの所要日数と手順",
+  "metaDescription": "ラズベリーマッシュのNormalステージ全クリア案件を攻略。モッピー118P・ワラウ130pt（iOS）の条件と期限30日、ワラウ口コミの到達記録、全フロアの仕掛けと進め方を出典つきで紹介。",
+  "os": [
+    "iOS"
+  ],
+  "researchDate": "2026-12-15",
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "raspberry-mash-guide.html",
+  "canonical": "https://poigamelab.com/raspberry-mash-guide.html",
+  "identity": {
+    "developer": "IGNITION M",
+    "appStoreId": "1562630091",
+    "androidPackage": "com.ignm.raspberrymash.jp",
+    "advertiserOnOfferPage": "IGNITION M"
+  },
+  "offers": [
+    {
+      "site": "moppy",
+      "offerKey": "moppy:158866",
+      "kind": "single",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=158866&track_ref=category",
+      "os": null,
+      "currency": "P",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 118,
+      "temporaryIncrease": null,
+      "deadlineBase": "click_day",
+      "steps": [
+        {
+          "condition": "新規インストール後、Normalステージを全クリア(フロア6クリア)でポイント獲得",
+          "rewardPt": 118,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 118,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-24T08:21:38+00:00",
+      "sumIsNotPredictedEarnings": true
+    },
+    {
+      "site": "warau",
+      "offerKey": "warau:181411",
+      "pointId": "181411",
+      "kind": "single",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=181411",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 130,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "Normalステージを全クリア（フロア6クリア）",
+          "rewardPt": 130,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 130,
+      "guaranteeApplicationDays": 50,
+      "verifiedAt": "2026-12-24T08:21:40+00:00",
+      "sumIsNotPredictedEarnings": true
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "対象はモッピー（158866・OSの記載なし）とワラウのiOS（181411）のみ。他のポイントサイトの案件は読める形で確認できていない",
+    "全フロアの仕掛けの手順は2024年8月更新の紹介記事に基づく。アプリは2026年11月にも更新されており、現在も同じかは確認できていない",
+    "案件の「Normalステージを全クリア」が紹介記事のエンディングと同じ範囲かは、案件ページに説明がなく編集部の判断",
+    "ワラウ口コミは投稿時期の案件条件で書かれており、当時の報酬額・条件は今回と異なる可能性がある。1年を超える4件は本人が達成した条件の記載がないため件数に数えていない",
+    "Google Playのアプリ内購入の有無は今回の取得では確認できていない"
+  ],
+  "recheckedAt": "2026-12-24"
+}

@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "game": "ガーデンスケイプ(Gardenscapes)",
+  "updatedAt": "2026-12-24",
+  "title": "実際の到達ペース",
+  "intro": "独立した公開記録の個別実例です。平均や達成保証ではありません。",
+  "notice": "投稿時期の案件条件・ポイント額に差があります。日数は本人の記載どおりで、幅のある書き方の日数は推定していません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-24。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "in_progress",
+      "summary": "4日でレベル190",
+      "milestones": [
+        {
+          "day": 4,
+          "label": "レベル190（4日）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206356"
+      ],
+      "sourceDetails": [
+        "ＰＰちゃん（ワラウ口コミ・女性・50代）",
+        "2026-08-31",
+        "4日でLevel190までいけました"
+      ],
+      "postedOn": "2026-08-31",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "広告なしで楽しめると記載。難しいレベルはライフを使い切ることも多いと記載。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "in_progress",
+      "summary": "1週間でレベル200",
+      "milestones": [
+        {
+          "day": 7,
+          "label": "レベル200（1週間）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206356"
+      ],
+      "sourceDetails": [
+        "ｍａｉｔａｍｏ（ワラウ口コミ・女性・50代）",
+        "2026-08-21",
+        "1週間でレベル200到達"
+      ],
+      "postedOn": "2026-08-21",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "レベル50あたりからハードモードがなかなかクリアできなくなり、次のステップまでが限界かもと記載。評価は3点。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "in_progress",
+      "summary": "14日でレベル350",
+      "milestones": [
+        {
+          "day": 14,
+          "label": "レベル350（14日）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206356"
+      ],
+      "sourceDetails": [
+        "こかげ（ワラウ口コミ・女性・30代）",
+        "2026-09-03",
+        "14日でレベル350に到達しました"
+      ],
+      "postedOn": "2026-09-03",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "期限が長いので600も目指せそうと記載。アイテムなしではクリアできなそうな面が出てくると記載。"
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "retired",
+      "summary": "2週間でレベル700、その後は終了",
+      "milestones": [
+        {
+          "day": 14,
+          "label": "レベル700（2週間）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206356"
+      ],
+      "sourceDetails": [
+        "こけこっこ（ワラウ口コミ・女性・40代）",
+        "2026-09-06",
+        "のんびりプレイ2週間でレベル700クリア"
+      ],
+      "postedOn": "2026-09-06",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "次のステップは期間として間に合うがちょっと飽きたので終了と記載。ポイ活目的だと割に合わないと記載。評価は3点。"
+    },
+    {
+      "id": "E",
+      "label": "プレイヤーE",
+      "status": "in_progress",
+      "summary": "1ヶ月経過でレベル2260",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル2260（本人記載は「現在1ヶ月経過」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206356"
+      ],
+      "sourceDetails": [
+        "タラちゃん（ワラウ口コミ・男性・30代）",
+        "2026-09-06",
+        "現在1ヶ月経過でレベル2260です"
+      ],
+      "postedOn": "2026-09-06",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ポイントアップ期間に始めたと記載。残り2ヶ月あるのでおそらく最後まで行けるかなと記載。"
+    },
+    {
+      "id": "F",
+      "label": "プレイヤーF",
+      "status": "in_progress",
+      "summary": "レベル1500と2250をクリア",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル2250クリア（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206356"
+      ],
+      "sourceDetails": [
+        "昌代（ワラウ口コミ・女性・50代）",
+        "2026-09-30",
+        "次の2250もクリアしたのでまた申請しました"
+      ],
+      "postedOn": "2026-09-30",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "1500のポイントが入らず、あんしん保証を申請して3週間ほど審査中と記載。評価は2点。"
+    },
+    {
+      "id": "G",
+      "label": "プレイヤーG",
+      "status": "retired",
+      "summary": "レベル1500で切り上げ",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル1500（本人記載は「まだ２ヶ月近く残して」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206356"
+      ],
+      "sourceDetails": [
+        "サザエさん（ワラウ口コミ・女性・50代）",
+        "2026-12-18",
+        "のんびりやってまだ２ヶ月近く残して1500で切り上げました"
+      ],
+      "postedOn": "2026-12-18",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "飽きて、5000もクリアする気力が続かなかったと記載。評価は3点。"
+    },
+    {
+      "id": "H",
+      "label": "プレイヤーH",
+      "status": "retired",
+      "summary": "レベル2500を過ぎてから断念",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル2500過ぎ（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206356"
+      ],
+      "sourceDetails": [
+        "まっしー（ワラウ口コミ・女性・30代）",
+        "2026-12-19",
+        "レベルを2500も過ぎると難易度が爆上がり?"
+      ],
+      "postedOn": "2026-12-19",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "アイテムやコインがないと厳しく、課金はしたくないので途中で諦めたと記載。評価は4点。"
+    },
+    {
+      "id": "I",
+      "label": "プレイヤーI",
+      "status": "completed",
+      "summary": "約50日で達成（1,000円ほど課金）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "達成（本人記載は「約50日でした」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206356"
+      ],
+      "sourceDetails": [
+        "ツナマヨ（ワラウ口コミ・女性・30代）",
+        "2026-10-04",
+        "執念で約50日達成"
+      ],
+      "postedOn": "2026-10-04",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "paid",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「8740p時点で利用」と記載があり、今回と金額が違う時期。毎日1〜2時間、30〜100レベルをクリアと記載。評価は4点。"
+    },
+    {
+      "id": "J",
+      "label": "プレイヤーJ",
+      "status": "completed",
+      "summary": "レベル5000クリア",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル5000クリア（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206356"
+      ],
+      "sourceDetails": [
+        "ゆめ（ワラウ口コミ・女性・20代）",
+        "2026-10-08",
+        "5000クリア、ポイントは毎回すぐつきました"
+      ],
+      "postedOn": "2026-10-08",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "難しいレベルはライフ無限の時間に繰り返すと救済の回数が増えると記載。評価は5点。"
+    },
+    {
+      "id": "K",
+      "label": "プレイヤーK",
+      "status": "completed",
+      "summary": "すべてのステップを達成",
+      "milestones": [
+        {
+          "day": null,
+          "label": "すべてのステップを達成（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206356"
+      ],
+      "sourceDetails": [
+        "ハル（ワラウ口コミ・男性・40代）",
+        "2026-10-18",
+        "日数に余裕があるので、楽しくすべてのステップをこなせました"
+      ],
+      "postedOn": "2026-10-18",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "連続クリアのボーナスを維持し、超難ステージはアイテムを追加したと記載。評価は5点。"
+    }
+  ]
+}
