@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "productionDate": "2026-12-17",
+  "timezone": "Asia/Tokyo",
+  "inputs": {
+    "checkedDateJst": "2026-12-17",
+    "mainCommit": "f356016",
+    "candidatesFile": "research/daily-guides/2026-12-17/candidates.json",
+    "triageFile": null,
+    "note": "Muse（口コミ集計担当のAI）の2026-12-17集計（Googleドライブ「口コミ集計_2026-12-17」）の5ゲームを検討。triage.jsonは作っていない。 12:00頃にMuseが追加した「口コミ集計_スプラッシュソート_2026-12-17」も検討した。"
+  },
+  "dedupe": {
+    "openPullRequestsChecked": [
+      "#399",
+      "#398",
+      "#396",
+      "#394",
+      "#393",
+      "#389",
+      "#388"
+    ],
+    "remoteBranchGuidePagesScanned": true,
+    "notionControlRoomChecked": false,
+    "overlapNote": "config/guide_catalog.json・games.csv・originの全ブランチ・open PRに、LINE：ジグソーパズル、Game Talk Talk、Crazy Kart Puzzle、Cat Garden Merge、すみっコぐらし 農園つくるんですの記事はなかった（マジックジグソーパズルは別ゲーム）。"
+  },
+  "targetMax": 5,
+  "completedCount": 2,
+  "publicationAuthorized": false,
+  "decisions": [
+    {
+      "game": "LINE：ジグソーパズル",
+      "decision": "completed",
+      "slug": "line-jigsaw-puzzle",
+      "reason": "ワラウiOS177178・Android177179（全ピース数を7日以内に1度以上クリアで100pt、単一条件・課金Stepなし）を当日取得で確認。ワラウ口コミ欄（70件、全ページ）を原文で読み、2025年12月17日以降で結果が具体的な11人（達成10・進行中1）を採用。それ以前の投稿とX・ブログ等は使っていない。",
+      "playerSearch": {
+        "queries": [
+          "ワラウ口コミ欄（案件177178・新着順 page=1〜8、70件）"
+        ],
+        "recordsFound": 11,
+        "independentPlayers": 11
+      }
+    },
+    {
+      "game": "スプラッシュソート：お風呂のおもちゃ3つそろえ",
+      "decision": "completed",
+      "slug": "splash-sort-tub-tidy",
+      "reason": "ワラウAndroid206457（最大8,000pt）・iOS206459（最大4,650pt）とアメフリiOS143483（109,490pt・増額表示）を当日取得で確認。ワラウ口コミ欄（10件）を原文で読み、結果が具体的な5人（レベル40まで2人、40前後でやめた1人、80でやめると書いた1人、400が限界1人）を採用。Xの感想1件（人数外）は引用のみ。レベル1000以上の実例は0件。SKYFLAG版（210288・210289）は案件ページが公開で読めず金額を扱っていない。",
+      "playerSearch": {
+        "queries": [
+          "ワラウ口コミ欄（案件206457・206459・新着順 page=1、10件）",
+          "X：Museの集計（感想1件・結果なし）"
+        ],
+        "recordsFound": 5,
+        "independentPlayers": 5
+      }
+    },
+    {
+      "game": "Game Talk Talk",
+      "decision": "held",
+      "reason": "Museの集計でワラウ案件・実例とも0件。自分でも案件ページを特定できていない。",
+      "playerSearch": {
+        "queries": [
+          "Muse集計（ワラウ内検索・X検索・ウェブ検索）"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "Crazy Kart Puzzle",
+      "decision": "held",
+      "reason": "ワラウ163482を取得したが案件ページとして読めなかった（ページ名が案件名ではない）。Museの実例も0件。",
+      "playerSearch": {
+        "queries": [
+          "Muse集計＋ワラウpoint_id=163482の取得"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "Cat Garden Merge",
+      "decision": "held",
+      "reason": "Museの追記で案件URL（アメフリ140437・139326、ゆるポ10471・10044）は分かったが、実例はXの3人（課金が多いという感想・開始・インストールのみ）で、達成・撤退の結果が書かれた記録は0件。ワラウ4案件は読めず、モッピーは未確認。実例の条件（3件・独立2人）を満たさないため保留。",
+      "playerSearch": {
+        "queries": [
+          "Muse集計＋ワラウpoint_id 4件の取得"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    },
+    {
+      "game": "すみっコぐらし 農園つくるんです",
+      "decision": "held",
+      "reason": "ワラウに案件ページを特定できない。実例はX・ブログ中心で、この環境から開けず確認できない。",
+      "playerSearch": {
+        "queries": [
+          "Muse集計（X検索・ウェブ検索）"
+        ],
+        "recordsFound": 0,
+        "independentPlayers": 0
+      }
+    }
+  ],
+  "manualBatch": {
+    "operatorRequested": true,
+    "reason": "ササの指示（2026-12-15）で、Muse集計から毎日記事化。10ゲーム検索ルールの対象外"
+  }
+}
