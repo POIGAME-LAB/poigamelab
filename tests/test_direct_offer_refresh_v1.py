@@ -2703,24 +2703,11 @@ def test_repository_memento_warau_12050_pair_is_consistent_when_listed():
 
 
 def test_repository_ended_whiteout_warau_android_is_not_published_or_targeted():
-    rows = list(csv.DictReader(
-        (ROOT/'data/published_offers.csv').open(encoding='utf-8', newline='')
-    ))
-    assert not any(
-        row['game'] == 'ホワイトアウト・サバイバル'
-        and row['site'] == 'warau'
-        and row['url'] == 'https://www.warau.jp/contents/point/pointEntrance.php?point_id=201872'
-        for row in rows
-    )
-    ios = [
-        row for row in rows
-        if row['game'] == 'ホワイトアウト・サバイバル'
-        and row['site'] == 'warau'
-        and row['url'] == 'https://www.warau.jp/contents/point/pointEntrance.php?point_id=201862'
-    ]
-    assert len(ios) == 1
-    assert ios[0]['platform'] == 'iOS'
-    assert ios[0]['reward'] == '11500'
+    # 201872 (Android) ended first; 201862 (iOS) was retired on 2026-12-24 JST after three ended reads.
+    rows = contract.load_rows()
+    assert not any(row['site'] == 'warau' and contract.offer_id(row) == '201872' for row in rows)
+    pins = [contract.pin('warau', '201862', 'ホワイトアウト・サバイバル', 'iOS')]
+    assert contract.pin_problems(rows, pins) == []
 
     payload = json.loads((ROOT/'config/game_targets.json').read_text(encoding='utf-8'))
     target = next(item for item in payload['games'] if item['game'] == 'ホワイトアウト・サバイバル')

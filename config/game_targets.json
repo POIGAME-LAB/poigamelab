@@ -470,6 +470,22 @@
       }
     },
     {
+      "game": "間違い探し-見つけてスポット",
+      "aliases": ["間違い探し-見つけてスポット", "間違い探し - 見つけてスポット", "間違い探し 見つけてスポット"],
+      "known_urls_by_source": {
+        "amefuri": ["https://www.amefri.net/detail/id/135247"],
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=210351", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198109"]
+      }
+    },
+    {
+      "game": "数学ソリティア",
+      "aliases": ["数学ソリティア", "数学ソリティア（StepUp）", "Math Solitaire"],
+      "known_urls_by_source": {
+        "amefuri": ["https://www.amefri.net/detail/id/137923"],
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=202914", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202915"]
+      }
+    },
+    {
       "game": "TikTok Lite",
       "aliases": ["TikTok Lite", "TikTok Lite（StepUp）", "TikTokライト"],
       "known_urls_by_source": {
