@@ -87,6 +87,8 @@ ROOT_FILES = (
     "goods-sorting-3d-guide.html",
     "beads-out-guide.html",
     "gardenscapes-guide.html",
+    "raspberry-mash-guide.html",
+    "yuusha-tsurugi-guide.html",
     "data-status.html",
     "new-game-status.html",
     "existing-game-status.html",

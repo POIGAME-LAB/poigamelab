@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 2,
+  "slug": "yuusha-tsurugi",
+  "site": "multi",
+  "sites": [
+    "moppy",
+    "warau"
+  ],
+  "checkedAtJst": "2026-12-15T12:14:24+09:00",
+  "checks": [
+    {
+      "schemaVersion": 2,
+      "offerKey": "moppy:159633",
+      "site": "moppy",
+      "siteLabel": "モッピー",
+      "offerId": "159633",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159633&track_ref=category",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "勇者「剣投げるしかねーか」（ステージ8-3クリア）",
+      "gameName": "勇者「剣投げるしかねーか」",
+      "os": null,
+      "osSource": null,
+      "kind": "single",
+      "pointUnit": "P",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "新規インストール後、ステージ8-3クリアでポイント獲得",
+      "deadlineDays": 30,
+      "deadlineBasis": "click",
+      "steps": [
+        {
+          "condition": "新規インストール後、ステージ8-3クリアでポイント獲得",
+          "rewardPt": 370,
+          "rewardYen": 370,
+          "deadlineDays": 30
+        }
+      ],
+      "totalPt": 370,
+      "totalYen": 370,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "reviewCount": 0,
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-15T03:14:21+00:00",
+      "responseSha256": "bced106589f35a706655f2933a14b104655c010a77cb2389203abf5aef51bd3d"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "warau:187624",
+      "site": "warau",
+      "siteLabel": "ワラウ",
+      "offerId": "187624",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=187624",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "勇者「剣投げるしかねーか」（ステージ8-3クリア）でポイントを貯める",
+      "gameName": "勇者「剣投げるしかねーか」",
+      "os": "iOS",
+      "osSource": "page",
+      "kind": "single",
+      "pointUnit": "pt",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "ステージ8-3クリア",
+      "deadlineDays": 30,
+      "deadlineBasis": "install",
+      "steps": [
+        {
+          "condition": "ステージ8-3クリア",
+          "rewardPt": 250,
+          "rewardYen": 250
+        }
+      ],
+      "totalPt": 250,
+      "totalYen": 250,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "advertiser": null,
+      "reviewIndex": [
+        {
+          "name": "スズキ",
+          "attribute": "男性・30代",
+          "date": "2026-01-20",
+          "title": "シンプルなゲーム"
+        },
+        {
+          "name": "コロッチ",
+          "attribute": "男性・40代",
+          "date": "2026-05-27",
+          "title": "基礎攻撃力1000必要"
+        },
+        {
+          "name": "ガタ",
+          "attribute": "男性・10代",
+          "date": "2026-07-31",
+          "title": "ひたすら繰り返し"
+        },
+        {
+          "name": "まひろ",
+          "attribute": "男性・20代",
+          "date": "2026-04-10",
+          "title": "到達で"
+        },
+        {
+          "name": "はーちゃん。",
+          "attribute": "女性・20代",
+          "date": "2025-10-24",
+          "title": "剣を買って強化してリタイアの繰り返し"
+        },
+        {
+          "name": "ガタ",
+          "attribute": "男性・10代",
+          "date": "2026-07-31",
+          "title": "ひたすら繰り返し"
+        },
+        {
+          "name": "コロッチ",
+          "attribute": "男性・40代",
+          "date": "2026-05-27",
+          "title": "基礎攻撃力1000必要"
+        },
+        {
+          "name": "まひろ",
+          "attribute": "男性・20代",
+          "date": "2026-04-10",
+          "title": "到達で"
+        },
+        {
+          "name": "スズキ",
+          "attribute": "男性・30代",
+          "date": "2026-01-20",
+          "title": "シンプルなゲーム"
+        },
+        {
+          "name": "はーちゃん。",
+          "attribute": "女性・20代",
+          "date": "2025-10-24",
+          "title": "剣を買って強化してリタイアの繰り返し"
+        }
+      ],
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動をしてください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "アプリ起動時に「Appにトラッキングしないように要求」をタップした",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証",
+        "アプリを起動→画面上部メニュー→実績→物語画面"
+      ],
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-15T03:14:24+00:00",
+      "responseSha256": "ae7b092de5a7a47a754e228c9059de3d9e407a6913656f701e5b0b7cfa88aa36"
+    }
+  ]
+}

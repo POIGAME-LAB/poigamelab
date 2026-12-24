@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "game": "勇者「剣投げるしかねーか」",
+  "aliases": [
+    "勇者「剣投げるしかねーか」",
+    "勇者「剣投げるしかねーか」（ステージ8-3クリア）",
+    "剣投げるしかねーか"
+  ],
+  "slug": "yuusha-tsurugi",
+  "title": "勇者「剣投げるしかねーか」 ポイ活攻略｜ステージ8-3クリアの進め方と実例",
+  "seoTitle": "勇者「剣投げるしかねーか」 ポイ活攻略｜ステージ8-3クリアの進め方と実例",
+  "metaDescription": "勇者「剣投げるしかねーか」のステージ8-3クリア案件を攻略。モッピー370P・ワラウ250ptの条件と期限30日、口コミ5件の記録、ステージ5からの進め方と反映の注意を出典つきで紹介。",
+  "os": [
+    "iOS"
+  ],
+  "researchDate": "2026-12-15",
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "yuusha-tsurugi-guide.html",
+  "canonical": "https://poigamelab.com/yuusha-tsurugi-guide.html",
+  "identity": {
+    "developer": "Cybergate technology Ltd.",
+    "appStoreId": "1417776165",
+    "androidPackage": null,
+    "advertiserOnOfferPage": null
+  },
+  "offers": [
+    {
+      "site": "moppy",
+      "offerKey": "moppy:159633",
+      "kind": "single",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159633&track_ref=category",
+      "os": null,
+      "currency": "P",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 370,
+      "temporaryIncrease": null,
+      "deadlineBase": "click_day",
+      "steps": [
+        {
+          "condition": "新規インストール後、ステージ8-3クリアでポイント獲得",
+          "rewardPt": 370,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 370,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-15T03:14:21+00:00",
+      "sumIsNotPredictedEarnings": true
+    },
+    {
+      "site": "warau",
+      "offerKey": "warau:187624",
+      "pointId": "187624",
+      "kind": "single",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=187624",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 250,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "ステージ8-3クリア",
+          "rewardPt": 250,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 250,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-15T03:14:24+00:00",
+      "sumIsNotPredictedEarnings": true
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "モッピー159633の案件ページにOSの記載がなく、対象OSは確認できていない",
+    "モッピー・ワラウのページにはアプリIDの記載がなく、アプリの同定は案件名とApp Storeのアプリ名の一致による",
+    "ワラウのAndroid案件は読める形で確認できておらず、Google Playのストアページ本文も確認できていない",
+    "口コミに到達日数を書いた投稿者はおらず、日数は不明（null）として扱っている",
+    "8-3は「到達」で達成扱いになったという口コミがあるが、案件ページの条件は「クリア」で、到達で足りるかは確認できていない"
+  ]
+}

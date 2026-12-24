@@ -348,5 +348,19 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
     links: [
       { label: "全16Stepの攻略を読む →", href: "gardenscapes-guide.html" }
     ]
+  },
+  "ラズベリーマッシュ": {
+    title: "ラズベリーマッシュ ポイ活攻略",
+    description: "モッピー118P・ワラウ130ptのNormalステージ全クリア案件（期限30日）の条件を整理し、3日でクリアした口コミ、全フロアの仕掛け、反映の注意をまとめています。",
+    links: [
+      { label: "Normalステージ全クリアの攻略を読む →", href: "raspberry-mash-guide.html" }
+    ]
+  },
+  "勇者「剣投げるしかねーか」": {
+    title: "勇者「剣投げるしかねーか」 ポイ活攻略",
+    description: "モッピー370P・ワラウ250ptのステージ8-3クリア案件（期限30日）の条件をサイト別に整理し、口コミ5件の記録、ステージ5からの進め方、反映の注意をまとめています。",
+    links: [
+      { label: "ステージ8-3クリア攻略を読む →", href: "yuusha-tsurugi-guide.html" }
+    ]
   }
 });

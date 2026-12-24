@@ -507,6 +507,22 @@
       "known_urls_by_source": {
         "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=206356"]
       }
+    },
+    {
+      "game": "勇者「剣投げるしかねーか」",
+      "aliases": ["勇者「剣投げるしかねーか」", "勇者「剣投げるしかねーか」（ステージ8-3クリア）"],
+      "known_urls_by_source": {
+        "moppy": ["https://pc.moppy.jp/ad/detail.php?s_id=159633&track_ref=category"],
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=187624"]
+      }
+    },
+    {
+      "game": "ラズベリーマッシュ",
+      "aliases": ["ラズベリーマッシュ", "ラズベリーマッシュ（Normalステージを全クリア（フロア6クリア））"],
+      "known_urls_by_source": {
+        "moppy": ["https://pc.moppy.jp/ad/detail.php?s_id=158866&track_ref=category"],
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=181411"]
+      }
     }
   ]
 }
