@@ -9,7 +9,7 @@
   "slug": "splash-sort-tub-tidy",
   "title": "スプラッシュソート ポイ活攻略｜レベル40前後で止まる声と30日のStepUp条件",
   "seoTitle": "スプラッシュソート ポイ活攻略｜レベル40前後で止まる声と30日のStepUp条件",
-  "metaDescription": "スプラッシュソートのポイ活案件を攻略。ワラウ・アメフリの30日StepUp条件と報酬、レベル40・80・400で止まった口コミ、広告とポイント反映の注意をまとめます。",
+  "metaDescription": "スプラッシュソートのポイ活案件を攻略。ワラウ・アメフリの30日StepUp条件と報酬、レベル40・80でやめる、400が限界という口コミ、広告とポイント反映の注意をまとめます。",
   "os": [
     "iOS",
     "Android"
@@ -103,7 +103,7 @@
         }
       ],
       "sumWithoutPurchaseStepsPt": 8000,
-      "verifiedAt": "2026-12-17T07:06:09+00:00",
+      "verifiedAt": "2026-12-24T07:49:20+00:00",
       "sumIsNotPredictedEarnings": true,
       "pointId": "206457",
       "guaranteeApplicationDays": 50
@@ -188,7 +188,7 @@
         }
       ],
       "sumWithoutPurchaseStepsPt": 4650,
-      "verifiedAt": "2026-12-17T07:06:12+00:00",
+      "verifiedAt": "2026-12-24T07:49:22+00:00",
       "sumIsNotPredictedEarnings": true,
       "pointId": "206459",
       "guaranteeApplicationDays": 50
@@ -296,14 +296,14 @@
         }
       ],
       "sumWithoutPurchaseStepsPt": 109490,
-      "verifiedAt": "2026-12-17T07:06:19+00:00",
+      "verifiedAt": "2026-12-24T07:49:25+00:00",
       "sumIsNotPredictedEarnings": true,
       "offerId": "143483"
     }
   ],
   "limitations": [
     "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
-    "ストアのアプリID・開発元・内課金の中身は今回の直接確認ができておらず、本文では扱わない",
+    "ストアのページは2026-12-21（日本時間）に確認。内課金の中身は確認していない",
     "ワラウの口コミは10件だけで、iOS・Android両ページに同じ一覧が表示され、各投稿者がどちらのOSで挑戦したかは分からない",
     "レベル1000以上に届いた実例は0件",
     "ワラウのSKYFLAG版（210288・210289）は案件ページを公開で読めず、金額を扱っていない",
