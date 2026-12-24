@@ -142,28 +142,20 @@ def test_mementomori_has_verified_published_reward(output_dir):
     assert published_11500["platform"] == evidence["platform"]
     assert int(published_11500["reward"]) == evidence["rewardPoints"]
 
-def test_mementomori_has_current_hapitas_comparison_pair(output_dir):
+def test_mementomori_hapitas_pair_is_consistent_when_listed(output_dir):
+    # Hapitas 99420/99421 were re-read at 16,662pt on 2026-12-21 JST (new STEP list), then read as
+    # ended ("この広告は終了しています") on 12-23 and 12-24 JST, so the refresh is about to retire them.
     builder.build_public_site(output_dir)
-    import csv
-
-    rows = list(csv.DictReader(
-        (output_dir / "data" / "published_offers.csv").open(encoding="utf-8", newline="")
-    ))
-    matches = [
-        row for row in rows
-        if row["game"] == "メメントモリ" and row["site"] == "hapitas"
-    ]
-    assert {(row["platform"], row["reward"]) for row in matches} == {
-        ("iOS", "5316"),
-        ("Android", "5316"),
-    }
-    assert {row["url"] for row in matches} == {
-        "https://hapitas.jp/item/detail/itemid/99420",
-        "https://hapitas.jp/item/detail/itemid/99421",
-    }
-    assert all(row["verified"].lower() == "true" for row in matches)
-    assert all("ランク160到達" in row["condition"] for row in matches)
-    assert all(row["deadline"] == "インストール後45日以内" for row in matches)
+    rows = contract.load_rows(output_dir / "data" / "published_offers.csv")
+    pins = [contract.pin("hapitas", "99420", "メメントモリ", "iOS"),
+            contract.pin("hapitas", "99421", "メメントモリ", "Android")]
+    assert contract.pin_problems(rows, pins) == []
+    assert contract.rows_problems(
+        [row for row in rows if row["game"] == "メメントモリ" and row["site"] == "hapitas"]
+    ) == []
+    for row in contract.listed(rows, pins):
+        assert "ランク160到達" in row["condition"]
+        assert "45日以内" in row["deadline"] + row["condition"]
 
 
 def test_evertale_has_two_current_moppy_offers_without_os_guess(output_dir):
