@@ -32,8 +32,8 @@
 - mainの取り込み：同じ日付フォルダにフェイトウォー（#397、手動制作）が先に入っていたため、REPORT.mdは両方をつなげ、selection.jsonは両方の決定を1つにまとめた（日次Routine分の入力は candidates-routine.json、手動制作分は candidates.json）。登録ファイル（config・games.csv・一覧・sitemap・公開ビルド許可）はmainのものに、この2本を登録し直して再生成。
 - 未解決のまま：勇者のワラウ広告主「CyberX Games」とApp Store販売元「Cybergate technology Ltd.」の一致は未確認。ラズベリーマッシュの実例3件には、結果の書かれていない進行中の1人（プレイヤーB）を含む。
 
-## 追記（2026-12-24 JST・7日分のPRを1本にまとめるときの直し）
-- 運営者の指示（「tiktok liteも入れてほしい／それでまとめて」）で、残っていた下書きPR 7本（14記事）を1本にまとめた。登録ファイル（config・games.csv・一覧・sitemap・公開ビルド許可）は最新のmainから作り直した。mainへの取り込み・公開はしていない。
+## 追記（2026-12-24 JST・6日分のPRを1本にまとめるときの直し）
+- 運営者の指示（「tiktok liteも入れてほしい／それでまとめて」）で、残っていた下書きPR 6本（12記事）を1本にまとめた。登録ファイル（config・games.csv・一覧・sitemap・公開ビルド許可）は最新のmainから作り直した。mainへの取り込み・公開はしていない。
 - 案件は全件を `--recheck` で取り直した（`evidence/*-offers-recheck-20261224.json`）。ワラウの口コミは、当日に全ページを取得したものと照らし合わせた。
 - 勇者「剣投げるしかねーか」：ワラウの広告主表示「CyberX Games」とApp Storeの販売元「Cybergate technology Ltd.」が違うことを本文に書いた。同じ会社かは未確認のまま。
 - ラズベリーマッシュ：達成期限の「今日」を日付に直した。金額は2本とも変化なし。
