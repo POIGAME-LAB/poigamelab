@@ -337,14 +337,14 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
   },
   "Beads Out": {
     title: "Beads Out ポイ活攻略",
-    description: "ワラウAndroid案件（期限30日・最大4,000pt）の全12Stepと課金Stepを整理し、レベル500まで9日で進んだ実例と断念例、広告・待ち時間の扱いをまとめています。",
+    description: "ワラウAndroid案件（期限30日・最大4,000pt）の全12Stepと課金Stepを整理し、レベル500まで9日で進んだ実例、900ステージ台まで進んだ例と断念例、広告・待ち時間の扱いをまとめています。",
     links: [
       { label: "StepUp全12Stepの攻略を読む →", href: "beads-out-guide.html" }
     ]
   },
   "ガーデンスケイプ(Gardenscapes)": {
     title: "ガーデンスケイプ(Gardenscapes) ポイ活攻略",
-    description: "ワラウAndroid案件（期限90日・最大4,600pt）の全16Stepと初回課金Stepを整理し、4日でレベル190・2週間でレベル700に届いた実例と、難易度・広告の扱いをまとめています。",
+    description: "ワラウAndroid案件（期限90日・最大4,600pt）の全16Stepと初回課金Stepを整理し、レベル5000クリアや約50日で達成した実例、1500〜2500過ぎでやめた例、終盤の進め方をまとめています。",
     links: [
       { label: "全16Stepの攻略を読む →", href: "gardenscapes-guide.html" }
     ]
@@ -379,7 +379,7 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
   },
   "Alice's Mergeland": {
     title: "Alice's Mergeland ポイ活攻略",
-    description: "ワラウ2,250pt・アメフリ2,263円のStepUp案件（期限30日）の条件を整理し、level15まで12〜13日の実例、撤退ライン、反映の注意をまとめています。",
+    description: "ワラウ2,250pt・アメフリ2,652円のStepUp案件（期限30日）の条件を整理し、level15まで12〜13日の実例、撤退ライン、反映の注意をまとめています。",
     links: [
       { label: "StepUpの攻略を読む →", href: "alices-mergeland-guide.html" }
     ]
@@ -414,7 +414,7 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
   },
   "ソウルシフト RE:BORN": {
     title: "ソウルシフト RE:BORN ポイ活攻略",
-    description: "ワラウ8Stepとアメフリの条件、課金Stepの金額、ステージ550・600まで進んだ口コミと序盤で撤退した例、放置では進まない点をまとめています。",
+    description: "ワラウ・アメフリの8Stepの条件と報酬、課金Stepの金額、ステージ2000まで約2週間程度で進んだ口コミと序盤で撤退した例、放置では進まない点をまとめています。",
     links: [
       { label: "ステージ6001までの条件を読む →", href: "soul-shift-reborn-guide.html" }
     ]

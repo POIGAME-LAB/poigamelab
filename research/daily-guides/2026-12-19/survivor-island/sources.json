@@ -7,15 +7,15 @@
       "title": "ワラウ Android案件200255（船LV.6到達）",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200255",
       "type": "point_site",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-24",
       "bodyConfirmed": true,
       "claims": [
         "単一条件：初回アプリインストール後、凍てつく島の船LV.6到達、360pt、インストール日から20日以内、増額表示なし",
         "他到達地点の案件を使った場合は本広告のポイントが対象外、あんしん保証の申請期限はインストール日から50日以内"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-12-19T01:30:10+00:00",
-      "responseSha256": "a4caad0cd375d89ce2f80a8dbed234f4f03158d248901669a6f6bbe4e759f743"
+      "retrievedAt": "2026-12-24T08:21:41+00:00",
+      "responseSha256": "61fc213dd4bea4ca54471bb1e7c9f86a42d8cef48fcf7bba4f8d8b5f21a08696"
     },
     {
       "id": "M2",

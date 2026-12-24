@@ -124,4 +124,4 @@
 - [M3：App Store LINE：ジグソーパズル（LINE Corporation）](https://apps.apple.com/jp/app/id6457203479)
 - [M4：Google Play LINE：ジグソーパズル（LINE (LY Corporation)）](https://play.google.com/store/apps/details?id=com.linecorp.LGSJS14&hl=ja)
 
-2026年12月17日（日本時間）に案件ページと口コミ一覧を直接取得して確認しました。口コミは投稿者の自己申告で、削除・変更される可能性があります。当サイトは実際にプレイして確かめたものではありません。
+2026年12月17日（日本時間）に案件ページと口コミ一覧を直接取得して確認しました。案件ページは12月24日に取り直し、同じ条件と金額を確認しました。口コミは投稿者の自己申告で、削除・変更される可能性があります。当サイトは実際にプレイして確かめたものではありません。

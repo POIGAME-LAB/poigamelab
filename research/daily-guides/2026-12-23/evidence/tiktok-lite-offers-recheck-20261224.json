@@ -1,0 +1,508 @@
+{
+  "schemaVersion": 2,
+  "slug": "tiktok-lite",
+  "site": "multi",
+  "sites": [
+    "amefuri",
+    "warau"
+  ],
+  "checkedAtJst": "2026-12-24T17:23:55+09:00",
+  "checks": [
+    {
+      "schemaVersion": 2,
+      "offerKey": "warau:210617",
+      "site": "warau",
+      "siteLabel": "ワラウ",
+      "offerId": "210617",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "TikTok Lite（StepUp）でポイントを貯める",
+      "gameName": "TikTok Lite",
+      "os": "Android",
+      "osSource": "page",
+      "kind": "stepup",
+      "pointUnit": "pt",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "新規アプリインストール後、StepUpミッションの各達成条件をクリア",
+      "deadlineDays": 20,
+      "deadlineBasis": "install",
+      "steps": [
+        {
+          "condition": "新規インストール後、新規アカウント作成と初回ログイン完了（当日中）",
+          "rewardPt": 500
+        },
+        {
+          "condition": "新規インストール後、当日10分動画視聴完了（当日中）",
+          "rewardPt": 500
+        },
+        {
+          "condition": "新規インストール後、2日連続でチェックインタスク完了（2日以内）",
+          "rewardPt": 1000
+        }
+      ],
+      "totalPt": 2000,
+      "totalYen": 2000,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "advertiser": "TikTok Pte. Ltd.",
+      "reviewIndex": [
+        {
+          "name": "みんぐー",
+          "attribute": "女性・40代",
+          "date": "2026-11-25",
+          "title": "ダウンロードしたことない人ならお得"
+        },
+        {
+          "name": "モリ",
+          "attribute": "男性・30代",
+          "date": "2026-10-06",
+          "title": "動画やショート動画を普段からけっこう見る..."
+        },
+        {
+          "name": "夢の旅打ち",
+          "attribute": "男性・70代",
+          "date": "2026-11-10",
+          "title": "お手軽"
+        },
+        {
+          "name": "ぽむち",
+          "attribute": "女性・40代",
+          "date": "2026-10-26",
+          "title": "エラーは待ってたら直った！"
+        },
+        {
+          "name": "キリンクビナガイ",
+          "attribute": "男性・40代",
+          "date": "2026-10-20",
+          "title": "違いが分からん"
+        },
+        {
+          "name": "のりっぺ",
+          "attribute": "女性・60代",
+          "date": "2026-08-02",
+          "title": "ポイント的にはお得"
+        },
+        {
+          "name": "サカタカ",
+          "attribute": "男性・30代",
+          "date": "2026-06-05",
+          "title": "このアンケート自体の効率は良いが…"
+        },
+        {
+          "name": "たいき",
+          "attribute": "男性・30代",
+          "date": "2026-05-06",
+          "title": "TikTokLite内でポイ活ができる！"
+        },
+        {
+          "name": "なかん",
+          "attribute": "男性・30代",
+          "date": "2026-12-23",
+          "title": "オススメ"
+        },
+        {
+          "name": "みぃ",
+          "attribute": "女性・30代",
+          "date": "2026-12-22",
+          "title": "Step upの内容をちゃんと理解してな..."
+        },
+        {
+          "name": "なかん",
+          "attribute": "男性・30代",
+          "date": "2026-12-23",
+          "title": "オススメ"
+        },
+        {
+          "name": "みぃ",
+          "attribute": "女性・30代",
+          "date": "2026-12-22",
+          "title": "Step upの内容をちゃんと理解してな..."
+        },
+        {
+          "name": "スパイク",
+          "attribute": "男性・40代",
+          "date": "2026-12-05",
+          "title": "PayPayのポイントなどが溜まり、ずっ..."
+        },
+        {
+          "name": "ハクシン",
+          "attribute": "男性・30代",
+          "date": "2026-12-05",
+          "title": "簡単にできます。なので最初にやるアプリと..."
+        },
+        {
+          "name": "みんぐー",
+          "attribute": "女性・40代",
+          "date": "2026-11-25",
+          "title": "ダウンロードしたことない人ならお得"
+        },
+        {
+          "name": "夢の旅打ち",
+          "attribute": "男性・70代",
+          "date": "2026-11-10",
+          "title": "お手軽"
+        },
+        {
+          "name": "じん",
+          "attribute": "男性・30代",
+          "date": "2026-11-01",
+          "title": "今回初めてポイ活をしてみました。 初め..."
+        },
+        {
+          "name": "ぽむち",
+          "attribute": "女性・40代",
+          "date": "2026-10-26",
+          "title": "エラーは待ってたら直った！"
+        },
+        {
+          "name": "キリンクビナガイ",
+          "attribute": "男性・40代",
+          "date": "2026-10-20",
+          "title": "違いが分からん"
+        },
+        {
+          "name": "あい",
+          "attribute": "女性・10代",
+          "date": "2026-10-18",
+          "title": "2日間ログインするだけでたくさんのポイン..."
+        }
+      ],
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動をしてください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "『TikTok Lite』アプリのインストール日から起算して過去8日以内に『TikTok』アプリを起動している場合、ポイント獲得対象外になります。",
+        "7月1日以降に『TikTok』を起動していた場合は獲得対象外になります。",
+        "ご利用のAndroid端末の設定アプリを起動→『アプリ』をタップ→『●●個のアプリを全て表示』をタップ→『TikTok』をタップ→『利用時間』をタップ",
+        "端末の初期化前にインストールされていた場合も対象外になります。",
+        "中古品の端末などをご利用の方は、ご自身が初回インストールの場合でも対象外となる可能性がありますのでご了承ください。",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証"
+      ],
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-24T08:23:52+00:00",
+      "responseSha256": "14a3c4ac8a3025e1e5d11ba530b1360deca0086f2f73888ef0fbed25a743b092"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "warau:210658",
+      "site": "warau",
+      "siteLabel": "ワラウ",
+      "offerId": "210658",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210658",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "TikTok Lite（StepUp）でポイントを貯める",
+      "gameName": "TikTok Lite",
+      "os": "iOS",
+      "osSource": "page",
+      "kind": "stepup",
+      "pointUnit": "pt",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "新規アプリインストール後、StepUpミッションの各達成条件をクリア",
+      "deadlineDays": 20,
+      "deadlineBasis": "install",
+      "steps": [
+        {
+          "condition": "新規インストール後、新規アカウント作成と初回ログイン完了（当日中）",
+          "rewardPt": 600
+        },
+        {
+          "condition": "新規インストール後、当日10分動画視聴完了（当日中）",
+          "rewardPt": 600
+        },
+        {
+          "condition": "新規インストール後、2日連続でチェックインタスク完了（2日以内）",
+          "rewardPt": 1300
+        }
+      ],
+      "totalPt": 2500,
+      "totalYen": 2500,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "advertiser": "TikTok Pte. Ltd.",
+      "reviewIndex": [
+        {
+          "name": "みんぐー",
+          "attribute": "女性・40代",
+          "date": "2026-11-25",
+          "title": "ダウンロードしたことない人ならお得"
+        },
+        {
+          "name": "モリ",
+          "attribute": "男性・30代",
+          "date": "2026-10-06",
+          "title": "動画やショート動画を普段からけっこう見る..."
+        },
+        {
+          "name": "夢の旅打ち",
+          "attribute": "男性・70代",
+          "date": "2026-11-10",
+          "title": "お手軽"
+        },
+        {
+          "name": "ぽむち",
+          "attribute": "女性・40代",
+          "date": "2026-10-26",
+          "title": "エラーは待ってたら直った！"
+        },
+        {
+          "name": "キリンクビナガイ",
+          "attribute": "男性・40代",
+          "date": "2026-10-20",
+          "title": "違いが分からん"
+        },
+        {
+          "name": "のりっぺ",
+          "attribute": "女性・60代",
+          "date": "2026-08-02",
+          "title": "ポイント的にはお得"
+        },
+        {
+          "name": "サカタカ",
+          "attribute": "男性・30代",
+          "date": "2026-06-05",
+          "title": "このアンケート自体の効率は良いが…"
+        },
+        {
+          "name": "たいき",
+          "attribute": "男性・30代",
+          "date": "2026-05-06",
+          "title": "TikTokLite内でポイ活ができる！"
+        },
+        {
+          "name": "なかん",
+          "attribute": "男性・30代",
+          "date": "2026-12-23",
+          "title": "オススメ"
+        },
+        {
+          "name": "みぃ",
+          "attribute": "女性・30代",
+          "date": "2026-12-22",
+          "title": "Step upの内容をちゃんと理解してな..."
+        },
+        {
+          "name": "スパイク",
+          "attribute": "男性・40代",
+          "date": "2026-12-05",
+          "title": "PayPayのポイントなどが溜まり、ずっ..."
+        },
+        {
+          "name": "ハクシン",
+          "attribute": "男性・30代",
+          "date": "2026-12-05",
+          "title": "簡単にできます。なので最初にやるアプリと..."
+        },
+        {
+          "name": "じん",
+          "attribute": "男性・30代",
+          "date": "2026-11-01",
+          "title": "今回初めてポイ活をしてみました。 初め..."
+        },
+        {
+          "name": "あい",
+          "attribute": "女性・10代",
+          "date": "2026-10-18",
+          "title": "2日間ログインするだけでたくさんのポイン..."
+        },
+        {
+          "name": "みく",
+          "attribute": "女性・30代",
+          "date": "2026-09-16",
+          "title": "ポイ活したいならおすすめ"
+        },
+        {
+          "name": "マヨ",
+          "attribute": "男性・40代",
+          "date": "2026-09-12",
+          "title": "たった２日間でポイントget"
+        },
+        {
+          "name": "ももんがもも",
+          "attribute": "女性・40代",
+          "date": "2026-09-08",
+          "title": "少し時間かかったけど貰えた"
+        },
+        {
+          "name": "あいのん",
+          "attribute": "女性・40代",
+          "date": "2026-08-05",
+          "title": "ポイントアップ中にやりました。ステップ3..."
+        },
+        {
+          "name": "ぽー",
+          "attribute": "女性・30代",
+          "date": "2026-08-03",
+          "title": "申請をしないといけなかった"
+        },
+        {
+          "name": "ぷり",
+          "attribute": "女性・20代",
+          "date": "2026-04-01",
+          "title": "アプリ内でもポイ活できます"
+        },
+        {
+          "name": "なかん",
+          "attribute": "男性・30代",
+          "date": "2026-12-23",
+          "title": "オススメ"
+        },
+        {
+          "name": "みぃ",
+          "attribute": "女性・30代",
+          "date": "2026-12-22",
+          "title": "Step upの内容をちゃんと理解してな..."
+        },
+        {
+          "name": "スパイク",
+          "attribute": "男性・40代",
+          "date": "2026-12-05",
+          "title": "PayPayのポイントなどが溜まり、ずっ..."
+        },
+        {
+          "name": "ハクシン",
+          "attribute": "男性・30代",
+          "date": "2026-12-05",
+          "title": "簡単にできます。なので最初にやるアプリと..."
+        },
+        {
+          "name": "みんぐー",
+          "attribute": "女性・40代",
+          "date": "2026-11-25",
+          "title": "ダウンロードしたことない人ならお得"
+        },
+        {
+          "name": "夢の旅打ち",
+          "attribute": "男性・70代",
+          "date": "2026-11-10",
+          "title": "お手軽"
+        },
+        {
+          "name": "じん",
+          "attribute": "男性・30代",
+          "date": "2026-11-01",
+          "title": "今回初めてポイ活をしてみました。 初め..."
+        },
+        {
+          "name": "ぽむち",
+          "attribute": "女性・40代",
+          "date": "2026-10-26",
+          "title": "エラーは待ってたら直った！"
+        },
+        {
+          "name": "キリンクビナガイ",
+          "attribute": "男性・40代",
+          "date": "2026-10-20",
+          "title": "違いが分からん"
+        },
+        {
+          "name": "あい",
+          "attribute": "女性・10代",
+          "date": "2026-10-18",
+          "title": "2日間ログインするだけでたくさんのポイン..."
+        }
+      ],
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動をしてください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "端末の初期化前にインストールされていた場合も対象外になります。",
+        "中古品の端末などをご利用の方は、ご自身が初回インストールの場合でも対象外となる可能性がありますのでご了承ください。",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "アプリ起動時に「Appにトラッキングしないように要求」をタップした",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証",
+        "AppStoreアプリを起動→ストア内で『TikTok Lite』を検索→TikTok Liteをインストール済みである事が確認できるAppStore画面",
+        "アプリ起動→プロフィールを選択→プロフィール画面"
+      ],
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-24T08:23:54+00:00",
+      "responseSha256": "e14ac33124e81b613effcdbe0840874504e4061785698af63d25dacc04ddffac"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "amefuri:143197",
+      "site": "amefuri",
+      "siteLabel": "アメフリ",
+      "offerId": "143197",
+      "url": "https://www.amefri.net/detail/id/143197",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "TikTok Lite【Android】",
+      "gameName": "TikTok Lite",
+      "os": "Android",
+      "osSource": "page",
+      "kind": "stepup",
+      "pointUnit": "pt",
+      "yenPerPoint": 0.1,
+      "rateVerified": true,
+      "conditionText": "条件達成",
+      "deadlineDays": null,
+      "deadlineBasis": "click",
+      "steps": [
+        {
+          "condition": "新規アプリインストール後、初回起動",
+          "rewardPt": 0,
+          "rewardYen": 0,
+          "deadlineDays": 1
+        },
+        {
+          "condition": "新規アカウント作成と初回ログイン完了",
+          "rewardPt": 3990,
+          "rewardYen": 399,
+          "deadlineDays": 1
+        },
+        {
+          "condition": "当日10分動画視聴完了",
+          "rewardPt": 3990,
+          "rewardYen": 399,
+          "deadlineDays": 1
+        },
+        {
+          "condition": "2日間連続チェックイン完了",
+          "rewardPt": 6450,
+          "rewardYen": 645,
+          "deadlineDays": 10
+        }
+      ],
+      "totalPt": 14430,
+      "totalYen": 1443,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": {
+        "regularYen": 880,
+        "increasedYen": 1443,
+        "until": null,
+        "endDateStated": false
+      },
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-24T08:23:55+00:00",
+      "responseSha256": "66be15bb0a8b983f808dd69b9b84eb84754b751b95f2856638dfb49294f7e97c"
+    }
+  ]
+}

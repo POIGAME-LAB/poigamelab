@@ -113,7 +113,7 @@
       ],
       "sumWithoutPurchaseStepsPt": 2800,
       "guaranteeApplicationDays": 50,
-      "verifiedAt": "2026-12-12T03:13:03+00:00",
+      "verifiedAt": "2026-12-24T08:21:37+00:00",
       "sumIsNotPredictedEarnings": true
     }
   ],
@@ -123,5 +123,6 @@
     "課金Stepの購入金額は案件ページに記載がなく未確認",
     "ワラウ口コミは投稿時期の案件条件で書かれており、当時の報酬額やStep構成は今回と異なる可能性がある",
     "他のポイントサイトの案件は今回の調査で読める形で確認できていない"
-  ]
+  ],
+  "recheckedAt": "2026-12-24"
 }

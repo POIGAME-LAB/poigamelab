@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20",
+  "checkedAt": "2026-12-24",
   "sources": [
     {
       "id": "M1",
       "title": "ワラウ iOS案件208461（StepUp14Step・口コミ一覧）",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208461",
       "type": "point_site",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-24",
       "bodyConfirmed": true,
       "claims": [
         "全14Step・表示合計5,830pt、課金Step3件",
@@ -15,15 +15,15 @@
         "口コミ一覧（実例の根拠）"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-12-20T01:24:59+00:00",
-      "responseSha256": "f523845529db8cb65f9a02e142a4968bff34cc6af197ac7520a13438c6ec4dd9"
+      "retrievedAt": "2026-12-24T08:22:41+00:00",
+      "responseSha256": "b30db32d6f0a12d91e391af8c577c7a437093f6b805a3a8fffe8b84485469680"
     },
     {
       "id": "M2",
       "title": "ワラウ Android案件208540（StepUp14Step）",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208540",
       "type": "point_site",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-24",
       "bodyConfirmed": true,
       "claims": [
         "全14Step・表示合計5,830pt（M1と同じ内容）",
@@ -31,41 +31,41 @@
         "口コミ一覧（M1と同じ内容）"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-12-20T01:25:03+00:00",
-      "responseSha256": "f4ad469f5d7ecb5b23ed136d819e45753f55212624610752a080e57d315eeeab"
+      "retrievedAt": "2026-12-24T08:22:43+00:00",
+      "responseSha256": "d00c943368f78c4c38bab3b8c1091fc6892ba7db40903504d97dd99d9ff832bd"
     },
     {
       "id": "M3",
       "title": "アメフリ Android多段階案件141987（14Step）",
       "url": "https://www.amefri.net/detail/id/141987",
       "type": "point_site",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-24",
       "bodyConfirmed": true,
       "claims": [
         "14Step・合計58,650pt（5,865円分）、課金Step3件",
-        "広告クリックから30日以内、通常3,581円分から増額、終了日の記載なし",
+        "インストール日から30日以内、通常3,581円分から増額、終了日の記載なし",
         "10pt＝1円"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-12-20T01:25:07+00:00",
-      "responseSha256": "36ae08cf4e0ba1599afb75ca8a2645655ad7994f091f5e526bcbfa233ce49bf9"
+      "retrievedAt": "2026-12-24T08:22:44+00:00",
+      "responseSha256": "ed231fcecec690bdf7aa9db64f5fc0cc8f43a97506d22049276cd31bf9367429"
     },
     {
       "id": "M4",
       "title": "アメフリ iOS多段階案件141986（14Step）",
       "url": "https://www.amefri.net/detail/id/141986",
       "type": "point_site",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-24",
       "bodyConfirmed": true,
       "claims": [
         "14Step・合計58,650pt（5,865円分）、課金Step3件",
-        "広告クリックから30日以内、通常3,581円分から増額、終了日の記載なし",
+        "インストール日から30日以内、通常3,581円分から増額、終了日の記載なし",
         "10pt＝1円",
-        "2026-12-22（日本時間）に開くと「この案件は掲載を終了しました。」と表示"
+        "2026-12-22（日本時間）は「この案件は掲載を終了しました。」と表示、2026-12-24は再び掲載"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-12-20T01:25:09+00:00",
-      "responseSha256": "d82c70264f5a70f8a4a902a1389ea39400a987c03259b06a7b1d208ff86379d2"
+      "retrievedAt": "2026-12-24T08:22:45+00:00",
+      "responseSha256": "72a36dd2faaac8bd6a014724ca3a7cd7465ca3e8bd4649ddf35f87538b241e48"
     },
     {
       "id": "M5",

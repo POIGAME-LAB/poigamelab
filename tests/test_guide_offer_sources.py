@@ -336,6 +336,19 @@ def test_page_without_any_deadline_is_not_readable():
     assert ev["state"] == "parse_failed"
 
 
+def test_read_deadlines_reads_an_unbulleted_list_and_an_only_note():
+    # Amefuri 143197 (TikTok Lite, 2026-12-24): the check-in step has 10 days, everything else 1 day
+    text = ("新規アプリインストール後、広告クリックから\n1日以内に新規アカウント作成と初回ログイン完了\n1日以内に当日10分動画視聴完了\n"
+            "10日以内に2日間連続チェックイン完了\nで成果となります。\n成果受付期限 :広告クリックから1日以内\n"
+            " 広告クリックから10日以内(2日間連続チェックイン完了のみ)\n成果調査受付期限:広告クリックから54日以内")
+    steps = [{"condition": c} for c in ("新規アプリインストール後、初回起動", "新規アカウント作成と初回ログイン完了", "当日10分動画視聴完了", "2日間連続チェックイン完了")]
+    got = src.read_deadlines(text, steps)
+    assert got["state"] == "ok" and got["days"] is None and got["byStep"] == [1, 1, 1, 10]
+    # a line that names no step is never taken for a step deadline, and disagreeing numbers stay ambiguous
+    assert src.read_deadlines("3日以内にお知らせを確認\n成果受付期限:広告クリックから30日以内", [{"condition": "レベル5クリア"}])["byStep"] == [30]
+    assert src.read_deadlines(text.replace("10日以内に2日間", "7日以内に2日間"), steps)["state"] == "ambiguous"
+
+
 def test_read_deadlines_rejects_two_numbers_for_one_condition():
     steps = [{"condition": "村レベル20をクリア", "rewardPt": 10}]
     text = "・5日以内に村レベル20をクリア\n・9日以内に村レベル20をクリア"

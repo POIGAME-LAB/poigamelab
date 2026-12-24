@@ -491,7 +491,7 @@
       "known_urls_by_source": {
         "amefuri": ["https://www.amefri.net/detail/id/134199"],
         "moppy": ["https://pc.moppy.jp/ad/detail.php?s_id=161012"],
-        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=204474"]
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=210346"]
       }
     },
     {
@@ -580,7 +580,7 @@
       "game": "Color Bus Trip",
       "aliases": ["Color Bus Trip", "Color Bus Trip（StepUp）", "Color Bus Trip（多段階）"],
       "known_urls_by_source": {
-        "amefuri": ["https://www.amefri.net/detail/id/141987", "https://www.amefri.net/detail/id/141986"],
+        "amefuri": ["https://www.amefri.net/detail/id/141986", "https://www.amefri.net/detail/id/141987"],
         "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=208461", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208540"]
       }
     },

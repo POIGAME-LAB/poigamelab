@@ -6,10 +6,7 @@
       "game": "トップウォー",
       "guide": "topwar-guide.html",
       "addedDate": "2026-11-24",
-      "aliases": [
-        "トップウォー",
-        "Top War"
-      ],
+      "aliases": ["トップウォー", "Top War"],
       "condition": "ユーザーレベル55・65・75到達（StepUp）",
       "days": "実プレイヤー10人の到達日数は攻略記事を参照",
       "difficulty": "普通〜高難度（Lv75以降は高難度）",
@@ -20,10 +17,7 @@
       "game": "ドゥームズデイ：ラストサバイバー",
       "guide": "doomsday-last-survivor-guide.html",
       "addedDate": "2026-11-24",
-      "aliases": [
-        "ドゥームズデイ：ラストサバイバー",
-        "ドゥームズデイ"
-      ],
+      "aliases": ["ドゥームズデイ：ラストサバイバー", "ドゥームズデイ"],
       "condition": "本部レベル14到達（15日以内）",
       "days": "到達実例10人の日数・プレイ時間は攻略記事を参照",
       "difficulty": "普通（Lv18以上は要判断）",
@@ -34,10 +28,7 @@
       "game": "三國志 真戦",
       "guide": "sangokushi-shinsen-guide.html",
       "addedDate": "2026-11-24",
-      "aliases": [
-        "三國志 真戦",
-        "三國志真戦"
-      ],
+      "aliases": ["三國志 真戦", "三國志真戦"],
       "condition": "勢力15,000到達（30日以内）",
       "days": "到達実例10人の日数は攻略記事を参照",
       "difficulty": "普通（新サーバーの開始時期が重要）",
@@ -48,10 +39,7 @@
       "game": "商人放浪記",
       "guide": "shounin-hourouki-guide.html",
       "addedDate": "2026-11-24",
-      "aliases": [
-        "商人放浪記",
-        "商人放浪記：あきんどの成り上がり道"
-      ],
+      "aliases": ["商人放浪記", "商人放浪記：あきんどの成り上がり道"],
       "condition": "Lv37到達まで（StepUp）",
       "days": "Lv30・Lv37に届いた実例の日数は攻略記事を参照",
       "difficulty": "普通〜やや難",
@@ -62,9 +50,7 @@
       "game": "Domino Dreams",
       "guide": "domino-dreams-guide.html",
       "addedDate": "2026-11-24",
-      "aliases": [
-        "Domino Dreams"
-      ],
+      "aliases": ["Domino Dreams"],
       "condition": "CHAPTER30まで（60日・StepUp）",
       "days": "23日でCHAPTER8を終えた記録などの実例は攻略記事を参照",
       "difficulty": "普通〜高難度（後半CHAPTERは長期戦）",
@@ -75,11 +61,7 @@
       "game": "アローズ：パズルエスケープ（Arrows）",
       "guide": "arrows-guide.html",
       "addedDate": "2026-11-24",
-      "aliases": [
-        "アローズ：パズルエスケープ（Arrows）",
-        "アローズ：パズルエスケープ",
-        "アローズ"
-      ],
+      "aliases": ["アローズ：パズルエスケープ（Arrows）", "アローズ：パズルエスケープ", "アローズ"],
       "condition": "レベル到達（7・15・25・60日の期限別・計11Step）",
       "days": "レベル20000を59日でクリアした例と約10日で撤退した例は攻略記事を参照",
       "difficulty": "高難度（長時間プレイが必要）",
@@ -90,10 +72,7 @@
       "game": "戦国布武：我が天下戦国編",
       "guide": "sengoku-fubu-guide.html",
       "addedDate": "2026-11-24",
-      "aliases": [
-        "戦国布武：我が天下戦国編",
-        "戦国布武"
-      ],
+      "aliases": ["戦国布武：我が天下戦国編", "戦国布武"],
       "condition": "侍大将・少史・頂天武将の各条件（30日）",
       "days": "操作時間の異なる実例は攻略記事を参照",
       "difficulty": "普通〜高難度（条件により差が大きい）",
@@ -104,9 +83,7 @@
       "game": "モーマンタイム",
       "guide": "momantime-guide.html",
       "addedDate": "2026-11-24",
-      "aliases": [
-        "モーマンタイム"
-      ],
+      "aliases": ["モーマンタイム"],
       "condition": "Lv159まで（25日以内・StepUp）",
       "days": "Lv94に13〜23日で届いた実例あり",
       "difficulty": "普通〜やや難",
@@ -117,10 +94,7 @@
       "game": "ヒーローウォーズ：アライアンス",
       "guide": "hero-wars-alliance-guide.html",
       "addedDate": "2026-11-24",
-      "aliases": [
-        "ヒーローウォーズ：アライアンス",
-        "ヒーローウォーズ"
-      ],
+      "aliases": ["ヒーローウォーズ：アライアンス", "ヒーローウォーズ"],
       "condition": "チームレベル120まで（60日以内・StepUp）",
       "days": "Lv80・Lv90・Lv100に届いた実例の日数は攻略記事を参照",
       "difficulty": "普通〜高難度（後半はレイド課金が関係）",
@@ -131,9 +105,7 @@
       "game": "ゾンビ・パニック",
       "guide": "zombie-panic-guide.html",
       "addedDate": "2026-11-24",
-      "aliases": [
-        "ゾンビ・パニック"
-      ],
+      "aliases": ["ゾンビ・パニック"],
       "condition": "ステージ35まで（30日以内・StepUp）",
       "days": "ステージ35に9〜26日で届いた実例あり",
       "difficulty": "普通（ステージ60は高難度）",
@@ -144,10 +116,7 @@
       "game": "ザ・アンツ",
       "guide": "the-ants-guide.html",
       "addedDate": "2026-11-24",
-      "aliases": [
-        "ザ・アンツ",
-        "ザ・アンツ：アンダーグラウンド キングダム"
-      ],
+      "aliases": ["ザ・アンツ", "ザ・アンツ：アンダーグラウンド キングダム"],
       "condition": "女王アリLv20まで（30日以内）",
       "days": "Lv17〜22に届いた実例の日数は攻略記事を参照",
       "difficulty": "普通〜やや難",
@@ -158,9 +127,7 @@
       "game": "杖と剣の伝説",
       "guide": "tsue-to-ken-guide.html",
       "addedDate": "2026-11-24",
-      "aliases": [
-        "杖と剣の伝説"
-      ],
+      "aliases": ["杖と剣の伝説"],
       "condition": "二次職業とレベル58（30日以内）",
       "days": "7〜15日で達成した実例あり",
       "difficulty": "普通",
@@ -171,10 +138,7 @@
       "game": "ラストアサイラム：プレイグ",
       "guide": "last-asylum-plague-guide.html",
       "addedDate": "2026-11-24",
-      "aliases": [
-        "ラストアサイラム：プレイグ",
-        "ラストアサイラム"
-      ],
+      "aliases": ["ラストアサイラム：プレイグ", "ラストアサイラム"],
       "condition": "教会Lv28・UR英雄8星（45日以内・StepUp）",
       "days": "Lv18・Lv21・Lv24・Lv28に届いた実例の日数は攻略記事を参照",
       "difficulty": "普通〜高難度",
@@ -185,11 +149,7 @@
       "game": "ミステリータウン：マージゲーム（Mystery Town）",
       "guide": "mystery-town-guide.html",
       "addedDate": "2026-11-24",
-      "aliases": [
-        "ミステリータウン：マージゲーム（Mystery Town）",
-        "ミステリータウン",
-        "Mystery Town"
-      ],
+      "aliases": ["ミステリータウン：マージゲーム（Mystery Town）", "ミステリータウン", "Mystery Town"],
       "condition": "レベル到達（30日・60日の2段階・StepUp）",
       "days": "30日でLv90前後、60日でLv150に届いた実例あり",
       "difficulty": "普通〜高難度（60日側は長期戦）",
@@ -200,10 +160,7 @@
       "game": "LINE マジマジ：爽快魔法マージパズル",
       "guide": "line-magimagi-guide.html",
       "addedDate": "2026-11-24",
-      "aliases": [
-        "LINE マジマジ：爽快魔法マージパズル",
-        "LINE マジマジ"
-      ],
+      "aliases": ["LINE マジマジ：爽快魔法マージパズル", "LINE マジマジ"],
       "condition": "レベル18・25・35（30日以内・全3Step）",
       "days": "レベル25まで2〜3日で届いた実例あり",
       "difficulty": "簡単〜普通（レベル35に壁）",
@@ -214,10 +171,7 @@
       "game": "プリケツにゃー！放置で育成☆プリケツ猫（IGNITION M）",
       "guide": "purikets-nyaa-guide.html",
       "addedDate": "2026-11-24",
-      "aliases": [
-        "プリケツにゃー！放置で育成☆プリケツ猫（IGNITION M）",
-        "プリケツにゃー"
-      ],
+      "aliases": ["プリケツにゃー！放置で育成☆プリケツ猫（IGNITION M）", "プリケツにゃー"],
       "condition": "レベル到達（60日以内・4Step）",
       "days": "レベル400に30〜40日で届いた実例あり",
       "difficulty": "普通",
@@ -228,11 +182,7 @@
       "game": "ウォーターパークボーイズ（WaterPark Boys）",
       "guide": "waterpark-boys-guide.html",
       "addedDate": "2026-11-24",
-      "aliases": [
-        "ウォーターパークボーイズ（WaterPark Boys）",
-        "WaterPark Boys",
-        "ウォーターパークボーイズ"
-      ],
+      "aliases": ["ウォーターパークボーイズ（WaterPark Boys）", "WaterPark Boys", "ウォーターパークボーイズ"],
       "condition": "Stage2 Open（単一条件・クリック日から7日以内）",
       "days": "約2時間でStage2に届いた公開記録あり",
       "difficulty": "簡単",
@@ -243,10 +193,7 @@
       "game": "出荷ぶた",
       "guide": "shukka-buta-guide.html",
       "addedDate": "2026-11-28",
-      "aliases": [
-        "出荷ぶた",
-        "出荷ぶた-養豚場育成ゲーム！"
-      ],
+      "aliases": ["出荷ぶた", "出荷ぶた-養豚場育成ゲーム！"],
       "condition": "牧場レベル60周目まで（30日以内・全14Step）",
       "days": "1週間位でクリアしたという口コミあり（本人の表現）",
       "difficulty": "普通",
@@ -257,11 +204,7 @@
       "game": "パンダパーキング（Panda Parking）",
       "guide": "panda-parking-guide.html",
       "addedDate": "2026-11-28",
-      "aliases": [
-        "パンダパーキング（Panda Parking）",
-        "パンダパーキング",
-        "Panda Parking"
-      ],
+      "aliases": ["パンダパーキング（Panda Parking）", "パンダパーキング", "Panda Parking"],
       "condition": "レベル500クリア（単一条件・14日以内）",
       "days": "1日・4日・11日でクリアした口コミあり",
       "difficulty": "簡単",
@@ -373,11 +316,7 @@
       "game": "グルメ・ジャーニー",
       "guide": "gourmet-journey-guide.html",
       "addedDate": "2026-12-07",
-      "aliases": [
-        "グルメ・ジャーニー",
-        "グルメジャーニー",
-        "グルメ・ジャーニー ～マージで見つける秘密のレシピ～"
-      ],
+      "aliases": ["グルメ・ジャーニー", "グルメジャーニー", "グルメ・ジャーニー ～マージで見つける秘密のレシピ～"],
       "condition": "レベル40到達ほか全8Step（20日以内、課金Step3件）",
       "days": "レベル40に9〜17日で届いた実例あり",
       "difficulty": "普通",
@@ -388,11 +327,7 @@
       "game": "ボクと惑星農園",
       "guide": "boku-to-wakusei-nouen-guide.html",
       "addedDate": "2026-12-08",
-      "aliases": [
-        "ボクと惑星農園",
-        "ボクと惑星農園-のんびり育ててポイントゲット",
-        "ボク惑"
-      ],
+      "aliases": ["ボクと惑星農園", "ボクと惑星農園-のんびり育ててポイントゲット", "ボク惑"],
       "condition": "レベル30到達（7日以内）／レベル14到達（3日以内）の単一条件案件",
       "days": "レベル30に6〜7日で届いた実例あり",
       "difficulty": "普通",
@@ -403,11 +338,7 @@
       "game": "大家さんになろう！",
       "guide": "ooya-san-guide.html",
       "addedDate": "2026-12-08",
-      "aliases": [
-        "大家さんになろう！",
-        "大家さんになろう",
-        "大家さんになろう！『StepUp』"
-      ],
+      "aliases": ["大家さんになろう！", "大家さんになろう", "大家さんになろう！『StepUp』"],
       "condition": "団地繁栄レベル15到達ほか全5Step（10日以内、初回課金Step1件）",
       "days": "繁栄レベル15に6〜7日で届いた実例あり",
       "difficulty": "普通",
@@ -418,11 +349,7 @@
       "game": "ザ・グランドマフィア",
       "guide": "grand-mafia-guide.html",
       "addedDate": "2026-12-08",
-      "aliases": [
-        "ザ・グランドマフィア",
-        "グランドマフィア",
-        "The Grand Mafia"
-      ],
+      "aliases": ["ザ・グランドマフィア", "グランドマフィア", "The Grand Mafia"],
       "condition": "別荘・監禁所・投資センターのレベル到達とTier隊員アンロック（全12条件、期限は条件ごと）",
       "days": "無課金6日で別荘17・Tier3に届いた実例あり",
       "difficulty": "高難度（監禁所25・Tier4は要判断）",
@@ -433,11 +360,7 @@
       "game": "Bingo Blitz",
       "guide": "bingo-blitz-guide.html",
       "addedDate": "2026-12-08",
-      "aliases": [
-        "Bingo Blitz",
-        "ビンゴブリッツ",
-        "Bingo Blitz - ビンゴゲーム"
-      ],
+      "aliases": ["Bingo Blitz", "ビンゴブリッツ", "Bingo Blitz - ビンゴゲーム"],
       "condition": "指定都市のクリアと課金条件（全15条件、都市ごとに5〜85日以内）",
       "days": "過去条件でマイアミ3日の実例あり（現行の最終都市までの日数ではない）",
       "difficulty": "高難度（後半の都市は長期）",
@@ -448,9 +371,7 @@
       "game": "Heroes vs Crazy Wiggler",
       "guide": "heroes-vs-crazy-wiggler-guide.html",
       "addedDate": "2026-12-08",
-      "aliases": [
-        "Heroes vs Crazy Wiggler"
-      ],
+      "aliases": ["Heroes vs Crazy Wiggler"],
       "condition": "ノーマル・ハード・ヘルの難易度クリアと赤いダイヤ購入（全12条件、30日以内）",
       "days": "ノーマル10まで2日の実例あり（ヘル70は未確認）",
       "difficulty": "高難度（ヘル70）",
@@ -461,10 +382,7 @@
       "game": "ブレードウォー三国",
       "guide": "blade-war-three-kingdoms-guide.html",
       "addedDate": "2026-12-14",
-      "aliases": [
-        "ブレードウォー三国",
-        "ブレードウォー三国（StepUp）"
-      ],
+      "aliases": ["ブレードウォー三国", "ブレードウォー三国（StepUp）"],
       "condition": "火炉レベル25到達（ワラウは全12Step・課金Step4件、30日以内）",
       "days": "火炉レベル25に14〜30日（数字で書かれた16人）",
       "difficulty": "同盟とイベントの参加が結果を左右（レベル23前後で止まった人もいる）",
@@ -475,10 +393,7 @@
       "game": "ウッドパズル：Screw ネジ外すゲーム - 人気 脳トレ",
       "guide": "wood-puzzle-screw-guide.html",
       "addedDate": "2026-12-14",
-      "aliases": [
-        "ウッドパズル：Screw ネジ外すゲーム - 人気 脳トレ",
-        "ウッドパズル Screw"
-      ],
+      "aliases": ["ウッドパズル：Screw ネジ外すゲーム - 人気 脳トレ", "ウッドパズル Screw"],
       "condition": "レベル800クリア（30日以内。ワラウiOSはレベル250・850、課金Stepなし）",
       "days": "レベル800に12〜28日（数字で書かれた5人）",
       "difficulty": "根気が必要（レベル200前後で断念した人もいる）",
@@ -489,10 +404,7 @@
       "game": "フェイトウォー",
       "guide": "fate-war-guide.html",
       "addedDate": "2026-12-15",
-      "aliases": [
-        "フェイトウォー",
-        "フェイトウォー（StepUp）"
-      ],
+      "aliases": ["フェイトウォー", "フェイトウォー（StepUp）"],
       "condition": "首領の館レベル28までの全8Step（ワラウは課金Step2件、30日以内）",
       "days": "館レベル25に10〜21日（数字で書かれた4人）",
       "difficulty": "レベル15以降は資源が不足（レベル20で止めた人が多い）",
@@ -560,10 +472,7 @@
       "game": "クラシックソリティア",
       "guide": "classic-solitaire-guide.html",
       "addedDate": "2026-12-16",
-      "aliases": [
-        "クラシックソリティア",
-        "クラシックソリティア（StepUp）"
-      ],
+      "aliases": ["クラシックソリティア", "クラシックソリティア（StepUp）"],
       "condition": "ゲーム勝利回数（Androidは100勝・750勝、iOSは250勝・1000勝、25日以内、課金Stepなし）",
       "days": "日数を書いた実例は0件（1000回クリアは計30時間と記載）",
       "difficulty": "難しさより時間（1回約3分の人は250ゲームで断念）",
@@ -574,11 +483,7 @@
       "game": "間違い探し-見つけてスポット",
       "guide": "find-the-spot-differences-guide.html",
       "addedDate": "2026-12-18",
-      "aliases": [
-        "間違い探し-見つけてスポット",
-        "間違い探し - 見つけてスポット",
-        "間違い探し 見つけてスポット"
-      ],
+      "aliases": ["間違い探し-見つけてスポット", "間違い探し - 見つけてスポット", "間違い探し 見つけてスポット"],
       "condition": "レベル700クリア（iOS・Android、30日以内、課金Stepなし）",
       "days": "直近1年で日数をはっきり書いた11人は3日〜9日（中央値4日）。「17日ぐらい」「期間ギリギリ位」の人もいる",
       "difficulty": "レベルが上がっても間違いの数が増えるだけ、という声が多い",
@@ -589,11 +494,7 @@
       "game": "数学ソリティア",
       "guide": "math-solitaire-guide.html",
       "addedDate": "2026-12-18",
-      "aliases": [
-        "数学ソリティア",
-        "数学ソリティア（StepUp）",
-        "Math Solitaire"
-      ],
+      "aliases": ["数学ソリティア", "数学ソリティア（StepUp）", "Math Solitaire"],
       "condition": "レベル25・50・100・250・500クリアと初回課金の6Step（30日以内）",
       "days": "レベル500に3週間ほどで届いた例が1人、レベル100は3日目という記載あり",
       "difficulty": "手数（カードを動かせる回数）が足りないという報告が3人からあり、レベル50までに出た例もある",
@@ -624,7 +525,7 @@
         "Beads Out（StepUp）"
       ],
       "condition": "StepUp全12Step（レベル5〜2000クリアと課金Step・30日以内）",
-      "days": "レベル500まで9日の実例あり（断念例が多い）",
+      "days": "レベル500まで9日の実例あり（レベル500前後での断念例が多い）",
       "difficulty": "時間がかかる（待ち時間が長い）",
       "overview": "ベルトコンベアで流れるボールを色ごとの箱に仕分けるパズル。ワラウのAndroid案件で最大4,000pt。",
       "tips": "レベル100〜120あたりから広告が入るとの口コミ。レベル130から2倍速にできると記載。"
@@ -640,7 +541,7 @@
         "Gardenscapes"
       ],
       "condition": "StepUp全16Step（レベル2〜5000到達と初回課金・90日以内）",
-      "days": "4日でLv190・2週間でLv700の実例あり",
+      "days": "約50日で達成した実例あり（2週間でLv700の途中記録も）",
       "difficulty": "レベル50あたりから難しくなる",
       "overview": "マッチ3パズルを解いて庭を修復するデザインゲーム。ワラウのAndroid案件で最大4,600pt。",
       "tips": "チームやイベントでアイテムを補えると口コミに記載。強制広告はないとの記載。"
@@ -770,7 +671,7 @@
         "ソウルシフト RE:BORN（多段階）"
       ],
       "condition": "ステージ6001クリアまでの8Step（ワラウ30日以内、累計$50・$100の購入Stepが2件）",
-      "days": "日数を数字で書いた実例は0件（ステージ550〜600まで進んだ報告が2件）",
+      "days": "ステージ2000まで約2週間程度の報告が1件（550〜600まで進んだ報告が2件）",
       "difficulty": "放置では進まず、定期的なタップが必要という声。ステージ2000付近が限度という声も",
       "overview": "オートバトル系のゲーム。ワラウ・アメフリにステージ数を条件にしたStepUp案件。",
       "tips": "ステージ2001以上の到達記録は口コミで未確認。アメフリは増額表示で終了日の記載なし。"

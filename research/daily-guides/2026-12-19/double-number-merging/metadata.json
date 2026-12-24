@@ -51,7 +51,7 @@
       ],
       "sumWithoutPurchaseStepsPt": 530,
       "guaranteeApplicationDays": 50,
-      "verifiedAt": "2026-12-19T01:25:04+00:00",
+      "verifiedAt": "2026-12-24T08:21:43+00:00",
       "sumIsNotPredictedEarnings": true
     }
   ],
@@ -60,5 +60,6 @@
     "対象はワラウのiOS（192382）のみ。ワラウのAndroid版、アメフリ（読み取れず）、モッピー、COINCOMEの案件は条件と金額を読める形で確認できていない",
     "モッピーの620PはX投稿の記載で、現在の案件ページは確認していない",
     "ワラウ口コミは投稿時期の案件条件で書かれており、当時の報酬額は今回と異なる可能性がある"
-  ]
+  ],
+  "recheckedAt": "2026-12-24"
 }

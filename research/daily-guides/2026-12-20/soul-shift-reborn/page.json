@@ -10,13 +10,21 @@
     },
     {
       "label": "口コミで一番進んだステージ",
-      "value": "600"
+      "value": "2000"
     }
   ],
   "offerLinks": [
     {
       "label": "ワラウの案件ページ（iOS・210172）",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210172"
+    },
+    {
+      "label": "アメフリの案件ページ（iOS・143342）",
+      "url": "https://www.amefri.net/detail/id/143342"
+    },
+    {
+      "label": "アメフリの案件ページ（Android・143343）",
+      "url": "https://www.amefri.net/detail/id/143343"
     }
   ],
   "contextLabel": "ワラウの現在の案件ページを見る →",
@@ -36,6 +44,6 @@
   ],
   "registry": {
     "label": "ステージ6001までの条件を読む →",
-    "description": "ワラウ8Stepとアメフリの条件、課金Stepの金額、ステージ550・600まで進んだ口コミと序盤で撤退した例、放置では進まない点をまとめています。"
+    "description": "ワラウ・アメフリの8Stepの条件と報酬、課金Stepの金額、ステージ2000まで約2週間程度で進んだ口コミと序盤で撤退した例、放置では進まない点をまとめています。"
   }
 }

@@ -9,7 +9,7 @@
   "slug": "alices-mergeland",
   "title": "Alice’s Mergeland ポイ活攻略｜レベル21までの所要日数と進め方",
   "seoTitle": "Alice’s Mergeland ポイ活攻略｜レベル21までの所要日数と進め方",
-  "metaDescription": "Alice’s MergelandのStepUp案件を攻略。ワラウ2,250pt・アメフリ2,263円の条件と期限30日、level15まで12〜13日などの実例、進め方と撤退ラインを出典つきで紹介。",
+  "metaDescription": "Alice’s MergelandのStepUp案件を攻略。ワラウ2,250pt・アメフリ2,652円の条件と期限30日、level15まで12〜13日などの実例、進め方と撤退ラインを出典つきで紹介。",
   "os": [
     "Android",
     "iOS"
@@ -80,7 +80,7 @@
       ],
       "sumWithoutPurchaseStepsPt": 2070,
       "guaranteeApplicationDays": null,
-      "verifiedAt": "2026-12-19T01:24:42+00:00",
+      "verifiedAt": "2026-12-24T08:21:43+00:00",
       "sumIsNotPredictedEarnings": true
     },
     {
@@ -129,7 +129,7 @@
       ],
       "sumWithoutPurchaseStepsPt": 2070,
       "guaranteeApplicationDays": null,
-      "verifiedAt": "2026-12-19T01:24:46+00:00",
+      "verifiedAt": "2026-12-24T08:21:44+00:00",
       "sumIsNotPredictedEarnings": true
     },
     {
@@ -140,10 +140,10 @@
       "os": "Android",
       "currency": "pt",
       "yenPerPoint": 0.1,
-      "totalDisplayedPt": 22630,
+      "totalDisplayedPt": 26520,
       "temporaryIncrease": {
-        "regularYen": 1382,
-        "increasedYen": 2263,
+        "regularYen": 1619,
+        "increasedYen": 2652,
         "until": null,
         "endDateStated": false
       },
@@ -157,13 +157,13 @@
         },
         {
           "condition": "30日以内にlevel15を達成する",
-          "rewardPt": 1290,
+          "rewardPt": 1940,
           "requiresPayment": false,
           "deadlineDays": 30
         },
         {
           "condition": "30日以内にlevel21を達成する",
-          "rewardPt": 6470,
+          "rewardPt": 9710,
           "requiresPayment": false,
           "deadlineDays": 30
         },
@@ -180,9 +180,9 @@
           "deadlineDays": 30
         }
       ],
-      "sumWithoutPurchaseStepsPt": 21020,
+      "sumWithoutPurchaseStepsPt": 24910,
       "guaranteeApplicationDays": null,
-      "verifiedAt": "2026-12-19T01:24:50+00:00",
+      "verifiedAt": "2026-12-24T08:21:46+00:00",
       "sumIsNotPredictedEarnings": true
     },
     {
@@ -193,10 +193,10 @@
       "os": "iOS",
       "currency": "pt",
       "yenPerPoint": 0.1,
-      "totalDisplayedPt": 22630,
+      "totalDisplayedPt": 26520,
       "temporaryIncrease": {
-        "regularYen": 1382,
-        "increasedYen": 2263,
+        "regularYen": 1619,
+        "increasedYen": 2652,
         "until": null,
         "endDateStated": false
       },
@@ -210,13 +210,13 @@
         },
         {
           "condition": "30日以内にlevel15を達成する",
-          "rewardPt": 1290,
+          "rewardPt": 1940,
           "requiresPayment": false,
           "deadlineDays": 30
         },
         {
           "condition": "30日以内にlevel21を達成する",
-          "rewardPt": 6470,
+          "rewardPt": 9710,
           "requiresPayment": false,
           "deadlineDays": 30
         },
@@ -233,18 +233,19 @@
           "deadlineDays": 30
         }
       ],
-      "sumWithoutPurchaseStepsPt": 21020,
+      "sumWithoutPurchaseStepsPt": 24910,
       "guaranteeApplicationDays": null,
-      "verifiedAt": "2026-12-19T01:24:53+00:00",
+      "verifiedAt": "2026-12-24T08:21:47+00:00",
       "sumIsNotPredictedEarnings": true
     }
   ],
   "limitations": [
     "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
     "対象はワラウのiOS（208490）・Android（208496）とアメフリのAndroid（141943）・iOS（140892）のみ。モッピー・COINCOME・ポイントインカム等の案件は読める形で確認できていない",
-    "アメフリは増額表示（通常1,382円→2,263円）で、増額の終了日はページに記載がない",
+    "アメフリは増額表示（通常1,619円→2,652円）で、増額の終了日はページに記載がない",
     "App Store版は提供元名（Xian Fu）が広告主表示（HiPlay Games）と違う。デベロッパのサイトと説明文から同じゲームと判断した",
     "1年より前のX投稿（2023〜2024年）は、当時の案件構成が現在のStepUpと同じと確認できないため人数に数えていない",
     "ワラウ口コミは投稿時期の案件条件で書かれており、当時の報酬額は今回と異なる可能性がある"
-  ]
+  ],
+  "recheckedAt": "2026-12-24"
 }

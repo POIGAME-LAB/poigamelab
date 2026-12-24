@@ -6,9 +6,9 @@
     "ソウルシフト RE:BORN（多段階）"
   ],
   "slug": "soul-shift-reborn",
-  "title": "ソウルシフト RE:BORN ポイ活攻略｜ステージ6001までの条件と550・600ステージの実例",
-  "seoTitle": "ソウルシフト RE:BORN ポイ活攻略｜ステージ6001までの条件と550・600ステージの実例",
-  "metaDescription": "ソウルシフト RE:BORNのポイ活案件を攻略。ワラウ8Stepの条件と課金Step、ステージ550・600まで進んだ口コミ、序盤で撤退した例、放置では進まない点の注意をまとめます。",
+  "title": "ソウルシフト RE:BORN ポイ活攻略｜ステージ6001までの条件と2000到達の実例",
+  "seoTitle": "ソウルシフト RE:BORN ポイ活攻略｜ステージ6001までの条件と2000到達の実例",
+  "metaDescription": "ソウルシフト RE:BORNのポイ活案件を攻略。ワラウ・アメフリの8Stepの条件と課金Step、ステージ2000まで約2週間程度で進んだ口コミ、序盤で撤退した例、放置では進まない点の注意をまとめます。",
   "os": [
     "iOS",
     "Android"
@@ -96,18 +96,172 @@
       ],
       "sumWithoutPurchaseStepsPt": 3610,
       "guaranteeApplicationDays": null,
-      "verifiedAt": "2026-12-20T01:24:48+00:00",
+      "verifiedAt": "2026-12-24T08:22:41+00:00",
       "sumIsNotPredictedEarnings": true,
       "pointId": "210172"
+    },
+    {
+      "site": "amefuri",
+      "offerKey": "amefuri:143342",
+      "kind": "stepup",
+      "url": "https://www.amefri.net/detail/id/143342",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 0.1,
+      "totalDisplayedPt": 62820,
+      "temporaryIncrease": {
+        "regularYen": 3833,
+        "increasedYen": 6282,
+        "until": null,
+        "endDateStated": false
+      },
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "ステージ41クリア",
+          "rewardPt": 450,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ステージ151クリア",
+          "rewardPt": 610,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ステージ551クリア",
+          "rewardPt": 1160,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "累計$50以上の購入",
+          "rewardPt": 11660,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ステージ2001クリア",
+          "rewardPt": 4650,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "累計$100以上の購入",
+          "rewardPt": 15540,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ステージ4001クリア",
+          "rewardPt": 7770,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ステージ6001クリア",
+          "rewardPt": 20980,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 35620,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-24T08:22:43+00:00",
+      "sumIsNotPredictedEarnings": true
+    },
+    {
+      "site": "amefuri",
+      "offerKey": "amefuri:143343",
+      "kind": "stepup",
+      "url": "https://www.amefri.net/detail/id/143343",
+      "os": "Android",
+      "currency": "pt",
+      "yenPerPoint": 0.1,
+      "totalDisplayedPt": 58940,
+      "temporaryIncrease": {
+        "regularYen": 3596,
+        "increasedYen": 5894,
+        "until": null,
+        "endDateStated": false
+      },
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "ステージ41クリア",
+          "rewardPt": 450,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ステージ151クリア",
+          "rewardPt": 610,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ステージ551クリア",
+          "rewardPt": 1160,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "累計$50以上の購入",
+          "rewardPt": 11660,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ステージ2001クリア",
+          "rewardPt": 3880,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "累計$100以上の購入",
+          "rewardPt": 15540,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ステージ4001クリア",
+          "rewardPt": 6210,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ステージ6001クリア",
+          "rewardPt": 19430,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 31740,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-24T08:22:45+00:00",
+      "sumIsNotPredictedEarnings": true
     }
   ],
   "limitations": [
     "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
     "ワラウの口コミは案件ページ2つに同じ一覧が表示され、各投稿者がどちらの条件・どのOSで挑戦したかは分からない",
-    "ステージ2001以上に届いた人の口コミは、ワラウでは確認できなかった（X等の投稿は環境から原文を開けず使っていない）",
+    "ステージ2001以上をクリアした人の口コミは、ワラウでは確認できなかった（X等の投稿は環境から原文を開けず使っていない）",
     "モッピー・ハピタス・ちょびリッチ・COINCOMEの案件は今回確認していない（掲載なしとは断定しない）",
-    "アメフリ（143342・143343）は2026-12-21に減額を確認した。この環境から当日の取得データを記録し直せないため、金額は扱わず案件ページを見てもらう形にした",
-    "ワラウAndroid（210175）は2026-12-22に掲載終了を確認したため、現行の案件から外した（出典M2としては残す）"
+    "アメフリ（143342・143343）は増額表示で、終了日の記載がない。記事を作った2026-12-20の記録より下がった金額を2026-12-24に取り直した"
   ],
-  "previousOffers": []
+  "previousOffers": [
+    {
+      "site": "warau",
+      "offerKey": "warau:210175",
+      "pointId": "210175",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210175",
+      "os": "Android",
+      "totalDisplayedPt": 6410,
+      "lastSeenLiveAt": "2026-12-20",
+      "noticeSeenAt": "2026-12-24T08:22:46+00:00",
+      "note": "2026-12-22と12-24の確認で「掲載終了のご案内」"
+    }
+  ],
+  "recheckedAt": "2026-12-24"
 }

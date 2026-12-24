@@ -133,7 +133,7 @@
       ],
       "sumWithoutPurchaseStepsPt": 4630,
       "guaranteeApplicationDays": null,
-      "verifiedAt": "2026-12-20T01:24:59+00:00",
+      "verifiedAt": "2026-12-24T08:22:41+00:00",
       "sumIsNotPredictedEarnings": true,
       "pointId": "208461"
     },
@@ -236,7 +236,7 @@
       ],
       "sumWithoutPurchaseStepsPt": 4630,
       "guaranteeApplicationDays": null,
-      "verifiedAt": "2026-12-20T01:25:03+00:00",
+      "verifiedAt": "2026-12-24T08:22:43+00:00",
       "sumIsNotPredictedEarnings": true,
       "pointId": "208540"
     },
@@ -344,7 +344,114 @@
       ],
       "sumWithoutPurchaseStepsPt": 47000,
       "guaranteeApplicationDays": null,
-      "verifiedAt": "2026-12-20T01:25:07+00:00",
+      "verifiedAt": "2026-12-24T08:22:44+00:00",
+      "sumIsNotPredictedEarnings": true
+    },
+    {
+      "site": "amefuri",
+      "offerKey": "amefuri:141986",
+      "kind": "stepup",
+      "url": "https://www.amefri.net/detail/id/141986",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 0.1,
+      "totalDisplayedPt": 58650,
+      "temporaryIncrease": {
+        "regularYen": 3581,
+        "increasedYen": 5865,
+        "until": null,
+        "endDateStated": false
+      },
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "30日以内にレベル5クリア",
+          "rewardPt": 120,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル25クリア",
+          "rewardPt": 180,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル50クリア",
+          "rewardPt": 250,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル100クリア",
+          "rewardPt": 310,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル250クリア",
+          "rewardPt": 640,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル500クリア",
+          "rewardPt": 1290,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル750クリア",
+          "rewardPt": 1940,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル1000クリア",
+          "rewardPt": 3230,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル1500クリア",
+          "rewardPt": 6470,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内にレベル3000クリア",
+          "rewardPt": 32390,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に初回課金",
+          "rewardPt": 1940,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に3回目の課金",
+          "rewardPt": 3880,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に5回目の課金",
+          "rewardPt": 5830,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に3000コインを獲得",
+          "rewardPt": 180,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 47000,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-24T08:22:45+00:00",
       "sumIsNotPredictedEarnings": true
     }
   ],
@@ -354,7 +461,8 @@
     "ワラウの口コミは案件ページ2つに同じ一覧が表示され、各投稿者がどちらの条件・どのOSで挑戦したかは分からない",
     "レベル250以上に届いた人の口コミは、ワラウでは確認できなかった（X等の投稿は環境から原文を開けず使っていない）",
     "モッピー・ハピタス・ちょびリッチ・COINCOMEの案件は今回確認していない（掲載なしとは断定しない）",
-    "アメフリiOS（141986）は2026-12-22に掲載終了を確認したため、現行の案件から外した（出典M4としては残す）"
+    "アメフリiOS（141986）は2026-12-22に掲載終了と表示されたが、2026-12-24には再び掲載されていた"
   ],
-  "previousOffers": []
+  "previousOffers": [],
+  "recheckedAt": "2026-12-24"
 }

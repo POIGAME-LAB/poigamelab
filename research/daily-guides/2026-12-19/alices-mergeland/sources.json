@@ -7,57 +7,57 @@
       "title": "ワラウ iOS案件208490",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208490",
       "type": "point_site",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-24",
       "bodyConfirmed": true,
       "claims": [
         "StepUp：level8=30pt、level15=120pt、level21=620pt、level30=1,300pt、ルーキーの島購入(level4到達後)=180pt、合計2,250pt、インストール日から30日以内、増額表示なし、広告主HiPlay Games"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-12-19T01:24:42+00:00",
-      "responseSha256": "3d45345731ef7fb257a4a3429c93a1a394eba5bf43876474fbdf4d9d9344c531"
+      "retrievedAt": "2026-12-24T08:21:43+00:00",
+      "responseSha256": "7e28a6cdf351c5b304a60d23f528978644ae7d560d88feebeef8a37635c4e437"
     },
     {
       "id": "M2",
       "title": "ワラウ Android案件208496",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208496",
       "type": "point_site",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-24",
       "bodyConfirmed": true,
       "claims": [
         "iOS案件と同じStepUp条件・合計2,250pt、インストール日から30日以内"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-12-19T01:24:46+00:00",
-      "responseSha256": "fea0c6dcc7afcb068bcb78f862cc935dc8d225a0b66dd375478ef2bf2419c54f"
+      "retrievedAt": "2026-12-24T08:21:44+00:00",
+      "responseSha256": "c9ec5edc861b6583552df4fd68bfd869184454be31cd4f6e3fd10908d1b39064"
     },
     {
       "id": "M3",
       "title": "アメフリ Android案件141943",
       "url": "https://www.amefri.net/detail/id/141943",
       "type": "point_site",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-24",
       "bodyConfirmed": true,
       "claims": [
-        "StepUp：310/1,290/6,470/12,950/1,610pt（10pt＝1円）、合計22,630pt（2,263円）、クリック日から30日以内",
-        "通常1,382円から2,263円への増額表示（終了日の記載なし）"
+        "StepUp：310/1,940/9,710/12,950/1,610pt（10pt＝1円）、合計26,520pt（2,652円）、インストール日から30日以内",
+        "通常1,619円から2,652円への増額表示（終了日の記載なし）"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-12-19T01:24:50+00:00",
-      "responseSha256": "e29412ff743986bf874f6f744e3a458f028b29e05fca68173539f2164e763270"
+      "retrievedAt": "2026-12-24T08:21:46+00:00",
+      "responseSha256": "00bae7f87022d068bc63702d3bbb6ff0b016087187aa1ac386c998fc45d834f8"
     },
     {
       "id": "M4",
       "title": "アメフリ iOS案件140892",
       "url": "https://www.amefri.net/detail/id/140892",
       "type": "point_site",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-24",
       "bodyConfirmed": true,
       "claims": [
-        "Android案件と同じStepUp条件・合計22,630pt（2,263円）、増額表示（終了日の記載なし）"
+        "Android案件と同じStepUp条件・合計26,520pt（2,652円）、増額表示（終了日の記載なし）"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-12-19T01:24:53+00:00",
-      "responseSha256": "9bc73baec0b43f4f9eb80343a92adfdf19cd848b2726493ee6a8556295ef6085"
+      "retrievedAt": "2026-12-24T08:21:47+00:00",
+      "responseSha256": "4950f50b4d294ccef86660bb809752f9788a53b7fe6bd0a09cc066a6d0f9ee12"
     },
     {
       "id": "M5",

@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "slug": "double-number-merging",
+  "site": "warau",
+  "sites": [
+    "warau"
+  ],
+  "checkedAtJst": "2026-12-24T17:21:43+09:00",
+  "checks": [
+    {
+      "schemaVersion": 2,
+      "offerKey": "warau:192382",
+      "site": "warau",
+      "siteLabel": "ワラウ",
+      "offerId": "192382",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=192382",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "Double Number Merging（レベル10到達）でポイントを貯める",
+      "gameName": "Double Number Merging",
+      "os": "iOS",
+      "osSource": "page",
+      "kind": "single",
+      "pointUnit": "pt",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "レベル10到達",
+      "deadlineDays": 14,
+      "deadlineBasis": "install",
+      "steps": [
+        {
+          "condition": "レベル10到達",
+          "rewardPt": 530,
+          "rewardYen": 530
+        }
+      ],
+      "totalPt": 530,
+      "totalYen": 530,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "advertiser": null,
+      "reviewIndex": [
+        {
+          "name": "か。",
+          "attribute": "女性・30代",
+          "date": "2026-11-08",
+          "title": "数字にとらわれず"
+        },
+        {
+          "name": "まろん",
+          "attribute": "女性・30代",
+          "date": "2026-02-15",
+          "title": "楽しんでできた"
+        },
+        {
+          "name": "かかか",
+          "attribute": "女性・30代",
+          "date": "2026-02-04",
+          "title": "10秒以上の長い広告はアプリを消して再ス..."
+        },
+        {
+          "name": "くれは",
+          "attribute": "女性・20代",
+          "date": "2026-04-04",
+          "title": "1週間でクリアできました"
+        },
+        {
+          "name": "ゆゆ",
+          "attribute": "男性・30代",
+          "date": "2026-03-02",
+          "title": "結構時間はかかる"
+        },
+        {
+          "name": "ケイティ",
+          "attribute": "女性・50代",
+          "date": "2025-12-08",
+          "title": "かなり広告多めです…"
+        },
+        {
+          "name": "いきしちに",
+          "attribute": "男性・40代",
+          "date": "2025-11-28",
+          "title": "いつもの"
+        },
+        {
+          "name": "まょ",
+          "attribute": "女性・50代",
+          "date": "2025-11-10",
+          "title": "簡単にクリア出来ます"
+        },
+        {
+          "name": "ゆきうさぎ",
+          "attribute": "女性・30代",
+          "date": "2025-10-28",
+          "title": "広告動画に耐えてください。"
+        },
+        {
+          "name": "きゃっちん",
+          "attribute": "女性・30代",
+          "date": "2025-10-11",
+          "title": "ほぼ広告"
+        },
+        {
+          "name": "とまとまとまとま",
+          "attribute": "男性・30代",
+          "date": "2025-10-07",
+          "title": "いつもの広告パズル"
+        },
+        {
+          "name": "あさとも",
+          "attribute": "女性・40代",
+          "date": "2025-10-03",
+          "title": "簡単"
+        },
+        {
+          "name": "麻衣子",
+          "attribute": "女性・30代",
+          "date": "2025-09-19",
+          "title": "普通"
+        },
+        {
+          "name": "か。",
+          "attribute": "女性・30代",
+          "date": "2026-11-08",
+          "title": "数字にとらわれず"
+        },
+        {
+          "name": "くれは",
+          "attribute": "女性・20代",
+          "date": "2026-04-04",
+          "title": "1週間でクリアできました"
+        },
+        {
+          "name": "ゆゆ",
+          "attribute": "男性・30代",
+          "date": "2026-03-02",
+          "title": "結構時間はかかる"
+        },
+        {
+          "name": "まろん",
+          "attribute": "女性・30代",
+          "date": "2026-02-15",
+          "title": "楽しんでできた"
+        },
+        {
+          "name": "かかか",
+          "attribute": "女性・30代",
+          "date": "2026-02-04",
+          "title": "10秒以上の長い広告はアプリを消して再ス..."
+        },
+        {
+          "name": "ケイティ",
+          "attribute": "女性・50代",
+          "date": "2025-12-08",
+          "title": "かなり広告多めです…"
+        },
+        {
+          "name": "いきしちに",
+          "attribute": "男性・40代",
+          "date": "2025-11-28",
+          "title": "いつもの"
+        },
+        {
+          "name": "まょ",
+          "attribute": "女性・50代",
+          "date": "2025-11-10",
+          "title": "簡単にクリア出来ます"
+        },
+        {
+          "name": "ゆきうさぎ",
+          "attribute": "女性・30代",
+          "date": "2025-10-28",
+          "title": "広告動画に耐えてください。"
+        },
+        {
+          "name": "きゃっちん",
+          "attribute": "女性・30代",
+          "date": "2025-10-11",
+          "title": "ほぼ広告"
+        }
+      ],
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動をしてください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "アプリ起動時に「Appにトラッキングしないように要求」をタップした",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証"
+      ],
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-24T08:21:43+00:00",
+      "responseSha256": "78969ddcfdd541f803079c06f11b6c1c3b4bfc0818961a1976b5aa8b01c84911"
+    }
+  ],
+  "yenPerPoint": 1,
+  "yenPerPointSource": "https://www.warau.jp/help/qa/1475/"
+}

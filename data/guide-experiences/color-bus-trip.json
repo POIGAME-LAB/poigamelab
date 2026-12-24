@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "game": "Color Bus Trip",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-24",
   "title": "実際の到達ペース",
   "intro": "独立した公開記録の個別実例です。達成保証ではありません。",
   "notice": "ワラウの口コミは案件ページ2つ（iOS・Android）に同じ一覧が表示されます。日数は本人の記載どおりで、「ぐらい」などの表現は数値化していません。",
-  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-20。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-24。",
   "players": [
     {
       "id": "A",
@@ -27,7 +27,7 @@
         "100ステージまではやった"
       ],
       "postedOn": "2026-11-24",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-24",
       "platform": null,
       "paymentStatus": "unknown",
       "paidYen": null,
@@ -55,7 +55,7 @@
         "1日目にステージ83で終了"
       ],
       "postedOn": "2026-11-24",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-24",
       "platform": null,
       "paymentStatus": "unknown",
       "paidYen": null,
@@ -83,7 +83,7 @@
         "STEP50目前で難しいレベルに詰まった"
       ],
       "postedOn": "2026-11-14",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-24",
       "platform": null,
       "paymentStatus": "unknown",
       "paidYen": null,
@@ -111,7 +111,7 @@
         "早々に離脱"
       ],
       "postedOn": "2026-12-02",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-24",
       "platform": null,
       "paymentStatus": "unknown",
       "paidYen": null,
@@ -139,7 +139,7 @@
         "最初のSTEPのみ"
       ],
       "postedOn": "2026-11-15",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-24",
       "platform": null,
       "paymentStatus": "unknown",
       "paidYen": null,
@@ -167,7 +167,7 @@
         "レベル20を超え、続けてみる（進捗報告）"
       ],
       "postedOn": "2026-11-19",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-24",
       "platform": null,
       "paymentStatus": "unknown",
       "paidYen": null,
@@ -195,7 +195,7 @@
         "レベル30ぐらいまでは簡単（進捗報告）"
       ],
       "postedOn": "2026-12-17",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-24",
       "platform": null,
       "paymentStatus": "unknown",
       "paidYen": null,

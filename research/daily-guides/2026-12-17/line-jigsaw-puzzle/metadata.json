@@ -43,7 +43,7 @@
       ],
       "sumWithoutPurchaseStepsPt": 100,
       "guaranteeApplicationDays": 20,
-      "verifiedAt": "2026-12-17T01:24:20+00:00",
+      "verifiedAt": "2026-12-24T08:21:40+00:00",
       "sumIsNotPredictedEarnings": true,
       "pointId": "177178"
     },
@@ -68,7 +68,7 @@
       ],
       "sumWithoutPurchaseStepsPt": 100,
       "guaranteeApplicationDays": 20,
-      "verifiedAt": "2026-12-17T01:24:22+00:00",
+      "verifiedAt": "2026-12-24T08:21:41+00:00",
       "sumIsNotPredictedEarnings": true,
       "pointId": "177179"
     }
@@ -81,5 +81,6 @@
     "アメフリ・モッピー・ハピタス・ちょびリッチ・COINCOMEの案件は今回確認していない（掲載なしとは断定しない）",
     "X・ブログ・ストアはこの環境から開けず、根拠に使っていない"
   ],
-  "previousOffers": []
+  "previousOffers": [],
+  "recheckedAt": "2026-12-24"
 }

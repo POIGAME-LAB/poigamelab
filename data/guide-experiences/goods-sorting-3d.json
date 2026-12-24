@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "game": "グッズソーティング3D：マッチゲーム",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-24",
   "title": "実際の到達ペース",
   "intro": "独立した公開記録の個別実例です。平均や達成保証ではありません。",
   "notice": "投稿時期の案件条件・ポイント額に差があります。日数は本人の記載どおりで、幅のある書き方の日数は推定していません。",
-  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-11。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-24。",
   "players": [
     {
       "id": "A",
@@ -19,7 +19,7 @@
         }
       ],
       "sources": [
-        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204474"
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210346"
       ],
       "sourceDetails": [
         "そばとうどん（ワラウ口コミ・女性・30代）",
@@ -27,7 +27,7 @@
         "期限は30日という期間でしたが、1週間ちょっとで達成"
       ],
       "postedOn": "2026-02-17",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-24",
       "platform": null,
       "paymentStatus": "unknown",
       "paidYen": null,
@@ -47,7 +47,7 @@
         }
       ],
       "sources": [
-        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204474"
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210346"
       ],
       "sourceDetails": [
         "かかか（ワラウ口コミ・女性・30代）",
@@ -55,7 +55,7 @@
         "2週間ほどでクリア"
       ],
       "postedOn": "2026-02-23",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-24",
       "platform": null,
       "paymentStatus": "unknown",
       "paidYen": null,
@@ -75,7 +75,7 @@
         }
       ],
       "sources": [
-        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204474"
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210346"
       ],
       "sourceDetails": [
         "ハル（ワラウ口コミ・女性・40代）",
@@ -83,7 +83,7 @@
         "時間制限に注意"
       ],
       "postedOn": "2026-03-08",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-24",
       "platform": null,
       "paymentStatus": "unknown",
       "paidYen": null,
@@ -103,7 +103,7 @@
         }
       ],
       "sources": [
-        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204474"
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210346"
       ],
       "sourceDetails": [
         "あいのん（ワラウ口コミ・女性・40代）",
@@ -111,7 +111,7 @@
         "同じ絵柄を３つ揃えて消していくゲームです"
       ],
       "postedOn": "2026-03-06",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-24",
       "platform": null,
       "paymentStatus": "unknown",
       "paidYen": null,
@@ -131,7 +131,7 @@
         }
       ],
       "sources": [
-        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204474"
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210346"
       ],
       "sourceDetails": [
         "もよ（ワラウ口コミ・女性・40代）",
@@ -139,7 +139,7 @@
         "楽しくできました。"
       ],
       "postedOn": "2026-07-09",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-24",
       "platform": null,
       "paymentStatus": "unknown",
       "paidYen": null,

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "game": "Beads Out",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-24",
   "title": "実際の到達ペース",
   "intro": "独立した公開記録の個別実例です。平均や達成保証ではありません。",
   "notice": "投稿時期の案件条件・ポイント額に差があります。日数は本人の記載どおりで、幅のある書き方の日数は推定していません。",
-  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-12。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-24。",
   "players": [
     {
       "id": "A",
@@ -35,7 +35,7 @@
         "9日でStepUp4まで達成しました"
       ],
       "postedOn": "2026-07-20",
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2026-12-24",
       "platform": null,
       "paymentStatus": "unknown",
       "paidYen": null,
@@ -63,7 +63,7 @@
         "今2週間目で500超えました"
       ],
       "postedOn": "2026-04-22",
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2026-12-24",
       "platform": null,
       "paymentStatus": "unknown",
       "paidYen": null,
@@ -91,7 +91,7 @@
         "Lv600までで諦めました"
       ],
       "postedOn": "2026-08-24",
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2026-12-24",
       "platform": null,
       "paymentStatus": "unknown",
       "paidYen": null,
@@ -119,7 +119,7 @@
         "500ステージで断念しました"
       ],
       "postedOn": "2026-07-16",
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2026-12-24",
       "platform": null,
       "paymentStatus": "unknown",
       "paidYen": null,
@@ -147,7 +147,7 @@
         "250レベルまでやったのですが割に合わないと感じました。(1ヶ月くらいかな？）"
       ],
       "postedOn": "2026-05-03",
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2026-12-24",
       "platform": null,
       "paymentStatus": "unknown",
       "paidYen": null,
@@ -175,13 +175,41 @@
         "330くらいまではやったけど500は無理そうなので離脱"
       ],
       "postedOn": "2026-05-05",
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2026-12-24",
       "platform": null,
       "paymentStatus": "unknown",
       "paidYen": null,
       "totalPlayMinutes": null,
       "dailyPlayMinutes": null,
       "note": "割に合わないと記載。評価は2点。"
+    },
+    {
+      "id": "G",
+      "label": "プレイヤーG",
+      "status": "in_progress",
+      "summary": "900ステージ台まで進んだと読める記録",
+      "milestones": [
+        {
+          "day": null,
+          "label": "900ステージ台（最終的な到達レベルと日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205592"
+      ],
+      "sourceDetails": [
+        "すーな（ワラウ口コミ・女性・20代）",
+        "2026-05-07",
+        "900ステージ目から「これ前やったな？」と感じるステージが増えた印象がある"
+      ],
+      "postedOn": "2026-05-07",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "課金しなくても時間さえかければクリアできると記載。待ち時間が長いとも記載。評価は3点。"
     }
   ]
 }

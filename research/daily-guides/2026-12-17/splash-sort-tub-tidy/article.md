@@ -165,4 +165,4 @@ StepUpなので、達成したStepごとに報酬が記載されると、ワラ�
 - [M5：Google Play スプラッシュソート：お風呂のおもちゃ3つそろえ（Vicapp Game）](https://play.google.com/store/apps/details?id=com.vaqba.m3d06r.splash.sort.tidy&hl=ja)
 - [M6：App Store Splash Sort: Tub Tidy 3D（VicApp Game）](https://apps.apple.com/jp/app/id6767481461)
 
-2026年12月17日（日本時間）に案件ページと口コミ一覧、Xの投稿を直接取得して確認しました。口コミは投稿者の自己申告で、削除・変更される可能性があります。当サイトは実際にプレイして確かめたものではありません。
+2026年12月17日（日本時間）に案件ページと口コミ一覧、Xの投稿を直接取得して確認しました。案件ページは12月24日に取り直し、同じ条件と金額を確認しました。口コミは投稿者の自己申告で、削除・変更される可能性があります。当サイトは実際にプレイして確かめたものではありません。

@@ -21,3 +21,8 @@
 - スプラッシュソート：Google Play com.vaqba.m3d06r.splash.sort.tidy（Vicapp Game）、App Store id6767481461（デベロッパ VicApp Game／販売元 Beijing Weikapo Technology Co., Ltd）。ワラウの広告主はAndroid「Vicapp Game」・iOS「VicApp Game」。
 - ワラウの金額は日本時間2026-12-20に案件ページを読んで、記事の表と同じことを確認（177178・177179 100pt、206457 8,000pt、206459 4,650pt）。アメフリ143483も同じ表示。daily_guide_evidence.py --recheck はこの作業環境からワラウへ直接つながらず未実行。
 - sources.json の checkedAt はゲートの都合で記事の作成日（2026-12-17）、実際の確認日時は retrievedAt と retrievalNote に記載。
+
+## 追記（2026-12-24 JST・7日分のPRを1本にまとめるときの直し）
+- 運営者の指示（「tiktok liteも入れてほしい／それでまとめて」）で、残っていた下書きPR 7本（14記事）を1本にまとめた。登録ファイル（config・games.csv・一覧・sitemap・公開ビルド許可）は最新のmainから作り直した。mainへの取り込み・公開はしていない。
+- 案件は全件を `--recheck` で取り直した（`evidence/*-offers-recheck-20261224.json`）。ワラウの口コミは、当日に全ページを取得したものと照らし合わせた。
+- LINE：ジグソーパズル、スプラッシュソートとも、条件と金額は変化なし。確認日だけ書き足した。

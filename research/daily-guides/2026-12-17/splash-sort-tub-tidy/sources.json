@@ -7,7 +7,7 @@
       "title": "ワラウ Android案件206457（StepUp・口コミ一覧）",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206457",
       "type": "point_site",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-24",
       "bodyConfirmed": true,
       "claims": [
         "全11Step・表示合計8,000pt、課金Stepなし",
@@ -15,15 +15,15 @@
         "口コミ一覧（実例の根拠・10件）"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-12-17T07:06:09+00:00",
-      "responseSha256": "2adf1fd865308051ba8a5bcb56cd0b793003248f6d198b49d251df7d30b74e36"
+      "retrievedAt": "2026-12-24T08:21:39+00:00",
+      "responseSha256": "ee6f7afcd6372a524d7064f0849a8baa65df4469e0bafce2b57d2e7f5cd2e898"
     },
     {
       "id": "M2",
       "title": "ワラウ iOS案件206459（StepUp・口コミ一覧）",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206459",
       "type": "point_site",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-24",
       "bodyConfirmed": true,
       "claims": [
         "全11Step・表示合計4,650pt、課金Stepなし",
@@ -31,15 +31,15 @@
         "口コミ一覧（M1と同じ内容）"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-12-17T07:06:12+00:00",
-      "responseSha256": "cc36a7b1cc89ab0f9e46f84c1e09685b29b6c3969c3bbe2f6d4713bbe3846503"
+      "retrievedAt": "2026-12-24T08:21:40+00:00",
+      "responseSha256": "866e2171711f08c06b5088ee3cc70f11698db048d669666c8f236e0bba83c7d0"
     },
     {
       "id": "M3",
       "title": "アメフリ iOS多段階案件143483",
       "url": "https://www.amefri.net/detail/id/143483",
       "type": "point_site",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-24",
       "bodyConfirmed": true,
       "claims": [
         "全14Step・合計109,490pt（10,949円分）",
@@ -47,8 +47,8 @@
         "10pt＝1円"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-12-17T07:06:19+00:00",
-      "responseSha256": "06f4bad7523749f305745d44bfaf8bd0559651d1a3869a860394d71414d1646d"
+      "retrievedAt": "2026-12-24T08:21:41+00:00",
+      "responseSha256": "ae6ad32e48e549061cddd236748e9e5b76db53084a56bfeb107d03ea60a46e92"
     },
     {
       "id": "M4",

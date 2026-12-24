@@ -22,7 +22,7 @@
     "developer": "Cybergate technology Ltd.",
     "appStoreId": "1417776165",
     "androidPackage": null,
-    "advertiserOnOfferPage": null
+    "advertiserOnOfferPage": "CyberX Games（ワラウ案件ページの表示）"
   },
   "offers": [
     {
@@ -46,7 +46,7 @@
       ],
       "sumWithoutPurchaseStepsPt": 370,
       "guaranteeApplicationDays": null,
-      "verifiedAt": "2026-12-15T03:14:21+00:00",
+      "verifiedAt": "2026-12-24T08:21:36+00:00",
       "sumIsNotPredictedEarnings": true
     },
     {
@@ -71,7 +71,7 @@
       ],
       "sumWithoutPurchaseStepsPt": 250,
       "guaranteeApplicationDays": null,
-      "verifiedAt": "2026-12-15T03:14:24+00:00",
+      "verifiedAt": "2026-12-24T08:21:38+00:00",
       "sumIsNotPredictedEarnings": true
     }
   ],
@@ -81,6 +81,8 @@
     "モッピー・ワラウのページにはアプリIDの記載がなく、アプリの同定は案件名とApp Storeのアプリ名の一致による",
     "ワラウのAndroid案件は読める形で確認できておらず、Google Playのストアページ本文も確認できていない",
     "口コミに到達日数を書いた投稿者はおらず、日数は不明（null）として扱っている",
-    "8-3は「到達」で達成扱いになったという口コミがあるが、案件ページの条件は「クリア」で、到達で足りるかは確認できていない"
-  ]
+    "8-3は「到達」で達成扱いになったという口コミがあるが、案件ページの条件は「クリア」で、到達で足りるかは確認できていない",
+    "ワラウ案件ページの広告主表示「CyberX Games」とApp Storeの販売元「Cybergate technology Ltd.」は名前が違い、同じ会社かは確認できていない"
+  ],
+  "recheckedAt": "2026-12-24"
 }

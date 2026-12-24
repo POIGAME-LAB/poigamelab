@@ -7,29 +7,29 @@
       "title": "ワラウ iOS案件180770",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=180770",
       "type": "point_site",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-24",
       "bodyConfirmed": true,
       "claims": [
         "単一条件：新規アプリインストール後7日以内にマップ3アンロック、160pt、増額表示なし、広告主First Magic Co.,Ltd、評価4.2（32件）",
         "起動後最短30分・条件達成後24時間以内に判定、あんしん保証の申請期限はインストール日から50日以内"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-12-19T01:30:06+00:00",
-      "responseSha256": "fe88610c8f5d4fba35f6dac17fd9448bb4a10879892173385fbd260bb0694e4f"
+      "retrievedAt": "2026-12-24T08:21:41+00:00",
+      "responseSha256": "78c29c731160e4849132049f3e2514c1c79e7b81301cf98b8cf379cf63aa9616"
     },
     {
       "id": "M2",
       "title": "ワラウ Android案件180771",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=180771",
       "type": "point_site",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-24",
       "bodyConfirmed": true,
       "claims": [
         "単一条件：マップ3アンロック、160pt、インストール日から7日以内、増額表示なし"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-12-19T01:30:08+00:00",
-      "responseSha256": "307c9771d67c189dd7d51b7cd4ffc0688cb9744b917990fc3d59edb591c6d3d1"
+      "retrievedAt": "2026-12-24T08:21:43+00:00",
+      "responseSha256": "98e98c55981365801d460c134b07671308ce5386ecce03cdaf52bcaed84b3f27"
     },
     {
       "id": "M3",

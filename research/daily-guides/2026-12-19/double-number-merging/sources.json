@@ -7,15 +7,15 @@
       "title": "ワラウ iOS案件192382",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=192382",
       "type": "point_site",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-24",
       "bodyConfirmed": true,
       "claims": [
         "単一条件：初回アプリインストール後、レベル10到達、530pt、インストール日から14日以内、増額表示なし、広告主puzzle studio、評価3.8（13件）",
         "起動後最短30分・条件達成後24時間以内に判定、あんしん保証の申請期限はインストール日から50日以内"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-12-19T01:25:04+00:00",
-      "responseSha256": "52fd46e2714a67abfb747ffc1f4dcb41bb9c09dfc7cbdb37cf004f31e3a8f057"
+      "retrievedAt": "2026-12-24T08:21:43+00:00",
+      "responseSha256": "78969ddcfdd541f803079c06f11b6c1c3b4bfc0818961a1976b5aa8b01c84911"
     },
     {
       "id": "M2",

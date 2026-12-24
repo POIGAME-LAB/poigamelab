@@ -10,3 +10,8 @@
 8. **テスト**：指定pytest＋新規4テスト 374件すべて成功、`sync_static_guide_links.js --check` ok、`sync_guide_games.py --check` ok、`check_daily_selection.py` ok。Playwright（PC1280／iPhone13／360px）で横スクロール0・目次解決・実例パネル・一覧登録を確認（外部通信は遮断）。全体pytestは未実施。
 9. **未確認事項**：Google Playのアプリ（Androidの条件は扱わず）、モッピー案件のOS、ログイン後の個別条件・実際のポイント付与、iPhone Safari実機。アメフリの増額は終了日の記載なし。
 10. **次回への注意点**：マージ前に `daily_guide_evidence.py --recheck` で案件を取り直す。検索ログは `record_search_log_sync.py push` で専用ブランチへ保存（初回のためブランチ新規作成）。
+
+## 追記（2026-12-24 JST・7日分のPRを1本にまとめるときの直し）
+- 運営者の指示（「tiktok liteも入れてほしい／それでまとめて」）で、残っていた下書きPR 7本（14記事）を1本にまとめた。登録ファイル（config・games.csv・一覧・sitemap・公開ビルド許可）は最新のmainから作り直した。mainへの取り込み・公開はしていない。
+- 案件は全件を `--recheck` で取り直した（`evidence/*-offers-recheck-20261224.json`）。ワラウの口コミは、当日に全ページを取得したものと照らし合わせた。
+- グッズソーティング3D：ワラウiOS 204474（460pt）が「掲載終了のご案内」になり、同じ条件・期限・OSの210346（通常460pt→500pt、2027年01月18日まで）へ差し替え。旧IDは previousOffers に記録。実例5人の口コミは210346のページにも同じ文面である。モッピー600P・アメフリ4,510ptは変化なし。
