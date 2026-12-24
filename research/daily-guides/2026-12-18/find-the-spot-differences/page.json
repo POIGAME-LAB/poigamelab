@@ -1,0 +1,49 @@
+{
+  "heroStats": [
+    {
+      "label": "期限（インストールから）",
+      "value": "30日"
+    },
+    {
+      "label": "表示額（ワラウiOS・増額中）",
+      "value": "750円"
+    },
+    {
+      "label": "レベル700までの記録",
+      "value": "35人"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（iOS・210351）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210351"
+    },
+    {
+      "label": "ワラウの案件ページ（Android・198109）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198109"
+    },
+    {
+      "label": "アメフリの案件ページ（iOS）",
+      "url": "https://www.amefri.net/detail/id/135247"
+    }
+  ],
+  "contextLabel": "ワラウの現在の案件ページを見る →",
+  "related": [
+    {
+      "label": "ミステリータウン ポイ活攻略",
+      "href": "mystery-town-guide.html"
+    },
+    {
+      "label": "Merge Help ポイ活攻略",
+      "href": "merge-help-guide.html"
+    },
+    {
+      "label": "ファミリーファームの冒険 ポイ活攻略",
+      "href": "family-farm-adventure-guide.html"
+    }
+  ],
+  "registry": {
+    "label": "レベル700・30日の攻略を読む →",
+    "description": "ワラウ（iOS・Android）とアメフリの条件と報酬、レベル700まで3日〜期限近くまでかかった実例、ポイントがつかないときの注意をまとめています。"
+  }
+}

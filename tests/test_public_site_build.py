@@ -142,28 +142,20 @@ def test_mementomori_has_verified_published_reward(output_dir):
     assert published_11500["platform"] == evidence["platform"]
     assert int(published_11500["reward"]) == evidence["rewardPoints"]
 
-def test_mementomori_has_current_hapitas_comparison_pair(output_dir):
+def test_mementomori_hapitas_pair_is_consistent_when_listed(output_dir):
+    # Hapitas 99420/99421 were re-read at 16,662pt on 2026-12-21 JST (new STEP list), then read as
+    # ended ("この広告は終了しています") on 12-23 and 12-24 JST, so the refresh is about to retire them.
     builder.build_public_site(output_dir)
-    import csv
-
-    rows = list(csv.DictReader(
-        (output_dir / "data" / "published_offers.csv").open(encoding="utf-8", newline="")
-    ))
-    matches = [
-        row for row in rows
-        if row["game"] == "メメントモリ" and row["site"] == "hapitas"
-    ]
-    assert {(row["platform"], row["reward"]) for row in matches} == {
-        ("iOS", "5316"),
-        ("Android", "5316"),
-    }
-    assert {row["url"] for row in matches} == {
-        "https://hapitas.jp/item/detail/itemid/99420",
-        "https://hapitas.jp/item/detail/itemid/99421",
-    }
-    assert all(row["verified"].lower() == "true" for row in matches)
-    assert all("ランク160到達" in row["condition"] for row in matches)
-    assert all(row["deadline"] == "インストール後45日以内" for row in matches)
+    rows = contract.load_rows(output_dir / "data" / "published_offers.csv")
+    pins = [contract.pin("hapitas", "99420", "メメントモリ", "iOS"),
+            contract.pin("hapitas", "99421", "メメントモリ", "Android")]
+    assert contract.pin_problems(rows, pins) == []
+    assert contract.rows_problems(
+        [row for row in rows if row["game"] == "メメントモリ" and row["site"] == "hapitas"]
+    ) == []
+    for row in contract.listed(rows, pins):
+        assert "ランク160到達" in row["condition"]
+        assert "45日以内" in row["deadline"] + row["condition"]
 
 
 def test_evertale_has_two_current_moppy_offers_without_os_guess(output_dir):
@@ -659,27 +651,12 @@ def test_memento_warau_12050_pair_is_consistent_when_listed(output_dir):
 
 
 def test_public_site_excludes_ended_whiteout_warau_android(output_dir):
+    # 201872 (Android) ended first; 201862 (iOS) was retired on 2026-12-24 JST after three ended reads.
     builder.build_public_site(output_dir)
-    import csv
-
-    rows = list(csv.DictReader(
-        (output_dir / "data" / "published_offers.csv").open(encoding="utf-8", newline="")
-    ))
-    assert not any(
-        row["game"] == "ホワイトアウト・サバイバル"
-        and row["site"] == "warau"
-        and row["url"] == "https://www.warau.jp/contents/point/pointEntrance.php?point_id=201872"
-        for row in rows
-    )
-    ios = [
-        row for row in rows
-        if row["game"] == "ホワイトアウト・サバイバル"
-        and row["site"] == "warau"
-        and row["url"] == "https://www.warau.jp/contents/point/pointEntrance.php?point_id=201862"
-    ]
-    assert len(ios) == 1
-    assert ios[0]["platform"] == "iOS"
-    assert ios[0]["reward"] == "11500"
+    rows = contract.load_rows(output_dir / "data" / "published_offers.csv")
+    assert not any(row["site"] == "warau" and contract.offer_id(row) == "201872" for row in rows)
+    pins = [contract.pin("warau", "201862", "ホワイトアウト・サバイバル", "iOS")]
+    assert contract.pin_problems(rows, pins) == []
 
 
 def test_tokyo_debunker_warau_210_pair_is_consistent_when_listed(output_dir):

@@ -761,9 +761,14 @@ def listing_detail_identity_signature(raw, base_url, source, limit=5000):
     return tuple(sorted(identities))
 
 
-def paginated_listing_url(source, page):
-    """Build one reviewed page/offset listing URL without accepting extra templates."""
-    template = source.get("new_game_discovery_page_url_template")
+def paginated_listing_url(source, page, template=None):
+    """Build one reviewed page/offset listing URL without accepting extra templates.
+
+    ``template`` selects one reviewed template (the primary one or an entry of
+    ``new_game_discovery_extra_page_url_templates``); it defaults to the primary.
+    """
+    if template is None:
+        template = source.get("new_game_discovery_page_url_template")
     if not isinstance(template, str):
         return ""
     page_tokens = template.count("{page}")
@@ -5305,15 +5310,29 @@ def main(after_scan=None):
             and ("{page}" in page_template or "{start}" in page_template)
         )
         listing_urls = explicit_listing_urls
+        # Each (url, group) pair belongs to one paginated listing; an empty or
+        # repeated page ends only its own group so extra corners are still read.
+        listing_groups = {}
         if use_pagination:
-            listing_urls = [
-                paginated_listing_url(discovery_source, page)
-                for page in range(1, page_cap + 1)
-            ]
-            listing_urls = [url for url in listing_urls if url]
+            extra_templates = [
+                t for t in (discovery_source.get("new_game_discovery_extra_page_url_templates") or [])
+                if isinstance(t, str)
+            ][:8]
+            listing_urls = []
+            for group, template in enumerate([page_template] + extra_templates):
+                for page in range(1, page_cap + 1):
+                    url = paginated_listing_url(discovery_source, page, template)
+                    if url:
+                        listing_urls.append(url)
+                        listing_groups[url] = group
+        skipped_groups = set()
+        aborted_groups = set()
+        visited_groups = set()
+        group_fetch_errors = {}
+        multiple_groups = len(set(listing_groups.values())) > 1
 
         per_source_limit = max(
-            1, min(int(discovery_source.get("new_game_discovery_candidate_limit") or 500), 2000)
+            1, min(int(discovery_source.get("new_game_discovery_candidate_limit") or 500), 5000)
         )
         remaining = per_source_limit
         seen_page_signatures = set()
@@ -5330,6 +5349,11 @@ def main(after_scan=None):
         for listing_url in listing_urls:
             if remaining <= 0:
                 break
+            group = listing_groups.get(listing_url)
+            if group in skipped_groups or group in aborted_groups:
+                continue
+            first_group_page = group not in visited_groups
+            visited_groups.add(group)
             pages_attempted += 1
             new_game_discovery_summary["listingPages"] += 1
             if not source_host_allowed(listing_url, discovery_source):
@@ -5349,12 +5373,16 @@ def main(after_scan=None):
                     new_game_discovery_summary["fetchErrors"] += 1
                     break
                 if use_pagination:
-                    if not signature:
-                        source_complete = True
-                        break
-                    if signature in seen_page_signatures:
-                        source_complete = True
-                        break
+                    group_fetch_errors[group] = 0
+                    if not signature or signature in seen_page_signatures:
+                        # An extra corner that is empty (or echoes another
+                        # listing) on page 1 is a failed read, not exhaustion.
+                        if first_group_page and group:
+                            content_guard_failed = True
+                        skipped_groups.add(group)
+                        if len(skipped_groups) >= len(set(listing_groups.values())):
+                            source_complete = True
+                        continue
                     seen_page_signatures.add(signature)
                 runtime_source = dict(discovery_source)
                 runtime_source["full_catalog_discovery_enabled"] = (
@@ -5366,6 +5394,10 @@ def main(after_scan=None):
                 )
             except Exception:
                 new_game_discovery_summary["fetchErrors"] += 1
+                if multiple_groups:
+                    group_fetch_errors[group] = group_fetch_errors.get(group, 0) + 1
+                    if group_fetch_errors[group] >= 3:
+                        aborted_groups.add(group)
                 continue
 
             for candidate in candidates:

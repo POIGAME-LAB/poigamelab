@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "slug": "yusha-nyubu",
+  "site": "warau",
+  "sites": [
+    "warau"
+  ],
+  "checkedAtJst": "2026-12-18T10:26:39+09:00",
+  "checks": [
+    {
+      "schemaVersion": 2,
+      "offerKey": "warau:187729",
+      "site": "warau",
+      "siteLabel": "ワラウ",
+      "offerId": "187729",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=187729",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "勇者「入部させてください…」（ステージ10クリア）でポイントを貯める",
+      "gameName": "勇者「入部させてください…」",
+      "os": "iOS",
+      "osSource": "page",
+      "kind": "single",
+      "pointUnit": "pt",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "ステージ10クリア",
+      "deadlineDays": 30,
+      "deadlineBasis": "install",
+      "steps": [
+        {
+          "condition": "ステージ10クリア",
+          "rewardPt": 300,
+          "rewardYen": 300
+        }
+      ],
+      "totalPt": 300,
+      "totalYen": 300,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "advertiser": null,
+      "reviewIndex": [
+        {
+          "name": "たか",
+          "attribute": "男性・30代",
+          "date": "2026-12-12",
+          "title": "インフラ放置系 6日でクリア"
+        },
+        {
+          "name": "たか",
+          "attribute": "男性・30代",
+          "date": "2026-12-12",
+          "title": "インフラ放置系 6日でクリア"
+        }
+      ],
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動をしてください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "アプリ起動時に「Appにトラッキングしないように要求」をタップした",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証"
+      ],
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-18T01:26:39+00:00",
+      "responseSha256": "ce00ce3420dc08fd5a83d23eaef25566e667123c2b77b8d1b20c974d1ddb34e8"
+    }
+  ],
+  "yenPerPoint": 1,
+  "yenPerPointSource": "https://www.warau.jp/help/qa/1475/"
+}
