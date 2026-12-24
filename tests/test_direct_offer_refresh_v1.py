@@ -2703,24 +2703,11 @@ def test_repository_memento_warau_12050_pair_is_consistent_when_listed():
 
 
 def test_repository_ended_whiteout_warau_android_is_not_published_or_targeted():
-    rows = list(csv.DictReader(
-        (ROOT/'data/published_offers.csv').open(encoding='utf-8', newline='')
-    ))
-    assert not any(
-        row['game'] == 'ホワイトアウト・サバイバル'
-        and row['site'] == 'warau'
-        and row['url'] == 'https://www.warau.jp/contents/point/pointEntrance.php?point_id=201872'
-        for row in rows
-    )
-    ios = [
-        row for row in rows
-        if row['game'] == 'ホワイトアウト・サバイバル'
-        and row['site'] == 'warau'
-        and row['url'] == 'https://www.warau.jp/contents/point/pointEntrance.php?point_id=201862'
-    ]
-    assert len(ios) == 1
-    assert ios[0]['platform'] == 'iOS'
-    assert ios[0]['reward'] == '11500'
+    # 201872 (Android) ended first; 201862 (iOS) was retired on 2026-12-24 JST after three ended reads.
+    rows = contract.load_rows()
+    assert not any(row['site'] == 'warau' and contract.offer_id(row) == '201872' for row in rows)
+    pins = [contract.pin('warau', '201862', 'ホワイトアウト・サバイバル', 'iOS')]
+    assert contract.pin_problems(rows, pins) == []
 
     payload = json.loads((ROOT/'config/game_targets.json').read_text(encoding='utf-8'))
     target = next(item for item in payload['games'] if item['game'] == 'ホワイトアウト・サバイバル')
@@ -2860,14 +2847,13 @@ def test_warau_paginated_discovery_configuration_and_stop_guards():
     assert warau['new_game_discovery_enabled'] is True
     assert '{page}' in warau['new_game_discovery_page_url_template']
     assert warau['new_game_discovery_max_pages'] == 60
-    assert warau['new_game_discovery_candidate_limit'] == 2000
+    assert warau['new_game_discovery_candidate_limit'] == 5000
     assert warau['new_game_discovery_scope'] == 'paginated_first_party_game_listing'
 
     script = (ROOT/'scripts/direct_offer_refresh.py').read_text(encoding='utf-8')
     assert 'def listing_detail_identity_signature(' in script
-    assert 'def paginated_listing_url(source, page):' in script
-    assert 'if not signature:' in script
-    assert 'if signature in seen_page_signatures:' in script
+    assert 'def paginated_listing_url(source, page, template=None):' in script
+    assert 'if not signature or signature in seen_page_signatures:' in script
     assert '"incompleteSources"' in script
     assert 'pages_attempted >= page_cap' in script
 

@@ -1,7 +1,7 @@
 {
   "phase": "DIRECT_COMPARISON_REFRESH_V1",
-  "startedAt": "2026-12-17T20:37:02+00:00",
-  "finishedAt": "2026-12-17T20:37:02+00:00",
+  "startedAt": "2026-12-23T21:22:28+00:00",
+  "finishedAt": "2026-12-23T21:22:28+00:00",
   "enabledGames": [
     "メメントモリ",
     "きのこ伝説",
@@ -74,10 +74,12 @@
     {
       "game": "メメントモリ",
       "returncode": 0,
-      "publishableCount": 4,
-      "collectionComplete": true,
-      "degradedReasons": [],
-      "standardConfirmed": 2,
+      "publishableCount": 2,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
@@ -116,7 +118,7 @@
     {
       "game": "ホワイトアウト・サバイバル",
       "returncode": 0,
-      "publishableCount": 2,
+      "publishableCount": 4,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -147,10 +149,10 @@
     {
       "game": "キングショット",
       "returncode": 0,
-      "publishableCount": 4,
+      "publishableCount": 6,
       "collectionComplete": true,
       "degradedReasons": [],
-      "standardConfirmed": 2,
+      "standardConfirmed": 3,
       "standardTotal": 10
     },
     {
@@ -368,12 +370,12 @@
     {
       "game": "三國志 真戦",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 0,
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
@@ -421,7 +423,7 @@
     {
       "game": "モーマンタイム",
       "returncode": 0,
-      "publishableCount": 2,
+      "publishableCount": 3,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -452,7 +454,7 @@
     {
       "game": "ザ・アンツ",
       "returncode": 0,
-      "publishableCount": 4,
+      "publishableCount": 6,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 3,
@@ -461,18 +463,16 @@
     {
       "game": "杖と剣の伝説",
       "returncode": 0,
-      "publishableCount": 2,
-      "collectionComplete": false,
-      "degradedReasons": [
-        "comparison_sources_below_minimum"
-      ],
-      "standardConfirmed": 1,
+      "publishableCount": 4,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 2,
       "standardTotal": 10
     },
     {
       "game": "ラストアサイラム：プレイグ",
       "returncode": 0,
-      "publishableCount": 5,
+      "publishableCount": 7,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 3,
@@ -543,7 +543,7 @@
     {
       "game": "ロードモバイル",
       "returncode": 0,
-      "publishableCount": 1,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -596,7 +596,7 @@
     {
       "game": "パズル＆コンクエスト",
       "returncode": 0,
-      "publishableCount": 2,
+      "publishableCount": 4,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -616,7 +616,7 @@
     {
       "game": "グルメ・ジャーニー",
       "returncode": 0,
-      "publishableCount": 2,
+      "publishableCount": 4,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -627,10 +627,12 @@
     {
       "game": "ボクと惑星農園",
       "returncode": 0,
-      "publishableCount": 8,
-      "collectionComplete": true,
-      "degradedReasons": [],
-      "standardConfirmed": 3,
+      "publishableCount": 2,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
@@ -647,7 +649,7 @@
     {
       "game": "ザ・グランドマフィア",
       "returncode": 0,
-      "publishableCount": 1,
+      "publishableCount": 3,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 2,
@@ -656,10 +658,12 @@
     {
       "game": "Bingo Blitz",
       "returncode": 0,
-      "publishableCount": 4,
-      "collectionComplete": true,
-      "degradedReasons": [],
-      "standardConfirmed": 2,
+      "publishableCount": 0,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
@@ -674,7 +678,7 @@
     {
       "game": "ブレードウォー三国",
       "returncode": 0,
-      "publishableCount": 3,
+      "publishableCount": 1,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -685,7 +689,7 @@
     {
       "game": "ウッドパズル：Screw ネジ外すゲーム - 人気 脳トレ",
       "returncode": 0,
-      "publishableCount": 8,
+      "publishableCount": 9,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 4,
@@ -714,7 +718,7 @@
     {
       "game": "The Tower - Idle Tower Defense",
       "returncode": 0,
-      "publishableCount": 2,
+      "publishableCount": 4,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -743,7 +747,7 @@
     {
       "game": "クラシックソリティア",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
