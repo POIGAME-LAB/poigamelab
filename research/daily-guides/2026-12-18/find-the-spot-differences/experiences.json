@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "game": "間違い探し-見つけてスポット",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-24",
   "title": "実際の到達ペース",
-  "notice": "ワラウの口コミは2つの案件ページ（209023・198109）に分かれて表示されます。投稿時の案件条件や報酬額は今回と異なる可能性があります。日数は本人の記載どおりで、「くらい」「ほど」「約」などの表現は数値化していません。",
-  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-18。",
+  "notice": "ワラウの口コミは2つの案件ページ（210351・198109）に分かれて表示されます。投稿時の案件条件や報酬額は今回と異なる可能性があります。日数は本人の記載どおりで、「くらい」「ほど」「約」などの表現は数値化していません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。ワラウの口コミは2026-12-24、Xの投稿は2026-12-18に確認。",
   "intro": "独立した公開記録の個別実例です。達成保証ではありません。",
   "players": [
     {
@@ -19,7 +19,7 @@
         }
       ],
       "sources": [
-        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209023"
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210351"
       ],
       "sourceDetails": [
         "憂哉さん（ワラウ口コミ・女性・30代）",
@@ -27,7 +27,7 @@
         "3日で達成する事が出来ました"
       ],
       "postedOn": "2026-05-13",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-24",
       "platform": null,
       "paymentStatus": "unknown",
       "paidYen": null,
@@ -55,7 +55,7 @@
         "私は4日で達成しました"
       ],
       "postedOn": "2026-09-07",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-24",
       "platform": null,
       "paymentStatus": "unknown",
       "paidYen": null,
@@ -83,7 +83,7 @@
         "集中プレイで４日でクリア"
       ],
       "postedOn": "2026-01-03",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-24",
       "platform": null,
       "paymentStatus": "unknown",
       "paidYen": null,
@@ -111,7 +111,7 @@
         "4日でクリア"
       ],
       "postedOn": "2026-04-04",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-24",
       "platform": null,
       "paymentStatus": "unknown",
       "paidYen": null,
@@ -139,7 +139,7 @@
         "5日で700終わりました"
       ],
       "postedOn": "2026-06-01",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-24",
       "platform": null,
       "paymentStatus": "unknown",
       "paidYen": null,
@@ -167,7 +167,7 @@
         "6日でクリアできた"
       ],
       "postedOn": "2026-03-01",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-24",
       "platform": null,
       "paymentStatus": "unknown",
       "paidYen": null,
@@ -223,7 +223,7 @@
         "9日でクリア"
       ],
       "postedOn": "2026-07-18",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-24",
       "platform": null,
       "paymentStatus": "unknown",
       "paidYen": null,
@@ -251,7 +251,7 @@
         "1日100ステージくらいやって1週間でクリアしました"
       ],
       "postedOn": "2026-05-04",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-24",
       "platform": null,
       "paymentStatus": "unknown",
       "paidYen": null,
@@ -271,7 +271,7 @@
         }
       ],
       "sources": [
-        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209023"
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210351"
       ],
       "sourceDetails": [
         "のりしおさん（ワラウ口コミ・女性・20代）",
@@ -279,7 +279,7 @@
         "ゆっくり進めて2週間でした"
       ],
       "postedOn": "2026-06-09",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-24",
       "platform": null,
       "paymentStatus": "unknown",
       "paidYen": null,
@@ -307,7 +307,7 @@
         "2026年12月6日に始め、12月15日にレベル700を無事クリア"
       ],
       "postedOn": "2026-12-18",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-24",
       "platform": null,
       "paymentStatus": "unknown",
       "paidYen": null,
@@ -432,6 +432,176 @@
       "totalPlayMinutes": null,
       "dailyPlayMinutes": null,
       "note": "日数は書かれていない。課金の記載なし。",
+      "recordCondition": "レベル700",
+      "conditionUnchanged": true
+    },
+    {
+      "id": "P",
+      "label": "プレイヤーP",
+      "status": "completed",
+      "summary": "3日でレベル700クリア",
+      "milestones": [
+        {
+          "day": 3,
+          "label": "Lv700クリア"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198109"
+      ],
+      "sourceDetails": [
+        "かさやんさん（ワラウ口コミ・男性・50代）",
+        "2026-05-06",
+        "私は３日でクリアした"
+      ],
+      "postedOn": "2026-05-06",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "強制広告が長いと不満も記載。課金の記載なし。"
+    },
+    {
+      "id": "Q",
+      "label": "プレイヤーQ",
+      "status": "completed",
+      "summary": "4日間でレベル700達成",
+      "milestones": [
+        {
+          "day": 4,
+          "label": "Lv700クリア（4日間）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198109"
+      ],
+      "sourceDetails": [
+        "ゆきだるまさん（ワラウ口コミ・女性・50代）",
+        "2026-05-05",
+        "4日間で達成出来ました"
+      ],
+      "postedOn": "2026-05-05",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "コインは一度も使わず、ヒントは数回と記載。課金の記載なし。"
+    },
+    {
+      "id": "R",
+      "label": "プレイヤーR",
+      "status": "completed",
+      "summary": "隙間時間で10日ほどで達成",
+      "milestones": [
+        {
+          "day": null,
+          "label": "10日ほど（本人の記載）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210351"
+      ],
+      "sourceDetails": [
+        "おもみさん（ワラウ口コミ・女性・30代）",
+        "2026-12-17",
+        "隙間時間で進めて10日ほどで達成しました"
+      ],
+      "postedOn": "2026-12-17",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "日数は数値化していない。課金の記載なし。"
+    },
+    {
+      "id": "S",
+      "label": "プレイヤーS",
+      "status": "completed",
+      "summary": "やらない日もあり17日ぐらいで完了",
+      "milestones": [
+        {
+          "day": null,
+          "label": "17日ぐらい（本人の記載）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210351"
+      ],
+      "sourceDetails": [
+        "ろろさん（ワラウ口コミ・女性・50代）",
+        "2026-11-04",
+        "やらない日もあったので17日ぐらいかけて終わらせた"
+      ],
+      "postedOn": "2026-11-04",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "疲れ目には辛かったと記載。日数は数値化していない。課金の記載なし。"
+    },
+    {
+      "id": "T",
+      "label": "プレイヤーT",
+      "status": "completed",
+      "summary": "期間ギリギリでレベル700クリア",
+      "milestones": [
+        {
+          "day": null,
+          "label": "期間ギリギリ位（本人の記載）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198109"
+      ],
+      "sourceDetails": [
+        "ココナッツさん（ワラウ口コミ・女性・40代）",
+        "2026-09-08",
+        "期間ギリギリ位でしたがレベル700クリアできました"
+      ],
+      "postedOn": "2026-09-08",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "日数の記載なし。課金の記載なし。"
+    },
+    {
+      "id": "U",
+      "label": "プレイヤーU",
+      "status": "completed",
+      "summary": "17日目にレベル700クリア",
+      "milestones": [
+        {
+          "day": 17,
+          "label": "Lv700クリア（17日目）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198109"
+      ],
+      "sourceDetails": [
+        "もみの木さん（ワラウ口コミ・女性・20代）",
+        "2025-08-18",
+        "17日目にレベル700をクリアし条件達成"
+      ],
+      "postedOn": "2025-08-18",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "クリアごとの広告で時間がかかると記載。当時の報酬額は今回と異なる。課金の記載なし。",
       "recordCondition": "レベル700",
       "conditionUnchanged": true
     }

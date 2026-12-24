@@ -7,11 +7,12 @@
     "間違い探し 見つけてスポット"
   ],
   "slug": "find-the-spot-differences",
-  "title": "間違い探し見つけてスポット ポイ活攻略｜レベル700まで30日・3〜9日の実例",
-  "seoTitle": "間違い探し見つけてスポット ポイ活攻略｜レベル700まで30日・3〜9日の実例",
-  "metaDescription": "間違い探し-見つけてスポットのポイ活案件を攻略。ワラウ・アメフリのiOS案件の条件と報酬、レベル700に3〜9日で届いた実例、ポイントがつかないときの注意をまとめます。",
+  "title": "間違い探し見つけてスポット ポイ活攻略｜レベル700まで何日？実例34人と案件条件",
+  "seoTitle": "間違い探し見つけてスポット ポイ活攻略｜レベル700まで何日？実例34人と案件条件",
+  "metaDescription": "間違い探し-見つけてスポットのポイ活案件を攻略。ワラウ（iOS・Android）とアメフリの条件と報酬、レベル700まで3日〜期限近くまでかかった実例、ポイントがつかないときの注意をまとめます。",
   "os": [
-    "iOS"
+    "iOS",
+    "Android"
   ],
   "researchDate": "2026-12-18",
   "status": "manuscript_complete",
@@ -24,28 +25,62 @@
   "offers": [
     {
       "site": "warau",
-      "offerKey": "warau:209023",
+      "offerKey": "warau:210351",
       "kind": "single",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209023",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210351",
       "os": "iOS",
       "currency": "pt",
       "yenPerPoint": 1,
-      "totalDisplayedPt": 680,
-      "temporaryIncrease": null,
+      "totalDisplayedPt": 750,
+      "temporaryIncrease": {
+        "regularPt": 680,
+        "increasedPt": 750,
+        "until": "2027年01月18日"
+      },
       "deadlineBase": "install_day",
       "steps": [
         {
           "condition": "レベル700クリア",
-          "rewardPt": 680,
+          "rewardPt": 750,
           "requiresPayment": false,
           "deadlineDays": 30
         }
       ],
-      "sumWithoutPurchaseStepsPt": 680,
+      "sumWithoutPurchaseStepsPt": 750,
       "guaranteeApplicationDays": 50,
-      "verifiedAt": "2026-12-18T01:27:08+00:00",
+      "verifiedAt": "2026-12-24T08:04:54+00:00",
       "sumIsNotPredictedEarnings": true,
-      "pointId": "209023"
+      "pointId": "210351"
+    },
+    {
+      "site": "warau",
+      "offerKey": "warau:198109",
+      "kind": "single",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198109",
+      "os": "Android",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 420,
+      "temporaryIncrease": {
+        "regularPt": 320,
+        "increasedPt": 420,
+        "until": null,
+        "endDateStated": false
+      },
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "レベル700クリア",
+          "rewardPt": 420,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 420,
+      "guaranteeApplicationDays": 35,
+      "verifiedAt": "2026-12-24T08:04:56+00:00",
+      "sumIsNotPredictedEarnings": true,
+      "pointId": "198109"
     },
     {
       "site": "amefuri",
@@ -73,16 +108,28 @@
       ],
       "sumWithoutPurchaseStepsPt": 6560,
       "guaranteeApplicationDays": null,
-      "verifiedAt": "2026-12-18T01:27:12+00:00",
+      "verifiedAt": "2026-12-24T08:05:00+00:00",
       "sumIsNotPredictedEarnings": true
     }
   ],
   "limitations": [
     "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
-    "ストアのアプリID・開発元は今回の環境からストアページを開けず確認できていないため、本文では扱わない（ワラウ案件ページに表示された広告主のみ記載）",
-    "ワラウ案件198109（Android）は報酬額が増額表示で、案件ページの自動確認が読み取れず、金額の根拠にしていない",
     "ワラウの口コミは2つの案件ページに分かれて表示され、各投稿者がどちらの条件・OSで挑戦したかは分からない",
-    "モッピー・COINCOMEの案件は今回確認していない（掲載なしとは断定しない）"
+    "モッピー・COINCOMEの案件は今回確認していない（掲載なしとは断定しない）",
+    "Xの投稿は2026-12-24の環境では本文を表示できず、2026-12-18の確認のまま"
   ],
-  "previousOffers": []
+  "previousOffers": [
+    {
+      "site": "warau",
+      "offerKey": "warau:209023",
+      "pointId": "209023",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209023",
+      "os": "iOS",
+      "totalDisplayedPt": 680,
+      "lastSeenLiveAt": "2026-12-18T01:27:08+00:00",
+      "noticeSeenAt": "2026-12-24T08:04:58+00:00",
+      "note": "2026-12-24の確認で「掲載終了のご案内」。関連のサービスに210351（同じ条件）が表示されている"
+    }
+  ],
+  "recheckedAt": "2026-12-24"
 }

@@ -72,8 +72,8 @@
         }
       ],
       "sumWithoutPurchaseStepsPt": 930,
-      "guaranteeApplicationDays": null,
-      "verifiedAt": "2026-12-18T01:26:29+00:00",
+      "guaranteeApplicationDays": 35,
+      "verifiedAt": "2026-12-24T08:05:02+00:00",
       "sumIsNotPredictedEarnings": true,
       "pointId": "202914"
     },
@@ -127,8 +127,8 @@
         }
       ],
       "sumWithoutPurchaseStepsPt": 930,
-      "guaranteeApplicationDays": null,
-      "verifiedAt": "2026-12-18T01:26:31+00:00",
+      "guaranteeApplicationDays": 35,
+      "verifiedAt": "2026-12-24T08:05:05+00:00",
       "sumIsNotPredictedEarnings": true,
       "pointId": "202915"
     },
@@ -188,7 +188,7 @@
       ],
       "sumWithoutPurchaseStepsPt": 15040,
       "guaranteeApplicationDays": null,
-      "verifiedAt": "2026-12-18T01:26:33+00:00",
+      "verifiedAt": "2026-12-24T08:05:07+00:00",
       "sumIsNotPredictedEarnings": true
     }
   ],
@@ -200,5 +200,6 @@
     "レベル250の実例は0件、レベル500は1人のみ",
     "モッピー・COINCOMEの案件は今回確認していない（掲載なしとは断定しない）"
   ],
-  "previousOffers": []
+  "previousOffers": [],
+  "recheckedAt": "2026-12-24"
 }

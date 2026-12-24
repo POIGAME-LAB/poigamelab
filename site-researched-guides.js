@@ -316,7 +316,7 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
   },
   "間違い探し-見つけてスポット": {
     title: "間違い探し-見つけてスポット ポイ活攻略",
-    description: "ワラウ・アメフリのiOS案件の条件と報酬、レベル700に3〜9日で届いた実例、ポイントがつかないときの注意をまとめています。",
+    description: "ワラウ（iOS・Android）とアメフリの条件と報酬、レベル700まで3日〜期限近くまでかかった実例、ポイントがつかないときの注意をまとめています。",
     links: [
       { label: "レベル700・30日の攻略を読む →", href: "find-the-spot-differences-guide.html" }
     ]

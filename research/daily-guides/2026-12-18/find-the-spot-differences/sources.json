@@ -1,51 +1,52 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-24",
   "sources": [
     {
       "id": "M1",
-      "title": "ワラウ iOS案件209023（レベル700クリア・口コミ一覧）",
-      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209023",
+      "title": "ワラウ iOS案件210351（レベル700クリア・口コミ一覧）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210351",
       "type": "point_site",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-24",
       "bodyConfirmed": true,
       "claims": [
-        "レベル700クリアで680pt、インストール日から30日以内、課金Stepなし",
-        "口コミ一覧（19件）を最後のページまで取得"
+        "レベル700クリアで750pt（通常680pt、2027年01月18日までの増額表示）、インストール日から30日以内、課金Stepなし、あんしん保証の申請はインストール日から50日以内",
+        "口コミ一覧（20件）を最後のページまで取得",
+        "旧案件209023は掲載終了の案内で、関連のサービスに210351が表示されている"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-12-18T01:27:08+00:00",
-      "responseSha256": "5d2a0edd78773dad378e88bed7b0c57835468f68f7fe51678bf39515441d25b3"
+      "retrievedAt": "2026-12-24T08:04:54+00:00",
+      "responseSha256": "77b213ef76ac18c26435891de7b47188912ffe2e5b148c52e7879b006d76c098"
     },
     {
       "id": "M2",
       "title": "ワラウ Android案件198109（レベル700クリア・口コミ一覧）",
       "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198109",
       "type": "point_site",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-24",
       "bodyConfirmed": true,
       "claims": [
-        "条件は「30日以内にレベル700をクリア」と読めたが、報酬額は読み取れず金額の根拠にしていない",
+        "レベル700クリアで420pt（通常320pt、増額の終了日の記載なし）、インストール日から30日以内、あんしん保証の申請はインストール日から35日以内",
         "口コミ一覧（78件）を最後のページまで取得"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-12-18T01:27:10+00:00",
-      "responseSha256": "40274bef3cb7bfa4aa0a1bb29d98114ba8134bda6df30770115260b871a1cbeb"
+      "retrievedAt": "2026-12-24T08:04:56+00:00",
+      "responseSha256": "07e057efc1b6eaf822c7f29e78dc409d93f66b3c7794ded6766b8ca93af66bc8"
     },
     {
       "id": "M3",
       "title": "アメフリ iOS案件135247（レベル700クリア）",
       "url": "https://www.amefri.net/detail/id/135247",
       "type": "point_site",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-24",
       "bodyConfirmed": true,
       "claims": [
         "レベル700クリアで6,560pt（656円分）、30日以内、増額中（通常400円分、終了日の記載なし）",
         "10pt＝1円"
       ],
       "retrieval": "direct_http_200",
-      "retrievedAt": "2026-12-18T01:27:12+00:00",
-      "responseSha256": "bce3e5074a241bd97d3d0ff5f7d035b414e812fed38fa3704abe91448d15981f"
+      "retrievedAt": "2026-12-24T08:05:00+00:00",
+      "responseSha256": "cc0ca982149228e1d8fad190c167bfcccf1227168b128e572339ddd6f1f24c06"
     },
     {
       "id": "M4",
