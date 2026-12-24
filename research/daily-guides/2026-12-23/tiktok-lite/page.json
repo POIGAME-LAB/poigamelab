@@ -1,0 +1,41 @@
+{
+  "heroStats": [
+    {
+      "label": "条件の数",
+      "value": "3つ"
+    },
+    {
+      "label": "表示合計の最高額（円換算）",
+      "value": "2,500円"
+    },
+    {
+      "label": "口コミ27人のうち達成",
+      "value": "18人"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（Android・210617）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617"
+    },
+    {
+      "label": "ワラウの案件ページ（iOS・210658）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210658"
+    },
+    {
+      "label": "アメフリの案件ページ（Android）",
+      "url": "https://www.amefri.net/detail/id/143197"
+    }
+  ],
+  "contextLabel": "ワラウの現在の案件ページを見る →",
+  "related": [
+    {
+      "label": "ウッドパズル Screw ポイ活攻略",
+      "href": "wood-puzzle-screw-guide.html"
+    }
+  ],
+  "registry": {
+    "label": "3つの条件と口コミ27人の記録を読む →",
+    "description": "ワラウ・アメフリの案件条件と報酬、2日連続チェックインなどの注意、口コミ27人の達成例と反映の遅れをまとめています。"
+  }
+}

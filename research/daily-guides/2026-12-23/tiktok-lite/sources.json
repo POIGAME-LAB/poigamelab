@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-23",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "ワラウ Android案件210617（StepUp・口コミ一覧）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617",
+      "type": "point_site",
+      "checkedAt": "2026-12-23",
+      "bodyConfirmed": true,
+      "claims": [
+        "新規ログイン500pt・10分動画視聴500pt・2日連続チェックイン1,000pt、表示合計2,000pt",
+        "口コミ898件を新着順に最後まで読んだ（実例の根拠）"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-23T01:25:00+00:00",
+      "responseSha256": "957e361979e8c7633cd4cc3b4ad0d631ac1707626c48168c2e5fdee51bcf007f"
+    },
+    {
+      "id": "M2",
+      "title": "ワラウ iOS案件210658（StepUp・口コミ一覧）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210658",
+      "type": "point_site",
+      "checkedAt": "2026-12-23",
+      "bodyConfirmed": true,
+      "claims": [
+        "600pt・600pt・1,300pt、表示合計2,500pt",
+        "口コミ一覧はM1と同じ898件"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-23T01:25:01+00:00",
+      "responseSha256": "79beaaeff23c8ca5980c57b60101f01ac908dbe4d2bc9839ee42d7af0ef82362"
+    },
+    {
+      "id": "M3",
+      "title": "アメフリ Android案件143197（TikTok Lite）",
+      "url": "https://www.amefri.net/detail/id/143197",
+      "type": "point_site",
+      "checkedAt": "2026-12-23",
+      "bodyConfirmed": true,
+      "claims": [
+        "3,990pt・3,990pt・6,450pt、合計14,430pt（1,443円分）、通常880円分から増額、終了日の記載なし",
+        "各Stepの期限は1日と表示"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-23T01:25:03+00:00",
+      "responseSha256": "012cf3081f87c860769738c3a42830845960a961c153433e7a7d028efb354f22"
+    }
+  ]
+}

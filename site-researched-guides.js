@@ -418,5 +418,12 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
     links: [
       { label: "ステージ6001までの条件を読む →", href: "soul-shift-reborn-guide.html" }
     ]
+  },
+  "TikTok Lite": {
+    title: "TikTok Lite ポイ活攻略",
+    description: "ワラウ・アメフリの案件条件と報酬、2日連続チェックインなどの注意、口コミ27人の達成例と反映の遅れをまとめています。",
+    links: [
+      { label: "3つの条件と口コミ27人の記録を読む →", href: "tiktok-lite-guide.html" }
+    ]
   }
 });

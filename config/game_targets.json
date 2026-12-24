@@ -583,6 +583,14 @@
         "amefuri": ["https://www.amefri.net/detail/id/141987", "https://www.amefri.net/detail/id/141986"],
         "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=208461", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208540"]
       }
+    },
+    {
+      "game": "TikTok Lite",
+      "aliases": ["TikTok Lite", "TikTok Lite（StepUp）", "TikTokライト"],
+      "known_urls_by_source": {
+        "amefuri": ["https://www.amefri.net/detail/id/143197"],
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210658"]
+      }
     }
   ]
 }

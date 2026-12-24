@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "game": "TikTok Lite",
+  "aliases": [
+    "TikTok Lite（StepUp）",
+    "TikTok Lite【Android】",
+    "TikTokライト"
+  ],
+  "slug": "tiktok-lite",
+  "title": "TikTok Lite ポイ活攻略｜2日で終わるStepUpの実例と条件",
+  "seoTitle": "TikTok Lite ポイ活攻略｜2日で終わるStepUpの実例と条件",
+  "metaDescription": "TikTok Liteのポイ活案件を攻略。ワラウ・アメフリの条件と報酬、2日連続チェックインなどの注意、口コミ27人の達成例と反映の遅れをまとめます。",
+  "os": [
+    "Android",
+    "iOS"
+  ],
+  "researchDate": "2026-12-23",
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "tiktok-lite-guide.html",
+  "canonical": "https://poigamelab.com/tiktok-lite-guide.html",
+  "identity": {
+    "advertiserOnOfferPage": "TikTok Pte. Ltd.（ワラウ案件ページの表示）"
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "offerKey": "warau:210617",
+      "kind": "stepup",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617",
+      "os": "Android",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 2000,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "新規インストール後、新規アカウント作成と初回ログイン完了（当日中）",
+          "rewardPt": 500,
+          "requiresPayment": false,
+          "deadlineDays": 1
+        },
+        {
+          "condition": "新規インストール後、当日10分動画視聴完了（当日中）",
+          "rewardPt": 500,
+          "requiresPayment": false,
+          "deadlineDays": 1
+        },
+        {
+          "condition": "新規インストール後、2日連続でチェックインタスク完了（2日以内）",
+          "rewardPt": 1000,
+          "requiresPayment": false,
+          "deadlineDays": 2
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 2000,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-23T01:25:00+00:00",
+      "sumIsNotPredictedEarnings": true,
+      "pointId": "210617"
+    },
+    {
+      "site": "warau",
+      "offerKey": "warau:210658",
+      "kind": "stepup",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210658",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 2500,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "新規インストール後、新規アカウント作成と初回ログイン完了（当日中）",
+          "rewardPt": 600,
+          "requiresPayment": false,
+          "deadlineDays": 1
+        },
+        {
+          "condition": "新規インストール後、当日10分動画視聴完了（当日中）",
+          "rewardPt": 600,
+          "requiresPayment": false,
+          "deadlineDays": 1
+        },
+        {
+          "condition": "新規インストール後、2日連続でチェックインタスク完了（2日以内）",
+          "rewardPt": 1300,
+          "requiresPayment": false,
+          "deadlineDays": 2
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 2500,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-23T01:25:01+00:00",
+      "sumIsNotPredictedEarnings": true,
+      "pointId": "210658"
+    },
+    {
+      "site": "amefuri",
+      "offerKey": "amefuri:143197",
+      "kind": "stepup",
+      "url": "https://www.amefri.net/detail/id/143197",
+      "os": "Android",
+      "currency": "pt",
+      "yenPerPoint": 0.1,
+      "totalDisplayedPt": 14430,
+      "temporaryIncrease": {
+        "regularYen": 880,
+        "increasedYen": 1443,
+        "until": null,
+        "endDateStated": false
+      },
+      "deadlineBase": "click",
+      "steps": [
+        {
+          "condition": "新規アプリインストール後、初回起動",
+          "rewardPt": 0,
+          "requiresPayment": false,
+          "deadlineDays": 1
+        },
+        {
+          "condition": "新規アカウント作成と初回ログイン完了",
+          "rewardPt": 3990,
+          "requiresPayment": false,
+          "deadlineDays": 1
+        },
+        {
+          "condition": "当日10分動画視聴完了",
+          "rewardPt": 3990,
+          "requiresPayment": false,
+          "deadlineDays": 1
+        },
+        {
+          "condition": "2日間連続チェックイン完了",
+          "rewardPt": 6450,
+          "requiresPayment": false,
+          "deadlineDays": 1
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 14430,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-23T01:25:03+00:00",
+      "sumIsNotPredictedEarnings": true
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "ストアのアプリID・開発元は今回の直接確認ができておらず、本文では扱わない",
+    "ワラウの口コミは案件ページ2つに同じ一覧が表示され、各投稿者がどちらのOSで挑戦したかは分からない",
+    "アメフリiOS・モッピー・COINCOMEの案件は確認できていない（掲載なしとは断定しない）",
+    "X・noteなどワラウ以外の実例は、この環境で原文を開けず使っていない"
+  ],
+  "previousOffers": []
+}

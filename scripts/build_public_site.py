@@ -97,6 +97,7 @@ ROOT_FILES = (
     "survivor-island-guide.html",
     "color-bus-trip-guide.html",
     "soul-shift-reborn-guide.html",
+    "tiktok-lite-guide.html",
     "data-status.html",
     "new-game-status.html",
     "existing-game-status.html",
