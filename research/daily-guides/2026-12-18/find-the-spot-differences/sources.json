@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-24",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "ワラウ iOS案件210351（レベル700クリア・口コミ一覧）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210351",
+      "type": "point_site",
+      "checkedAt": "2026-12-24",
+      "bodyConfirmed": true,
+      "claims": [
+        "レベル700クリアで750pt（通常680pt、2027年01月18日までの増額表示）、インストール日から30日以内、課金Stepなし、あんしん保証の申請はインストール日から50日以内",
+        "口コミ一覧（20件）を最後のページまで取得",
+        "旧案件209023は掲載終了の案内で、関連のサービスに210351が表示されている"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-24T08:04:54+00:00",
+      "responseSha256": "77b213ef76ac18c26435891de7b47188912ffe2e5b148c52e7879b006d76c098"
+    },
+    {
+      "id": "M2",
+      "title": "ワラウ Android案件198109（レベル700クリア・口コミ一覧）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=198109",
+      "type": "point_site",
+      "checkedAt": "2026-12-24",
+      "bodyConfirmed": true,
+      "claims": [
+        "レベル700クリアで420pt（通常320pt、増額の終了日の記載なし）、インストール日から30日以内、あんしん保証の申請はインストール日から35日以内",
+        "口コミ一覧（78件）を最後のページまで取得"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-24T08:04:56+00:00",
+      "responseSha256": "07e057efc1b6eaf822c7f29e78dc409d93f66b3c7794ded6766b8ca93af66bc8"
+    },
+    {
+      "id": "M3",
+      "title": "アメフリ iOS案件135247（レベル700クリア）",
+      "url": "https://www.amefri.net/detail/id/135247",
+      "type": "point_site",
+      "checkedAt": "2026-12-24",
+      "bodyConfirmed": true,
+      "claims": [
+        "レベル700クリアで6,560pt（656円分）、30日以内、増額中（通常400円分、終了日の記載なし）",
+        "10pt＝1円"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-24T08:05:00+00:00",
+      "responseSha256": "cc0ca982149228e1d8fad190c167bfcccf1227168b128e572339ddd6f1f24c06"
+    },
+    {
+      "id": "M4",
+      "title": "X・あくび＠ポイ活さんの投稿（2026年3月1日）",
+      "url": "https://x.com/_akubi_san_/status/2028072995856814158",
+      "type": "player",
+      "checkedAt": "2026-12-18",
+      "bodyConfirmed": true,
+      "claims": [
+        "ポイントインカム経由、7日で条件のレベル700達成"
+      ],
+      "retrieval": "direct_http_200"
+    },
+    {
+      "id": "M5",
+      "title": "X・あかりんさんの投稿（2025年7月29日）",
+      "url": "https://x.com/poi_akarin/status/1950152905362694222",
+      "type": "player",
+      "checkedAt": "2026-12-18",
+      "bodyConfirmed": true,
+      "claims": [
+        "7/29（5日目）レベル700クリア、4時間たってもポイントがつかない"
+      ],
+      "retrieval": "direct_http_200"
+    },
+    {
+      "id": "M6",
+      "title": "X・仮面ライダー＠ポイ活さんの投稿（2025年7月12日）",
+      "url": "https://x.com/pVDuSfnLE8BQoI7/status/1943951623115747651",
+      "type": "player",
+      "checkedAt": "2026-12-18",
+      "bodyConfirmed": true,
+      "claims": [
+        "モッピー経由、新規インストール後30日以内にレベル700クリア、500P、4日でクリア"
+      ],
+      "retrieval": "direct_http_200"
+    },
+    {
+      "id": "M7",
+      "title": "X・いぬいぬーーーんさんの投稿（2025年7月22日）",
+      "url": "https://x.com/inuinuuuun9lb/status/1947538098579247241",
+      "type": "player",
+      "checkedAt": "2026-12-18",
+      "bodyConfirmed": true,
+      "claims": [
+        "14日目でレベル700クリア、ポイント500円、即承認"
+      ],
+      "retrieval": "direct_http_200"
+    },
+    {
+      "id": "M8",
+      "title": "X・ポポイのポイ活さんの投稿（2025年7月16日）",
+      "url": "https://x.com/popoinopoikatsu/status/1945425927762235840",
+      "type": "player",
+      "checkedAt": "2026-12-18",
+      "bodyConfirmed": true,
+      "claims": [
+        "30日以内にレベル700、総プレイ時間8時間で達成"
+      ],
+      "retrieval": "direct_http_200"
+    },
+    {
+      "id": "M9",
+      "title": "X・ナナさんの投稿（2026年2月12日）",
+      "url": "https://x.com/poikatu_na777/status/2021822267928494272",
+      "type": "player",
+      "checkedAt": "2026-12-18",
+      "bodyConfirmed": true,
+      "claims": [
+        "30日以内にレベル700クリア、ワラウで370円、プレイ期間8日、ヒントは1個900コイン、1ステージ5回までタップミスOK"
+      ],
+      "retrieval": "direct_http_200"
+    },
+    {
+      "id": "M10",
+      "title": "App Store 間違い探し - 見つけてスポット（Guru Smart Holding Limited）",
+      "url": "https://apps.apple.com/jp/app/id6504279468",
+      "type": "official",
+      "checkedAt": "2026-12-18",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名 間違い探し - 見つけてスポット、デベロッパ・販売元 Guru Smart Holding Limited、アプリID 6504279468、無料・アプリ内購入あり、バージョン2.28.0（12月10日）",
+        "説明：ほぼ同じ2枚の画像の違いを探す、2,000枚以上の画像、無限のヒント、拡大"
+      ],
+      "retrievedAt": "2026-12-20T17:00:00+00:00",
+      "retrievalNote": "日本時間では2026-12-21未明に確認（記事の作成日は2026-12-18）"
+    },
+    {
+      "id": "M11",
+      "title": "Google Play 間違い探し - 見つけてスポット（Guru Puzzle Game）",
+      "url": "https://play.google.com/store/apps/details?id=find.difference.spot.differences.hidden.puzzle.games.free&hl=ja",
+      "type": "official",
+      "checkedAt": "2026-12-18",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名 間違い探し - 見つけてスポット、提供元 Guru Puzzle Game、パッケージ find.difference.spot.differences.hidden.puzzle.games.free、広告あり、最終更新2026/12/08",
+        "説明文はApp Storeと同じ文、プライバシーポリシーの案内先も同じ"
+      ],
+      "retrievedAt": "2026-12-20T17:00:00+00:00",
+      "retrievalNote": "日本時間では2026-12-21未明に確認（記事の作成日は2026-12-18）"
+    }
+  ]
+}

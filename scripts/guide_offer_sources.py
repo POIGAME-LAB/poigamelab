@@ -505,6 +505,22 @@ def parse_warau(raw: str, offer_id: str, url: str | None = None) -> dict:
                   steps=[{"condition": cond, "rewardPt": pt, "rewardYen": pt}], totalPt=pt, totalYen=pt,
                   stepSumMatchesTotal=True, deadlineDays=int(d.group(1)), deadlineBasis="install", state="readable")
         return _finish(ev)
+    # The same header with a price change, exactly as shown on 210351 / 198109 (2026-12-24): "<del>680pt</del> → 750 pt",
+    # optionally followed by "2027年01月18日まで". Both amounts are kept; any other wording (e.g. "最大") still fails closed.
+    inc = re.search(r"\n(iOS|Android)\s*\n\s*(初回アプリインストール後[^\n]*)\n\s*([\d,]+)\s*pt\s*\n\s*→\s*\n\s*([\d,]+)\s*\n\s*pt\b"
+                    r"(?:\s*\n\s*(\d{4}年\d{1,2}月\d{1,2}日)まで)?", t)
+    if inc and d:
+        regular, pt, until = _num(inc.group(3)), _num(inc.group(4)), inc.group(5)
+        cond = re.sub(r"^初回アプリインストール後、?", "", inc.group(2)).strip()
+        increase = {"regularPt": regular, "increasedPt": pt, "until": until}
+        if not until:
+            increase["endDateStated"] = False
+        if pt > regular:
+            ev.update(os=inc.group(1), osSource="page", kind="single", conditionText=cond,
+                      steps=[{"condition": cond, "rewardPt": pt, "rewardYen": pt}], totalPt=pt, totalYen=pt,
+                      stepSumMatchesTotal=True, deadlineDays=int(d.group(1)), deadlineBasis="install",
+                      temporaryIncrease=increase, state="readable")
+            return _finish(ev)
     return _finish(_unavailable(ev, "parse_failed", "offer_structure_not_found"))
 
 

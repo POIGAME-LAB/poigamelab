@@ -374,3 +374,24 @@ def test_warau_single_condition_page_with_a_price_change_is_not_read_as_plain():
     changed = raw.replace(plain, '<del>200pt</del> →<span class="entrance-ptItem_PtInfo-max">最大</span>' + plain, 1)
     ev = src.parse_offer_page("warau", "209300", changed)
     assert ev["state"] == "parse_failed" and ev["unavailableReason"] == "offer_structure_not_found"
+
+
+@pytest.mark.parametrize("after, until", [("<span>2027年01月18日まで</span>", "2027年01月18日"), ("", None)])
+def test_warau_single_condition_with_both_amounts_shown_is_read_as_a_temporary_increase(after, until):
+    """2026-12-24 official pages 210351 (dated) / 198109 (undated): "<del>680pt</del> → 750 pt" on a single-condition page."""
+    raw = _page("warau_single_tile_match.html")
+    plain = '<span class="entrance-ptItem_PtInfo-point">320</span><span class="entrance-ptItem_PtInfo-unit">pt</span>'
+    assert plain in raw
+    ev = src.parse_offer_page("warau", "209300", raw.replace(plain, "<del>200pt</del><span> →</span>" + plain + after, 1))
+    assert ev["state"] == "readable" and ev["kind"] == "single" and ev["totalPt"] == 320
+    assert [s["rewardPt"] for s in ev["steps"]] == [320]
+    inc = ev["temporaryIncrease"]
+    assert (inc["regularPt"], inc["increasedPt"], inc["until"]) == (200, 320, until)
+    assert until or inc["endDateStated"] is False
+
+
+def test_warau_single_condition_price_drop_still_fails_closed():
+    raw = _page("warau_single_tile_match.html")
+    plain = '<span class="entrance-ptItem_PtInfo-point">320</span><span class="entrance-ptItem_PtInfo-unit">pt</span>'
+    ev = src.parse_offer_page("warau", "209300", raw.replace(plain, "<del>500pt</del><span> →</span>" + plain, 1))
+    assert ev["state"] == "parse_failed"

@@ -314,6 +314,20 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
       { label: "勝利回数の条件と実例を読む →", href: "classic-solitaire-guide.html" }
     ]
   },
+  "間違い探し-見つけてスポット": {
+    title: "間違い探し-見つけてスポット ポイ活攻略",
+    description: "ワラウ（iOS・Android）とアメフリの条件と報酬、レベル700まで3日〜期限近くまでかかった実例、ポイントがつかないときの注意をまとめています。",
+    links: [
+      { label: "レベル700・30日の攻略を読む →", href: "find-the-spot-differences-guide.html" }
+    ]
+  },
+  "数学ソリティア": {
+    title: "数学ソリティア ポイ活攻略",
+    description: "ワラウ・アメフリの6Stepの条件と報酬、課金Step、レベル500に届いた例と手数不足で止まった例、反映の注意をまとめています。",
+    links: [
+      { label: "レベル500・30日の攻略を読む →", href: "math-solitaire-guide.html" }
+    ]
+  },
   "Color Bus Trip": {
     title: "Color Bus Trip ポイ活攻略",
     description: "ワラウ14Stepとアメフリの条件、課金Stepの金額、レベル100前後まで進んだ口コミと早めに撤退した例、広告の出方をまとめています。",

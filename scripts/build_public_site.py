@@ -82,6 +82,8 @@ ROOT_FILES = (
     "honey-collection-guide.html",
     "the-tower-guide.html",
     "classic-solitaire-guide.html",
+    "find-the-spot-differences-guide.html",
+    "math-solitaire-guide.html",
     "color-bus-trip-guide.html",
     "soul-shift-reborn-guide.html",
     "data-status.html",
