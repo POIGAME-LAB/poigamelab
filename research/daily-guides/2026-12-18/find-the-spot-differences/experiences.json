@@ -604,6 +604,34 @@
       "note": "クリアごとの広告で時間がかかると記載。当時の報酬額は今回と異なる。課金の記載なし。",
       "recordCondition": "レベル700",
       "conditionUnchanged": true
+    },
+    {
+      "id": "V",
+      "label": "プレイヤーV",
+      "status": "completed",
+      "summary": "プレイ期間8日でレベル700クリア",
+      "milestones": [
+        {
+          "day": 8,
+          "label": "Lv700クリア（プレイ期間8日）"
+        }
+      ],
+      "sources": [
+        "https://x.com/poikatu_na777/status/2021822267928494272"
+      ],
+      "sourceDetails": [
+        "ナナさん（X）",
+        "2026-02-12",
+        "プレイ期間8日"
+      ],
+      "postedOn": "2026-02-12",
+      "checkedAt": "2026-12-18",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ワラウ経由・当時370円と記載。今回の案件の報酬額とは異なる。課金の記載なし。"
     }
   ]
 }
