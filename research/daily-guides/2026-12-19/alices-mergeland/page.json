@@ -1,0 +1,40 @@
+{
+  "heroStats": [
+    {
+      "label": "期限",
+      "value": "30日以内"
+    },
+    {
+      "label": "表示報酬",
+      "value": "ワラウ2,250pt／アメフリ2,652円"
+    },
+    {
+      "label": "公開記録の到達",
+      "value": "level15まで12〜13日（記録7件）"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（iOS・208490）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208490"
+    },
+    {
+      "label": "ワラウの案件ページ（Android・208496）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208496"
+    },
+    {
+      "label": "アメフリの案件ページ（Android・141943）",
+      "url": "https://www.amefri.net/detail/id/141943"
+    },
+    {
+      "label": "アメフリの案件ページ（iOS・140892）",
+      "url": "https://www.amefri.net/detail/id/140892"
+    }
+  ],
+  "contextLabel": "ワラウの現在の案件ページを見る →",
+  "related": [],
+  "registry": {
+    "label": "StepUpの攻略を読む →",
+    "description": "ワラウ2,250pt・アメフリ2,652円のStepUp案件（期限30日）の条件を整理し、level15まで12〜13日の実例、撤退ライン、反映の注意をまとめています。"
+  }
+}

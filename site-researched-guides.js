@@ -341,5 +341,89 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
     links: [
       { label: "30日のStepUp条件と口コミを読む →", href: "splash-sort-tub-tidy-guide.html" }
     ]
+  },
+  "グッズソーティング3D：マッチゲーム": {
+    title: "グッズソーティング3D：マッチゲーム ポイ活攻略",
+    description: "モッピー・アメフリ・ワラウのレベル300クリア案件（期限30日）の条件と金額をサイト別に整理し、1週間たたず〜2〜3週間でクリアした実例、広告の扱い、反映の注意をまとめています。",
+    links: [
+      { label: "レベル300クリア攻略を読む →", href: "goods-sorting-3d-guide.html" }
+    ]
+  },
+  "Beads Out": {
+    title: "Beads Out ポイ活攻略",
+    description: "ワラウAndroid案件（期限30日・最大4,000pt）の全12Stepと課金Stepを整理し、レベル500まで9日で進んだ実例、900ステージ台まで進んだ例と断念例、広告・待ち時間の扱いをまとめています。",
+    links: [
+      { label: "StepUp全12Stepの攻略を読む →", href: "beads-out-guide.html" }
+    ]
+  },
+  "ガーデンスケイプ(Gardenscapes)": {
+    title: "ガーデンスケイプ(Gardenscapes) ポイ活攻略",
+    description: "ワラウAndroid案件（期限90日・最大4,600pt）の全16Stepと初回課金Stepを整理し、レベル5000クリアや約50日で達成した実例、1500〜2500過ぎでやめた例、終盤の進め方をまとめています。",
+    links: [
+      { label: "全16Stepの攻略を読む →", href: "gardenscapes-guide.html" }
+    ]
+  },
+  "ラズベリーマッシュ": {
+    title: "ラズベリーマッシュ ポイ活攻略",
+    description: "モッピー118P・ワラウ130ptのNormalステージ全クリア案件（期限30日）の条件を整理し、3日でクリアした口コミ、全フロアの仕掛け、反映の注意をまとめています。",
+    links: [
+      { label: "Normalステージ全クリアの攻略を読む →", href: "raspberry-mash-guide.html" }
+    ]
+  },
+  "勇者「剣投げるしかねーか」": {
+    title: "勇者「剣投げるしかねーか」 ポイ活攻略",
+    description: "モッピー370P・ワラウ250ptのステージ8-3クリア案件（期限30日）の条件をサイト別に整理し、口コミ5件の記録、ステージ5からの進め方、反映の注意をまとめています。",
+    links: [
+      { label: "ステージ8-3クリア攻略を読む →", href: "yuusha-tsurugi-guide.html" }
+    ]
+  },
+  "Alice's Mergeland": {
+    title: "Alice's Mergeland ポイ活攻略",
+    description: "ワラウ2,250pt・アメフリ2,652円のStepUp案件（期限30日）の条件を整理し、level15まで12〜13日の実例、撤退ライン、反映の注意をまとめています。",
+    links: [
+      { label: "StepUpの攻略を読む →", href: "alices-mergeland-guide.html" }
+    ]
+  },
+  "Double Number Merging": {
+    title: "Double Number Merging ポイ活攻略",
+    description: "ワラウ530pt（iOS・期限14日）のレベル10到達案件の条件を整理し、1週間〜約10日の実例、レベルごとの進み方、広告の扱いをまとめています。",
+    links: [
+      { label: "レベル10到達の攻略を読む →", href: "double-number-merging-guide.html" }
+    ]
+  },
+  "Idle Food Bar": {
+    title: "Idle Food Bar ポイ活攻略",
+    description: "ワラウ160pt（iOS・Android・期限7日）のマップ3アンロック案件の条件を整理し、3日〜5、6日位の実例、ステージの進め方、広告の扱いをまとめています。",
+    links: [
+      { label: "マップ3アンロックの攻略を読む →", href: "idle-food-bar-guide.html" }
+    ]
+  },
+  "サバイバルアイランド――放置型ストラテジーゲーム": {
+    title: "サバイバルアイランド――放置型ストラテジーゲーム ポイ活攻略",
+    description: "ワラウ360pt（Android・期限20日）の凍てつく島の船LV.6到達案件の条件を整理し、4〜5日〜10日位の実例、島ごとの進め方、撤退ラインをまとめています。",
+    links: [
+      { label: "船LV.6到達の攻略を読む →", href: "survivor-island-guide.html" }
+    ]
+  },
+  "Color Bus Trip": {
+    title: "Color Bus Trip ポイ活攻略",
+    description: "ワラウ14Stepとアメフリの条件、課金Stepの金額、レベル100前後まで進んだ口コミと早めに撤退した例、広告の出方をまとめています。",
+    links: [
+      { label: "レベル3000までの条件を読む →", href: "color-bus-trip-guide.html" }
+    ]
+  },
+  "ソウルシフト RE:BORN": {
+    title: "ソウルシフト RE:BORN ポイ活攻略",
+    description: "ワラウ・アメフリの8Stepの条件と報酬、課金Stepの金額、ステージ2000まで約2週間程度で進んだ口コミと序盤で撤退した例、放置では進まない点をまとめています。",
+    links: [
+      { label: "ステージ6001までの条件を読む →", href: "soul-shift-reborn-guide.html" }
+    ]
+  },
+  "TikTok Lite": {
+    title: "TikTok Lite ポイ活攻略",
+    description: "ワラウ・アメフリの案件条件と報酬、2日連続チェックインなどの注意、口コミ27人の達成例と反映の遅れをまとめています。",
+    links: [
+      { label: "3つの条件と口コミ27人の記録を読む →", href: "tiktok-lite-guide.html" }
+    ]
   }
 });

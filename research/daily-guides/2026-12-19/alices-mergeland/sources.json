@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-19",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "ワラウ iOS案件208490",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208490",
+      "type": "point_site",
+      "checkedAt": "2026-12-24",
+      "bodyConfirmed": true,
+      "claims": [
+        "StepUp：level8=30pt、level15=120pt、level21=620pt、level30=1,300pt、ルーキーの島購入(level4到達後)=180pt、合計2,250pt、インストール日から30日以内、増額表示なし、広告主HiPlay Games"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-24T08:21:43+00:00",
+      "responseSha256": "7e28a6cdf351c5b304a60d23f528978644ae7d560d88feebeef8a37635c4e437"
+    },
+    {
+      "id": "M2",
+      "title": "ワラウ Android案件208496",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208496",
+      "type": "point_site",
+      "checkedAt": "2026-12-24",
+      "bodyConfirmed": true,
+      "claims": [
+        "iOS案件と同じStepUp条件・合計2,250pt、インストール日から30日以内"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-24T08:21:44+00:00",
+      "responseSha256": "c9ec5edc861b6583552df4fd68bfd869184454be31cd4f6e3fd10908d1b39064"
+    },
+    {
+      "id": "M3",
+      "title": "アメフリ Android案件141943",
+      "url": "https://www.amefri.net/detail/id/141943",
+      "type": "point_site",
+      "checkedAt": "2026-12-24",
+      "bodyConfirmed": true,
+      "claims": [
+        "StepUp：310/1,940/9,710/12,950/1,610pt（10pt＝1円）、合計26,520pt（2,652円）、インストール日から30日以内",
+        "通常1,619円から2,652円への増額表示（終了日の記載なし）"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-24T08:21:46+00:00",
+      "responseSha256": "00bae7f87022d068bc63702d3bbb6ff0b016087187aa1ac386c998fc45d834f8"
+    },
+    {
+      "id": "M4",
+      "title": "アメフリ iOS案件140892",
+      "url": "https://www.amefri.net/detail/id/140892",
+      "type": "point_site",
+      "checkedAt": "2026-12-24",
+      "bodyConfirmed": true,
+      "claims": [
+        "Android案件と同じStepUp条件・合計26,520pt（2,652円）、増額表示（終了日の記載なし）"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-24T08:21:47+00:00",
+      "responseSha256": "4950f50b4d294ccef86660bb809752f9788a53b7fe6bd0a09cc066a6d0f9ee12"
+    },
+    {
+      "id": "M5",
+      "title": "ワラウ案件ページの口コミ（複数投稿者）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208490&sort=new",
+      "type": "player",
+      "checkedAt": "2026-12-19",
+      "bodyConfirmed": true,
+      "claims": [
+        "口コミ表示11件（iOS・Androidで同一）。新着順で最後のページまで読み、2026年11〜12月に到達・撤退を書いた7人を実例に採用。感想のみの4人は除外"
+      ],
+      "retrieval": "direct_http_200",
+      "individualSourceDetailsRequired": true,
+      "reviewIndexFile": "research/daily-guides/2026-12-19/evidence/alices-mergeland-offers.json"
+    },
+    {
+      "id": "M6",
+      "title": "ワラウポイント換算",
+      "url": "https://www.warau.jp/help/qa/1475/",
+      "type": "official",
+      "checkedAt": "2026-12-19",
+      "bodyConfirmed": true,
+      "claims": [
+        "1pt＝1円"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-19T01:40:00+00:00",
+      "responseSha256": "b975608592562ea0572ee36d645bb69cd57144c6d70a1f897a18337d5543569d"
+    },
+    {
+      "id": "M7",
+      "title": "X mmm（2024年2月6日）",
+      "url": "https://x.com/mmmxpoker/status/1754715138983370802",
+      "type": "player",
+      "checkedAt": "2026-12-19",
+      "bodyConfirmed": true,
+      "claims": [
+        "エムホで30日以内にLv21達成→21日で達成（参考・人数外）"
+      ],
+      "retrieval": "x_og_description_via_twitterbot_ua_200"
+    },
+    {
+      "id": "M8",
+      "title": "X あくび（2024年8月4日）",
+      "url": "https://x.com/_akubi_san_/status/1819940743735370113",
+      "type": "player",
+      "checkedAt": "2026-12-19",
+      "bodyConfirmed": true,
+      "claims": [
+        "21日目でレベル21到達（参考・人数外）"
+      ],
+      "retrieval": "x_og_description_via_twitterbot_ua_200"
+    },
+    {
+      "id": "M9",
+      "title": "X カツタ（2024年1月5日）",
+      "url": "https://x.com/yu_tai_jiro/status/1743046138503250071",
+      "type": "player",
+      "checkedAt": "2026-12-19",
+      "bodyConfirmed": true,
+      "claims": [
+        "レベル21達成、無課金でクリア可能、1ヶ月かかる（参考・人数外）"
+      ],
+      "retrieval": "x_og_description_via_twitterbot_ua_200"
+    },
+    {
+      "id": "M10",
+      "title": "Google Play Alice's Mergeland（HiPlay Games）",
+      "url": "https://play.google.com/store/apps/details?id=com.hiplay.mergegames.mergeland.free&hl=ja",
+      "type": "official",
+      "checkedAt": "2026-12-19",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名Alice's Mergeland、提供元HiPlay Games、パッケージcom.hiplay.mergegames.mergeland.free、広告あり、更新日2026-12-11",
+        "説明：同じピースをマージして土地の呪いを解き、新しい土地を広げる。似た名前の別アプリ（Alice's Dream: Merge 3D Game）が関連に表示される"
+      ],
+      "retrievedAt": "2026-12-22T04:30:00+00:00",
+      "retrievalNote": "日本時間2026-12-22にクラウドブラウザでストアのページを開いて確認（記事の作成日は2026-12-19）"
+    },
+    {
+      "id": "M11",
+      "title": "App Store Alice's Mergeland（Xian Fu）",
+      "url": "https://apps.apple.com/jp/app/id1610319409",
+      "type": "official",
+      "checkedAt": "2026-12-19",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名Alice's Mergeland、デベロッパ・販売元Xian Fu、アプリID 1610319409、無料・アプリ内課金あり、デベロッパのウェブサイトはapp.hiplay4fun.com",
+        "説明文はGoogle Play版と同じ文"
+      ],
+      "retrievedAt": "2026-12-22T04:30:00+00:00",
+      "retrievalNote": "日本時間2026-12-22にクラウドブラウザでストアのページを開いて確認（記事の作成日は2026-12-19）"
+    }
+  ]
+}

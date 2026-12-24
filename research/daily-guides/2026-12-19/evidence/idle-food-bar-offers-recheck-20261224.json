@@ -1,0 +1,366 @@
+{
+  "schemaVersion": 1,
+  "slug": "idle-food-bar",
+  "site": "warau",
+  "sites": [
+    "warau"
+  ],
+  "checkedAtJst": "2026-12-24T17:21:43+09:00",
+  "checks": [
+    {
+      "schemaVersion": 2,
+      "offerKey": "warau:180770",
+      "site": "warau",
+      "siteLabel": "ワラウ",
+      "offerId": "180770",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=180770",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "Idle Food Bar（マップ3アンロック）でポイントを貯める",
+      "gameName": "Idle Food Bar",
+      "os": "iOS",
+      "osSource": "page",
+      "kind": "single",
+      "pointUnit": "pt",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "マップ3アンロック",
+      "deadlineDays": 7,
+      "deadlineBasis": "install",
+      "steps": [
+        {
+          "condition": "マップ3アンロック",
+          "rewardPt": 160,
+          "rewardYen": 160
+        }
+      ],
+      "totalPt": 160,
+      "totalYen": 160,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "advertiser": null,
+      "reviewIndex": [
+        {
+          "name": "憂哉",
+          "attribute": "女性・30代",
+          "date": "2026-03-19",
+          "title": "強制動画視聴広告は無しのタイクーン。"
+        },
+        {
+          "name": "レモンモ",
+          "attribute": "女性・20代",
+          "date": "2026-02-28",
+          "title": "オススメ！"
+        },
+        {
+          "name": "侍",
+          "attribute": "女性・40代",
+          "date": "2026-01-21",
+          "title": "放置ゲームではなく張り付きゲーム"
+        },
+        {
+          "name": "ジン",
+          "attribute": "男性・40代",
+          "date": "2026-02-16",
+          "title": "おすすめ"
+        },
+        {
+          "name": "あみる",
+          "attribute": "女性・20代",
+          "date": "2025-09-14",
+          "title": "時間はかかるがゲーム自体は簡単"
+        },
+        {
+          "name": "さち",
+          "attribute": "女性・40代",
+          "date": "2025-06-09",
+          "title": "3日"
+        },
+        {
+          "name": "龍三郎",
+          "attribute": "男性・20代",
+          "date": "2025-04-15",
+          "title": "1日でクリア"
+        },
+        {
+          "name": "せりか",
+          "attribute": "女性・40代",
+          "date": "2025-03-28",
+          "title": "２日でクリアしました。 広告は見た方が..."
+        },
+        {
+          "name": "となりのトロロ",
+          "attribute": "男性・40代",
+          "date": "2025-03-25",
+          "title": "オススメしたい"
+        },
+        {
+          "name": "なこ",
+          "attribute": "女性・30代",
+          "date": "2025-03-21",
+          "title": "よくあるシュミレーションゲーム"
+        },
+        {
+          "name": "憂哉",
+          "attribute": "女性・30代",
+          "date": "2026-03-19",
+          "title": "強制動画視聴広告は無しのタイクーン。"
+        },
+        {
+          "name": "レモンモ",
+          "attribute": "女性・20代",
+          "date": "2026-02-28",
+          "title": "オススメ！"
+        },
+        {
+          "name": "ジン",
+          "attribute": "男性・40代",
+          "date": "2026-02-16",
+          "title": "おすすめ"
+        },
+        {
+          "name": "侍",
+          "attribute": "女性・40代",
+          "date": "2026-01-21",
+          "title": "放置ゲームではなく張り付きゲーム"
+        },
+        {
+          "name": "あみる",
+          "attribute": "女性・20代",
+          "date": "2025-09-14",
+          "title": "時間はかかるがゲーム自体は簡単"
+        },
+        {
+          "name": "さち",
+          "attribute": "女性・40代",
+          "date": "2025-06-09",
+          "title": "3日"
+        },
+        {
+          "name": "龍三郎",
+          "attribute": "男性・20代",
+          "date": "2025-04-15",
+          "title": "1日でクリア"
+        },
+        {
+          "name": "せりか",
+          "attribute": "女性・40代",
+          "date": "2025-03-28",
+          "title": "２日でクリアしました。 広告は見た方が..."
+        },
+        {
+          "name": "となりのトロロ",
+          "attribute": "男性・40代",
+          "date": "2025-03-25",
+          "title": "オススメしたい"
+        },
+        {
+          "name": "なこ",
+          "attribute": "女性・30代",
+          "date": "2025-03-21",
+          "title": "よくあるシュミレーションゲーム"
+        }
+      ],
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動をしてください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "アプリ起動時に「Appにトラッキングしないように要求」をタップした",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証"
+      ],
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-24T08:21:41+00:00",
+      "responseSha256": "78c29c731160e4849132049f3e2514c1c79e7b81301cf98b8cf379cf63aa9616"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "warau:180771",
+      "site": "warau",
+      "siteLabel": "ワラウ",
+      "offerId": "180771",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=180771",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "Idle Food Bar（マップ3アンロック）でポイントを貯める",
+      "gameName": "Idle Food Bar",
+      "os": "Android",
+      "osSource": "page",
+      "kind": "single",
+      "pointUnit": "pt",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "マップ3アンロック",
+      "deadlineDays": 7,
+      "deadlineBasis": "install",
+      "steps": [
+        {
+          "condition": "マップ3アンロック",
+          "rewardPt": 160,
+          "rewardYen": 160
+        }
+      ],
+      "totalPt": 160,
+      "totalYen": 160,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "advertiser": null,
+      "reviewIndex": [
+        {
+          "name": "憂哉",
+          "attribute": "女性・30代",
+          "date": "2026-03-19",
+          "title": "強制動画視聴広告は無しのタイクーン。"
+        },
+        {
+          "name": "レモンモ",
+          "attribute": "女性・20代",
+          "date": "2026-02-28",
+          "title": "オススメ！"
+        },
+        {
+          "name": "侍",
+          "attribute": "女性・40代",
+          "date": "2026-01-21",
+          "title": "放置ゲームではなく張り付きゲーム"
+        },
+        {
+          "name": "ジン",
+          "attribute": "男性・40代",
+          "date": "2026-02-16",
+          "title": "おすすめ"
+        },
+        {
+          "name": "あみる",
+          "attribute": "女性・20代",
+          "date": "2025-09-14",
+          "title": "時間はかかるがゲーム自体は簡単"
+        },
+        {
+          "name": "さち",
+          "attribute": "女性・40代",
+          "date": "2025-06-09",
+          "title": "3日"
+        },
+        {
+          "name": "龍三郎",
+          "attribute": "男性・20代",
+          "date": "2025-04-15",
+          "title": "1日でクリア"
+        },
+        {
+          "name": "せりか",
+          "attribute": "女性・40代",
+          "date": "2025-03-28",
+          "title": "２日でクリアしました。 広告は見た方が..."
+        },
+        {
+          "name": "となりのトロロ",
+          "attribute": "男性・40代",
+          "date": "2025-03-25",
+          "title": "オススメしたい"
+        },
+        {
+          "name": "なこ",
+          "attribute": "女性・30代",
+          "date": "2025-03-21",
+          "title": "よくあるシュミレーションゲーム"
+        },
+        {
+          "name": "憂哉",
+          "attribute": "女性・30代",
+          "date": "2026-03-19",
+          "title": "強制動画視聴広告は無しのタイクーン。"
+        },
+        {
+          "name": "レモンモ",
+          "attribute": "女性・20代",
+          "date": "2026-02-28",
+          "title": "オススメ！"
+        },
+        {
+          "name": "ジン",
+          "attribute": "男性・40代",
+          "date": "2026-02-16",
+          "title": "おすすめ"
+        },
+        {
+          "name": "侍",
+          "attribute": "女性・40代",
+          "date": "2026-01-21",
+          "title": "放置ゲームではなく張り付きゲーム"
+        },
+        {
+          "name": "あみる",
+          "attribute": "女性・20代",
+          "date": "2025-09-14",
+          "title": "時間はかかるがゲーム自体は簡単"
+        },
+        {
+          "name": "さち",
+          "attribute": "女性・40代",
+          "date": "2025-06-09",
+          "title": "3日"
+        },
+        {
+          "name": "龍三郎",
+          "attribute": "男性・20代",
+          "date": "2025-04-15",
+          "title": "1日でクリア"
+        },
+        {
+          "name": "せりか",
+          "attribute": "女性・40代",
+          "date": "2025-03-28",
+          "title": "２日でクリアしました。 広告は見た方が..."
+        },
+        {
+          "name": "となりのトロロ",
+          "attribute": "男性・40代",
+          "date": "2025-03-25",
+          "title": "オススメしたい"
+        },
+        {
+          "name": "なこ",
+          "attribute": "女性・30代",
+          "date": "2025-03-21",
+          "title": "よくあるシュミレーションゲーム"
+        }
+      ],
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動をしてください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証"
+      ],
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-24T08:21:43+00:00",
+      "responseSha256": "98e98c55981365801d460c134b07671308ce5386ecce03cdaf52bcaed84b3f27"
+    }
+  ],
+  "yenPerPoint": 1,
+  "yenPerPointSource": "https://www.warau.jp/help/qa/1475/"
+}

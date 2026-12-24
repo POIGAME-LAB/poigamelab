@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 2,
+  "slug": "raspberry-mash",
+  "site": "multi",
+  "sites": [
+    "moppy",
+    "warau"
+  ],
+  "checkedAtJst": "2026-12-24T17:21:40+09:00",
+  "checks": [
+    {
+      "schemaVersion": 2,
+      "offerKey": "moppy:158866",
+      "site": "moppy",
+      "siteLabel": "モッピー",
+      "offerId": "158866",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=158866&track_ref=category",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "ラズベリーマッシュ（Normalステージを全クリア（フロア6クリア））",
+      "gameName": "ラズベリーマッシュ（Normalステージを全クリア（フロア6クリア））",
+      "os": null,
+      "osSource": null,
+      "kind": "single",
+      "pointUnit": "P",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "新規インストール後、Normalステージを全クリア(フロア6クリア)でポイント獲得",
+      "deadlineDays": 30,
+      "deadlineBasis": "click",
+      "steps": [
+        {
+          "condition": "新規インストール後、Normalステージを全クリア(フロア6クリア)でポイント獲得",
+          "rewardPt": 118,
+          "rewardYen": 118,
+          "deadlineDays": 30
+        }
+      ],
+      "totalPt": 118,
+      "totalYen": 118,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "reviewCount": 0,
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-24T08:21:38+00:00",
+      "responseSha256": "288f4cd2beb5e6c347ae91fcdb55b25fefd504e061b97e11cc60ddade8da458d"
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "warau:181411",
+      "site": "warau",
+      "siteLabel": "ワラウ",
+      "offerId": "181411",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=181411",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "ラズベリーマッシュ（Normalステージを全クリア（フロア6クリア））でポイントを貯める",
+      "gameName": "ラズベリーマッシュ（Normalステージを全クリア（フロア6クリア））",
+      "os": "iOS",
+      "osSource": "page",
+      "kind": "single",
+      "pointUnit": "pt",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "Normalステージを全クリア（フロア6クリア）",
+      "deadlineDays": 30,
+      "deadlineBasis": "install",
+      "steps": [
+        {
+          "condition": "Normalステージを全クリア（フロア6クリア）",
+          "rewardPt": 130,
+          "rewardYen": 130
+        }
+      ],
+      "totalPt": 130,
+      "totalYen": 130,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "advertiser": null,
+      "reviewIndex": [
+        {
+          "name": "とっしい",
+          "attribute": "男性・30代",
+          "date": "2026-09-26",
+          "title": "全フロア"
+        },
+        {
+          "name": "かかかか",
+          "attribute": "男性・40代",
+          "date": "2026-09-22",
+          "title": "何かと並行しながらやれば"
+        },
+        {
+          "name": "すてるす",
+          "attribute": "男性・40代",
+          "date": "2026-03-14",
+          "title": "ポイントが見合ってるかは置いといて"
+        },
+        {
+          "name": "は",
+          "attribute": "男性・20代",
+          "date": "2025-09-30",
+          "title": "めっちゃ難しいけどその分早く終わる"
+        },
+        {
+          "name": "あ",
+          "attribute": "女性・30代",
+          "date": "2025-01-28",
+          "title": "簡単"
+        },
+        {
+          "name": "すねこすり",
+          "attribute": "男性・30代",
+          "date": "2024-11-25",
+          "title": "攻略サイトを見ながらプレイしたら２日でク..."
+        },
+        {
+          "name": "あいかなん",
+          "attribute": "男性・30代",
+          "date": "2024-11-07",
+          "title": "6時間ほどでクリアできます。ステージ6ク..."
+        },
+        {
+          "name": "とっしい",
+          "attribute": "男性・30代",
+          "date": "2026-09-26",
+          "title": "全フロア"
+        },
+        {
+          "name": "かかかか",
+          "attribute": "男性・40代",
+          "date": "2026-09-22",
+          "title": "何かと並行しながらやれば"
+        },
+        {
+          "name": "すてるす",
+          "attribute": "男性・40代",
+          "date": "2026-03-14",
+          "title": "ポイントが見合ってるかは置いといて"
+        },
+        {
+          "name": "は",
+          "attribute": "男性・20代",
+          "date": "2025-09-30",
+          "title": "めっちゃ難しいけどその分早く終わる"
+        },
+        {
+          "name": "あ",
+          "attribute": "女性・30代",
+          "date": "2025-01-28",
+          "title": "簡単"
+        },
+        {
+          "name": "すねこすり",
+          "attribute": "男性・30代",
+          "date": "2024-11-25",
+          "title": "攻略サイトを見ながらプレイしたら２日でク..."
+        },
+        {
+          "name": "あいかなん",
+          "attribute": "男性・30代",
+          "date": "2024-11-07",
+          "title": "6時間ほどでクリアできます。ステージ6ク..."
+        }
+      ],
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動をしてください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "アプリ起動時に「Appにトラッキングしないように要求」をタップした",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証",
+        "アプリを起動→タイトル画面（タイトル右上にユーザーIDが表示されます）"
+      ],
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-24T08:21:40+00:00",
+      "responseSha256": "a03cf1b39e1296a7b200aca83eff2639b0482f4232f03c29df6050d496e650cb"
+    }
+  ]
+}

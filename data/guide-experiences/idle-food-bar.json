@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "game": "Idle Food Bar",
+  "updatedAt": "2026-12-19",
+  "title": "実際の到達ペース",
+  "intro": "独立した公開記録の個別実例です。平均や達成保証ではありません。",
+  "notice": "投稿時期の案件条件・ポイント額に差があります。日数は本人の記載どおりで、幅のある書き方の日数は推定していません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-19。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "completed",
+      "summary": "「3日（総プレイ時間29時間）で達成」",
+      "milestones": [
+        {
+          "day": 3,
+          "label": "マップ3アンロック（本人記載は「のんびりペースで3日(総プレイ時間29時間)で達成」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=180770&sort=new"
+      ],
+      "sourceDetails": [
+        "憂哉（ワラウ口コミ・女性・30代）",
+        "2026-03-19",
+        "のんびりペースで3日(総プレイ時間29時間)で達成しました"
+      ],
+      "postedOn": "2026-03-19",
+      "checkedAt": "2026-12-19",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": 1740,
+      "dailyPlayMinutes": null,
+      "note": "強制動画視聴広告は差し込まれなかったと記載。評価3点。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "completed",
+      "summary": "「5、6日位でクリアしたと思います」",
+      "milestones": [
+        {
+          "day": null,
+          "label": "マップ3アンロック（本人記載は「5、6日位でクリアしたと思います」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=180770&sort=new"
+      ],
+      "sourceDetails": [
+        "レモンモ（ワラウ口コミ・女性・20代）",
+        "2026-02-28",
+        "私は5、6日位でクリアしたと思います！"
+      ],
+      "postedOn": "2026-02-28",
+      "checkedAt": "2026-12-19",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "基本放置でよいと記載。評価5点。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "completed",
+      "summary": "マップ3アンロックまで3日",
+      "milestones": [
+        {
+          "day": 3,
+          "label": "マップ3アンロックまで3日（本人記載）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=180770&sort=new"
+      ],
+      "sourceDetails": [
+        "あみる（ワラウ口コミ・女性・20代）",
+        "2025-09-14",
+        "マップ3アンロックまで3日かかりました"
+      ],
+      "postedOn": "2025-09-14",
+      "checkedAt": "2026-12-19",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ステージ1-7と2-6はそれぞれ1日近くかかったと記載。強制広告はなしと記載。評価4点。",
+      "recordCondition": "マップ3アンロック",
+      "conditionUnchanged": true
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "in_progress",
+      "summary": "進行中（開始報告のみ）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "開始報告のみ（日数・到達の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://x.com/poi____ru/status/2019559533333668131"
+      ],
+      "sourceDetails": [
+        "るぅ（X・@poi____ru）",
+        "2026-02-06",
+        "idle food bar始めました。iPhone版。ワラウgf"
+      ],
+      "postedOn": "2026-02-06",
+      "checkedAt": "2026-12-19",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "その後の結果は確認できていない。"
+    }
+  ]
+}

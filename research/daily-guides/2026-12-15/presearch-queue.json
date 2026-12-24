@@ -1,0 +1,460 @@
+{
+  "schemaVersion": 1,
+  "productionDate": "2026-12-15",
+  "status": "ok",
+  "cooldownDays": 14,
+  "skippedWithinCooldown": 156,
+  "games": [
+    {
+      "game": "EDGE POKER (エッジポーカー)",
+      "score": 7.46,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "ソリティアランド",
+      "score": 7.18,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Sudoku Master（300k（30万）ポイントを獲得）",
+      "score": 7.17,
+      "sources": [
+        "amefuri",
+        "ec_navi",
+        "kurashiru_reward"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "辞書乱闘",
+      "score": 7.16,
+      "sources": [
+        "coincome",
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [
+        "stepup",
+        "unknown"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "クイーンズ・キャッスル ~マージと秘密の物語~",
+      "score": 7.14,
+      "sources": [
+        "kurashiru_reward",
+        "moppy"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": {
+        "date": "2026-12-07",
+        "reason": "個人の実プレイヤー記録が検索で見つからず（0件）。保留。"
+      }
+    },
+    {
+      "game": "Screw Out 3D",
+      "score": 7.11,
+      "sources": [
+        "amefuri",
+        "ec_navi",
+        "kurashiru_reward",
+        "moppy",
+        "point_town",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": {
+        "date": "2026-12-07",
+        "reason": "モッピー162245（レベル500到達・1,300P）・アメフリ141169（1,066円）は読めるが、今日の条件「レベル500到達」と同じ記録は1人（2026-01-11）のみ。他は1年超かつ条件の表現が不一致、または日数制限が不明。基準を満たさず保留。"
+      }
+    },
+    {
+      "game": "薪割りの里",
+      "score": 7.11,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "養殖サカナ",
+      "score": 7.1,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Brain Test 2: Tricky Stories",
+      "score": 7.08,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "moppy",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "ソリティア無限にやれる「そるティア」",
+      "score": 7.06,
+      "sources": [
+        "moppy"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": {
+        "date": "2026-11-22",
+        "reason": "Web検索で独立2人以上・実例3件以上・365日以内の到達記録を確認できず（見つかったのはポイントサイトの案件ページ・攻略記事のみ）。基準は緩めず保留"
+      }
+    },
+    {
+      "game": "Sudoku Master（Reach the rank Master）",
+      "score": 7.03,
+      "sources": [
+        "amefuri",
+        "ec_navi",
+        "kurashiru_reward"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "魔王「世界の半分あげるって言っちゃった」",
+      "score": 7.03,
+      "sources": [
+        "kurashiru_reward",
+        "moppy"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": {
+        "date": "2026-12-07",
+        "reason": "個人の実プレイヤー記録が検索で見つからず（0件）。保留。"
+      }
+    },
+    {
+      "game": "フルハウスカジノ",
+      "score": 7.0,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "moppy",
+        "warau"
+      ],
+      "kindHints": [
+        "stepup"
+      ],
+      "previouslyHeld": {
+        "date": "2026-11-28",
+        "reason": "COINCOME 10940（StepUp）は読めるが、見つかった1件のブログ（1日・3日）は別条件（レベル40）で投稿者が同一ブログ主、時期も不明で採用不可。"
+      }
+    },
+    {
+      "game": "Block Joy（Journeyモードでレベル50クリア）",
+      "score": 7.0,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "moppy",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "森のアニポップ（Forest AniPop）",
+      "score": 7.0,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "ポイ壁",
+      "score": 7.0,
+      "sources": [
+        "kurashiru_reward",
+        "moppy",
+        "trima"
+      ],
+      "kindHints": [
+        "unknown"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Slime Loop: Color Puzzle",
+      "score": 7.0,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Angry Smash - Physics Puzzle",
+      "score": 7.0,
+      "sources": [
+        "coincome",
+        "kurashiru_reward"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Arrow GO! Arrow Flow Puzzle",
+      "score": 7.0,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Hollow March: Undead Defense",
+      "score": 7.0,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [
+        "stepup"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Arrow Odyssey: Escape Puzzle",
+      "score": 7.0,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Block Puzzle: Blast Master",
+      "score": 7.0,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Fruit Drop Puzzle",
+      "score": 7.0,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Goods Match 3D - Shelf Cleaner",
+      "score": 7.0,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Meowtile: Cat Match Puzzle",
+      "score": 7.0,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Pawzzle",
+      "score": 7.0,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Spool Sort: Yarn Puzzle",
+      "score": 7.0,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Tidy Match 3D-Puzzle Game",
+      "score": 7.0,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Tile Match - Sweet Adventure",
+      "score": 7.0,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Wooly Sort - Unravel Yarn",
+      "score": 7.0,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "War of Towers",
+      "score": 7.0,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Treasure Push Party",
+      "score": 7.0,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Bus Buddies",
+      "score": 7.0,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Starlight Sort",
+      "score": 7.0,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Tile Bunch: Category Sort",
+      "score": 7.0,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Tub Match 3D: Float Puzzle",
+      "score": 7.0,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Tiles Mystery: Stacked Match",
+      "score": 7.0,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "フォーティヴェ イルの勇者",
+      "score": 7.0,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Merge Cooking®",
+      "score": 7.0,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Piupiu Heroes Team",
+      "score": 7.0,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+ "schemaVersion": 1,
+ "productionDate": "2026-12-23",
+ "timezone": "Asia/Tokyo",
+ "inputs": {
+  "checkedDateJst": "2026-12-23",
+  "mainCommit": "b0d8c5b",
+  "candidatesFile": "research/daily-guides/2026-12-23/candidates.json",
+  "triageFile": null,
+  "note": "Museの口コミ集計_2026-12-23（Google Drive）を元にした制作。triage.jsonは作っていない。"
+ },
+ "dedupe": {
+  "openPullRequestsChecked": [
+   "#403",
+   "#402",
+   "#401",
+   "#400",
+   "#398",
+   "#396",
+   "#394",
+   "#393",
+   "#389",
+   "#388"
+  ],
+  "remoteBranchGuidePagesScanned": true,
+  "notionControlRoomChecked": false,
+  "overlapNote": "config/guide_catalog.json・games.csv・リモートブランチ・open PRに、同じゲームの記事はなかった。"
+ },
+ "targetMax": 5,
+ "completedCount": 1,
+ "publicationAuthorized": false,
+ "decisions": [
+  {
+   "game": "TikTok Lite",
+   "decision": "completed",
+   "slug": "tiktok-lite",
+   "reason": "ワラウAndroid210617・iOS210658（3Step、合計2,000pt／2,500pt）とアメフリAndroid143197（合計14,430pt）を当日取得で確認。ワラウ口コミ898件を最後まで取得し、1年以内71件から結果が書かれた独立27人を原文で確認して採用。X・noteの記録は原文を開けず使っていない。",
+   "playerSearch": {
+    "queries": [
+     "ワラウ口コミ欄（案件210617・898件を新着順に全ページ取得）"
+    ],
+    "recordsFound": 27,
+    "independentPlayers": 27
+   }
+  },
+  {
+   "game": "勇者なんてお断り！",
+   "decision": "held",
+   "reason": "ワラウのpoint_idが未確認で、案件の金額・期限を当日取得で確認できない。実例はXの投稿のみで、この環境では原文を開けず使えない（年表示のない投稿も多い）。",
+   "playerSearch": {
+    "queries": [
+     "Muse集計のX検索3語（原文は未確認）"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "触ったら少女に 指一本で救世する少年の話",
+   "decision": "held",
+   "reason": "ワラウ・アメフリ・モッピーの案件URLが未確認。実例はXの3投稿のみで原文を開けず使えない。戦力の表記も投稿で食い違う。",
+   "playerSearch": {
+    "queries": [
+     "Muse集計のX検索3語（原文は未確認）"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Berry Factory Tycoon",
+   "decision": "held",
+   "reason": "実例5人はすべて1年超で、今日の案件条件と同じと確認できる案件URLもワラウにない。アメフリ120952の条件は取得していない。Xの原文も開けず使えない。",
+   "playerSearch": {
+    "queries": [
+     "Muse集計のX検索3語（原文は未確認）"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "すみっコぐらし 農園つくるんです",
+   "decision": "held",
+   "reason": "ワラウ・アメフリ・モッピー・COINCOMEの案件URLが未確認で、金額・期限の根拠がない。実例はXとブログで原文を開けず使えない。",
+   "playerSearch": {
+    "queries": [
+     "Muse集計のX検索3語（原文は未確認）"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  }
+ ],
+ "manualBatch": {
+  "operatorRequested": true,
+  "reason": "ササの指示（2026-12-15）で、Muse集計から毎日記事化。10ゲーム検索ルールの対象外"
+ }
+}

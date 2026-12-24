@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "game": "Idle Food Bar",
+  "aliases": [
+    "Idle Food Bar",
+    "Idle Food Bar（マップ3アンロック）"
+  ],
+  "slug": "idle-food-bar",
+  "title": "Idle Food Bar ポイ活攻略｜マップ3アンロックの所要日数と進め方",
+  "seoTitle": "Idle Food Bar ポイ活攻略｜マップ3アンロックの所要日数と進め方",
+  "metaDescription": "Idle Food Barのマップ3アンロック案件を攻略。ワラウ160pt・期限7日の条件と、3日〜6日位の実例、ステージの進め方と広告の扱いを出典つきで紹介します。",
+  "os": [
+    "Android",
+    "iOS"
+  ],
+  "researchDate": "2026-12-19",
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "idle-food-bar-guide.html",
+  "canonical": "https://poigamelab.com/idle-food-bar-guide.html",
+  "identity": {
+    "advertiserOnOfferPage": "First Magic Co.,Ltd",
+    "storeVerified": true,
+    "note": "App Storeの提供元が広告主表示と同じ。Google Playの同名アプリは提供元名が違い、同一と断定しない（日本時間2026-12-22にストアのページを開いて確認）",
+    "appStore": {
+      "appId": "6465174507",
+      "developer": "First Magic Co.,Ltd",
+      "seller": "First Magic Co.,Ltd"
+    },
+    "googlePlayCandidate": {
+      "package": "com.idle.food.bar.tycoon",
+      "developer": "MAGIC SEVEN CO., LIMITED",
+      "sameAppConfirmed": false
+    }
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "offerKey": "warau:180770",
+      "pointId": "180770",
+      "kind": "single",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=180770",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 160,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "マップ3アンロック",
+          "rewardPt": 160,
+          "requiresPayment": false,
+          "deadlineDays": 7
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 160,
+      "guaranteeApplicationDays": 50,
+      "verifiedAt": "2026-12-24T08:21:41+00:00",
+      "sumIsNotPredictedEarnings": true
+    },
+    {
+      "site": "warau",
+      "offerKey": "warau:180771",
+      "pointId": "180771",
+      "kind": "single",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=180771",
+      "os": "Android",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 160,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "マップ3アンロック",
+          "rewardPt": 160,
+          "requiresPayment": false,
+          "deadlineDays": 7
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 160,
+      "guaranteeApplicationDays": 50,
+      "verifiedAt": "2026-12-24T08:21:43+00:00",
+      "sumIsNotPredictedEarnings": true
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "対象はワラウのiOS（180770）・Android（180771）のみ。アメフリ・モッピー・COINCOMEの案件は読める形で確認できていない",
+    "Google Playの「Idle Food Bar: Idle Games」は提供元名（MAGIC SEVEN CO., LIMITED）が広告主表示と違うため、Android版と同一とは断定しない",
+    "口コミはiOS版の案件ページ（180770）の表示を読んだもので、Android版（180771）の口コミは個別に読んでいない",
+    "ワラウ口コミは投稿時期の案件条件で書かれており、当時の報酬額は今回と異なる可能性がある"
+  ],
+  "recheckedAt": "2026-12-24"
+}

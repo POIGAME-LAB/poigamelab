@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-19",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "ワラウ iOS案件180770",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=180770",
+      "type": "point_site",
+      "checkedAt": "2026-12-24",
+      "bodyConfirmed": true,
+      "claims": [
+        "単一条件：新規アプリインストール後7日以内にマップ3アンロック、160pt、増額表示なし、広告主First Magic Co.,Ltd、評価4.2（32件）",
+        "起動後最短30分・条件達成後24時間以内に判定、あんしん保証の申請期限はインストール日から50日以内"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-24T08:21:41+00:00",
+      "responseSha256": "78c29c731160e4849132049f3e2514c1c79e7b81301cf98b8cf379cf63aa9616"
+    },
+    {
+      "id": "M2",
+      "title": "ワラウ Android案件180771",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=180771",
+      "type": "point_site",
+      "checkedAt": "2026-12-24",
+      "bodyConfirmed": true,
+      "claims": [
+        "単一条件：マップ3アンロック、160pt、インストール日から7日以内、増額表示なし"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-24T08:21:43+00:00",
+      "responseSha256": "98e98c55981365801d460c134b07671308ce5386ecce03cdaf52bcaed84b3f27"
+    },
+    {
+      "id": "M3",
+      "title": "ワラウ案件ページの口コミ（複数投稿者）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=180770&sort=new",
+      "type": "player",
+      "checkedAt": "2026-12-19",
+      "bodyConfirmed": true,
+      "claims": [
+        "iOS版案件ページの口コミ32件を新着順で最後のページまで読み、2026年と条件が同じ2025年9月の記録を実例に採用。同文面の口コミ（ジン／となりのトロロ）と到達の記載がない投稿は除外"
+      ],
+      "retrieval": "direct_http_200",
+      "individualSourceDetailsRequired": true,
+      "reviewIndexFile": "research/daily-guides/2026-12-19/evidence/idle-food-bar-offers.json"
+    },
+    {
+      "id": "M4",
+      "title": "X るぅ（2026年2月6日）",
+      "url": "https://x.com/poi____ru/status/2019559533333668131",
+      "type": "player",
+      "checkedAt": "2026-12-19",
+      "bodyConfirmed": true,
+      "claims": [
+        "idle food barを始めた（iPhone版・ワラウ）。開始報告のみ"
+      ],
+      "retrieval": "x_og_description_via_twitterbot_ua_200"
+    },
+    {
+      "id": "M5",
+      "title": "ワラウポイント換算",
+      "url": "https://www.warau.jp/help/qa/1475/",
+      "type": "official",
+      "checkedAt": "2026-12-19",
+      "bodyConfirmed": true,
+      "claims": [
+        "1pt＝1円"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-19T01:40:00+00:00",
+      "responseSha256": "b975608592562ea0572ee36d645bb69cd57144c6d70a1f897a18337d5543569d"
+    },
+    {
+      "id": "M6",
+      "title": "App Store Idle Food Bar: Olivia & Oliver（First Magic Co.,Ltd）",
+      "url": "https://apps.apple.com/jp/app/id6465174507",
+      "type": "official",
+      "checkedAt": "2026-12-19",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名Idle Food Bar: Olivia & Oliver、デベロッパ・販売元First Magic Co.,Ltd、アプリID 6465174507、無料・アプリ内課金あり",
+        "説明：兄妹がコーヒー店から始めて世界各地に飲食店を出していく経営ゲーム"
+      ],
+      "retrievedAt": "2026-12-22T04:30:00+00:00",
+      "retrievalNote": "日本時間2026-12-22にクラウドブラウザでストアのページを開いて確認（記事の作成日は2026-12-19）"
+    },
+    {
+      "id": "M7",
+      "title": "Google Play Idle Food Bar: Idle Games（MAGIC SEVEN CO., LIMITED）",
+      "url": "https://play.google.com/store/apps/details?id=com.idle.food.bar.tycoon&hl=ja",
+      "type": "official",
+      "checkedAt": "2026-12-19",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名Idle Food Bar: Idle Games、提供元MAGIC SEVEN CO., LIMITED、パッケージcom.idle.food.bar.tycoon、広告あり",
+        "アイコンと画面はApp Store版と似ているが、提供元名がワラウの広告主（First Magic Co.,Ltd）と違う"
+      ],
+      "retrievedAt": "2026-12-22T04:30:00+00:00",
+      "retrievalNote": "日本時間2026-12-22にクラウドブラウザでストアのページを開いて確認（記事の作成日は2026-12-19）"
+    }
+  ]
+}

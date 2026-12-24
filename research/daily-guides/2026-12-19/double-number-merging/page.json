@@ -1,0 +1,28 @@
+{
+  "heroStats": [
+    {
+      "label": "期限",
+      "value": "14日以内"
+    },
+    {
+      "label": "表示報酬",
+      "value": "ワラウ530pt（iOS）"
+    },
+    {
+      "label": "公開記録の到達",
+      "value": "1週間〜約10日（記録6件）"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（iOS・192382）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=192382"
+    }
+  ],
+  "contextLabel": "ワラウの現在の案件ページを見る →",
+  "related": [],
+  "registry": {
+    "label": "レベル10到達の攻略を読む →",
+    "description": "ワラウ530pt（iOS・期限14日）のレベル10到達案件の条件を整理し、1週間〜約10日の実例、レベルごとの進み方、広告の扱いをまとめています。"
+  }
+}

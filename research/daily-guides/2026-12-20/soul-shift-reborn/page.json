@@ -1,0 +1,49 @@
+{
+  "heroStats": [
+    {
+      "label": "期限（ワラウ・インストールから）",
+      "value": "30日"
+    },
+    {
+      "label": "表示合計（ワラウ・課金Step含む）",
+      "value": "6,410pt"
+    },
+    {
+      "label": "口コミで一番進んだステージ",
+      "value": "2000"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（iOS・210172）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210172"
+    },
+    {
+      "label": "アメフリの案件ページ（iOS・143342）",
+      "url": "https://www.amefri.net/detail/id/143342"
+    },
+    {
+      "label": "アメフリの案件ページ（Android・143343）",
+      "url": "https://www.amefri.net/detail/id/143343"
+    }
+  ],
+  "contextLabel": "ワラウの現在の案件ページを見る →",
+  "related": [
+    {
+      "label": "Sand Loop ポイ活攻略",
+      "href": "sand-loop-guide.html"
+    },
+    {
+      "label": "Merge Help ポイ活攻略",
+      "href": "merge-help-guide.html"
+    },
+    {
+      "label": "ウッドパズル Screw ポイ活攻略",
+      "href": "wood-puzzle-screw-guide.html"
+    }
+  ],
+  "registry": {
+    "label": "ステージ6001までの条件を読む →",
+    "description": "ワラウ・アメフリの8Stepの条件と報酬、課金Stepの金額、ステージ2000まで約2週間程度で進んだ口コミと序盤で撤退した例、放置では進まない点をまとめています。"
+  }
+}

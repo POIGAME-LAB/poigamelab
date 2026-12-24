@@ -160,7 +160,7 @@ def read_deadlines(text: str, steps: list[dict]) -> dict:
     ``days`` is the one deadline all conditions share (None when Steps differ - each step then carries its own).
 
     Sources, all of which must agree: a deadline written in the step's own condition ("1日以内に村レベル20をクリア"),
-    a bullet list ("・5日以内に村レベル45をクリア"), a per-condition 成果受付期限 line ("…5日以内（村レベル45をクリア）"),
+    a list with or without bullets ("・5日以内に村レベル45をクリア"), a per-condition 成果受付期限 line ("…5日以内（村レベル45をクリア）"),
     a common "上記以外" deadline, and one common deadline for the whole offer. A step is never given a number that
     no page text states for it, and a page whose numbers disagree is ``ambiguous`` - never readable.
     """
@@ -171,12 +171,18 @@ def read_deadlines(text: str, steps: list[dict]) -> dict:
     def note(cond: str, days: int) -> None:
         stated.setdefault(_norm_cond(cond), set()).add(days)
 
+    step_keys = {_norm_cond(step["condition"]) for step in steps}
     for ln in lines:
         m = _BULLET_DEADLINE.match(ln.strip())
         if m:
             note(m.group(2), int(m.group(1)))
+        else:
+            # the same list without bullets ("10日以内に2日間連続チェックイン完了"): only when it names one of the steps exactly
+            m = _LEADING_DEADLINE.match(ln)
+            if m and _norm_cond(m.group(2)) in step_keys:
+                note(m.group(2), int(m.group(1)))
         for m in _PAREN_DEADLINE.finditer(ln):
-            note(m.group(2), int(m.group(1)))
+            note(re.sub(r"のみ\s*$", "", m.group(2)), int(m.group(1)))
     plain_conditions: list[str] = []
     for step in steps:
         m = _LEADING_DEADLINE.match(_nfkc(step["condition"]))
@@ -430,6 +436,11 @@ def parse_moppy(raw: str, offer_id: str, url: str | None = None) -> dict:
     ev["osSource"] = "title" if ev["os"] else None
     ev["pointUnit"] = "P"
     text = _nfkc(_text(raw))
+    if not ev["os"]:
+        # The offer terms may state the target OS in a note ("※iOSのみ成果対象となります。"); only an unambiguous single note counts.
+        notes = set(re.findall(r"※\s*(iOS|Android)のみ成果対象", text))
+        if len(notes) == 1:
+            ev["os"], ev["osSource"] = notes.pop(), "page"
     if re.search(r"1P[＝=]1円|1ポイント=1円", text + _nfkc(raw)):
         ev["yenPerPoint"], ev["rateVerified"] = 1, True
     # Moppy prints the number of user reviews ("クチコミ（N件）") in the page tabs: a first-party signal that player

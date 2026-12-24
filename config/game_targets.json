@@ -499,6 +499,98 @@
         "amefuri": ["https://www.amefri.net/detail/id/143483"],
         "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=206457", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206459"]
       }
+    },
+    {
+      "game": "グッズソーティング3D：マッチゲーム",
+      "aliases": ["グッズソーティング3D：マッチゲーム", "グッズソーティング3D:マッチゲーム", "グッズソーティング3D"],
+      "known_urls_by_source": {
+        "amefuri": ["https://www.amefri.net/detail/id/134199"],
+        "moppy": ["https://pc.moppy.jp/ad/detail.php?s_id=161012"],
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=210346"]
+      }
+    },
+    {
+      "game": "Beads Out",
+      "aliases": ["Beads Out", "Beads Out（StepUp）"],
+      "known_urls_by_source": {
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=205592"]
+      }
+    },
+    {
+      "game": "ガーデンスケイプ(Gardenscapes)",
+      "aliases": ["ガーデンスケイプ(Gardenscapes)", "ガーデンスケイプ", "ガーデンスケイプ - Gardenscapes", "Gardenscapes"],
+      "known_urls_by_source": {
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=206356"]
+      }
+    },
+    {
+      "game": "勇者「剣投げるしかねーか」",
+      "aliases": ["勇者「剣投げるしかねーか」", "勇者「剣投げるしかねーか」（ステージ8-3クリア）"],
+      "known_urls_by_source": {
+        "moppy": ["https://pc.moppy.jp/ad/detail.php?s_id=159633&track_ref=category"],
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=187624"]
+      }
+    },
+    {
+      "game": "ラズベリーマッシュ",
+      "aliases": ["ラズベリーマッシュ", "ラズベリーマッシュ（Normalステージを全クリア（フロア6クリア））"],
+      "known_urls_by_source": {
+        "moppy": ["https://pc.moppy.jp/ad/detail.php?s_id=158866&track_ref=category"],
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=181411"]
+      }
+    },
+    {
+      "game": "Double Number Merging",
+      "aliases": ["Double Number Merging", "Double Number Merging（レベル10到達）"],
+      "known_urls_by_source": {
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=192382", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=192382&sort=new"]
+      }
+    },
+    {
+      "game": "Alice's Mergeland",
+      "aliases": ["Alice's Mergeland", "Alice's Mergeland（StepUp）"],
+      "known_urls_by_source": {
+        "amefuri": ["https://www.amefri.net/detail/id/141943", "https://www.amefri.net/detail/id/140892"],
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=208490", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208496", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208490&sort=new"]
+      }
+    },
+    {
+      "game": "サバイバルアイランド――放置型ストラテジーゲーム",
+      "aliases": ["サバイバルアイランド", "サバイバルアイランド――放置型ストラテジーゲーム", "サバイバルアイランド――放置型ストラテジーゲーム（凍てつく島の船LV.6到達）"],
+      "known_urls_by_source": {
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=200255", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200255&sort=new", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=176283&sort=new"]
+      }
+    },
+    {
+      "game": "Idle Food Bar",
+      "aliases": ["Idle Food Bar", "Idle Food Bar（マップ3アンロック）"],
+      "known_urls_by_source": {
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=180770", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=180771", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=180770&sort=new"]
+      }
+    },
+    {
+      "game": "ソウルシフト RE:BORN",
+      "aliases": ["ソウルシフト RE:BORN", "ソウルシフト RE:BORN（StepUp）", "ソウルシフト RE:BORN（多段階）"],
+      "known_urls_by_source": {
+        "amefuri": ["https://www.amefri.net/detail/id/143342", "https://www.amefri.net/detail/id/143343"],
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=210172", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210175"]
+      }
+    },
+    {
+      "game": "Color Bus Trip",
+      "aliases": ["Color Bus Trip", "Color Bus Trip（StepUp）", "Color Bus Trip（多段階）"],
+      "known_urls_by_source": {
+        "amefuri": ["https://www.amefri.net/detail/id/141986", "https://www.amefri.net/detail/id/141987"],
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=208461", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208540"]
+      }
+    },
+    {
+      "game": "TikTok Lite",
+      "aliases": ["TikTok Lite", "TikTok Lite（StepUp）", "TikTokライト"],
+      "known_urls_by_source": {
+        "amefuri": ["https://www.amefri.net/detail/id/143197"],
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210658"]
+      }
     }
   ]
 }

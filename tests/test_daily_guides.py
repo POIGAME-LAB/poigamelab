@@ -95,7 +95,14 @@ def test_offer_table_equals_same_day_evidence(batch, slug):
         c = ev[bdg.offer_key(prev)]
         assert c["live"] is False and c["unavailableReason"]  # shown as no longer available on the latest check
         assert bdg.offer_key(prev) not in {bdg.offer_key(o) for o in meta["offers"]}
-        assert f"{prev['totalDisplayedPt']:,}pt" not in text  # an old amount is never presented as current
+        # an old amount is never presented as current, unless a live offer in the same table shows that very amount
+        # (its total, or the regular amount of an increase); then the page must say the old listing has ended
+        current = {o["totalDisplayedPt"] for o in meta["offers"]} | {
+            (o.get("temporaryIncrease") or {}).get("regularPt") for o in meta["offers"]}
+        if prev["totalDisplayedPt"] in current:
+            assert "掲載終了" in text and str(prev["pointId"]) in text
+        else:
+            assert f"{prev['totalDisplayedPt']:,}pt" not in text
 
 
 @pytest.mark.parametrize("batch,slug", ARTICLES, ids=IDS)

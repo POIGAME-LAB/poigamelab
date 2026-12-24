@@ -1,0 +1,28 @@
+{
+  "heroStats": [
+    {
+      "label": "期限",
+      "value": "20日以内"
+    },
+    {
+      "label": "表示報酬",
+      "value": "ワラウ360pt（Android）"
+    },
+    {
+      "label": "公開記録の到達",
+      "value": "4〜5日〜10日位（記録3件）"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（Android・200255）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200255"
+    }
+  ],
+  "contextLabel": "ワラウの現在の案件ページを見る →",
+  "related": [],
+  "registry": {
+    "label": "船LV.6到達の攻略を読む →",
+    "description": "ワラウ360pt（Android・期限20日）の凍てつく島の船LV.6到達案件の条件を整理し、4〜5日〜10日位の実例、島ごとの進め方、撤退ラインをまとめています。"
+  }
+}
