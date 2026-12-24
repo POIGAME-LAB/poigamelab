@@ -1,0 +1,41 @@
+{
+  "heroStats": [
+    {
+      "label": "期限（ワラウ・インストールから）",
+      "value": "30日"
+    },
+    {
+      "label": "表示合計（ワラウ・課金Step含む）",
+      "value": "6,410pt"
+    },
+    {
+      "label": "口コミで一番進んだステージ",
+      "value": "600"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（iOS・210172）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210172"
+    }
+  ],
+  "contextLabel": "ワラウの現在の案件ページを見る →",
+  "related": [
+    {
+      "label": "Sand Loop ポイ活攻略",
+      "href": "sand-loop-guide.html"
+    },
+    {
+      "label": "Merge Help ポイ活攻略",
+      "href": "merge-help-guide.html"
+    },
+    {
+      "label": "ウッドパズル Screw ポイ活攻略",
+      "href": "wood-puzzle-screw-guide.html"
+    }
+  ],
+  "registry": {
+    "label": "ステージ6001までの条件を読む →",
+    "description": "ワラウ8Stepとアメフリの条件、課金Stepの金額、ステージ550・600まで進んだ口コミと序盤で撤退した例、放置では進まない点をまとめています。"
+  }
+}

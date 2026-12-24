@@ -567,6 +567,22 @@
       "known_urls_by_source": {
         "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=180770", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=180771", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=180770&sort=new"]
       }
+    },
+    {
+      "game": "ソウルシフト RE:BORN",
+      "aliases": ["ソウルシフト RE:BORN", "ソウルシフト RE:BORN（StepUp）", "ソウルシフト RE:BORN（多段階）"],
+      "known_urls_by_source": {
+        "amefuri": ["https://www.amefri.net/detail/id/143342", "https://www.amefri.net/detail/id/143343"],
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=210172", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210175"]
+      }
+    },
+    {
+      "game": "Color Bus Trip",
+      "aliases": ["Color Bus Trip", "Color Bus Trip（StepUp）", "Color Bus Trip（多段階）"],
+      "known_urls_by_source": {
+        "amefuri": ["https://www.amefri.net/detail/id/141987", "https://www.amefri.net/detail/id/141986"],
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=208461", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208540"]
+      }
     }
   ]
 }

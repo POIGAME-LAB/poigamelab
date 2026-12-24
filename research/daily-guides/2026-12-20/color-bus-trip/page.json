@@ -1,0 +1,49 @@
+{
+  "heroStats": [
+    {
+      "label": "期限（ワラウ・インストールから）",
+      "value": "30日"
+    },
+    {
+      "label": "表示合計（ワラウ・課金Step含む）",
+      "value": "5,830pt"
+    },
+    {
+      "label": "口コミで一番進んだレベル",
+      "value": "約100"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（iOS・208461）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208461"
+    },
+    {
+      "label": "ワラウの案件ページ（Android・208540）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208540"
+    },
+    {
+      "label": "アメフリの案件ページ（Android多段階）",
+      "url": "https://www.amefri.net/detail/id/141987"
+    }
+  ],
+  "contextLabel": "ワラウの現在の案件ページを見る →",
+  "related": [
+    {
+      "label": "Sand Loop ポイ活攻略",
+      "href": "sand-loop-guide.html"
+    },
+    {
+      "label": "Merge Help ポイ活攻略",
+      "href": "merge-help-guide.html"
+    },
+    {
+      "label": "ウッドパズル Screw ポイ活攻略",
+      "href": "wood-puzzle-screw-guide.html"
+    }
+  ],
+  "registry": {
+    "label": "レベル3000までの条件を読む →",
+    "description": "ワラウ14Stepとアメフリの条件、課金Stepの金額、レベル100前後まで進んだ口コミと早めに撤退した例、広告の出方をまとめています。"
+  }
+}

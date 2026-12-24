@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "game": "ソウルシフト RE:BORN",
+  "aliases": [
+    "ソウルシフト RE:BORN（StepUp）",
+    "ソウルシフト RE:BORN（多段階）"
+  ],
+  "slug": "soul-shift-reborn",
+  "title": "ソウルシフト RE:BORN ポイ活攻略｜ステージ6001までの条件と550・600ステージの実例",
+  "seoTitle": "ソウルシフト RE:BORN ポイ活攻略｜ステージ6001までの条件と550・600ステージの実例",
+  "metaDescription": "ソウルシフト RE:BORNのポイ活案件を攻略。ワラウ8Stepの条件と課金Step、ステージ550・600まで進んだ口コミ、序盤で撤退した例、放置では進まない点の注意をまとめます。",
+  "os": [
+    "iOS",
+    "Android"
+  ],
+  "researchDate": "2026-12-20",
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "soul-shift-reborn-guide.html",
+  "canonical": "https://poigamelab.com/soul-shift-reborn-guide.html",
+  "identity": {
+    "advertiserOnOfferPage": "PLAYLINKS Corp.（ワラウ案件ページの表示）",
+    "storeVerified": true,
+    "appStore": {
+      "appId": "6784551416",
+      "developer": "PLAYLINKS Corp.",
+      "seller": "PLAYLINKS Corp."
+    },
+    "googlePlay": {
+      "package": "com.playlinks.ogag.live",
+      "developer": "PLAYLINKS Corp."
+    },
+    "note": "両ストアの提供元が広告主表示と同じ（日本時間2026-12-22にストアのページを開いて確認）"
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "offerKey": "warau:210172",
+      "kind": "stepup",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210172",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 6410,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "ステージ41クリア",
+          "rewardPt": 10,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ステージ151クリア",
+          "rewardPt": 30,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ステージ551クリア",
+          "rewardPt": 100,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "累計$50以上の購入",
+          "rewardPt": 1200,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ステージ2001クリア",
+          "rewardPt": 470,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "累計$100以上の購入",
+          "rewardPt": 1600,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ステージ4001クリア",
+          "rewardPt": 800,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "ステージ6001クリア",
+          "rewardPt": 2200,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 3610,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-20T01:24:48+00:00",
+      "sumIsNotPredictedEarnings": true,
+      "pointId": "210172"
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "ワラウの口コミは案件ページ2つに同じ一覧が表示され、各投稿者がどちらの条件・どのOSで挑戦したかは分からない",
+    "ステージ2001以上に届いた人の口コミは、ワラウでは確認できなかった（X等の投稿は環境から原文を開けず使っていない）",
+    "モッピー・ハピタス・ちょびリッチ・COINCOMEの案件は今回確認していない（掲載なしとは断定しない）",
+    "アメフリ（143342・143343）は2026-12-21に減額を確認した。この環境から当日の取得データを記録し直せないため、金額は扱わず案件ページを見てもらう形にした",
+    "ワラウAndroid（210175）は2026-12-22に掲載終了を確認したため、現行の案件から外した（出典M2としては残す）"
+  ],
+  "previousOffers": []
+}

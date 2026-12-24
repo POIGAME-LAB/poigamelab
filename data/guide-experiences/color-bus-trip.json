@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "game": "Color Bus Trip",
+  "updatedAt": "2026-12-20",
+  "title": "実際の到達ペース",
+  "intro": "独立した公開記録の個別実例です。達成保証ではありません。",
+  "notice": "ワラウの口コミは案件ページ2つ（iOS・Android）に同じ一覧が表示されます。日数は本人の記載どおりで、「ぐらい」などの表現は数値化していません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-20。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "in_progress",
+      "summary": "100ステージまではやった",
+      "milestones": [
+        {
+          "day": null,
+          "label": "100ステージまで進行（進捗報告）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208461"
+      ],
+      "sourceDetails": [
+        "かいくんさん（ワラウ口コミ・男性・50代）",
+        "2026-11-24",
+        "100ステージまではやった"
+      ],
+      "postedOn": "2026-11-24",
+      "checkedAt": "2026-12-20",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「あまりオススメしないかも」と記載。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "retired",
+      "summary": "1日目にステージ83で終了",
+      "milestones": [
+        {
+          "day": 1,
+          "label": "1日目ステージ83で終了"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208461"
+      ],
+      "sourceDetails": [
+        "ＴＢＫさん（ワラウ口コミ・男性・30代）",
+        "2026-11-24",
+        "1日目にステージ83で終了"
+      ],
+      "postedOn": "2026-11-24",
+      "checkedAt": "2026-12-20",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "75レベルからクリアのたびに広告が出ると記載。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "retired",
+      "summary": "STEP50目前で難しいレベルに詰まった",
+      "milestones": [
+        {
+          "day": null,
+          "label": "STEP50目前で停止"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208461"
+      ],
+      "sourceDetails": [
+        "ていあらさん（ワラウ口コミ・女性・40代）",
+        "2026-11-14",
+        "STEP50目前で難しいレベルに詰まった"
+      ],
+      "postedOn": "2026-11-14",
+      "checkedAt": "2026-12-20",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "クリアの爽快感は良いと記載。"
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "retired",
+      "summary": "早々に離脱",
+      "milestones": [
+        {
+          "day": null,
+          "label": "早々に離脱"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208461"
+      ],
+      "sourceDetails": [
+        "れんさん（ワラウ口コミ・女性・10代）",
+        "2026-12-02",
+        "早々に離脱"
+      ],
+      "postedOn": "2026-12-02",
+      "checkedAt": "2026-12-20",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "単調で飽きたと記載。"
+    },
+    {
+      "id": "E",
+      "label": "プレイヤーE",
+      "status": "retired",
+      "summary": "最初のSTEPのみ",
+      "milestones": [
+        {
+          "day": null,
+          "label": "最初のSTEPのみで終了"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208461"
+      ],
+      "sourceDetails": [
+        "まーとさん（ワラウ口コミ・男性・40代）",
+        "2026-11-15",
+        "最初のSTEPのみ"
+      ],
+      "postedOn": "2026-11-15",
+      "checkedAt": "2026-12-20",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "長時間で乗り物酔いのような感覚になったと記載。"
+    },
+    {
+      "id": "F",
+      "label": "プレイヤーF",
+      "status": "in_progress",
+      "summary": "レベル20を超え、続けてみる（進捗報告）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル20超の時点の報告"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208461"
+      ],
+      "sourceDetails": [
+        "まぁ。さん（ワラウ口コミ・女性・30代）",
+        "2026-11-19",
+        "レベル20を超え、続けてみる（進捗報告）"
+      ],
+      "postedOn": "2026-11-19",
+      "checkedAt": "2026-12-20",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "レベル20を超えるとクリアごとに広告が出るが、そこまで気にならないと記載。"
+    },
+    {
+      "id": "G",
+      "label": "プレイヤーG",
+      "status": "in_progress",
+      "summary": "レベル30ぐらいまでは簡単（進捗報告）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル30ぐらいの時点の報告"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208461"
+      ],
+      "sourceDetails": [
+        "ゆまいるさん（ワラウ口コミ・男性・20代）",
+        "2026-12-17",
+        "レベル30ぐらいまでは簡単（進捗報告）"
+      ],
+      "postedOn": "2026-12-17",
+      "checkedAt": "2026-12-20",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「ぐらい」は数値化していない。少額を稼ぐならそのくらいまでが良いと記載。"
+    }
+  ]
+}

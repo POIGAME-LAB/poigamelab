@@ -95,6 +95,8 @@ ROOT_FILES = (
     "double-number-merging-guide.html",
     "idle-food-bar-guide.html",
     "survivor-island-guide.html",
+    "color-bus-trip-guide.html",
+    "soul-shift-reborn-guide.html",
     "data-status.html",
     "new-game-status.html",
     "existing-game-status.html",

@@ -1,0 +1,99 @@
+{
+ "schemaVersion": 1,
+ "productionDate": "2026-12-20",
+ "timezone": "Asia/Tokyo",
+ "inputs": {
+  "checkedDateJst": "2026-12-20",
+  "mainCommit": "99f1e19",
+  "candidatesFile": "research/daily-guides/2026-12-20/candidates.json",
+  "triageFile": null,
+  "note": "Google Driveの「口コミ集計_2026-12-20」（Muse作成）の5ゲームを対象に、ワラウの口コミ欄を直接取得して原文で確認し直した。triage.jsonは作っていない。"
+ },
+ "dedupe": {
+  "openPullRequestsChecked": [
+   "#402",
+   "#401",
+   "#400",
+   "#398",
+   "#396",
+   "#394",
+   "#393",
+   "#389",
+   "#388"
+  ],
+  "remoteBranchGuidePagesScanned": true,
+  "notionControlRoomChecked": false,
+  "overlapNote": "5ゲームとも、guide_catalog・games.csv・リモートブランチ・open PRに既存の記事なし。"
+ },
+ "targetMax": 5,
+ "completedCount": 2,
+ "publicationAuthorized": false,
+ "decisions": [
+  {
+   "game": "ソウルシフト RE:BORN",
+   "decision": "completed",
+   "slug": "soul-shift-reborn",
+   "reason": "ワラウiOS210172・Android210175（全8Step・6,410pt、30日以内、課金Step2件）、アメフリiOS143342・Android143343（8Step）を当日取得で確認。ワラウ口コミ6件を原文で読み、到達・撤退が書かれた独立3人を採用（感想のみ・数字なしの3人は除外）。X投稿（Muse集計の2人）はこの環境から原文を確認できず不使用。",
+   "playerSearch": {
+    "queries": [
+     "ワラウ口コミ欄（案件210172・新着順・1ページ全件）"
+    ],
+    "recordsFound": 3,
+    "independentPlayers": 3
+   }
+  },
+  {
+   "game": "Color Bus Trip",
+   "decision": "completed",
+   "slug": "color-bus-trip",
+   "reason": "ワラウiOS208461・Android208540（全14Step・5,830pt、30日以内、課金Step3件）、アメフリiOS141986・Android141987（14Step）を当日取得で確認。ワラウ口コミ9件を原文で読み、到達・撤退が書かれた独立7人を採用（感想のみ2人は除外）。X投稿（Muse集計の1人）は原文を確認できず不使用。",
+   "playerSearch": {
+    "queries": [
+     "ワラウ口コミ欄（案件208461・新着順・1ページ全件）"
+    ],
+    "recordsFound": 7,
+    "independentPlayers": 7
+   }
+  },
+  {
+   "game": "三國志 戦棋版",
+   "decision": "held",
+   "reason": "ワラウ口コミ0件。実例はXの1人だけで、この環境から原文を確認できず使えない（独立2人以上・3件以上に届かない）。",
+   "playerSearch": {
+    "queries": [
+     "Muse集計（ワラウ口コミ0件・X内検索）"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Triple Match 3D: Logic Sort",
+   "decision": "held",
+   "reason": "ワラウの案件IDをMuseが特定できておらず、確認済みの実例が0人。",
+   "playerSearch": {
+    "queries": [
+     "Muse集計（X内検索）"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Serpent Chain Defense",
+   "decision": "held",
+   "reason": "ワラウの案件IDが未特定。実例2人はXの投稿で、この環境から原文を確認できず使えない。",
+   "playerSearch": {
+    "queries": [
+     "Muse集計（X内検索）"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  }
+ ],
+ "manualBatch": {
+  "operatorRequested": true,
+  "reason": "ササの指示（2026-12-15）で、Muse集計から毎日記事化。10ゲーム検索ルールの対象外"
+ }
+}

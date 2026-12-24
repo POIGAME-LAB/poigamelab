@@ -404,5 +404,19 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
     links: [
       { label: "船LV.6到達の攻略を読む →", href: "survivor-island-guide.html" }
     ]
+  },
+  "Color Bus Trip": {
+    title: "Color Bus Trip ポイ活攻略",
+    description: "ワラウ14Stepとアメフリの条件、課金Stepの金額、レベル100前後まで進んだ口コミと早めに撤退した例、広告の出方をまとめています。",
+    links: [
+      { label: "レベル3000までの条件を読む →", href: "color-bus-trip-guide.html" }
+    ]
+  },
+  "ソウルシフト RE:BORN": {
+    title: "ソウルシフト RE:BORN ポイ活攻略",
+    description: "ワラウ8Stepとアメフリの条件、課金Stepの金額、ステージ550・600まで進んだ口コミと序盤で撤退した例、放置では進まない点をまとめています。",
+    links: [
+      { label: "ステージ6001までの条件を読む →", href: "soul-shift-reborn-guide.html" }
+    ]
   }
 });
