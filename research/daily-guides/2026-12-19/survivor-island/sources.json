@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-19",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "ワラウ Android案件200255（船LV.6到達）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200255",
+      "type": "point_site",
+      "checkedAt": "2026-12-19",
+      "bodyConfirmed": true,
+      "claims": [
+        "単一条件：初回アプリインストール後、凍てつく島の船LV.6到達、360pt、インストール日から20日以内、増額表示なし",
+        "他到達地点の案件を使った場合は本広告のポイントが対象外、あんしん保証の申請期限はインストール日から50日以内"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-19T01:30:10+00:00",
+      "responseSha256": "a4caad0cd375d89ce2f80a8dbed234f4f03158d248901669a6f6bbe4e759f743"
+    },
+    {
+      "id": "M2",
+      "title": "ワラウ案件ページの口コミ（複数投稿者）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200255&sort=new",
+      "type": "player",
+      "checkedAt": "2026-12-19",
+      "bodyConfirmed": true,
+      "claims": [
+        "口コミ5件（評価3.2）。新着順で最後のページまで読み、2026年に到達を書いた3人を実例に採用。到達の記載がない2人は除外"
+      ],
+      "retrieval": "direct_http_200",
+      "individualSourceDetailsRequired": true,
+      "reviewIndexFile": "research/daily-guides/2026-12-19/evidence/survivor-island-offers.json"
+    },
+    {
+      "id": "M3",
+      "title": "X クロまめ（2026年1月9日）",
+      "url": "https://x.com/kuromame_vlog/status/2009631443153281327",
+      "type": "player",
+      "checkedAt": "2026-12-19",
+      "bodyConfirmed": true,
+      "claims": [
+        "「本日達成 サバイバルアイランド」（到達点・日数の記載なし。人数外）"
+      ],
+      "retrieval": "x_og_description_via_twitterbot_ua_200"
+    },
+    {
+      "id": "M4",
+      "title": "ワラウポイント換算",
+      "url": "https://www.warau.jp/help/qa/1475/",
+      "type": "official",
+      "checkedAt": "2026-12-19",
+      "bodyConfirmed": true,
+      "claims": [
+        "1pt＝1円"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-19T01:40:00+00:00",
+      "responseSha256": "b975608592562ea0572ee36d645bb69cd57144c6d70a1f897a18337d5543569d"
+    },
+    {
+      "id": "M5",
+      "title": "ワラウ 船LV.9案件ページの口コミ",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=176283&sort=new",
+      "type": "player",
+      "checkedAt": "2026-12-19",
+      "bodyConfirmed": true,
+      "claims": [
+        "別の到達地点（船LV.9）の口コミ。案件ページの条件は今回読み取れず、人数に数えていない（参考のみ）"
+      ],
+      "retrieval": "direct_http_200",
+      "individualSourceDetailsRequired": true,
+      "reviewIndexFile": "research/daily-guides/2026-12-19/evidence/survivor-island-offers.json"
+    },
+    {
+      "id": "M6",
+      "title": "Google Play Survivor Island-Idle Game（Longames）",
+      "url": "https://play.google.com/store/apps/details?id=com.jlyt.SurvivorIsland&hl=ja",
+      "type": "official",
+      "checkedAt": "2026-12-19",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名Survivor Island-Idle Game、提供元Longames、パッケージcom.jlyt.SurvivorIsland、広告あり",
+        "説明：無人島で生存者を率いて建設し生き延びる"
+      ],
+      "retrievedAt": "2026-12-22T04:30:00+00:00",
+      "retrievalNote": "日本時間2026-12-22にクラウドブラウザでストアのページを開いて確認（記事の作成日は2026-12-19）"
+    },
+    {
+      "id": "M7",
+      "title": "App Store サバイバルアイランド――放置型ストラテジーゲーム（MOBIBRAIN TECHNOLOGY）",
+      "url": "https://apps.apple.com/jp/app/id6451130382",
+      "type": "official",
+      "checkedAt": "2026-12-19",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名サバイバルアイランド――放置型ストラテジーゲーム、デベロッパ・販売元MOBIBRAIN TECHNOLOGY PTE. LTD.、著作権Longames TEC Co.,Ltd、アプリID 6451130382",
+        "説明：島を建設して生存者を集め、破損した大船を修復して島から脱出する"
+      ],
+      "retrievedAt": "2026-12-22T04:30:00+00:00",
+      "retrievalNote": "日本時間2026-12-22にクラウドブラウザでストアのページを開いて確認（記事の作成日は2026-12-19）"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-19",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "ワラウ iOS案件192382",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=192382",
+      "type": "point_site",
+      "checkedAt": "2026-12-19",
+      "bodyConfirmed": true,
+      "claims": [
+        "単一条件：初回アプリインストール後、レベル10到達、530pt、インストール日から14日以内、増額表示なし、広告主puzzle studio、評価3.8（13件）",
+        "起動後最短30分・条件達成後24時間以内に判定、あんしん保証の申請期限はインストール日から50日以内"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-19T01:25:04+00:00",
+      "responseSha256": "52fd46e2714a67abfb747ffc1f4dcb41bb9c09dfc7cbdb37cf004f31e3a8f057"
+    },
+    {
+      "id": "M2",
+      "title": "ワラウ案件ページの口コミ（複数投稿者）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=192382&sort=new",
+      "type": "player",
+      "checkedAt": "2026-12-19",
+      "bodyConfirmed": true,
+      "claims": [
+        "口コミ総数13件（評価3.8）。新着順で最後のページまで読み、直近1年以内で到達・所要を書いた投稿者を実例に採用"
+      ],
+      "retrieval": "direct_http_200",
+      "individualSourceDetailsRequired": true,
+      "reviewIndexFile": "research/daily-guides/2026-12-19/evidence/double-number-merging-offers.json"
+    },
+    {
+      "id": "M3",
+      "title": "X しゅふちゃん（2026年9月26日）",
+      "url": "https://x.com/sensyafuchan/status/2103678133463609690",
+      "type": "player",
+      "checkedAt": "2026-12-19",
+      "bodyConfirmed": true,
+      "claims": [
+        "モッピーで挑戦、レベル10到達、レベル1=500exp・レベル2=1000exp…、レベル5超えで上がらなくなる、約10日"
+      ],
+      "retrieval": "x_og_description_via_twitterbot_ua_200"
+    },
+    {
+      "id": "M4",
+      "title": "X モピたび（2026年6月25日）",
+      "url": "https://x.com/hawaii2027jal/status/2070154267772760197",
+      "type": "player",
+      "checkedAt": "2026-12-19",
+      "bodyConfirmed": true,
+      "claims": [
+        "承認一覧に Double Number Merging（レベル10到達）620P"
+      ],
+      "retrieval": "x_og_description_via_twitterbot_ua_200"
+    },
+    {
+      "id": "M5",
+      "title": "X ranran（2025年12月23日）",
+      "url": "https://x.com/ranran_poipoi/status/2003308013088825721",
+      "type": "player",
+      "checkedAt": "2026-12-19",
+      "bodyConfirmed": true,
+      "claims": [
+        "レベル10到達、1マージ1exp、強制広告（短）あり、1日目Lv4"
+      ],
+      "retrieval": "x_og_description_via_twitterbot_ua_200"
+    },
+    {
+      "id": "M6",
+      "title": "ワラウポイント換算",
+      "url": "https://www.warau.jp/help/qa/1475/",
+      "type": "official",
+      "checkedAt": "2026-12-19",
+      "bodyConfirmed": true,
+      "claims": [
+        "1pt＝1円"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-19T01:40:00+00:00",
+      "responseSha256": "b975608592562ea0572ee36d645bb69cd57144c6d70a1f897a18337d5543569d"
+    },
+    {
+      "id": "M7",
+      "title": "App Store Double Number Merging（puzzle studio）",
+      "url": "https://apps.apple.com/jp/app/id6736434801",
+      "type": "official",
+      "checkedAt": "2026-12-19",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名Double Number Merging、デベロッパpuzzle studio、販売元PUZZLE STUDIO COMPANY LIMITED、アプリID 6736434801、無料・アプリ内課金あり",
+        "説明：上から落ちてくる数字ブロックの列を選んで、同じ数字をマージしていくパズル"
+      ],
+      "retrievedAt": "2026-12-22T04:30:00+00:00",
+      "retrievalNote": "日本時間2026-12-22にクラウドブラウザでストアのページを開いて確認（記事の作成日は2026-12-19）"
+    }
+  ]
+}

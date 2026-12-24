@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "game": "Double Number Merging",
+  "aliases": [
+    "Double Number Merging",
+    "Double Number Merging（レベル10到達）",
+    "ダブルナンバーマージング"
+  ],
+  "slug": "double-number-merging",
+  "title": "Double Number Merging ポイ活攻略｜レベル10到達の所要日数と進め方",
+  "seoTitle": "Double Number Merging ポイ活攻略｜レベル10到達の所要日数と進め方",
+  "metaDescription": "Double Number Merging（ダブルナンバーマージ）のレベル10到達案件を攻略。ワラウiOS530pt・期限14日の条件と、1週間〜約10日の実例、レベルごとの進み方と広告の扱いを出典つきで紹介。",
+  "os": [
+    "iOS"
+  ],
+  "researchDate": "2026-12-19",
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "double-number-merging-guide.html",
+  "canonical": "https://poigamelab.com/double-number-merging-guide.html",
+  "identity": {
+    "advertiserOnOfferPage": "puzzle studio",
+    "storeVerified": true,
+    "note": "App Storeのデベロッパ名が広告主表示と同じ（日本時間2026-12-22にストアのページを開いて確認）",
+    "appStore": {
+      "appId": "6736434801",
+      "developer": "puzzle studio",
+      "seller": "PUZZLE STUDIO COMPANY LIMITED"
+    }
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "offerKey": "warau:192382",
+      "pointId": "192382",
+      "kind": "single",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=192382",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 530,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "レベル10到達",
+          "rewardPt": 530,
+          "requiresPayment": false,
+          "deadlineDays": 14
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 530,
+      "guaranteeApplicationDays": 50,
+      "verifiedAt": "2026-12-19T01:25:04+00:00",
+      "sumIsNotPredictedEarnings": true
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "対象はワラウのiOS（192382）のみ。ワラウのAndroid版、アメフリ（読み取れず）、モッピー、COINCOMEの案件は条件と金額を読める形で確認できていない",
+    "モッピーの620PはX投稿の記載で、現在の案件ページは確認していない",
+    "ワラウ口コミは投稿時期の案件条件で書かれており、当時の報酬額は今回と異なる可能性がある"
+  ]
+}
