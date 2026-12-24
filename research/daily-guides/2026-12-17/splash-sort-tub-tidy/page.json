@@ -1,0 +1,49 @@
+{
+  "heroStats": [
+    {
+      "label": "期限（インストールから）",
+      "value": "30日"
+    },
+    {
+      "label": "表示合計の最高額（アメフリiOS・円換算）",
+      "value": "10,949円"
+    },
+    {
+      "label": "口コミで確認できた最高レベル",
+      "value": "400"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（Android・206457）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206457"
+    },
+    {
+      "label": "ワラウの案件ページ（iOS・206459）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206459"
+    },
+    {
+      "label": "アメフリの案件ページ（iOS・多段階）",
+      "url": "https://www.amefri.net/detail/id/143483"
+    }
+  ],
+  "contextLabel": "ワラウの現在の案件ページを見る →",
+  "related": [
+    {
+      "label": "ミステリータウン ポイ活攻略",
+      "href": "mystery-town-guide.html"
+    },
+    {
+      "label": "Merge Help ポイ活攻略",
+      "href": "merge-help-guide.html"
+    },
+    {
+      "label": "ファミリーファームの冒険 ポイ活攻略",
+      "href": "family-farm-adventure-guide.html"
+    }
+  ],
+  "registry": {
+    "label": "30日のStepUp条件と口コミを読む →",
+    "description": "ワラウ・アメフリの30日StepUp条件と報酬、レベル40・80でやめる、400が限界という口コミ、広告とポイント反映の注意をまとめています。"
+  }
+}

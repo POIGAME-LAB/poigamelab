@@ -486,6 +486,21 @@
       }
     },
     {
+      "game": "LINE：ジグソーパズル",
+      "aliases": ["LINE：ジグソーパズル", "LINE ジグソーパズル"],
+      "known_urls_by_source": {
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=177178", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=177179"]
+      }
+    },
+    {
+      "game": "スプラッシュソート：お風呂のおもちゃ3つそろえ（Splash Sort: Tub Tidy 3D）",
+      "aliases": ["スプラッシュソート：お風呂のおもちゃ3つそろえ（Splash Sort: Tub Tidy 3D）", "スプラッシュソート：お風呂のおもちゃ3つそろえ", "Splash Sort: Tub Tidy 3D", "スプラッシュソート"],
+      "known_urls_by_source": {
+        "amefuri": ["https://www.amefri.net/detail/id/143483"],
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=206457", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206459"]
+      }
+    },
+    {
       "game": "Double Number Merging",
       "aliases": ["Double Number Merging", "Double Number Merging（レベル10到達）"],
       "known_urls_by_source": {
