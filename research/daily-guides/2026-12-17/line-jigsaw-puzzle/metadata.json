@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "game": "LINE：ジグソーパズル",
+  "aliases": [
+    "LINE ジグソーパズル",
+    "LINE：ジグソーパズル（全ピース数クリア）"
+  ],
+  "slug": "line-jigsaw-puzzle",
+  "title": "LINE ジグソーパズル ポイ活攻略｜全8種のピース数を7日以内にクリアする条件と実例",
+  "seoTitle": "LINE ジグソーパズル ポイ活攻略｜全8種のピース数を7日以内にクリアする条件と実例",
+  "metaDescription": "LINE：ジグソーパズルのポイ活案件を攻略。ワラウの条件（7日以内に全8種のピース数をクリアで100pt）、1日・3日で達成した実例、広告と分割設定の注意をまとめます。",
+  "os": [
+    "iOS",
+    "Android"
+  ],
+  "researchDate": "2026-12-17",
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "line-jigsaw-puzzle-guide.html",
+  "canonical": "https://poigamelab.com/line-jigsaw-puzzle-guide.html",
+  "identity": {
+    "advertiserOnOfferPage": "LINE株式会社（ワラウ案件ページの表示）"
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "offerKey": "warau:177178",
+      "kind": "single",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=177178",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 100,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "7日以内にパズルを問わず全てのピース数を1度以上クリア",
+          "rewardPt": 100,
+          "requiresPayment": false,
+          "deadlineDays": 7
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 100,
+      "guaranteeApplicationDays": 20,
+      "verifiedAt": "2026-12-24T07:49:20+00:00",
+      "sumIsNotPredictedEarnings": true,
+      "pointId": "177178"
+    },
+    {
+      "site": "warau",
+      "offerKey": "warau:177179",
+      "kind": "single",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=177179",
+      "os": "Android",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 100,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "7日以内にパズルを問わず全てのピース数を1度以上クリア",
+          "rewardPt": 100,
+          "requiresPayment": false,
+          "deadlineDays": 7
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 100,
+      "guaranteeApplicationDays": 20,
+      "verifiedAt": "2026-12-24T07:49:22+00:00",
+      "sumIsNotPredictedEarnings": true,
+      "pointId": "177179"
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "ストアのページは2026-12-21（日本時間）に確認。内課金の中身は確認していない",
+    "ワラウの口コミは案件ページ2つに同じ一覧が表示され、各投稿者がどちらのOSで挑戦したかは分からない",
+    "2025年12月24日より前の口コミは実例に使っていない",
+    "アメフリ・モッピー・ハピタス・ちょびリッチ・COINCOMEの案件は今回確認していない（掲載なしとは断定しない）",
+    "X・ブログは根拠に使っていない"
+  ],
+  "previousOffers": []
+}

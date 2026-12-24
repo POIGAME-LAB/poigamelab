@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-24",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "ワラウ Android案件206457（StepUp・口コミ一覧）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206457",
+      "type": "point_site",
+      "checkedAt": "2026-12-24",
+      "bodyConfirmed": true,
+      "claims": [
+        "全11Step・表示合計8,000pt、課金Stepなし",
+        "インストール日から30日以内",
+        "口コミ一覧（実例の根拠・10件）"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-24T07:49:20+00:00",
+      "responseSha256": "c71b9ecdbda3565bc9f4e7480e4def06ec7c31b1c9186b3d7cac551e3dbe7c1b"
+    },
+    {
+      "id": "M2",
+      "title": "ワラウ iOS案件206459（StepUp・口コミ一覧）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206459",
+      "type": "point_site",
+      "checkedAt": "2026-12-24",
+      "bodyConfirmed": true,
+      "claims": [
+        "全11Step・表示合計4,650pt、課金Stepなし",
+        "インストール日から30日以内",
+        "口コミ一覧（M1と同じ内容）"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-24T07:49:22+00:00",
+      "responseSha256": "6d2321e7b325b536eeab30877dcbf7d99fc40d9c4e69c4933f1c1f9c1805c5e1"
+    },
+    {
+      "id": "M3",
+      "title": "アメフリ iOS多段階案件143483",
+      "url": "https://www.amefri.net/detail/id/143483",
+      "type": "point_site",
+      "checkedAt": "2026-12-24",
+      "bodyConfirmed": true,
+      "claims": [
+        "全14Step・合計109,490pt（10,949円分）",
+        "30日以内、通常6,681円分から増額（終了日の記載なし）",
+        "10pt＝1円"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-24T07:49:25+00:00",
+      "responseSha256": "219c9a0151f94f01f13ff0faac474dfdeed65bea09fa79308f1edf1fba4ebd1f"
+    },
+    {
+      "id": "M4",
+      "title": "X：T・A・JI@一般さんの投稿（2026年10月31日表示）",
+      "url": "https://x.com/poipoi_ka_tsu/status/2116464655501856990",
+      "type": "sns",
+      "checkedAt": "2026-12-17",
+      "bodyConfirmed": true,
+      "claims": [
+        "「たまにクリア無理ゲーな時がある」（感想のみ・人数外）"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-17T07:20:00+00:00"
+    },
+    {
+      "id": "M5",
+      "title": "Google Play スプラッシュソート：お風呂のおもちゃ3つそろえ（Vicapp Game）",
+      "url": "https://play.google.com/store/apps/details?id=com.vaqba.m3d06r.splash.sort.tidy&hl=ja",
+      "type": "official",
+      "checkedAt": "2026-12-17",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名スプラッシュソート：お風呂のおもちゃ3つそろえ、提供元Vicapp Game、パッケージcom.vaqba.m3d06r.splash.sort.tidy、広告あり、最終更新2026/08/26",
+        "説明：浮かぶバストイを3つ順にそろえて消す、ストックトレイが埋まるとゲームオーバー"
+      ],
+      "retrievedAt": "2026-12-20T17:05:00+00:00",
+      "retrievalNote": "日本時間では2026-12-21未明に確認（記事の作成日は2026-12-17）"
+    },
+    {
+      "id": "M6",
+      "title": "App Store Splash Sort: Tub Tidy 3D（VicApp Game）",
+      "url": "https://apps.apple.com/jp/app/id6767481461",
+      "type": "official",
+      "checkedAt": "2026-12-17",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名Splash Sort: Tub Tidy 3D、デベロッパVicApp Game、販売元Beijing Weikapo Technology Co., Ltd、アプリID 6767481461、無料、バージョン0.3.1",
+        "説明：木箱が求めるおもちゃを3つそろえる、下の5つの枠が埋まるとレベル終了"
+      ],
+      "retrievedAt": "2026-12-20T17:05:00+00:00",
+      "retrievalNote": "日本時間では2026-12-21未明に確認（記事の作成日は2026-12-17）"
+    }
+  ]
+}

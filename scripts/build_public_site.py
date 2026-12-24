@@ -84,6 +84,8 @@ ROOT_FILES = (
     "classic-solitaire-guide.html",
     "find-the-spot-differences-guide.html",
     "math-solitaire-guide.html",
+    "line-jigsaw-puzzle-guide.html",
+    "splash-sort-tub-tidy-guide.html",
     "color-bus-trip-guide.html",
     "soul-shift-reborn-guide.html",
     "data-status.html",
