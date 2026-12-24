@@ -327,5 +327,19 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
     links: [
       { label: "レベル500・30日の攻略を読む →", href: "math-solitaire-guide.html" }
     ]
+  },
+  "LINE：ジグソーパズル": {
+    title: "LINE：ジグソーパズル ポイ活攻略",
+    description: "ワラウの条件（7日以内に全8種のピース数をクリアで100pt）、1日・3日で達成した実例、広告と「分割あり」設定の注意をまとめています。",
+    links: [
+      { label: "全8種のピース数・7日の攻略を読む →", href: "line-jigsaw-puzzle-guide.html" }
+    ]
+  },
+  "スプラッシュソート：お風呂のおもちゃ3つそろえ（Splash Sort: Tub Tidy 3D）": {
+    title: "スプラッシュソート：お風呂のおもちゃ3つそろえ（Splash Sort: Tub Tidy 3D） ポイ活攻略",
+    description: "ワラウ・アメフリの30日StepUp条件と報酬、レベル40・80でやめる、400が限界という口コミ、広告とポイント反映の注意をまとめています。",
+    links: [
+      { label: "30日のStepUp条件と口コミを読む →", href: "splash-sort-tub-tidy-guide.html" }
+    ]
   }
 });

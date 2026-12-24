@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "game": "スプラッシュソート：お風呂のおもちゃ3つそろえ（Splash Sort: Tub Tidy 3D）",
+  "updatedAt": "2026-12-24",
+  "title": "実際の到達ペース",
+  "intro": "独立した公開記録の個別実例です。達成保証ではありません。",
+  "notice": "ワラウの口コミは同じ一覧が案件ページ2つ（iOS・Android）に表示されます。投稿時の案件条件や報酬額は今回と異なる可能性があります。日数は本人の記載どおりで、数字で書かれていないものは数値化していません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-24。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "retired",
+      "summary": "広告が多く、レベル40前後でやめると書いた",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル40前後でやめる（到達レベルの明記なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206457"
+      ],
+      "sourceDetails": [
+        "てぷくろさん（ワラウ口コミ・女性・50代）",
+        "2026-12-08",
+        "広告が多く、レベル40前後でやめると書いた"
+      ],
+      "postedOn": "2026-12-08",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「流石に辞めます」「40位までは頑張ってるみたいなので、私もそのくらいでやめようと思います」と記載。到達したレベルは書かれていない。課金の記載なし。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "in_progress",
+      "summary": "レベル40クリア（その後は不明）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル40クリア（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206457"
+      ],
+      "sourceDetails": [
+        "ｚｅｒｏさん（ワラウ口コミ・男性・40代）",
+        "2026-11-20",
+        "レベル40クリア（その後は不明）"
+      ],
+      "postedOn": "2026-11-20",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "レベル25ぐらいまでは約5分、25ぐらいから広告視聴が増えて約10分と記載。課金の記載なし。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "in_progress",
+      "summary": "初日にレベル40まで終えた（続けるかは微妙と記載）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル40まで終了（「初日」と記載）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206457"
+      ],
+      "sourceDetails": [
+        "キンカジューさん（ワラウ口コミ・男性・40代）",
+        "2026-09-14",
+        "初日にレベル40まで終えた（続けるかは微妙と記載）"
+      ],
+      "postedOn": "2026-09-14",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "「初日」は数字の日数ではないため、日数は数値化していない。ポイントはすぐ反映と記載。課金の記載なし。"
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "in_progress",
+      "summary": "レベル80でやめようと思っていると記載",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル80でやめる予定（到達の明記なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206457"
+      ],
+      "sourceDetails": [
+        "ゆきんこさん（ワラウ口コミ・女性・40代）",
+        "2026-07-17",
+        "レベル80でやめようと思っていると記載"
+      ],
+      "postedOn": "2026-07-17",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "広告を見ればアイテムが使えると記載。課金の記載なし。"
+    },
+    {
+      "id": "E",
+      "label": "プレイヤーE",
+      "status": "retired",
+      "summary": "レベル400が限界だった",
+      "milestones": [
+        {
+          "day": null,
+          "label": "レベル400で断念（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206457"
+      ],
+      "sourceDetails": [
+        "りゅーすけですさん（ワラウ口コミ・男性・50代）",
+        "2026-07-14",
+        "レベル400が限界だった"
+      ],
+      "postedOn": "2026-07-14",
+      "checkedAt": "2026-12-24",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "全てのStepでポイントが付与されず、毎回保証申請をしたと記載。課金の記載なし。"
+    }
+  ]
+}
