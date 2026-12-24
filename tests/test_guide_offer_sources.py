@@ -135,6 +135,14 @@ def test_moppy_page_that_does_not_state_the_os_keeps_os_unknown():
     assert "レベル1100を完成" in ev["conditionText"]
 
 
+def test_moppy_os_stated_only_in_a_terms_note_is_read_from_the_page():
+    raw = _page("moppy_single_tile_triple.html")
+    one = src.parse_moppy(raw.replace("</body>", "<p>※iOSのみ成果対象となります。</p></body>"), "160625")
+    assert one["os"] == "iOS" and one["osSource"] == "page"
+    both = src.parse_moppy(raw.replace("</body>", "<p>※iOSのみ成果対象となります。</p><p>※Androidのみ成果対象となります。</p></body>"), "160625")
+    assert both["os"] is None and both["osSource"] is None  # ambiguous notes are never guessed
+
+
 @pytest.mark.parametrize("name,oid,reward,days,fragment", [
     ("moppy_single_rok.html", "162444", 11400, 15, "任意のレベルIV部隊をアンロック"),
     ("moppy_single_screw_bullets.html", "162245", 1300, 30, "レベル500到達"),

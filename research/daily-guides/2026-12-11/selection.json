@@ -1,0 +1,300 @@
+{
+ "schemaVersion": 1,
+ "productionDate": "2026-12-11",
+ "timezone": "Asia/Tokyo",
+ "inputs": {
+  "checkedDateJst": "2026-12-11",
+  "mainCommit": "0393988",
+  "candidatesFile": "research/daily-guides/2026-12-11/candidates.json",
+  "triageFile": "research/daily-guides/2026-12-11/triage.json"
+ },
+ "dedupe": {
+  "openPullRequestsChecked": [],
+  "remoteBranchGuidePagesScanned": true,
+  "notionControlRoomChecked": false
+ },
+ "targetMax": 5,
+ "completedCount": 1,
+ "reviewedCount": 23,
+ "publicationAuthorized": false,
+ "decisions": [
+  {
+   "game": "グッズソーティング3D:マッチゲーム",
+   "decision": "completed",
+   "slug": "goods-sorting-3d",
+   "reason": "モッピー161012（600P）・アメフリiOS134199（4,510pt＝451円、増額表示・終了日記載なし）・ワラウiOS204474（460pt）を当日取得で確認。いずれもレベル300クリア・30日以内の単一条件。ワラウ196868は閲覧不可で根拠にしない。直近1年以内の独立5名（ワラウ口コミ）を採用、日数は幅のある表現のため日数はnullで原文表記。ストアはApp Store 6499306806（Guru Smart Holding Limited）で、ワラウ広告主と一致。Android（Google Play）は未確認のためiOSのみ。11-30の保留理由（口コミ0件・個人記録なし）はワラウの口コミ13件の確認で解消。",
+   "playerSearch": {
+    "queries": [
+     "グッズソーティング3D マッチゲーム ポイ活 達成",
+     "ワラウ口コミ（案件204474・13件の索引と本文を確認）"
+    ],
+    "recordsFound": 13,
+    "independentPlayers": 12
+   }
+  },
+  {
+   "game": "君の目的はボクを殺すこと3",
+   "decision": "held",
+   "reason": "ワラウの口コミは27件だが直近1年の投稿は0件。検索で見えたのは日付不明のワラウ口コミ2件（50日で4000の魔神など）のみで、条件が今日の案件と同じと確認できる記録が3件・独立2名に届かず。",
+   "playerSearch": {
+    "queries": [
+     "君の目的はボクを殺すこと3 ポイ活 達成"
+    ],
+    "recordsFound": 2,
+    "independentPlayers": 2
+   }
+  },
+  {
+   "game": "クラシックソリティア",
+   "decision": "held",
+   "reason": "案件ページ・攻略まとめ以外の個人の実プレイヤー記録が検索で見つからず（0件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "クラシックソリティア ポイ活 達成 日数 口コミ"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "ロイヤルマッチ",
+   "decision": "held",
+   "reason": "案件ページ・攻略まとめ以外の個人の実プレイヤー記録が検索で見つからず（0件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "ロイヤルマッチ ポイ活 達成 日数 ブログ"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "ソウルシフト RE:BORN",
+   "decision": "held",
+   "reason": "案件ページ・攻略まとめ以外の個人の実プレイヤー記録が検索で見つからず（0件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "ソウルシフト RE:BORN ポイ活 達成"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "ぼくとネコ",
+   "decision": "held",
+   "reason": "案件ページ・攻略まとめ以外の個人の実プレイヤー記録が検索で見つからず（0件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "ぼくとネコ ポイ活 達成 日数"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Goods Factory Sorting-Match",
+   "decision": "held",
+   "reason": "案件ページ・攻略まとめ以外の個人の実プレイヤー記録が検索で見つからず（0件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "Goods Factory Sorting-Match ポイ活 達成 日数"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "モンスターループ：獣神転生",
+   "decision": "held",
+   "reason": "案件ページ・攻略まとめ以外の個人の実プレイヤー記録が検索で見つからず（0件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "モンスターループ 獣神転生 ポイ活 達成"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Loop Sort",
+   "decision": "held",
+   "reason": "案件ページ・攻略まとめ以外の個人の実プレイヤー記録が検索で見つからず（0件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "Loop Sort ポイ活 達成 日数"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "間違い探し-見つけてスポット",
+   "decision": "held",
+   "reason": "案件ページ・攻略まとめ以外の個人の実プレイヤー記録が検索で見つからず（0件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "間違い探し 見つけてスポット ポイ活 達成"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "ゴールデンホイヤー",
+   "decision": "held",
+   "reason": "案件ページ・攻略まとめ以外の個人の実プレイヤー記録が検索で見つからず（0件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "ゴールデンホイヤー ポイ活 達成"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "勇者「剣投げるしかねーか」",
+   "decision": "held",
+   "reason": "モッピー159633（ステージ8-3クリア・370P）は読めるが口コミ0件。検索で見えた個人記録2件は日付・条件が確認できず、3件に届かない。",
+   "playerSearch": {
+    "queries": [
+     "勇者「剣投げるしかねーか」 ポイ活 達成"
+    ],
+    "recordsFound": 2,
+    "independentPlayers": 2
+   }
+  },
+  {
+   "game": "ラズベリーマッシュ",
+   "decision": "held",
+   "reason": "モッピー158866（118P）は読めるが口コミ0件。検索で見えたワラウ口コミ2件は日付が確認できず、記事に使える3件に届かない。",
+   "playerSearch": {
+    "queries": [
+     "ラズベリーマッシュ ポイ活 達成"
+    ],
+    "recordsFound": 2,
+    "independentPlayers": 2
+   }
+  },
+  {
+   "game": "Heroes Survival Battle",
+   "decision": "held",
+   "reason": "案件ページ・攻略まとめ以外の個人の実プレイヤー記録が検索で見つからず（0件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "Heroes Survival Battle ポイ活 案件 達成"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Rise of Kingdoms ―万国覚醒―",
+   "decision": "held",
+   "reason": "案件ページ・攻略まとめ以外の個人の実プレイヤー記録が検索で見つからず（0件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "Rise of Kingdoms 万国覚醒 ポイ活 達成 日数"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Cat Garden Merge",
+   "decision": "held",
+   "reason": "案件ページ・攻略まとめ以外の個人の実プレイヤー記録が検索で見つからず（0件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "Cat Garden Merge ポイ活 達成"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Survival Defense:Zombie",
+   "decision": "held",
+   "reason": "案件ページ・攻略まとめ以外の個人の実プレイヤー記録が検索で見つからず（0件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "Survival Defense Zombie ポイ活 達成"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "商人サーガ 「魔王城でお店開けって言われた」（フロア550階クリア）",
+   "decision": "held",
+   "reason": "案件ページ・攻略まとめ以外の個人の実プレイヤー記録が検索で見つからず（0件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "商人サーガ 魔王城でお店開けって言われた ポイ活 達成 日数"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Hexa Escape: Tap Color slide",
+   "decision": "held",
+   "reason": "案件ページ・攻略まとめ以外の個人の実プレイヤー記録が検索で見つからず（0件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "Hexa Escape Tap Color slide ポイ活"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "ColorSing",
+   "decision": "held",
+   "reason": "案件ページ・攻略まとめ以外の個人の実プレイヤー記録が検索で見つからず（0件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "ColorSing ポイ活 達成"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Sushi Spin: Triple Match",
+   "decision": "held",
+   "reason": "案件ページ・攻略まとめ以外の個人の実プレイヤー記録が検索で見つからず（0件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "Sushi Spin Triple Match ポイ活 達成"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "3D Toys: Shadow Match",
+   "decision": "held",
+   "reason": "案件ページ・攻略まとめ以外の個人の実プレイヤー記録が検索で見つからず（0件）。保留。",
+   "playerSearch": {
+    "queries": [
+     "3D Toys Shadow Match ポイ活 達成"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "キャットポップンマッチ",
+   "decision": "held",
+   "reason": "モッピー159878は読めるが口コミ0件。個人の実プレイヤー記録が見つからず保留。",
+   "playerSearch": {
+    "queries": [
+     "キャットポップンマッチ Cat Pop'n Match ポイ活 ステージ150"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  }
+ ]
+}

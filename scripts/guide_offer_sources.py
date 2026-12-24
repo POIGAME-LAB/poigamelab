@@ -430,6 +430,11 @@ def parse_moppy(raw: str, offer_id: str, url: str | None = None) -> dict:
     ev["osSource"] = "title" if ev["os"] else None
     ev["pointUnit"] = "P"
     text = _nfkc(_text(raw))
+    if not ev["os"]:
+        # The offer terms may state the target OS in a note ("※iOSのみ成果対象となります。"); only an unambiguous single note counts.
+        notes = set(re.findall(r"※\s*(iOS|Android)のみ成果対象", text))
+        if len(notes) == 1:
+            ev["os"], ev["osSource"] = notes.pop(), "page"
     if re.search(r"1P[＝=]1円|1ポイント=1円", text + _nfkc(raw)):
         ev["yenPerPoint"], ev["rateVerified"] = 1, True
     # Moppy prints the number of user reviews ("クチコミ（N件）") in the page tabs: a first-party signal that player

@@ -84,6 +84,7 @@ ROOT_FILES = (
     "classic-solitaire-guide.html",
     "find-the-spot-differences-guide.html",
     "math-solitaire-guide.html",
+    "goods-sorting-3d-guide.html",
     "data-status.html",
     "new-game-status.html",
     "existing-game-status.html",
