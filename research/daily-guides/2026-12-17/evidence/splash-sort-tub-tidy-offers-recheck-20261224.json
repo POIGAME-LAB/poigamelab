@@ -1,0 +1,425 @@
+{
+  "schemaVersion": 2,
+  "slug": "splash-sort-tub-tidy",
+  "site": "multi",
+  "sites": [
+    "amefuri",
+    "warau"
+  ],
+  "checkedAtJst": "2026-12-24T17:20:59+09:00",
+  "checks": [
+    {
+      "pointId": "206457",
+      "offerKey": "warau:206457",
+      "site": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206457",
+      "retrievedAt": "2026-12-24T08:20:56+00:00",
+      "httpStatus": 200,
+      "responseSha256": "ee6f7afcd6372a524d7064f0849a8baa65df4469e0bafce2b57d2e7f5cd2e898",
+      "title": "スプラッシュソート：お風呂のおもちゃ3つそろえ（StepUp）でポイントを貯める",
+      "live": true,
+      "deadlineIfInstalledToday": "2027年1月22日",
+      "condition": "新規アプリインストール後、インストール日から起算して30日以内にStepUpミッションの各達成条件をクリア",
+      "steps": [
+        {
+          "condition": "レベル10クリア",
+          "rewardPt": 7
+        },
+        {
+          "condition": "レベル20クリア",
+          "rewardPt": 10
+        },
+        {
+          "condition": "レベル40クリア",
+          "rewardPt": 40
+        },
+        {
+          "condition": "レベル80クリア",
+          "rewardPt": 80
+        },
+        {
+          "condition": "レベル140クリア",
+          "rewardPt": 120
+        },
+        {
+          "condition": "レベル260クリア",
+          "rewardPt": 153
+        },
+        {
+          "condition": "レベル400クリア",
+          "rewardPt": 210
+        },
+        {
+          "condition": "レベル560クリア",
+          "rewardPt": 330
+        },
+        {
+          "condition": "レベル760クリア",
+          "rewardPt": 650
+        },
+        {
+          "condition": "レベル1000クリア",
+          "rewardPt": 1900
+        },
+        {
+          "condition": "レベル2000クリア",
+          "rewardPt": 4500
+        }
+      ],
+      "totalPt": 8000,
+      "stepSum": 8000,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "os": "Android",
+      "advertiser": "Vicapp Game",
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動をしてください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証",
+        "［アプリを起動］⇒［ホーム画面］の［LEVEL〇〇ボタン］をタップ⇒［プレイ画面］",
+        "［アプリを起動］⇒［ホーム画面］"
+      ],
+      "reviewIndex": [
+        {
+          "name": "てぷくろ",
+          "attribute": "女性・50代",
+          "date": "2026-12-08",
+          "title": "広告…"
+        },
+        {
+          "name": "ｚｅｒｏ",
+          "attribute": "男性・40代",
+          "date": "2026-11-20",
+          "title": "レベル40クリア"
+        },
+        {
+          "name": "きたちゃん",
+          "attribute": "男性・40代",
+          "date": "2026-11-13",
+          "title": "可もなく不可もなく"
+        },
+        {
+          "name": "あ！",
+          "attribute": "女性・20代",
+          "date": "2026-10-01",
+          "title": "よくある3つ揃えていく系のパズルゲームで..."
+        },
+        {
+          "name": "こまちゃん",
+          "attribute": "女性・30代",
+          "date": "2026-09-30",
+          "title": "簡単ですが、同じことの繰り返しなので単純..."
+        },
+        {
+          "name": "キンカジュー",
+          "attribute": "男性・40代",
+          "date": "2026-09-14",
+          "title": "短い強制広告が多い"
+        },
+        {
+          "name": "オシロイ",
+          "attribute": "男性・40代",
+          "date": "2026-08-19",
+          "title": "アイテム使わないとまともに進めない"
+        },
+        {
+          "name": "ゆきんこ",
+          "attribute": "女性・40代",
+          "date": "2026-07-17",
+          "title": "気長に"
+        },
+        {
+          "name": "けねす",
+          "attribute": "女性・40代",
+          "date": "2026-07-17",
+          "title": "1プレイ1エネルギーしっかり消費します"
+        },
+        {
+          "name": "りゅーすけです",
+          "attribute": "男性・50代",
+          "date": "2026-07-14",
+          "title": "1ゲームあたり10分弱かかります"
+        }
+      ]
+    },
+    {
+      "pointId": "206459",
+      "offerKey": "warau:206459",
+      "site": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=206459",
+      "retrievedAt": "2026-12-24T08:20:57+00:00",
+      "httpStatus": 200,
+      "responseSha256": "866e2171711f08c06b5088ee3cc70f11698db048d669666c8f236e0bba83c7d0",
+      "title": "Splash Sort: Tub Tidy 3D（StepUp）でポイントを貯める",
+      "live": true,
+      "deadlineIfInstalledToday": "2027年1月22日",
+      "condition": "新規アプリインストール後、インストール日から起算して30日以内にStepUpミッションの各達成条件をクリア",
+      "steps": [
+        {
+          "condition": "レベル10クリア",
+          "rewardPt": 7
+        },
+        {
+          "condition": "レベル20クリア",
+          "rewardPt": 10
+        },
+        {
+          "condition": "レベル40クリア",
+          "rewardPt": 40
+        },
+        {
+          "condition": "レベル80クリア",
+          "rewardPt": 80
+        },
+        {
+          "condition": "レベル140クリア",
+          "rewardPt": 120
+        },
+        {
+          "condition": "レベル260クリア",
+          "rewardPt": 153
+        },
+        {
+          "condition": "レベル400クリア",
+          "rewardPt": 210
+        },
+        {
+          "condition": "レベル560クリア",
+          "rewardPt": 330
+        },
+        {
+          "condition": "レベル760クリア",
+          "rewardPt": 650
+        },
+        {
+          "condition": "レベル1000クリア",
+          "rewardPt": 1250
+        },
+        {
+          "condition": "レベル2000クリア",
+          "rewardPt": 1800
+        }
+      ],
+      "totalPt": 4650,
+      "stepSum": 4650,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "os": "iOS",
+      "advertiser": "VicApp Game",
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動してください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "アプリ起動時に「Appにトラッキングしないように要求」をタップした",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証",
+        "［アプリを起動］⇒［ホーム画面］の［playボタン］をタップ⇒［プレイ画面］",
+        "［アプリを起動］⇒［ホーム画面］"
+      ],
+      "reviewIndex": [
+        {
+          "name": "てぷくろ",
+          "attribute": "女性・50代",
+          "date": "2026-12-08",
+          "title": "広告…"
+        },
+        {
+          "name": "ｚｅｒｏ",
+          "attribute": "男性・40代",
+          "date": "2026-11-20",
+          "title": "レベル40クリア"
+        },
+        {
+          "name": "きたちゃん",
+          "attribute": "男性・40代",
+          "date": "2026-11-13",
+          "title": "可もなく不可もなく"
+        },
+        {
+          "name": "あ！",
+          "attribute": "女性・20代",
+          "date": "2026-10-01",
+          "title": "よくある3つ揃えていく系のパズルゲームで..."
+        },
+        {
+          "name": "こまちゃん",
+          "attribute": "女性・30代",
+          "date": "2026-09-30",
+          "title": "簡単ですが、同じことの繰り返しなので単純..."
+        },
+        {
+          "name": "キンカジュー",
+          "attribute": "男性・40代",
+          "date": "2026-09-14",
+          "title": "短い強制広告が多い"
+        },
+        {
+          "name": "オシロイ",
+          "attribute": "男性・40代",
+          "date": "2026-08-19",
+          "title": "アイテム使わないとまともに進めない"
+        },
+        {
+          "name": "ゆきんこ",
+          "attribute": "女性・40代",
+          "date": "2026-07-17",
+          "title": "気長に"
+        },
+        {
+          "name": "けねす",
+          "attribute": "女性・40代",
+          "date": "2026-07-17",
+          "title": "1プレイ1エネルギーしっかり消費します"
+        },
+        {
+          "name": "りゅーすけです",
+          "attribute": "男性・50代",
+          "date": "2026-07-14",
+          "title": "1ゲームあたり10分弱かかります"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "amefuri:143483",
+      "site": "amefuri",
+      "siteLabel": "アメフリ",
+      "offerId": "143483",
+      "url": "https://www.amefri.net/detail/id/143483",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "Splash Sort: Tub Tidy 3D（多段階）【iOS】",
+      "gameName": "Splash Sort: Tub Tidy 3D",
+      "os": "iOS",
+      "osSource": "page",
+      "kind": "stepup",
+      "pointUnit": "pt",
+      "yenPerPoint": 0.1,
+      "rateVerified": true,
+      "conditionText": "条件達成",
+      "deadlineDays": 30,
+      "deadlineBasis": "install",
+      "steps": [
+        {
+          "condition": "レベル5クリア",
+          "rewardPt": 50,
+          "rewardYen": 5,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル10クリア",
+          "rewardPt": 50,
+          "rewardYen": 5,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル20クリア",
+          "rewardPt": 200,
+          "rewardYen": 20,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル40クリア",
+          "rewardPt": 420,
+          "rewardYen": 42,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル80クリア",
+          "rewardPt": 640,
+          "rewardYen": 64,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル140クリア",
+          "rewardPt": 960,
+          "rewardYen": 96,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル260クリア",
+          "rewardPt": 1290,
+          "rewardYen": 129,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル400クリア",
+          "rewardPt": 1610,
+          "rewardYen": 161,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル560クリア",
+          "rewardPt": 3230,
+          "rewardYen": 323,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル760クリア",
+          "rewardPt": 6470,
+          "rewardYen": 647,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル1000クリア",
+          "rewardPt": 16840,
+          "rewardYen": 1684,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル2000クリア",
+          "rewardPt": 25910,
+          "rewardYen": 2591,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル4000クリア",
+          "rewardPt": 19430,
+          "rewardYen": 1943,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "レベル8000クリア",
+          "rewardPt": 32390,
+          "rewardYen": 3239,
+          "deadlineDays": 30
+        }
+      ],
+      "totalPt": 109490,
+      "totalYen": 10949,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": {
+        "regularYen": 6681,
+        "increasedYen": 10949,
+        "until": null,
+        "endDateStated": false
+      },
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-24T08:20:59+00:00",
+      "responseSha256": "e1195b5ad7e044e13f2d2f9aef34f64c3a181b1afea138308ebc395c0218b43b"
+    }
+  ]
+}

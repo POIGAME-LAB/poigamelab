@@ -103,7 +103,7 @@
         }
       ],
       "sumWithoutPurchaseStepsPt": 8000,
-      "verifiedAt": "2026-12-17T07:06:09+00:00",
+      "verifiedAt": "2026-12-24T08:20:56+00:00",
       "sumIsNotPredictedEarnings": true,
       "pointId": "206457",
       "guaranteeApplicationDays": 50
@@ -188,7 +188,7 @@
         }
       ],
       "sumWithoutPurchaseStepsPt": 4650,
-      "verifiedAt": "2026-12-17T07:06:12+00:00",
+      "verifiedAt": "2026-12-24T08:20:57+00:00",
       "sumIsNotPredictedEarnings": true,
       "pointId": "206459",
       "guaranteeApplicationDays": 50
@@ -296,7 +296,7 @@
         }
       ],
       "sumWithoutPurchaseStepsPt": 109490,
-      "verifiedAt": "2026-12-17T07:06:19+00:00",
+      "verifiedAt": "2026-12-24T08:20:59+00:00",
       "sumIsNotPredictedEarnings": true,
       "offerId": "143483"
     }
