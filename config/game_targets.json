@@ -493,6 +493,20 @@
         "moppy": ["https://pc.moppy.jp/ad/detail.php?s_id=161012"],
         "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=204474"]
       }
+    },
+    {
+      "game": "Beads Out",
+      "aliases": ["Beads Out", "Beads Out（StepUp）"],
+      "known_urls_by_source": {
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=205592"]
+      }
+    },
+    {
+      "game": "ガーデンスケイプ(Gardenscapes)",
+      "aliases": ["ガーデンスケイプ(Gardenscapes)", "ガーデンスケイプ", "ガーデンスケイプ - Gardenscapes", "Gardenscapes"],
+      "known_urls_by_source": {
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=206356"]
+      }
     }
   ]
 }

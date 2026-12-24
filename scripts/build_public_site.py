@@ -85,6 +85,8 @@ ROOT_FILES = (
     "find-the-spot-differences-guide.html",
     "math-solitaire-guide.html",
     "goods-sorting-3d-guide.html",
+    "beads-out-guide.html",
+    "gardenscapes-guide.html",
     "data-status.html",
     "new-game-status.html",
     "existing-game-status.html",
