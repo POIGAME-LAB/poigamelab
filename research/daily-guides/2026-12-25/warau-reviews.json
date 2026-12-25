@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "productionDate": "2026-12-25",
+  "status": "ok",
+  "requests": 40,
+  "maxRequests": 60,
+  "note": "review counts are a first-party signal for ordering only; never a count of independent players",
+  "results": [
+    {
+      "game": "実りの地",
+      "offerKey": "warau:200441",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200441&pl=pc_categoryService",
+      "state": "not_viewable",
+      "httpStatus": 200
+    },
+    {
+      "game": "Block Puzzle - Gems Adventure",
+      "offerKey": "warau:191065",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=191065&pl=pc_categoryService",
+      "state": "readable",
+      "httpStatus": 200,
+      "firstPageReviews": 8,
+      "recentReviews": 4,
+      "distinctRecentReviewers": 2,
+      "progressMentions": 0
+    },
+    {
+      "game": "Cat Drop: Cute Slide & Match",
+      "offerKey": "warau:210657",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210657&pl=pc_categoryService",
+      "state": "readable",
+      "httpStatus": 200,
+      "firstPageReviews": 2,
+      "recentReviews": 2,
+      "distinctRecentReviewers": 1,
+      "progressMentions": 0
+    },
+    {
+      "game": "Ball Sort Puzzle:ボールソーティングパズル",
+      "offerKey": "warau:207438",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207438&pl=pc_categoryService",
+      "state": "readable",
+      "httpStatus": 200,
+      "firstPageReviews": 24,
+      "recentReviews": 24,
+      "distinctRecentReviewers": 14,
+      "progressMentions": 5
+    },
+    {
+      "game": "クラウドキャッチャー",
+      "offerKey": "warau:163527",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=163527&pl=pc_categoryService",
+      "state": "not_viewable",
+      "httpStatus": 200
+    },
+    {
+      "game": "Arrow Turns: Puzzle Tap Out",
+      "offerKey": "warau:210152",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210152&pl=pc_categoryService",
+      "state": "readable",
+      "httpStatus": 200,
+      "reviewsNote": "no_reviews_parsed"
+    },
+    {
+      "game": "モーリーオンライン",
+      "offerKey": "warau:182876",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=182876&pl=pc_categoryService",
+      "state": "parse_failed",
+      "httpStatus": 200,
+      "firstPageReviews": 24,
+      "recentReviews": 16,
+      "distinctRecentReviewers": 8,
+      "progressMentions": 0
+    },
+    {
+      "game": "ナムコオンラインクレーン",
+      "offerKey": "warau:173575",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=173575&pl=pc_categoryService",
+      "state": "parse_failed",
+      "httpStatus": 200,
+      "firstPageReviews": 30,
+      "recentReviews": 4,
+      "distinctRecentReviewers": 2,
+      "progressMentions": 0
+    },
+    {
+      "game": "Goods Makeover: Shelf Tycoon",
+      "offerKey": "warau:210238",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210238&pl=pc_categoryService",
+      "state": "readable",
+      "httpStatus": 200,
+      "reviewsNote": "no_reviews_parsed"
+    },
+    {
+      "game": "Arrow Away : Tap Maze",
+      "offerKey": "warau:207741",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207741&pl=pc_categoryService",
+      "state": "readable",
+      "httpStatus": 200,
+      "firstPageReviews": 12,
+      "recentReviews": 12,
+      "distinctRecentReviewers": 6,
+      "progressMentions": 0
+    },
+    {
+      "game": "Pococha",
+      "offerKey": "warau:209203",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209203&pl=pc_categoryService",
+      "state": "not_viewable",
+      "httpStatus": 200
+    },
+    {
+      "game": "タイルマッチ3D:トリプルマスター",
+      "offerKey": "warau:209379",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209379&pl=pc_categoryService",
+      "state": "readable",
+      "httpStatus": 200,
+      "reviewsNote": "no_reviews_parsed"
+    },
+    {
+      "game": "三國志 戦棋版",
+      "offerKey": "warau:210572",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210572&pl=pc_categoryService",
+      "state": "not_viewable",
+      "httpStatus": 200
+    },
+    {
+      "game": "Snake Away: Casual Puzzle",
+      "offerKey": "warau:210229",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210229&pl=pc_categoryService",
+      "state": "not_viewable",
+      "httpStatus": 200
+    },
+    {
+      "game": "ターミナルマスター /Terminal Master",
+      "offerKey": "warau:210817",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210817&pl=pc_categoryService",
+      "state": "readable",
+      "httpStatus": 200,
+      "firstPageReviews": 30,
+      "recentReviews": 30,
+      "distinctRecentReviewers": 20,
+      "progressMentions": 3
+    },
+    {
+      "game": "Hexa Garden Stack",
+      "offerKey": "warau:192428",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=192428&pl=pc_categoryService",
+      "state": "readable",
+      "httpStatus": 200,
+      "firstPageReviews": 30,
+      "recentReviews": 30,
+      "distinctRecentReviewers": 20,
+      "progressMentions": 2
+    },
+    {
+      "game": "Goods Triple",
+      "offerKey": "warau:210905",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210905&pl=pc_categoryService",
+      "state": "readable",
+      "httpStatus": 200,
+      "reviewsNote": "no_reviews_parsed"
+    },
+    {
+      "game": "Arrow Fever",
+      "offerKey": "warau:202852",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=202852&pl=pc_categoryService",
+      "state": "not_viewable",
+      "httpStatus": 200
+    },
+    {
+      "game": "GiGO ONLINE CRANE ギゴクレ",
+      "offerKey": "warau:177343",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=177343&pl=pc_categoryService",
+      "state": "not_viewable",
+      "httpStatus": 200
+    },
+    {
+      "game": "ゴシップハーバー:マージ & ストーリー",
+      "offerKey": "warau:204884",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204884&pl=pc_categoryService",
+      "state": "not_viewable",
+      "httpStatus": 200
+    },
+    {
+      "game": "XP Hero",
+      "offerKey": "warau:210449",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210449&pl=pc_categoryService",
+      "state": "readable",
+      "httpStatus": 200,
+      "firstPageReviews": 30,
+      "recentReviews": 30,
+      "distinctRecentReviewers": 20,
+      "progressMentions": 5
+    },
+    {
+      "game": "Draw Bridge - Puzzle Game",
+      "offerKey": "warau:187025",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=187025&pl=pc_categoryService",
+      "state": "readable",
+      "httpStatus": 200,
+      "firstPageReviews": 12,
+      "recentReviews": 4,
+      "distinctRecentReviewers": 2,
+      "progressMentions": 2
+    },
+    {
+      "game": "Police Rush",
+      "offerKey": "warau:183328",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=183328&pl=pc_categoryService",
+      "state": "readable",
+      "httpStatus": 200,
+      "reviewsNote": "no_reviews_parsed"
+    },
+    {
+      "game": "アイドル ウェポン ショップ",
+      "offerKey": "warau:210406",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210406&pl=pc_categoryService",
+      "state": "readable",
+      "httpStatus": 200,
+      "firstPageReviews": 2,
+      "recentReviews": 2,
+      "distinctRecentReviewers": 1,
+      "progressMentions": 0
+    },
+    {
+      "game": "ネコティア 癒し系ねこソリティアゲーム",
+      "offerKey": "warau:188636",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=188636&pl=pc_categoryService",
+      "state": "readable",
+      "httpStatus": 200,
+      "firstPageReviews": 30,
+      "recentReviews": 4,
+      "distinctRecentReviewers": 2,
+      "progressMentions": 0
+    },
+    {
+      "game": "商人サーガ「魔王城でお店開けって言われた」",
+      "offerKey": "warau:180263",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=180263&pl=pc_categoryService",
+      "state": "not_viewable",
+      "httpStatus": 200
+    },
+    {
+      "game": "ペタペタペンギン団",
+      "offerKey": "warau:210407",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210407&pl=pc_categoryService",
+      "state": "not_viewable",
+      "httpStatus": 200
+    },
+    {
+      "game": "マイナーファイターズ!",
+      "offerKey": "warau:208060",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208060&pl=pc_categoryService",
+      "state": "readable",
+      "httpStatus": 200,
+      "firstPageReviews": 6,
+      "recentReviews": 6,
+      "distinctRecentReviewers": 3,
+      "progressMentions": 2
+    },
+    {
+      "game": "マビノギモバイル",
+      "offerKey": "warau:210456",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210456&pl=pc_categoryService",
+      "state": "parse_failed",
+      "httpStatus": 200,
+      "firstPageReviews": 30,
+      "recentReviews": 30,
+      "distinctRecentReviewers": 20,
+      "progressMentions": 0
+    },
+    {
+      "game": "オリくじ 超還元トレカのオリパ・オンラインオリパ",
+      "offerKey": "warau:207825",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207825&pl=pc_categoryService",
+      "state": "not_viewable",
+      "httpStatus": 200
+    }
+  ]
+}
