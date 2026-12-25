@@ -1,7 +1,7 @@
 {
   "phase": "DIRECT_COMPARISON_REFRESH_V1",
-  "startedAt": "2026-12-24T21:19:47+00:00",
-  "finishedAt": "2026-12-24T21:19:47+00:00",
+  "startedAt": "2026-12-25T21:21:27+00:00",
+  "finishedAt": "2026-12-25T21:21:27+00:00",
   "enabledGames": [
     "メメントモリ",
     "きのこ伝説",
@@ -364,12 +364,12 @@
     {
       "game": "トップウォー",
       "returncode": 0,
-      "publishableCount": 2,
+      "publishableCount": 0,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 1,
+      "standardConfirmed": 0,
       "standardTotal": 10
     },
     {
@@ -386,7 +386,7 @@
     {
       "game": "三國志 真戦",
       "returncode": 0,
-      "publishableCount": 4,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -488,10 +488,10 @@
     {
       "game": "ラストアサイラム：プレイグ",
       "returncode": 0,
-      "publishableCount": 9,
+      "publishableCount": 3,
       "collectionComplete": true,
       "degradedReasons": [],
-      "standardConfirmed": 3,
+      "standardConfirmed": 2,
       "standardTotal": 10
     },
     {
@@ -584,7 +584,7 @@
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 0,
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
@@ -612,7 +612,7 @@
     {
       "game": "パズル＆コンクエスト",
       "returncode": 0,
-      "publishableCount": 4,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -665,7 +665,7 @@
     {
       "game": "ザ・グランドマフィア",
       "returncode": 0,
-      "publishableCount": 4,
+      "publishableCount": 2,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 2,
@@ -694,12 +694,12 @@
     {
       "game": "ブレードウォー三国",
       "returncode": 0,
-      "publishableCount": 1,
+      "publishableCount": 0,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 1,
+      "standardConfirmed": 0,
       "standardTotal": 10
     },
     {
@@ -774,7 +774,7 @@
     {
       "game": "間違い探し-見つけてスポット",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 1,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -785,7 +785,7 @@
     {
       "game": "数学ソリティア",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -807,7 +807,7 @@
     {
       "game": "スプラッシュソート：お風呂のおもちゃ3つそろえ（Splash Sort: Tub Tidy 3D）",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -818,7 +818,7 @@
     {
       "game": "グッズソーティング3D：マッチゲーム",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 1,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -829,7 +829,7 @@
     {
       "game": "Beads Out",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -840,7 +840,7 @@
     {
       "game": "ガーデンスケイプ(Gardenscapes)",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -851,7 +851,7 @@
     {
       "game": "勇者「剣投げるしかねーか」",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 3,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 2,
@@ -860,7 +860,7 @@
     {
       "game": "ラズベリーマッシュ",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 3,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 2,
@@ -869,7 +869,7 @@
     {
       "game": "Double Number Merging",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 3,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 3,
@@ -878,7 +878,7 @@
     {
       "game": "Alice's Mergeland",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -889,7 +889,7 @@
     {
       "game": "サバイバルアイランド――放置型ストラテジーゲーム",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 6,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 3,
@@ -898,7 +898,7 @@
     {
       "game": "Idle Food Bar",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 3,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 2,
@@ -907,7 +907,7 @@
     {
       "game": "ソウルシフト RE:BORN",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -918,7 +918,7 @@
     {
       "game": "Color Bus Trip",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -929,7 +929,7 @@
     {
       "game": "TikTok Lite",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 3,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 2,
