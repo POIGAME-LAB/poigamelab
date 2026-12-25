@@ -1,0 +1,36 @@
+{
+  "heroStats": [
+    {
+      "label": "達成条件の数",
+      "value": "1つ"
+    },
+    {
+      "label": "最高額（モッピー・円換算）",
+      "value": "95円"
+    },
+    {
+      "label": "実例に採用した人数",
+      "value": "12人"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "モッピーの案件ページ（案件名にiOS・161672）",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161672"
+    },
+    {
+      "label": "ワラウの案件ページ（Android・210449）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210449"
+    },
+    {
+      "label": "ワラウの案件ページ（iOS・210448）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210448"
+    }
+  ],
+  "contextLabel": "モッピー・ワラウの現在の案件ページを見る →",
+  "related": [],
+  "registry": {
+    "label": "Gargoyle Bossクリアの条件と12人の記録を読む →",
+    "description": "モッピー・ワラウのGargoyle Bossクリア案件の条件と報酬、ガーゴイルの場所、口コミなど12人の達成時間と日数、反映の注意をまとめています。"
+  }
+}

@@ -591,6 +591,14 @@
         "amefuri": ["https://www.amefri.net/detail/id/143197"],
         "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210658"]
       }
+    },
+    {
+      "game": "XP Hero",
+      "aliases": ["XP Hero", "XPヒーロー"],
+      "known_urls_by_source": {
+        "moppy": ["https://pc.moppy.jp/ad/detail.php?s_id=161672"],
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=210449", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210448"]
+      }
     }
   ]
 }

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "slug": "mr-shipping",
+  "site": "moppy",
+  "sites": [
+    "moppy"
+  ],
+  "checkedAtJst": "2026-12-25T12:16:16+09:00",
+  "checks": [
+    {
+      "schemaVersion": 2,
+      "offerKey": "moppy:159179",
+      "site": "moppy",
+      "siteLabel": "モッピー",
+      "offerId": "159179",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=159179",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "Mr.Shipping（ステージ2のタスク「トータル売り上げ4,500,000ドル」をクリア）",
+      "gameName": "Mr.Shipping",
+      "os": "iOS",
+      "osSource": "page",
+      "kind": "single",
+      "pointUnit": "P",
+      "yenPerPoint": 1,
+      "rateVerified": true,
+      "conditionText": "新規インストール後、ステージ2のタスク「トータル売り上げ4,500,000ドル」をクリアでポイント獲得",
+      "deadlineDays": 7,
+      "deadlineBasis": "click",
+      "steps": [
+        {
+          "condition": "新規インストール後、ステージ2のタスク「トータル売り上げ4,500,000ドル」をクリアでポイント獲得",
+          "rewardPt": 100,
+          "rewardYen": 100,
+          "deadlineDays": 7
+        }
+      ],
+      "totalPt": 100,
+      "totalYen": 100,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "reviewCount": 0,
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-25T03:16:16+00:00",
+      "responseSha256": "850c2ddd4d0b129b5aef241c899398fdab167769871aad35b5b3b2f5df563cc4"
+    }
+  ]
+}

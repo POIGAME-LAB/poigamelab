@@ -425,5 +425,12 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
     links: [
       { label: "3つの条件と口コミ27人の記録を読む →", href: "tiktok-lite-guide.html" }
     ]
+  },
+  "XP Hero": {
+    title: "XP Hero ポイ活攻略",
+    description: "モッピー・ワラウのGargoyle Bossクリア案件の条件と報酬、ガーゴイルの場所、口コミなど12人の達成時間と日数、反映の注意をまとめています。",
+    links: [
+      { label: "Gargoyle Bossクリアの条件と12人の記録を読む →", href: "xp-hero-guide.html" }
+    ]
   }
 });
