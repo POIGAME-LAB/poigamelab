@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "game": "レイドラッシュ:タワーディフェンス",
+  "aliases": [
+    "レイドラッシュ:タワーディフェンス",
+    "レイドラッシュ：タワーディフェンス",
+    "Raid Rush: Tower Defense TD",
+    "レイドラッシュ"
+  ],
+  "slug": "raid-rush",
+  "title": "レイドラッシュ タワーディフェンス ポイ活攻略｜ワラウ全21Step・チャプター40までの進め方と実例",
+  "seoTitle": "レイドラッシュ タワーディフェンス ポイ活攻略｜ワラウ全21Step・チャプター40までの進め方と実例",
+  "metaDescription": "レイドラッシュ：タワーディフェンスのワラウStepUp案件を攻略。全21Step・表示合計50,000pt、課金Stepの内訳、チャプター40までの進め方、無課金でチャプター50まで進んだ5人の実例と止めどきを紹介。",
+  "os": [
+    "Android"
+  ],
+  "researchDate": "2026-12-26",
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "raid-rush-guide.html",
+  "canonical": "https://poigamelab.com/raid-rush-guide.html",
+  "identity": {
+    "advertiserOnOfferPage": "Panteon（ワラウ案件ページの表示）",
+    "storeVerified": true,
+    "appStore": {
+      "appId": "1662335371",
+      "developer": "Panteon Yazilim Oyun Egitim Teknolojileri ve Hizmetleri Sanayi Ticaret Anonim Sirketi",
+      "bundleId": "com.hyper.defenseland",
+      "name": "レイドラッシュ：タワーディフェンス"
+    },
+    "googlePlay": {
+      "package": "com.wireless.defenseland",
+      "developer": "Panteon",
+      "name": "レイドラッシュ：タワーディフェンス"
+    },
+    "note": "App StoreとGoogle Playの両ページを日本時間2026-12-26に取得。提供元はいずれもPanteon（App Storeは販売元Panteon Yazilim…）。バンドルID・パッケージ名はOSで異なる"
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "pointId": "210745",
+      "offerKey": "warau:210745",
+      "kind": "stepup",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210745",
+      "os": "Android",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 50000,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "70日以内にゲームを起動してプレイ",
+          "rewardPt": 2,
+          "requiresPayment": false,
+          "deadlineDays": 70
+        },
+        {
+          "condition": "24時間以内にチャプター1をクリア",
+          "rewardPt": 8,
+          "requiresPayment": false,
+          "deadlineDays": 1
+        },
+        {
+          "condition": "24時間以内にチャプター2をクリア",
+          "rewardPt": 12,
+          "requiresPayment": false,
+          "deadlineDays": 1
+        },
+        {
+          "condition": "24時間以内にデイリークエストを1回クリア",
+          "rewardPt": 8,
+          "requiresPayment": false,
+          "deadlineDays": 1
+        },
+        {
+          "condition": "7日以内に初回アプリ内課金（チャプター1をクリア必須）",
+          "rewardPt": 140,
+          "requiresPayment": true,
+          "deadlineDays": 7
+        },
+        {
+          "condition": "7日以内にジェムパックを購入（チャプター1をクリア必須）",
+          "rewardPt": 280,
+          "requiresPayment": true,
+          "deadlineDays": 7
+        },
+        {
+          "condition": "2日以内にチャプター4をクリア",
+          "rewardPt": 20,
+          "requiresPayment": false,
+          "deadlineDays": 2
+        },
+        {
+          "condition": "2日以内にチャプター6をクリア",
+          "rewardPt": 40,
+          "requiresPayment": false,
+          "deadlineDays": 2
+        },
+        {
+          "condition": "7日以内に月間パックを購入（チャプター1をクリア必須）",
+          "rewardPt": 1100,
+          "requiresPayment": true,
+          "deadlineDays": 7
+        },
+        {
+          "condition": "【14日目以降】かつ70日以内にチャプターパックを購入（2日以内にチャプター6をクリア必須）",
+          "rewardPt": 1400,
+          "requiresPayment": true,
+          "deadlineDays": 70
+        },
+        {
+          "condition": "5日以内にチャプター10をクリア",
+          "rewardPt": 120,
+          "requiresPayment": false,
+          "deadlineDays": 5
+        },
+        {
+          "condition": "【30日目以降】かつ70日以内にバトルパスを購入（5日以内にチャプター10をクリア必須）",
+          "rewardPt": 1850,
+          "requiresPayment": true,
+          "deadlineDays": 70
+        },
+        {
+          "condition": "【60日目以降】かつ70日以内にミニ・ミディ・マキシパックを購入（5日以内にチャプター10をクリア必須）",
+          "rewardPt": 2300,
+          "requiresPayment": true,
+          "deadlineDays": 70
+        },
+        {
+          "condition": "7日以内にチャプター14をクリア",
+          "rewardPt": 250,
+          "requiresPayment": false,
+          "deadlineDays": 7
+        },
+        {
+          "condition": "10日以内にチャプター17をクリア",
+          "rewardPt": 510,
+          "requiresPayment": false,
+          "deadlineDays": 10
+        },
+        {
+          "condition": "14日以内にチャプター30をクリア",
+          "rewardPt": 860,
+          "requiresPayment": false,
+          "deadlineDays": 14
+        },
+        {
+          "condition": "20日以内にチャプター40をクリア",
+          "rewardPt": 1800,
+          "requiresPayment": false,
+          "deadlineDays": 20
+        },
+        {
+          "condition": "30日以内にチャプター60をクリア",
+          "rewardPt": 3600,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "50日以内にチャプター80をクリア",
+          "rewardPt": 7200,
+          "requiresPayment": false,
+          "deadlineDays": 50
+        },
+        {
+          "condition": "【高難易度】70日以内にチャプター109をクリア",
+          "rewardPt": 10500,
+          "requiresPayment": false,
+          "deadlineDays": 70
+        },
+        {
+          "condition": "【高難易度】70日以内にチャプター130をクリア",
+          "rewardPt": 18000,
+          "requiresPayment": false,
+          "deadlineDays": 70
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 42930,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-26T03:14:48+00:00",
+      "sumIsNotPredictedEarnings": true
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "ワラウのiOS案件、モッピー・アメフリ・COINCOME等の同ゲーム案件は今回読めていない（掲載なしとは断定しない）",
+    "ワラウの口コミは匿名のニックネームで、異なるニックネームを別人として数えている",
+    "口コミで最も進んだ人はチャプター50で、Step 18（チャプター60）以降の達成記録はない",
+    "攻略サイトの解説（AppMatch）は個別ボスの攻略を含まず、要点のみ引用した"
+  ],
+  "previousOffers": [],
+  "recheckedAt": "2026-12-26"
+}
