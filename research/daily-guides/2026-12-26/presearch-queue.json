@@ -1,0 +1,476 @@
+{
+  "schemaVersion": 1,
+  "productionDate": "2026-12-26",
+  "status": "ok",
+  "cooldownDays": 14,
+  "skippedWithinCooldown": 242,
+  "games": [
+    {
+      "game": "Snake Away: Casual Puzzle",
+      "score": 11.3,
+      "sources": [
+        "amefuri",
+        "gendama",
+        "moppy",
+        "warau"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": {
+        "date": "2026-12-15",
+        "reason": "案件・プレイ記録とも見つからず。"
+      }
+    },
+    {
+      "game": "オリパワン -トレカのオリパ-",
+      "score": 9.64,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "moppy",
+        "trima"
+      ],
+      "kindHints": [
+        "unknown"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "マイナーファイターズ!",
+      "score": 8.74,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "moppy",
+        "warau"
+      ],
+      "kindHints": [
+        "stepup"
+      ],
+      "previouslyHeld": {
+        "date": "2026-12-15",
+        "reason": "モッピー161912はsteps_not_public。ワラウ208060は読めるが、条件を達成した独立プレイヤーは1名のみ。"
+      }
+    },
+    {
+      "game": "イケメン戦国 時をかける恋-永縁-",
+      "score": 8.63,
+      "sources": [
+        "kurashiru_reward",
+        "moppy"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Heroes Adventure",
+      "score": 8.58,
+      "sources": [
+        "gendama",
+        "kurashiru_reward",
+        "moppy",
+        "warau"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "オリパならポケパ365 オンラインオリパ・ポケカ",
+      "score": 8.05,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "trima",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "MONOPOLY GO!",
+      "score": 8.0,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "moppy"
+      ],
+      "kindHints": [
+        "stepup",
+        "unknown"
+      ],
+      "previouslyHeld": {
+        "date": "2026-11-05",
+        "reason": "モッピー161387の公開ページは合計32,441Pのみで全Step不明（10/31と同じ）。"
+      }
+    },
+    {
+      "game": "ColorSing",
+      "score": 7.9,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "moppy",
+        "trima"
+      ],
+      "kindHints": [
+        "unknown"
+      ],
+      "previouslyHeld": {
+        "date": "2026-12-11",
+        "reason": "案件ページ・攻略まとめ以外の個人の実プレイヤー記録が検索で見つからず（0件）。保留。"
+      }
+    },
+    {
+      "game": "Yarn Fever! 毛糸を外すパズルゲーム",
+      "score": 7.81,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "スーパーラッキーカジノ",
+      "score": 7.79,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Worms Incoming",
+      "score": 7.78,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Dragon Down",
+      "score": 7.76,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Sort Dash: Enchanted",
+      "score": 7.46,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [
+        "stepup"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "マジックスクール",
+      "score": 6.83,
+      "sources": [
+        "moppy"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Yarn Fever! Unravel Puzzle",
+      "score": 6.81,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "デイリーナンバーマッチ",
+      "score": 6.8,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Amaze Escape- Tap Logic Puzzle",
+      "score": 6.8,
+      "sources": [
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Bubble Pop Legends",
+      "score": 6.78,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Island Haven - Farm Adventure",
+      "score": 6.77,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Bus Stop! Color Sort Puzzle",
+      "score": 6.77,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Travel Stories : Merge Journey",
+      "score": 6.76,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "スネーククラッシュ (Snake Clash)",
+      "score": 6.75,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Block Cheer - ブロックパズル",
+      "score": 6.75,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "テイペンウォーズ～ブラック企業破壊大作戦～",
+      "score": 6.73,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "アイドル ウェポン ショップ（工業遺跡（3_7）をアンロック）",
+      "score": 6.72,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Sort Dash - カラーパズル",
+      "score": 6.72,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "ヴァイキングライズ × ヒックとドラゴン",
+      "score": 6.71,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [
+        "stepup"
+      ],
+      "previouslyHeld": {
+        "date": "2026-11-28",
+        "reason": "COINCOME 10941は読めるが、ワラウの該当ページは掲載終了で、達成日数の記録なし。"
+      }
+    },
+    {
+      "game": "ねこの２角取り",
+      "score": 6.71,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "※最短3日即P※Pococha",
+      "score": 6.7,
+      "sources": [
+        "moppy"
+      ],
+      "kindHints": [
+        "unknown"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Catclave",
+      "score": 6.69,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "アートパズル：ジグソーピクチャーArt Of Puzzles（パズル501アンロック）",
+      "score": 6.67,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "タイルタップマスター：3つのタイルをマッチさせよう",
+      "score": 6.67,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Number Match: Ten Crush Puzzl",
+      "score": 6.66,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "プランツ・オン・ファイア_マルチ",
+      "score": 6.66,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Quack Bag: Duck Mafia（第50章クリア）",
+      "score": 6.65,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "マナドロー：魔法陣タワーディフェンス育成RPGゲーム",
+      "score": 6.63,
+      "sources": [
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "マジックスクール（3つ目の地図の7番目の教室に到達）",
+      "score": 6.62,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "定番四川省",
+      "score": 6.61,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Hero Castle Wars（40,000コイン獲得）",
+      "score": 6.6,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "ねこのナンプレ広場",
+      "score": 6.6,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    }
+  ]
+}
