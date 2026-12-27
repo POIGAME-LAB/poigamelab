@@ -1,0 +1,367 @@
+{
+  "schemaVersion": 1,
+  "game": "XP Hero",
+  "updatedAt": "2026-12-25",
+  "title": "実際の達成ペース",
+  "intro": "独立した公開記録の個別実例です。達成保証ではありません。",
+  "notice": "個人ブログの3人は「第2章ステージ4クリア」の案件、ワラウ口コミの9人は今回と同じGargoyle Bossクリアの案件の記録です。条件が違うため、ブログの日数とワラウ口コミの時間は直接比べられません。ワラウの口コミは案件ページ2つに同じ一覧が表示されます。日数は本人の記載どおりで、「くらい」「程」などの表現は数値化していません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-25。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "completed",
+      "summary": "第2章ステージ4クリアを6日で完了（別条件の案件）",
+      "milestones": [
+        {
+          "day": 1,
+          "label": "第1章ステージ2・ステージ3クリア"
+        },
+        {
+          "day": 2,
+          "label": "第1章ステージ4クリア"
+        },
+        {
+          "day": 5,
+          "label": "第1章ステージ6クリア"
+        },
+        {
+          "day": 6,
+          "label": "第2章ステージ2・ステージ4クリア（ポイント付与を確認）"
+        }
+      ],
+      "sources": [
+        "https://poineko.com/entry/2026/06/19/125241"
+      ],
+      "sourceDetails": [
+        "ねここさん（ブログ・ポイントインカム案件・第2章ステージ4クリア）",
+        "2026-06-19",
+        "第2章ステージ4クリアを6日で完了"
+      ],
+      "postedOn": "2026-06-19",
+      "checkedAt": "2026-12-25",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": 1275,
+      "dailyPlayMinutes": null,
+      "note": "2026年5月22日〜27日、合計プレイ時間21時間15分、最終日4時間3分。他のゲームと並行していたため日数がかかったと本人が記載。条件は今回のGargoyle Bossクリアとは別の「第2章ステージ4クリア」。課金の記載なし。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "completed",
+      "summary": "第2章ステージ4クリアを2日目に達成（別条件の案件）",
+      "milestones": [
+        {
+          "day": 1,
+          "label": "第1章ステージ2・3・4・6クリア"
+        },
+        {
+          "day": 2,
+          "label": "第2章ステージ2・ステージ4クリア"
+        }
+      ],
+      "sources": [
+        "https://kochalog.com/xp-hero/"
+      ],
+      "sourceDetails": [
+        "こちゃさん（ブログ・第2章ステージ4クリア）",
+        "2026-05-30",
+        "第2章ステージ4クリアを2日目に達成"
+      ],
+      "postedOn": "2026-05-30",
+      "checkedAt": "2026-12-25",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "広告視聴を多めに使い、中盤は数時間の起動放置が必要だったと本人が記載。条件は今回のGargoyle Bossクリアとは別の「第2章ステージ4クリア」。課金の記載なし。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "completed",
+      "summary": "iPhoneは2日、Androidは4日で第2章ステージ4クリア（別条件の案件）",
+      "milestones": [
+        {
+          "day": 1,
+          "label": "iPhone：第2章ステージ2"
+        },
+        {
+          "day": 2,
+          "label": "iPhone：第2章ステージ4クリア"
+        }
+      ],
+      "sources": [
+        "https://tsukitama-blog.com/5166/xp-hero-poikatsu/"
+      ],
+      "sourceDetails": [
+        "ルナPさん（ブログ・第2章ステージ4クリア）",
+        "2026-05-27",
+        "iPhoneで広告を見て2日、Androidで広告をあまり見ずに4日"
+      ],
+      "postedOn": "2026-05-27",
+      "checkedAt": "2026-12-25",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "同じ人がAndroidでも挑戦し、広告をあまり見ずに4日目にクリアと記載（1日目は第1章ステージ6、2日目は第2章ステージ3）。英雄ガチャを1回引いたと記載。条件は今回のGargoyle Bossクリアとは別。"
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "completed",
+      "summary": "３日で終わった（思ったより時間がかかった）",
+      "milestones": [
+        {
+          "day": 3,
+          "label": "３日で終了"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210449"
+      ],
+      "sourceDetails": [
+        "やまさん（ワラウ口コミ・女性・40代）",
+        "2026-08-30",
+        "３日で終わりました"
+      ],
+      "postedOn": "2026-08-30",
+      "checkedAt": "2026-12-25",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "本人は「思ったより時間かかりました」と記載。どのOSかの記載なし。課金の記載なし。"
+    },
+    {
+      "id": "E",
+      "label": "プレイヤーE",
+      "status": "completed",
+      "summary": "1時間半でクリア！",
+      "milestones": [
+        {
+          "day": null,
+          "label": "1時間半でクリア（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210449"
+      ],
+      "sourceDetails": [
+        "そらさん（ワラウ口コミ・女性・10代）",
+        "2026-12-20",
+        "1時間半でクリア！"
+      ],
+      "postedOn": "2026-12-20",
+      "checkedAt": "2026-12-25",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ステージ3のLv30のボスをLv29で倒したと記載。貨物・パワー・HP・HP回復の順に強化したと本人が書いている。課金の記載なし。"
+    },
+    {
+      "id": "F",
+      "label": "プレイヤーF",
+      "status": "completed",
+      "summary": "サクサク進めれます",
+      "milestones": [
+        {
+          "day": null,
+          "label": "数時間で達成（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210449"
+      ],
+      "sourceDetails": [
+        "マリーさんさん（ワラウ口コミ・女性・40代）",
+        "2026-11-22",
+        "サクサク進めれます"
+      ],
+      "postedOn": "2026-11-22",
+      "checkedAt": "2026-12-25",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ステージ3のボス・ガーゴイルを倒すと達成と記載。広告はコインのものだけ。ポイントの反映はすぐだったと本人が記載。"
+    },
+    {
+      "id": "G",
+      "label": "プレイヤーG",
+      "status": "completed",
+      "summary": "2時間で終わった",
+      "milestones": [
+        {
+          "day": null,
+          "label": "2時間で終了（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210449"
+      ],
+      "sourceDetails": [
+        "ポコタさん（ワラウ口コミ・女性・40代）",
+        "2026-11-27",
+        "2時間で終わった"
+      ],
+      "postedOn": "2026-11-27",
+      "checkedAt": "2026-12-25",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ミッションをクリアしていけば2時間と記載。広告は入るが短めと本人が書いている。"
+    },
+    {
+      "id": "H",
+      "label": "プレイヤーH",
+      "status": "completed",
+      "summary": "ステージ3のボス（ガーゴイル）を倒して達成",
+      "milestones": [
+        {
+          "day": null,
+          "label": "2時間かからずに達成（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210449"
+      ],
+      "sourceDetails": [
+        "マメさん（ワラウ口コミ・女性・40代）",
+        "2026-10-06",
+        "ステージ3のボス（ガーゴイル）を倒して達成"
+      ],
+      "postedOn": "2026-10-06",
+      "checkedAt": "2026-12-25",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "コインはHPとパワーに全振りと記載。広告の閉じ方によってゲームが強制終了し、ログインからやり直しになったとも書いている。"
+    },
+    {
+      "id": "I",
+      "label": "プレイヤーI",
+      "status": "completed",
+      "summary": "一時間半くらいでクリア",
+      "milestones": [
+        {
+          "day": null,
+          "label": "一時間半くらいでクリア（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210449"
+      ],
+      "sourceDetails": [
+        "かかかさん（ワラウ口コミ・女性・30代）",
+        "2026-10-06",
+        "一時間半くらいでクリア"
+      ],
+      "postedOn": "2026-10-06",
+      "checkedAt": "2026-12-25",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "右上のミッションに従うだけと記載。ゲーム中は端末が熱くなると書いている。"
+    },
+    {
+      "id": "J",
+      "label": "プレイヤーJ",
+      "status": "completed",
+      "summary": "2時間で終了",
+      "milestones": [
+        {
+          "day": null,
+          "label": "2時間で終了（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210449"
+      ],
+      "sourceDetails": [
+        "もさささん（ワラウ口コミ・女性・30代）",
+        "2026-09-19",
+        "2時間で終了"
+      ],
+      "postedOn": "2026-09-19",
+      "checkedAt": "2026-12-25",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ステージ3の3体目のボスを倒せば達成と記載。広告は主にコインのもの、たまに強化素材のものを見たと書いている。"
+    },
+    {
+      "id": "K",
+      "label": "プレイヤーK",
+      "status": "completed",
+      "summary": "オートハンドで放置",
+      "milestones": [
+        {
+          "day": null,
+          "label": "１日、２日程度でクリアできると思う（本人の見込み・日数は幅のため数値化せず）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210449"
+      ],
+      "sourceDetails": [
+        "まつとも子さん（ワラウ口コミ・女性・40代）",
+        "2026-12-16",
+        "オートハンドで放置"
+      ],
+      "postedOn": "2026-12-16",
+      "checkedAt": "2026-12-25",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "右上の指示に従って動くだけで、レベル上げだけのときは放置したと記載。日数は「１日、２日程度」と幅のある書き方。"
+    },
+    {
+      "id": "L",
+      "label": "プレイヤーL",
+      "status": "completed",
+      "summary": "広告なしで気軽に",
+      "milestones": [
+        {
+          "day": null,
+          "label": "広告を見なくても1〜2時間程でクリア（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210449"
+      ],
+      "sourceDetails": [
+        "柚子茶さん（ワラウ口コミ・女性・20代）",
+        "2026-12-22",
+        "広告なしで気軽に"
+      ],
+      "postedOn": "2026-12-22",
+      "checkedAt": "2026-12-25",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "強制広告はなく、報酬のために広告を見るかは選べると記載。"
+    }
+  ]
+}

@@ -98,6 +98,7 @@ ROOT_FILES = (
     "color-bus-trip-guide.html",
     "soul-shift-reborn-guide.html",
     "tiktok-lite-guide.html",
+    "xp-hero-guide.html",
     "data-status.html",
     "new-game-status.html",
     "existing-game-status.html",

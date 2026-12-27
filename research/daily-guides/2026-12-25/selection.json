@@ -1,0 +1,332 @@
+{
+ "schemaVersion": 1,
+ "productionDate": "2026-12-25",
+ "timezone": "Asia/Tokyo",
+ "inputs": {
+  "checkedDateJst": "2026-12-25",
+  "inputCheckedAt": "2026-12-24T21:19:47+00:00",
+  "mainCommit": "6a89727",
+  "candidatesFile": "research/daily-guides/2026-12-25/candidates.json",
+  "triageFile": "research/daily-guides/2026-12-25/triage.json"
+ },
+ "dedupe": {
+  "openPullRequestsChecked": [
+   "#398",
+   "#394",
+   "#393"
+  ],
+  "remoteBranchGuidePagesScanned": true,
+  "notionControlRoomChecked": false,
+  "overlapNote": "open PR 3件は攻略記事を追加しておらず、重複なし。"
+ },
+ "targetMax": 5,
+ "completedCount": 1,
+ "publicationAuthorized": false,
+ "decisions": [
+  {
+   "game": "XP Hero",
+   "decision": "completed",
+   "slug": "xp-hero",
+   "reason": "モッピー161672・ワラウ210449/210448（いずれも単一条件「Gargoyle Bossクリア」）を当日取得で確認（readable）。ワラウ口コミ25件を全ページ読み、1年以内の独立12人（ブログ3人は別条件のため日数の目安にしないと明記）を採用。ストアは Supercent, Inc.（App ID 6740618570／io.supercent.weaponrpg）で同定。",
+   "playerSearch": {
+    "queries": [
+     "XP Hero ポイ活 達成",
+     "ワラウ口コミ欄（案件210448・新着順・全ページ）"
+    ],
+    "recordsFound": 12,
+    "independentPlayers": 12
+   }
+  },
+  {
+   "game": "Mr.Shipping",
+   "decision": "held",
+   "reason": "モッピー159179は読めるが、使える記録は1人（poikatsu.monster・日数なし）のみ。2024-12〜2025-01の2件は条件の表記（$4,500,000／4,500,000ドル）が現在と文字列で一致せずゲートで数えられない。独立2人・実例3件に届かない。",
+   "playerSearch": {
+    "queries": [
+     "Mr.Shipping ポイ活 案件 達成",
+     "（深掘り）個人ブログ・note・知恵袋・X・ワラウ口コミの検索"
+    ],
+    "recordsFound": 4,
+    "independentPlayers": 1
+   }
+  },
+  {
+   "game": "レイドラッシュ:タワーディフェンス",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（匿名の口コミ断片のみ）。",
+   "playerSearch": {
+    "queries": [
+     "レイドラッシュ ポイ活 案件 達成",
+     "（深掘り）個人ブログ・note・知恵袋・X・ワラウ口コミの検索"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Pick & Match 3D: Sort Tidy",
+   "decision": "held",
+   "reason": "案件条件の記載のみで、本人の達成記録0件。",
+   "playerSearch": {
+    "queries": [
+     "Pick & Match 3D ポイ活 案件 達成",
+     "（深掘り）個人ブログ・note・知恵袋・X・ワラウ口コミの検索"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "恋するコーデ「ペアリウム」アバター着せ替え・結婚できるゲーム",
+   "decision": "held",
+   "reason": "匿名の口コミ断片のみで投稿日・同一アプリの確認ができない。本人記録0件。",
+   "playerSearch": {
+    "queries": [
+     "ペアリウム ポイ活 案件 達成",
+     "（深掘り）個人ブログ・note・知恵袋・X・ワラウ口コミの検索"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "マビノギモバイル",
+   "decision": "held",
+   "reason": "案件はレベル到達条件ではなく会話での300pt。体験記録0件。",
+   "playerSearch": {
+    "queries": [
+     "マビノギモバイル ポイ活 案件 達成",
+     "（深掘り）個人ブログ・note・知恵袋・X・ワラウ口コミの検索"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "ネコティア 癒し系ねこソリティアゲーム",
+   "decision": "held",
+   "reason": "ワラウ案件ページの口コミ断片（9日）のみ。投稿者・日付の原文を確認できず、個人ブログ0件。前回保留（2026-11-30）の理由から変化なし。",
+   "playerSearch": {
+    "queries": [
+     "ネコティア 癒し系ねこソリティアゲーム ポイ活 案件 達成",
+     "ネコティア ポイ活 日数 ブログ"
+    ],
+    "recordsFound": 2,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "ヴァイキングライズ",
+   "decision": "held",
+   "reason": "StepUp案件（モッピー・ワラウ）と「首領本部レベル21到達」案件は同一ゲームとして扱った。ワラウ案件ページは掲載終了で口コミなし、検索で見つかった「英雄獲得」系の断片は別条件で裏取りできない。本人記録0件。",
+   "playerSearch": {
+    "queries": [
+     "ヴァイキングライズ ポイ活 達成",
+     "ヴァイキングライズ 首領本部 レベル21 日数"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Pococha",
+   "decision": "held",
+   "reason": "個人の記録は独立2人（ゆま・ぽいからす、いずれも最短3日）で実例3件に届かない。案件が2026年12月に掲載終了との記述もあり未検証。",
+   "playerSearch": {
+    "queries": [
+     "Pococha ポイ活 案件 達成",
+     "（深掘り）個人ブログ・note・知恵袋・X・ワラウ口コミの検索"
+    ],
+    "recordsFound": 3,
+    "independentPlayers": 2
+   }
+  },
+  {
+   "game": "学校サボる! - 脱出ゲーム",
+   "decision": "held",
+   "reason": "記録は2023-07の2件のみで1年超。日数の記載がなく、条件の同一性も確認できない。",
+   "playerSearch": {
+    "queries": [
+     "学校サボる! - 脱出ゲーム ポイ活 案件 達成",
+     "学校サボる 100ステージ ブログ"
+    ],
+    "recordsFound": 2,
+    "independentPlayers": 2
+   }
+  },
+  {
+   "game": "アイドル ウェポン ショップ",
+   "decision": "held",
+   "reason": "見つかった記録は別条件の案件のもので、今日の条件（工業遺跡）の本人記録は未発見。",
+   "playerSearch": {
+    "queries": [
+     "アイドル ウェポン ショップ ポイ活 案件 達成",
+     "（深掘り）個人ブログ・note・知恵袋・X・ワラウ口コミの検索"
+    ],
+    "recordsFound": 2,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Quack Bag: Duck Mafia",
+   "decision": "held",
+   "reason": "本人記録0件（Xは本文取得失敗、着弾報告は集約サイトで個人を特定できない）。",
+   "playerSearch": {
+    "queries": [
+     "Quack Bag ポイ活 案件 達成",
+     "（深掘り）個人ブログ・note・知恵袋・X・ワラウ口コミの検索"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "All in Hole",
+   "decision": "held",
+   "reason": "個人ブログ1人（40日・2026年1月時点）のみ。独立2人・3件に届かない。",
+   "playerSearch": {
+    "queries": [
+     "All in Hole ポイ活 案件 達成",
+     "（深掘り）個人ブログ・note・知恵袋・X・ワラウ口コミの検索"
+    ],
+    "recordsFound": 1,
+    "independentPlayers": 1
+   }
+  },
+  {
+   "game": "Travel Town - マージアドベンチャー",
+   "decision": "held",
+   "reason": "案件紹介のみで本人記録0件。",
+   "playerSearch": {
+    "queries": [
+     "Travel Town ポイ活 案件 達成",
+     "（深掘り）個人ブログ・note・知恵袋・X・ワラウ口コミの検索"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Goods Triple",
+   "decision": "held",
+   "reason": "案件紹介のみで本人記録0件。",
+   "playerSearch": {
+    "queries": [
+     "Goods Triple ポイ活 案件 達成",
+     "（深掘り）個人ブログ・note・知恵袋・X・ワラウ口コミの検索"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Merge: Dream Home",
+   "decision": "held",
+   "reason": "案件ページも体験談も見つからない。",
+   "playerSearch": {
+    "queries": [
+     "Merge: Dream Home ポイ活 案件 達成",
+     "（深掘り）個人ブログ・note・知恵袋・X・ワラウ口コミの検索"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "イケメンヴィラン",
+   "decision": "held",
+   "reason": "ポイ活の達成記録なし（アプリ紹介のみ）。",
+   "playerSearch": {
+    "queries": [
+     "イケメンヴィラン ポイ活 案件 達成",
+     "（深掘り）個人ブログ・note・知恵袋・X・ワラウ口コミの検索"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Snake Clash",
+   "decision": "held",
+   "reason": "ポイ活案件・達成記録とも見つからない。",
+   "playerSearch": {
+    "queries": [
+     "Snake Clash ポイ活 案件 達成",
+     "（深掘り）個人ブログ・note・知恵袋・X・ワラウ口コミの検索"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Merge Restaurant - Makeover",
+   "decision": "held",
+   "reason": "攻略記事のみで本人の達成記録0件。",
+   "playerSearch": {
+    "queries": [
+     "Merge Restaurant ポイ活 案件 達成",
+     "（深掘り）個人ブログ・note・知恵袋・X・ワラウ口コミの検索"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "IRIAM",
+   "decision": "held",
+   "reason": "案件ページのみで体験談0件。",
+   "playerSearch": {
+    "queries": [
+     "IRIAM ポイ活 案件 達成",
+     "（深掘り）個人ブログ・note・知恵袋・X・ワラウ口コミの検索"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "ハトジャンプ",
+   "decision": "held",
+   "reason": "ワラウ188068は掲載終了表示でStepも報酬額も読めない（state非readable、取得記録は破棄）。口コミは多いが案件が現在読めないため記事化しない。",
+   "playerSearch": {
+    "queries": [
+     "ハトジャンプ ポイ活 達成",
+     "ワラウ案件188068の取得"
+    ],
+    "recordsFound": 6,
+    "independentPlayers": 6
+   }
+  },
+  {
+   "game": "マイナーファイターズ！_マルチ3",
+   "decision": "held",
+   "reason": "本人の達成記録は確認できず（検索要約の言及は原文未確認）。",
+   "playerSearch": {
+    "queries": [
+     "マイナーファイターズ ポイ活 案件 達成",
+     "（深掘り）個人ブログ・note・知恵袋・X・ワラウ口コミの検索"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "ヴァイキングライズ 首領本部レベル21に到達",
+   "decision": "excluded",
+   "games": [
+    "ヴァイキングライズ 首領本部レベル21に到達"
+   ],
+   "reason": "同一ゲーム「ヴァイキングライズ」の別案件で、同じ調査（本人記録0件）で扱った。"
+  }
+ ],
+ "notResearchedGames": [
+  {
+   "game": "マイナーファイターズ!",
+   "reasonCode": "previously_held_no_new_evidence"
+  },
+  {
+   "game": "フルハウスカジノ",
+   "reasonCode": "previously_held_no_new_evidence"
+  }
+ ]
+}

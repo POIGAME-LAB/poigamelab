@@ -1,0 +1,596 @@
+{
+  "schemaVersion": 1,
+  "productionDate": "2026-12-25",
+  "status": "ok",
+  "cooldownDays": 14,
+  "skippedWithinCooldown": 233,
+  "games": [
+    {
+      "game": "実りの地",
+      "score": 15.44,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "moppy",
+        "trima",
+        "warau"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": {
+        "date": "2026-11-22",
+        "reason": "モッピー159414はLv15・108Pで確認できたが、見つかった実プレイヤー記録は主にレベル30案件の2022〜2024年の記事で、365日以内の独立2人以上を確認できず。"
+      }
+    },
+    {
+      "game": "Block Puzzle - Gems Adventure",
+      "score": 12.48,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "mikoshi",
+        "moppy",
+        "warau"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": {
+        "date": "2026-11-28",
+        "reason": "モッピー159253（レベル50クリア）は読めるが、見つかったのはアメフリのスコア式案件（別条件）のガイド記事のみで、条件が合う個人記録なし。ワラウのレベル50案件の口コミも日付つきの個人記録は未確認。"
+      }
+    },
+    {
+      "game": "Cat Drop: Cute Slide & Match",
+      "score": 11.97,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "mikoshi",
+        "moppy",
+        "warau"
+      ],
+      "kindHints": [
+        "single",
+        "stepup"
+      ],
+      "previouslyHeld": {
+        "date": "2026-11-28",
+        "reason": "モッピー162381（レベル380クリア）は読めるが口コミ0件。ワラウ201994の口コミ2件（2026-09-16）は日数・到達点の記載を確認できず、独立2名・実例3件に届かない。"
+      }
+    },
+    {
+      "game": "Ball Sort Puzzle:ボールソーティングパズル",
+      "score": 11.9,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "moppy",
+        "trima",
+        "warau"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": {
+        "date": "2026-11-30",
+        "reason": "モッピー161455は読めるが口コミ0件。類似名のアプリが非常に多く、個人記録もなし。2026-11-22にも同じ理由で保留済み。"
+      }
+    },
+    {
+      "game": "クラウドキャッチャー",
+      "score": 11.7,
+      "sources": [
+        "amefuri",
+        "hapitas",
+        "kurashiru_reward",
+        "moppy",
+        "point_town",
+        "trima",
+        "warau"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": {
+        "date": "2026-11-05",
+        "reason": "ワラウ200363・200364は公開ページが表示不可で条件を確認できず。"
+      }
+    },
+    {
+      "game": "Arrow Turns: Puzzle Tap Out",
+      "score": 11.68,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "moppy",
+        "trima",
+        "warau"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": {
+        "date": "2026-11-30",
+        "reason": "モッピー162429は読めるが口コミ0件。同名の案件ページ・個人記録が見つからず、似た名前の別アプリのみ。"
+      }
+    },
+    {
+      "game": "モーリーオンライン",
+      "score": 11.68,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "moppy",
+        "trima",
+        "warau"
+      ],
+      "kindHints": [
+        "single",
+        "unknown"
+      ],
+      "previouslyHeld": {
+        "date": "2026-12-07",
+        "reason": "個人の実プレイヤー記録が検索で見つからず（0件）。オンラインクレーン（サービス色が強く初回課金条件）。保留。"
+      }
+    },
+    {
+      "game": "ナムコオンラインクレーン",
+      "score": 11.67,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "moppy",
+        "trima",
+        "warau"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": {
+        "date": "2026-12-07",
+        "reason": "個人の実プレイヤー記録が検索で見つからず（0件）。オンラインクレーン（サービス色が強く初回課金条件）。保留。"
+      }
+    },
+    {
+      "game": "Goods Makeover: Shelf Tycoon",
+      "score": 11.48,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "moppy",
+        "trima",
+        "warau"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": {
+        "date": "2026-11-28",
+        "reason": "COINCOME 10994（iOS StepUp）は読めるが、このゲームの実プレイヤー記録を確認できず。"
+      }
+    },
+    {
+      "game": "Arrow Away : Tap Maze",
+      "score": 11.46,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "moppy",
+        "trima",
+        "warau"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": {
+        "date": "2026-11-28",
+        "reason": "モッピー162167（レベル400クリア）は読めるが、ワラウ207741のStepUp口コミ14件（2026-07〜11）には到達レベル・日数の記載がなく、難しさの感想のみ。"
+      }
+    },
+    {
+      "game": "Water Sort Puzzle - ソートパズルゲーム",
+      "score": 10.85,
+      "sources": [
+        "amefuri",
+        "mikoshi",
+        "moppy",
+        "trima"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": {
+        "date": "2026-11-30",
+        "reason": "モッピー160798は読めるが口コミ0件。同名・類似名のアプリが多数あり、個人記録もなし。"
+      }
+    },
+    {
+      "game": "タイルマッチ3D:トリプルマスター",
+      "score": 10.7,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "moppy",
+        "warau"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": {
+        "date": "2026-11-20",
+        "reason": "モッピー161999・ワラウ209379は読めるが口コミ0件・個人記録なし。"
+      }
+    },
+    {
+      "game": "Hexa Garden Stack",
+      "score": 10.34,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "moppy",
+        "warau"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": {
+        "date": "2026-11-30",
+        "reason": "モッピー160308（ユーザーレベル3到達・180P）は読めるが、口コミ0件・個人記録なし。条件が浅く攻略対象としても材料が乏しい。"
+      }
+    },
+    {
+      "game": "Goods Triple",
+      "score": 10.3,
+      "sources": [
+        "moppy",
+        "warau"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Arrow Fever",
+      "score": 10.18,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "moppy",
+        "warau"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": {
+        "date": "2026-11-30",
+        "reason": "モッピー161782（レベル100クリア・150P）は読めるが、口コミ0件・個人記録なし。"
+      }
+    },
+    {
+      "game": "GiGO ONLINE CRANE ギゴクレ",
+      "score": 10.04,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "moppy",
+        "warau"
+      ],
+      "kindHints": [
+        "stepup"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "ゴシップハーバー:マージ & ストーリー",
+      "score": 10.0,
+      "sources": [
+        "kurashiru_reward",
+        "moppy",
+        "warau"
+      ],
+      "kindHints": [
+        "single",
+        "stepup"
+      ],
+      "previouslyHeld": {
+        "date": "2026-12-12",
+        "reason": "モッピー・COINCOMEの案件ページのみ。ポイ活の実プレイヤー記録が見つからず（0件）。"
+      }
+    },
+    {
+      "game": "Draw Bridge - Puzzle Game",
+      "score": 9.95,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "moppy",
+        "warau"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": {
+        "date": "2026-11-30",
+        "reason": "モッピー159627は読めるが、口コミ0件。同名・類似名のアプリが複数あり（Eureka Studio版 id1558771114 ほか）、個人記録もなし。"
+      }
+    },
+    {
+      "game": "Police Rush",
+      "score": 9.95,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "moppy",
+        "warau"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": {
+        "date": "2026-11-30",
+        "reason": "モッピー159101（レベル131-1到達・90P）は読めるが、口コミ0件・個人記録なし。"
+      }
+    },
+    {
+      "game": "Merge: Dream Home",
+      "score": 9.9,
+      "sources": [
+        "kurashiru_reward",
+        "moppy"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "イケメンヴィラン",
+      "score": 9.63,
+      "sources": [
+        "kurashiru_reward",
+        "moppy"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "ネコティア 癒し系ねこソリティアゲーム",
+      "score": 9.48,
+      "sources": [
+        "amefuri",
+        "moppy",
+        "warau"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": {
+        "date": "2026-11-30",
+        "reason": "モッピー159742（累計300勝利コイン・288P）は読めるが、口コミ0件・個人記録なし。"
+      }
+    },
+    {
+      "game": "Merge Restaurant - Makeover",
+      "score": 9.41,
+      "sources": [
+        "kurashiru_reward",
+        "moppy"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "IRIAM",
+      "score": 9.34,
+      "sources": [
+        "mikoshi",
+        "moppy",
+        "trima"
+      ],
+      "kindHints": [
+        "unknown"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "LINE:ナンプレ",
+      "score": 9.06,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "moppy",
+        "trima"
+      ],
+      "kindHints": [
+        "unknown"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "勇者「こんなに仲間あつめていいんですか?」",
+      "score": 9.06,
+      "sources": [
+        "kurashiru_reward",
+        "moppy"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "商人サーガ「魔王城でお店開けって言われた」",
+      "score": 9.05,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "moppy",
+        "warau"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": {
+        "date": "2026-11-30",
+        "reason": "モッピー158596（フロア550階クリア・864P）は読めるが口コミ0件で、検索でも個人の達成記録は見つからず。2026-11-22にも同じ理由で保留済み。"
+      }
+    },
+    {
+      "game": "ペタペタペンギン団",
+      "score": 9.0,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "捨て猫レスキュー",
+      "score": 8.06,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "trima",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "ハコハコ!商店街",
+      "score": 7.3,
+      "sources": [
+        "moppy"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Triple Sort",
+      "score": 7.19,
+      "sources": [
+        "moppy"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Brain Test",
+      "score": 7.08,
+      "sources": [
+        "moppy"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "聖霊伝説:最強への道",
+      "score": 7.0,
+      "sources": [
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [
+        "stepup"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Hide My Test!",
+      "score": 7.0,
+      "sources": [
+        "moppy"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Mr.Shipping",
+      "score": 7.0,
+      "sources": [
+        "moppy"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Purify the World",
+      "score": 7.0,
+      "sources": [
+        "moppy"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Trump's Empire: idle game",
+      "score": 7.0,
+      "sources": [
+        "moppy"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "仕事サボる! -暇つぶし 簡単謎解き脱出ゲーム",
+      "score": 7.0,
+      "sources": [
+        "moppy"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "学校サボる! - 脱出ゲーム",
+      "score": 7.0,
+      "sources": [
+        "moppy"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "信長の野望 真戦",
+      "score": 6.98,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": {
+        "date": "2026-12-15",
+        "reason": "ワラウ198002・198003（通常版・4,000pt→5,000ptの増額あり）は単一条件の増額表示で、取得スクリプトが読み取れない。現行のStepUp版（206758・206760）は口コミが数件で、Museの記録は旧条件（30日以内の単発）のものと見られ、条件が一致しない。"
+      }
+    }
+  ]
+}

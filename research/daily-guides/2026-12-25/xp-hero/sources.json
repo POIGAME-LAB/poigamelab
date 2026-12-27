@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-25",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "モッピー 案件161672（XP Hero Gargoyle Bossクリア・案件名に_iOS）",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161672",
+      "type": "point_site",
+      "checkedAt": "2026-12-25",
+      "bodyConfirmed": true,
+      "claims": [
+        "新規アプリインストール後、Gargoyle Bossクリアで成果、95P、クリック後7日以内に達成",
+        "到達目安は3時間程度（ページの表示）、はじめて本アプリをインストールした人のみ対象",
+        "案件ページ本文にOSの記載はなく、案件名に「_iOS」とある"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-25T03:16:09+00:00",
+      "responseSha256": "632df65c2c6dc3eb0677ee0dfde28f2fd5c72640260a9b2afe1192a305bc1e26"
+    },
+    {
+      "id": "M2",
+      "title": "ワラウ Android案件210449（XP Hero Gargoyle Bossクリア・口コミ一覧）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210449",
+      "type": "point_site",
+      "checkedAt": "2026-12-25",
+      "bodyConfirmed": true,
+      "claims": [
+        "初回インストール後、インストール日から起算して7日以内にGargoyle Bossクリア、85pt（通常70pt、2027年01月18日まで増額）",
+        "通帳記載は起動後最短30分、判定期間は条件達成後24時間以内、あんしん保証あり",
+        "口コミを新着順に最後まで読んだ（実例の根拠）、広告主表示はSupercent, Inc."
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-25T03:16:12+00:00",
+      "responseSha256": "2cf8c7a49233ca7355613a5bfccedef961b694ef06b9a1c5f8c8e1053cbb9763"
+    },
+    {
+      "id": "M3",
+      "title": "ワラウ iOS案件210448（XP Hero Gargoyle Bossクリア）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210448",
+      "type": "point_site",
+      "checkedAt": "2026-12-25",
+      "bodyConfirmed": true,
+      "claims": [
+        "Android案件と同じ条件・期限、85pt（通常70pt、2027年01月18日まで増額）",
+        "iOSの対象外条件に、アプリ起動時に「Appにトラッキングしないように要求」をタップした場合がある",
+        "口コミ一覧はM2と同じ内容"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-25T03:16:14+00:00",
+      "responseSha256": "33b7281c3e13ff16095f1d08a41726f1169114c2295f0b7c9e83f8637b24758f"
+    },
+    {
+      "id": "S1",
+      "title": "App Store XP Hero（Supercent, Inc.）",
+      "url": "https://apps.apple.com/jp/app/id6740618570",
+      "type": "official",
+      "checkedAt": "2026-12-25",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名「XP Hero(ヒーロー)): まずは世界観をのぞいてみて」、デベロッパSupercent, Inc.、アプリID 6740618570、無料・アプリ内購入あり",
+        "説明：モンスターや闇に満ちた世界で戦い、武器・能力を強化して強力なボスに挑むアクションRPG",
+        "iTunes lookup APIでバンドルIDio.supercent.weaponrpgを確認"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-25T03:18:09+00:00",
+      "responseSha256": "7227687b19f6b1f0cb31bd1b25bbd57116f5a842cfa9d07028cfa8b3138e2a1f"
+    },
+    {
+      "id": "S2",
+      "title": "Google Play XP Hero（Supercent, Inc.）",
+      "url": "https://play.google.com/store/apps/details?id=io.supercent.weaponrpg&hl=ja",
+      "type": "official",
+      "checkedAt": "2026-12-25",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリ名「XP Hero(ヒーロー)): 無料で遊べる冒険RPG」、提供元Supercent, Inc.、パッケージio.supercent.weaponrpg",
+        "広告が表示されます・アプリ内購入あり・10歳以上"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-25T03:18:35+00:00",
+      "responseSha256": "3ed4d3303d189da68b8639991fc7d5ecd8548c9df7e59db331a1e4483381c434"
+    },
+    {
+      "id": "G1",
+      "title": "ワラウ ポイ活スタイル XP Heroのポイ活攻略（2026.11.10）",
+      "url": "https://www.warau.jp/style/?p=21685",
+      "type": "guide",
+      "checkedAt": "2026-12-25",
+      "bodyConfirmed": true,
+      "claims": [
+        "Gargoyle Bossの達成目安はステージ3の3体目ボス「ガーゴイル」を倒した時点",
+        "ワラウ利用者の約270件の集計として、達成率82%・中央値5時間・最短目安1時間（ワラウ独自の集計）",
+        "オートハント・ステータス強化・英雄・装備の合成・エリクサー（広告視聴）などの進め方"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-25T03:18:01+00:00",
+      "responseSha256": "e11cda8e2b071a4ae50466671f9ba4f19884c2b1c0fc4a56e9c81a8e69f5662d"
+    },
+    {
+      "id": "G2",
+      "title": "GameWith XP Hero ガーゴイル攻略｜1章ステージ3ボス（2026年12月23日更新）",
+      "url": "https://gamewith.jp/xp-hero/586369",
+      "type": "guide",
+      "checkedAt": "2026-12-25",
+      "bodyConfirmed": true,
+      "claims": [
+        "ガーゴイルは1章ステージ3の東側にいるボス、報酬は宝石×20・ブルースストーン×12・ゴールド2.04K、復活時間6時間",
+        "攻略のコツ：降ってくる石を避ける、周囲の敵から離れる、遠距離武器がおすすめ"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-25T03:18:04+00:00",
+      "responseSha256": "bbb26e1756ad75ffeb350c68dee02d706037006e7179aa29e31abd6140563d9b"
+    },
+    {
+      "id": "P1",
+      "title": "こちゃログ XP Hero(第2章ステージ4クリア)攻略（こちゃ・2026年5月30日）",
+      "url": "https://kochalog.com/xp-hero/",
+      "type": "player",
+      "checkedAt": "2026-12-25",
+      "bodyConfirmed": true,
+      "claims": [
+        "筆者「こちゃ」が第2章ステージ4クリアを2日目に達成（第1章ステージ6まで1日目）",
+        "達成期限7日、レベル上げに数時間の起動放置が必要と記載"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-25T03:17:56+00:00",
+      "responseSha256": "92f3dc2930cc7bd46527a7496cb53b402f9ddf5fac0f6a1e88fc68a402c204b4"
+    },
+    {
+      "id": "P2",
+      "title": "つきたまブログ XP Hero 7日以内に第2章ステージ4クリアを2日で攻略（ルナP・2026.05.27）",
+      "url": "https://tsukitama-blog.com/5166/xp-hero-poikatsu/",
+      "type": "player",
+      "checkedAt": "2026-12-25",
+      "bodyConfirmed": true,
+      "claims": [
+        "iPhoneで広告を見た場合は2日目に第2章ステージ4クリア、Androidで広告をあまり見ない場合は4日目にクリア",
+        "アップグレード・装備と英雄・放置場所の説明"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-25T03:17:58+00:00",
+      "responseSha256": "9c75be8fba061db05444f11172d23ddab77dc72244a5d9ac3b775a8458466efb"
+    },
+    {
+      "id": "P3",
+      "title": "ねここのポイ活ゲームライフ XP Hero 第2章ステージ4クリアを6日で完了（2026-06-19）",
+      "url": "https://poineko.com/entry/2026/06/19/125241",
+      "type": "player",
+      "checkedAt": "2026-12-25",
+      "bodyConfirmed": true,
+      "claims": [
+        "2026年5月22日〜5月27日の6日間・合計プレイ時間21時間15分で第2章ステージ4クリア（ポイントインカムSKYFLAG案件）",
+        "レベル138・戦力41.9M、第2章はレベル100と第1章ボス「バアル」撃破が必要と記載"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-25T03:17:59+00:00",
+      "responseSha256": "35300eae5c43d76c948ede8614c937de92b73a0e78551aa3432c81388ca772af"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "game": "XP Hero",
+  "aliases": [
+    "XP Hero（Gargoyle Bossクリア）",
+    "XP Hero(ヒーロー)",
+    "XPヒーロー"
+  ],
+  "slug": "xp-hero",
+  "title": "XP Hero ポイ活攻略｜Gargoyle Bossクリアの条件と達成時間の実例",
+  "seoTitle": "XP Hero ポイ活攻略｜Gargoyle Bossクリアの条件と達成時間の実例",
+  "metaDescription": "XP HeroのGargoyle Bossクリア案件を攻略。モッピー95P・ワラウ85ptの条件と期限、ガーゴイルの場所、口コミなど12人の達成時間と日数をまとめます。",
+  "os": [
+    "iOS",
+    "Android"
+  ],
+  "researchDate": "2026-12-25",
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "xp-hero-guide.html",
+  "canonical": "https://poigamelab.com/xp-hero-guide.html",
+  "identity": {
+    "advertiserOnOfferPage": "Supercent, Inc.（ワラウAndroid案件ページの表示）／スーパーセント株式会社（ワラウiOS案件ページの表示）",
+    "storeVerified": true,
+    "appStore": {
+      "appId": "6740618570",
+      "developer": "Supercent, Inc.",
+      "seller": "Supercent Inc.",
+      "bundleId": "io.supercent.weaponrpg",
+      "name": "XP Hero(ヒーロー)): まずは世界観をのぞいてみて"
+    },
+    "googlePlay": {
+      "package": "io.supercent.weaponrpg",
+      "developer": "Supercent, Inc.",
+      "name": "XP Hero(ヒーロー)): 無料で遊べる冒険RPG"
+    },
+    "note": "両ストアの提供元はSupercent, Inc.で、同じ識別子io.supercent.weaponrpgを確認（日本時間2026-12-25にストアのページを開いて確認）"
+  },
+  "offers": [
+    {
+      "site": "moppy",
+      "offerKey": "moppy:161672",
+      "kind": "single",
+      "url": "https://pc.moppy.jp/ad/detail.php?s_id=161672",
+      "os": "iOS",
+      "osSource": "title",
+      "currency": "P",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 95,
+      "temporaryIncrease": null,
+      "deadlineBase": "click",
+      "steps": [
+        {
+          "condition": "新規アプリインストール後、Gargoyle Bossクリアで成果",
+          "rewardPt": 95,
+          "requiresPayment": false,
+          "deadlineDays": 7
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 95,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-25T03:16:09+00:00",
+      "sumIsNotPredictedEarnings": true
+    },
+    {
+      "site": "warau",
+      "offerKey": "warau:210449",
+      "kind": "single",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210449",
+      "os": "Android",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 85,
+      "temporaryIncrease": {
+        "regularPt": 70,
+        "increasedPt": 85,
+        "until": "2027年01月18日"
+      },
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "Gargoyle Bossクリア",
+          "rewardPt": 85,
+          "requiresPayment": false,
+          "deadlineDays": 7
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 85,
+      "guaranteeApplicationDays": 35,
+      "verifiedAt": "2026-12-25T03:16:12+00:00",
+      "sumIsNotPredictedEarnings": true,
+      "pointId": "210449"
+    },
+    {
+      "site": "warau",
+      "offerKey": "warau:210448",
+      "kind": "single",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210448",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 85,
+      "temporaryIncrease": {
+        "regularPt": 70,
+        "increasedPt": 85,
+        "until": "2027年01月18日"
+      },
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "Gargoyle Bossクリア",
+          "rewardPt": 85,
+          "requiresPayment": false,
+          "deadlineDays": 7
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 85,
+      "guaranteeApplicationDays": 35,
+      "verifiedAt": "2026-12-25T03:16:14+00:00",
+      "sumIsNotPredictedEarnings": true,
+      "pointId": "210448"
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "モッピー案件ページ本文にOSの記載はなく、OSは案件名の「_iOS」から読んでいる",
+    "ブログ3人の記録は第2章ステージ4クリアの案件で、今回のGargoyle Bossクリアとは条件が異なる（達成時間の比較には使えない）",
+    "ワラウの口コミは案件ページ2つに同じ一覧が表示され、各投稿者がどちらのOSで挑戦したかは分からない",
+    "ワラウ利用者の達成率・所要時間の集計はワラウ自身の記事の数値で、当サイトでは再計算していない",
+    "ハピタス・ECナビ・げん玉・ポイントインカム・COINCOMEなどの案件は今回確認していない（掲載なしとは断定しない）"
+  ],
+  "previousOffers": [],
+  "recheckedAt": "2026-12-25"
+}
