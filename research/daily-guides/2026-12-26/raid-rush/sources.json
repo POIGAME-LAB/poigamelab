@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-26",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "ワラウ Android案件210745（レイドラッシュ：タワーディフェンス StepUp・口コミ一覧）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210745",
+      "type": "point_site",
+      "checkedAt": "2026-12-26",
+      "bodyConfirmed": true,
+      "claims": [
+        "Android・広告主Panteon・全21Step・表示合計50,000pt（合計一致）、期限はインストール日から起算",
+        "課金Step6つの合計は7,070pt（編集部計算）",
+        "口コミ32件（評価3.4）、あんしん保証・判定中の記載・1時間以内の起動などの注意"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-26T03:14:48+00:00",
+      "responseSha256": "49f0e33401002b0288dc9cbae790552c5dc65890fa9b0a88dda2a0094c22f9c2"
+    },
+    {
+      "id": "S1",
+      "title": "App Store レイドラッシュ：タワーディフェンス（Panteon）",
+      "url": "https://apps.apple.com/jp/app/id1662335371",
+      "type": "official",
+      "checkedAt": "2026-12-26",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリID 1662335371、販売元Panteon Yazilim…、無料・アプリ内購入あり",
+        "タワー・道路を置いて敵の波から基地を守る。デッキ・進路カード・マージ・ブースタースキル",
+        "iTunes lookup APIでバンドルID com.hyper.defenseland を確認"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-26T03:16:00+00:00",
+      "responseSha256": "6e8e741f24abe52f8a13ef3447955e968238c0ba8ebbae20669f07020d38fcfc"
+    },
+    {
+      "id": "S2",
+      "title": "Google Play レイドラッシュ：タワーディフェンス（Panteon）",
+      "url": "https://play.google.com/store/apps/details?id=com.wireless.defenseland&hl=ja",
+      "type": "official",
+      "checkedAt": "2026-12-26",
+      "bodyConfirmed": true,
+      "claims": [
+        "パッケージ名 com.wireless.defenseland、提供元Panteon",
+        "広告が表示され、アプリ内課金がある"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-26T03:16:20+00:00",
+      "responseSha256": "82e5cb3639b98ea5407570041511de791cd5b87aed4b6b74cfb98aeb6fef88db"
+    },
+    {
+      "id": "G1",
+      "title": "AppMatch レイドラッシュ攻略｜序盤の立ち回りとタワー・ヒーロー編成のコツ（2026.09.30）",
+      "url": "https://games.appmatch.jp/gamewiki/raidrushtowerdefensetd/1662335371-8/",
+      "type": "guide",
+      "checkedAt": "2026-12-26",
+      "bodyConfirmed": true,
+      "claims": [
+        "序盤はチュートリアルのタワー・ヒーローで進める、チャプター15前後で主力タワーを強化レベル10〜15に",
+        "詰まったらエピックチャレンジで素材集め、要塞の強化"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-26T03:16:38+00:00",
+      "responseSha256": "ec9208e2f9e614ef967b92e801695f27334a16fffd97271b4344a209b632bf17"
+    }
+  ]
+}

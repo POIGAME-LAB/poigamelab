@@ -1,0 +1,323 @@
+{
+ "schemaVersion": 1,
+ "productionDate": "2026-12-26",
+ "timezone": "Asia/Tokyo",
+ "inputs": {
+  "checkedDateJst": "2026-12-26",
+  "candidatesFile": "research/daily-guides/2026-12-26/candidates.json",
+  "triageFile": "research/daily-guides/2026-12-26/triage.json"
+ },
+ "dedupe": {
+  "openPullRequestsChecked": [
+   "#410",
+   "#398",
+   "#394",
+   "#393"
+  ],
+  "remoteBranchGuidePagesScanned": true,
+  "notionControlRoomChecked": false,
+  "overlapNote": "open PR #410はXP Heroで重複なし（XP Heroを除外して候補生成）。"
+ },
+ "targetMax": 5,
+ "completedCount": 1,
+ "publicationAuthorized": false,
+ "decisions": [
+  {
+   "game": "レイドラッシュ:タワーディフェンス",
+   "decision": "completed",
+   "slug": "raid-rush",
+   "reason": "ワラウ210745（Android・全21Step・合計一致）を当日取得で確認（readable）。口コミ32件を読み、2026年1〜3月の1年以内5人（無課金4人・課金1人）を採用。12/25は『本人記録なし』で保留だったが、口コミ本文に日数・到達チャプターを書いた記録が複数あると確認できた。ストアはPanteon（App ID 1662335371／com.wireless.defenseland）で同定。",
+   "playerSearch": {
+    "queries": [
+     "レイドラッシュ タワーディフェンス ポイ活",
+     "レイドラッシュ タワーディフェンス 案件 達成 日数",
+     "ワラウ口コミ欄（案件210745）"
+    ],
+    "recordsFound": 5,
+    "independentPlayers": 5
+   }
+  },
+  {
+   "game": "マイナーファイターズ!",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立1人）。",
+   "playerSearch": {
+    "queries": [
+     "マイナーファイターズ ポイ活 案件 達成",
+     "マイナーファイターズ ポイ活 やってみた ブログ"
+    ],
+    "recordsFound": 2,
+    "independentPlayers": 1
+   }
+  },
+  {
+   "game": "Pick & Match 3D: Sort Tidy",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立0人）。",
+   "playerSearch": {
+    "queries": [
+     "Pick & Match 3D Sort Tidy ポイ活",
+     "Pick & Match 3D ポイ活 レベル 到達 日数"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "恋するコーデ「ペアリウム」アバター着せ替え・結婚できるゲーム",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立1人）。",
+   "playerSearch": {
+    "queries": [
+     "恋するコーデ ペアリウム ポイ活",
+     "恋するコーデ ペアリウム 案件 達成 日数"
+    ],
+    "recordsFound": 1,
+    "independentPlayers": 1
+   }
+  },
+  {
+   "game": "マビノギモバイル",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立0人）。",
+   "playerSearch": {
+    "queries": [
+     "マビノギモバイル ポイ活",
+     "マビノギモバイル 案件 達成 日数"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "定番四川省",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立1人）。",
+   "playerSearch": {
+    "queries": [
+     "定番四川省 ポイ活 案件 達成"
+    ],
+    "recordsFound": 1,
+    "independentPlayers": 1
+   }
+  },
+  {
+   "game": "ネコティア 癒し系ねこソリティアゲーム",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立0人）。",
+   "playerSearch": {
+    "queries": [
+     "ネコティア 癒し系ねこソリティアゲーム ポイ活",
+     "ネコティア ポイ活 案件 達成 日数"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "ヴァイキングライズ 首領本部レベル21に到達",
+   "decision": "excluded",
+   "games": [
+    "ヴァイキングライズ 首領本部レベル21に到達"
+   ],
+   "reason": "同一ゲーム「ヴァイキングライズ」の別案件・別名で、同じ調査で扱った。"
+  },
+  {
+   "game": "ヴァイキングライズ",
+   "decision": "held",
+   "reason": "読める案件はアメフリのみ（モッピーはsteps_not_public、ワラウはnot_viewable）。口コミ断片は検索要約のみで、案件条件と照合できる本人記録を確認できない。",
+   "playerSearch": {
+    "queries": [
+     "ヴァイキングライズ ポイ活",
+     "ヴァイキングライズ 案件 達成 日数"
+    ],
+    "recordsFound": 3,
+    "independentPlayers": 3
+   }
+  },
+  {
+   "game": "MONOPOLY GO!",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立1人）。",
+   "playerSearch": {
+    "queries": [
+     "MONOPOLY GO ポイ活 案件 達成 体験",
+     "モノポリーGO ポイ活 クリアした ブログ"
+    ],
+    "recordsFound": 1,
+    "independentPlayers": 1
+   }
+  },
+  {
+   "game": "フルハウスカジノ",
+   "decision": "held",
+   "reason": "ブログ2人の日数記録があるが、投稿日が確認できず、案件（アメフリiOS 14,920pt・StepUp）と同じ条件の記録とも照合できていない。12/15の保留理由から変化なし。",
+   "playerSearch": {
+    "queries": [
+     "フルハウスカジノ ポイ活",
+     "フルハウスカジノ ポイ活 案件 達成 日数"
+    ],
+    "recordsFound": 3,
+    "independentPlayers": 2
+   }
+  },
+  {
+   "game": "スーパーラッキーカジノ",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立1人）。",
+   "playerSearch": {
+    "queries": [
+     "スーパーラッキーカジノ ポイ活 案件 達成",
+     "スーパーラッキーカジノ ポイ活 レベル500 やってみた"
+    ],
+    "recordsFound": 1,
+    "independentPlayers": 1
+   }
+  },
+  {
+   "game": "Pococha",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立1人）。",
+   "playerSearch": {
+    "queries": [
+     "Pococha ポイ活 案件 達成 レベル 到達",
+     "Pococha ポイ活 達成 日数 体験談"
+    ],
+    "recordsFound": 1,
+    "independentPlayers": 1
+   }
+  },
+  {
+   "game": "Mr.Shipping",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立0人）。",
+   "playerSearch": {
+    "queries": [
+     "Mr.Shipping ポイ活",
+     "Mr.Shipping 案件 達成 日数"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "学校サボる! - 脱出ゲーム",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立1人）。",
+   "playerSearch": {
+    "queries": [
+     "学校サボる 脱出ゲーム ポイ活",
+     "学校サボる 脱出ゲーム ポイ活 案件 達成 日数"
+    ],
+    "recordsFound": 1,
+    "independentPlayers": 1
+   }
+  },
+  {
+   "game": "マイナーファイターズ！_マルチ3",
+   "decision": "excluded",
+   "games": [
+    "マイナーファイターズ！_マルチ3"
+   ],
+   "reason": "同一ゲーム「マイナーファイターズ!」の別案件・別名で、同じ調査で扱った。"
+  },
+  {
+   "game": "Quack Bag: Duck Mafia",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立1人）。",
+   "playerSearch": {
+    "queries": [
+     "Quack Bag: Duck Mafia ポイ活",
+     "Quack Bag Duck Mafia 案件 達成 日数"
+    ],
+    "recordsFound": 1,
+    "independentPlayers": 1
+   }
+  },
+  {
+   "game": "※最短3日即P※Pococha",
+   "decision": "excluded",
+   "games": [
+    "※最短3日即P※Pococha"
+   ],
+   "reason": "同一ゲーム「Pococha」の別案件・別名で、同じ調査で扱った。"
+  },
+  {
+   "game": "Number Match: Ten Crush Puzzl",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立1人）。",
+   "playerSearch": {
+    "queries": [
+     "Number Match Ten Crush Puzzle ポイ活 案件 達成"
+    ],
+    "recordsFound": 1,
+    "independentPlayers": 1
+   }
+  },
+  {
+   "game": "Hero Castle Wars（40,000コイン獲得）",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立1人）。",
+   "playerSearch": {
+    "queries": [
+     "Hero Castle Wars ポイ活 40000コイン 達成"
+    ],
+    "recordsFound": 1,
+    "independentPlayers": 1
+   }
+  },
+  {
+   "game": "All in Hole",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立1人）。",
+   "playerSearch": {
+    "queries": [
+     "All in Hole ポイ活",
+     "All in Hole ポイ活 レベル 到達 日数"
+    ],
+    "recordsFound": 1,
+    "independentPlayers": 1
+   }
+  },
+  {
+   "game": "Travel Town - マージアドベンチャー",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立0人）。",
+   "playerSearch": {
+    "queries": [
+     "Travel Town マージアドベンチャー ポイ活",
+     "Travel Town ポイ活 案件 達成 日数 レベル 到達"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Goods Triple",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立0人）。",
+   "playerSearch": {
+    "queries": [
+     "Goods Triple ポイ活",
+     "Goods Triple 案件 達成 日数"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Merge: Dream Home",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立0人）。",
+   "playerSearch": {
+    "queries": [
+     "Merge Dream Home ポイ活",
+     "Merge Dream Home ポイ活 案件 達成 日数"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  }
+ ],
+ "notResearchedGames": []
+}

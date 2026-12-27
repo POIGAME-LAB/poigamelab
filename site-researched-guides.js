@@ -425,5 +425,12 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
     links: [
       { label: "3つの条件と口コミ27人の記録を読む →", href: "tiktok-lite-guide.html" }
     ]
+  },
+  "レイドラッシュ:タワーディフェンス": {
+    title: "レイドラッシュ:タワーディフェンス ポイ活攻略",
+    description: "ワラウのStepUp案件の全21Step・表示合計50,000pt、課金Stepの内訳、チャプター40までの進め方と、無課金でチャプター50まで進んだ人の実例をまとめています。",
+    links: [
+      { label: "全21Stepと5人の記録を読む →", href: "raid-rush-guide.html" }
+    ]
   }
 });

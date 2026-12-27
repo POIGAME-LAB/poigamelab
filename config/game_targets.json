@@ -591,6 +591,13 @@
         "amefuri": ["https://www.amefri.net/detail/id/143197"],
         "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210658"]
       }
+    },
+    {
+      "game": "レイドラッシュ:タワーディフェンス",
+      "aliases": ["レイドラッシュ:タワーディフェンス", "レイドラッシュ", "Raid Rush"],
+      "known_urls_by_source": {
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=210745"]
+      }
     }
   ]
 }

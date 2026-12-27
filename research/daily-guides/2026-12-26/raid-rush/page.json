@@ -1,0 +1,28 @@
+{
+  "heroStats": [
+    {
+      "label": "Step数",
+      "value": "全21Step"
+    },
+    {
+      "label": "表示合計（pt＝円）",
+      "value": "50,000円"
+    },
+    {
+      "label": "実例に採用した人数",
+      "value": "5人"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（Android・210745）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210745"
+    }
+  ],
+  "contextLabel": "ワラウの現在の案件ページを見る →",
+  "related": [],
+  "registry": {
+    "label": "全21Stepと5人の記録を読む →",
+    "description": "ワラウのStepUp案件の全21Step・表示合計50,000pt、課金Stepの内訳、チャプター40までの進め方と、無課金でチャプター50まで進んだ人の実例をまとめています。"
+  }
+}

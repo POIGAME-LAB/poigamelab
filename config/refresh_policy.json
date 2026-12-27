@@ -424,6 +424,11 @@
       "enabled": true,
       "supplementalSources": [],
       "adoptedBy": "GUIDE_2026_12_23"
+    },
+    "レイドラッシュ:タワーディフェンス": {
+      "enabled": true,
+      "supplementalSources": [],
+      "adoptedBy": "GUIDE_2026_12_26"
     }
   },
   "publication": {

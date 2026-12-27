@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "game": "レイドラッシュ:タワーディフェンス",
+  "updatedAt": "2026-12-26",
+  "title": "実際の達成ペース",
+  "intro": "独立した公開記録の個別実例です。達成保証ではありません。",
+  "notice": "ワラウの口コミ5人の記録です。匿名のニックネームで投稿されるため、ニックネームが異なる投稿を別人として数えています。日数は本人の記載どおりで、記載がない場合は不明（null）としています。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-26。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "completed",
+      "summary": "無課金30日でチャプター50クリア",
+      "milestones": [
+        {
+          "day": 30,
+          "label": "チャプター50クリア"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210745"
+      ],
+      "sourceDetails": [
+        "ぽちょむきん（ワラウ口コミ・男性・40代）",
+        "2026-01-01",
+        "無課金30日でチャプター50クリア"
+      ],
+      "postedOn": "2026-01-01",
+      "checkedAt": "2026-12-26",
+      "platform": "Android",
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ゲーム内ダイヤで入手したヒーロー（オシリス）を使用。チャプター45以降は非常にキツイと記載。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "completed",
+      "summary": "無課金25日・総プレイ118時間でチャプター50クリア",
+      "milestones": [
+        {
+          "day": 14,
+          "label": "チャプター40までクリア"
+        },
+        {
+          "day": 25,
+          "label": "チャプター50クリア"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210745"
+      ],
+      "sourceDetails": [
+        "とろ（ワラウ口コミ・男性・30代）",
+        "2026-01-25",
+        "無課金25日・総プレイ118時間でチャプター50クリア"
+      ],
+      "postedOn": "2026-01-25",
+      "checkedAt": "2026-12-26",
+      "platform": "Android",
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "40〜50でいきなり難易度が上がったと記載。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "completed",
+      "summary": "無課金で期限1週間前にチャプター48まで到達",
+      "milestones": [
+        {
+          "day": null,
+          "label": "期限の1週間前に48まで到達（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210745"
+      ],
+      "sourceDetails": [
+        "こと（ワラウ口コミ・男性・40代）",
+        "2026-02-02",
+        "無課金で期限1週間前にチャプター48まで到達"
+      ],
+      "postedOn": "2026-02-02",
+      "checkedAt": "2026-12-26",
+      "platform": "Android",
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ポイントが自動付与されず毎回あんしん保証の申請が必要で面倒だったと記載。"
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "completed",
+      "summary": "無課金で40クリアまで（48が限界）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "チャプター40クリア（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210745"
+      ],
+      "sourceDetails": [
+        "羊たち（ワラウ口コミ・男性・50代）",
+        "2026-03-08",
+        "無課金で40クリアまで（48が限界）"
+      ],
+      "postedOn": "2026-03-08",
+      "checkedAt": "2026-12-26",
+      "platform": "Android",
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ヒーローLv45・装備すべてレジェンド以上でも48が限界で、しっかりやっても50は難しいと記載。"
+    },
+    {
+      "id": "E",
+      "label": "プレイヤーE",
+      "status": "retired",
+      "summary": "チャプター30の報酬が付与されず離脱",
+      "milestones": [
+        {
+          "day": null,
+          "label": "課金とレベル20分は即付与、レベル30分は付与されず離脱（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210745"
+      ],
+      "sourceDetails": [
+        "侍（ワラウ口コミ・女性・40代）",
+        "2026-01-14",
+        "チャプター30の報酬が付与されず離脱"
+      ],
+      "postedOn": "2026-01-14",
+      "checkedAt": "2026-12-26",
+      "platform": "Android",
+      "paymentStatus": "paid",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "広告IDの不備に気づいたためあんしん保証は利用しなかったと記載。課金額の記載なし。"
+    }
+  ]
+}
