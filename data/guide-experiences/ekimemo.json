@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "game": "駅メモ！- ステーションメモリーズ！",
+  "updatedAt": "2026-12-27",
+  "title": "実際の到達ペース",
+  "intro": "独立した公開記録の個別実例です。達成保証ではありません。",
+  "notice": "ワラウの口コミは案件ページに表示される一覧です。日数は本人の記載どおりで、日数の書かれていない投稿は日数を空にしています。投稿者は「レベル」「マスターランク」と書き分けており、案件のStepと同じ指標とみなして整理しています。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-27。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "completed",
+      "summary": "32日目にマスターランク65を達成",
+      "milestones": [
+        {
+          "day": 32,
+          "label": "マスターランク65達成"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205971"
+      ],
+      "sourceDetails": [
+        "ゆぎさん（ワラウ口コミ・女性・40代）",
+        "2026-05-14",
+        "32日目でマスターランク65達成しました。"
+      ],
+      "postedOn": "2026-05-14",
+      "checkedAt": "2026-12-27",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "首都圏在住、平日は通勤で往復70駅ほど、期間中に国内旅行2回。1か月限定のお助けキャラ、12日間のパス、もらったオレンジカード、サブスクの7日間無料期間を使ったと記載。購入したとの記載はない。通常のチケット（1日12回）では65到達はかなり厳しいと記載。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "in_progress",
+      "summary": "51日目にレベル35へ到達（進捗報告）",
+      "milestones": [
+        {
+          "day": 51,
+          "label": "インストール後51日目でレベル35到達"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205971"
+      ],
+      "sourceDetails": [
+        "さばだいこんさん（ワラウ口コミ・男性・40代）",
+        "2026-05-06",
+        "インストール後51日目でレベル35に到達したのでコメント書き込み。"
+      ],
+      "postedOn": "2026-05-06",
+      "checkedAt": "2026-12-27",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "毎日通勤通学で移動している人は比較的簡単かも、首都圏なら有利かもと記載。65への到達は書かれていない。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "in_progress",
+      "summary": "レベル45までは普通、65までは物凄く大変（到達日数の記載なし）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "45までは普通、45から65までは物凄く大変と記載"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205971"
+      ],
+      "sourceDetails": [
+        "チュウさん（ワラウ口コミ・男性・50代）",
+        "2026-07-07",
+        "LV65は結構大変でした。45までは普通にいけますがそこから65までは物凄く大変でした。"
+      ],
+      "postedOn": "2026-07-07",
+      "checkedAt": "2026-12-27",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "65に届いたかの明記はない。類似の「駅奪取」のほうがノルマは低くポイントも高かったと記載。"
+    }
+  ]
+}

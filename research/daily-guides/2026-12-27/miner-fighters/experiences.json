@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "game": "マイナーファイターズ！（Miner Fighters）",
+  "updatedAt": "2026-12-27",
+  "title": "実際の到達ペース",
+  "notice": "ワラウ（Android案件）の口コミ一覧です。日数は3人とも書かれていないため空にしています。口コミは「ステージ」「アーチャーLv」で進行を書いており、案件の「Level」と同じ指標かは書かれていません。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-27。",
+  "intro": "独立した公開記録の個別実例です。達成保証ではありません。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "retired",
+      "summary": "ステージ500クリアまで進み、敵が急に強くなると記載",
+      "milestones": [
+        {
+          "day": null,
+          "label": "ステージ500クリア（アーチャーLv 2,940）。ステージ250クリア時はアーチャーLv 1,260"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208060"
+      ],
+      "sourceDetails": [
+        "羊たちさん（ワラウ口コミ・男性・50代）",
+        "2026-07-19",
+        "無課金でレベル500クリア"
+      ],
+      "postedOn": "2026-07-19",
+      "checkedAt": "2026-12-27",
+      "platform": "Android",
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "ステージ240超えで敵が急に強くなり、アーチャーを200Lv上げても進めなかったと記載。アーチャーのレベル1つに500が必要で、負けても174、広告視聴で348と記載。ポイント付与の記載はない。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "retired",
+      "summary": "ステージ90を超えたあたりで「100が限界」と記載",
+      "milestones": [
+        {
+          "day": null,
+          "label": "ステージ90を超えたあたりまで"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208060"
+      ],
+      "sourceDetails": [
+        "しょうたさん（ワラウ口コミ・男性・20代）",
+        "2026-08-18",
+        "100が限界"
+      ],
+      "postedOn": "2026-08-18",
+      "checkedAt": "2026-12-27",
+      "platform": "Android",
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "90超えから広告を何度も見ないと1ステージもクリアできないと記載。「50リタイアか100リタイアをお勧めします」。課金の記載なし。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "retired",
+      "summary": "進めないエリアに到達して断念",
+      "milestones": [
+        {
+          "day": null,
+          "label": "クリアできないエリアに到達して断念（到達数値の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208060"
+      ],
+      "sourceDetails": [
+        "みほさん（ワラウ口コミ・女性・30代）",
+        "2026-09-16",
+        "あまり進められなかった"
+      ],
+      "postedOn": "2026-09-16",
+      "checkedAt": "2026-12-27",
+      "platform": "Android",
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "無課金。課金すれば少し進めるかもしれないとも記載。"
+    }
+  ]
+}

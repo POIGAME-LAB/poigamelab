@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "game": "駅メモ！- ステーションメモリーズ！",
+  "aliases": [
+    "駅メモ！ - ステーションメモリーズ！-",
+    "駅メモ！",
+    "駅メモ！（StepUp）"
+  ],
+  "slug": "ekimemo",
+  "title": "駅メモ！ポイ活攻略｜マスターランク65までの条件と32日・51日の実例",
+  "seoTitle": "駅メモ！ポイ活攻略｜マスターランク65までの条件と32日・51日の実例",
+  "metaDescription": "駅メモ！のポイ活案件を攻略。ワラウ5Stepの条件と課金Step、マスターランク65に32日・35に51日で届いた口コミ、無料期間やお助けキャラの使い方、撤退の目安をまとめます。",
+  "os": [
+    "iOS"
+  ],
+  "researchDate": "2026-12-27",
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "ekimemo-guide.html",
+  "canonical": "https://poigamelab.com/ekimemo-guide.html",
+  "identity": {
+    "advertiserOnOfferPage": "g1dash, Inc.（ワラウ案件ページの表示）",
+    "storeVerified": true,
+    "appStore": {
+      "appId": "934745962",
+      "developer": "g1dash, Inc.",
+      "seller": "g1dash, Inc."
+    },
+    "googlePlay": null,
+    "note": "App Storeの提供元がワラウの広告主表示と同じ（日本時間2026-12-27に確認）。Google Playは今回確認していない"
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "offerKey": "warau:205971",
+      "kind": "stepup",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205971",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 3170,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "マスターランク5達成",
+          "rewardPt": 30,
+          "requiresPayment": false,
+          "deadlineDays": 60
+        },
+        {
+          "condition": "650メロン初回一括購入",
+          "rewardPt": 390,
+          "requiresPayment": true,
+          "deadlineDays": 60
+        },
+        {
+          "condition": "マスターランク25達成",
+          "rewardPt": 250,
+          "requiresPayment": false,
+          "deadlineDays": 60
+        },
+        {
+          "condition": "マスターランク35達成",
+          "rewardPt": 500,
+          "requiresPayment": false,
+          "deadlineDays": 60
+        },
+        {
+          "condition": "マスターランク65達成",
+          "rewardPt": 2000,
+          "requiresPayment": false,
+          "deadlineDays": 60
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 2780,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-27T03:13:00+00:00",
+      "sumIsNotPredictedEarnings": true,
+      "pointId": "205971"
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "650メロンの購入金額は案件ページに記載がなく、本文では扱わない",
+    "口コミが使う「レベル」と案件の「マスターランク」は、同じ指標として扱われているように読めるが、ページに対応の説明はない",
+    "ワラウの口コミ一覧は6人。到達日数が書かれていたのは2人",
+    "Android案件、他サイト（モッピー・アメフリ・COINCOMEなど）は今回確認していない（掲載なしとは断定しない）",
+    "Google Playのページは今回確認していない"
+  ],
+  "previousOffers": [],
+  "recheckedAt": "2026-12-27"
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-27",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "ワラウ iOS案件205971（StepUp5Step・口コミ一覧）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205971",
+      "type": "point_site",
+      "checkedAt": "2026-12-27",
+      "bodyConfirmed": true,
+      "claims": [
+        "全5Step・表示合計3,170pt、課金Step1件（650メロン初回一括購入）",
+        "インストール日から60日以内",
+        "口コミ一覧（実例の根拠）"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-27T03:13:00+00:00",
+      "responseSha256": "8537d113447cb28422f767c4b129117e6a5d98415e0dcb590a78a6f6281febda"
+    },
+    {
+      "id": "M2",
+      "title": "App Store 駅メモ！ - ステーションメモリーズ！-（g1dash, Inc.）",
+      "url": "https://apps.apple.com/jp/app/id934745962",
+      "type": "official",
+      "checkedAt": "2026-12-27",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリID 934745962、提供元 g1dash, Inc.、無料",
+        "全国9,000駅以上の位置情報ゲーム、チェックイン、称号・ランキング、でんこの育成・編成"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-27T03:30:00+00:00"
+    },
+    {
+      "id": "M3",
+      "title": "駅メモ！ 公式サイト",
+      "url": "https://ekimemo.com/",
+      "type": "official",
+      "checkedAt": "2026-12-27",
+      "bodyConfirmed": true,
+      "claims": [
+        "位置情報ゲーム、基本無料・アイテム課金制、対応OS（Android 11.0以降・iOS 18.0以降）",
+        "チェックイン・陣取り・でんこ育成の説明"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-27T03:30:00+00:00"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 2,
+  "slug": "miner-fighters",
+  "site": "multi",
+  "sites": [
+    "amefuri",
+    "warau"
+  ],
+  "checkedAtJst": "2026-12-27T12:17:31+09:00",
+  "checks": [
+    {
+      "pointId": "208060",
+      "offerKey": "warau:208060",
+      "site": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208060",
+      "retrievedAt": "2026-12-27T03:17:27+00:00",
+      "httpStatus": 200,
+      "responseSha256": "1e5ccd55f023b7c4212db6e329cd9e8dfc68aaf99c3dabd780631462921ee423",
+      "title": "マイナーファイターズ！（StepUp）でポイントを貯める",
+      "live": true,
+      "deadlineIfInstalledToday": "2027年1月25日",
+      "condition": "新規アプリインストール後、インストール日から起算して30日以内にStepUpミッションの各達成条件をクリア",
+      "steps": [
+        {
+          "condition": "Level 50到達",
+          "rewardPt": 40
+        },
+        {
+          "condition": "Level 100到達",
+          "rewardPt": 130
+        },
+        {
+          "condition": "Level 250到達",
+          "rewardPt": 430
+        },
+        {
+          "condition": "Level 500到達",
+          "rewardPt": 1600
+        },
+        {
+          "condition": "【高難易度】Level 1000到達",
+          "rewardPt": 3200
+        },
+        {
+          "condition": "初回課金完了",
+          "rewardPt": 150
+        }
+      ],
+      "totalPt": 5550,
+      "stepSum": 5550,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "os": "Android",
+      "advertiser": "Unico Studio",
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "初回課金完了",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動してください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証",
+        "アプリ起動→Home画面→画面左上のアイコンをタップ→PROFILE画面",
+        "アプリ起動→画面下部の『Home』をタップ→Home画面",
+        "『初回課金完了』の場合",
+        "アプリ起動→Home画面→画面左上のアイコンをタップ→PROFILE画面"
+      ],
+      "reviewIndex": [
+        {
+          "name": "みほ",
+          "attribute": "女性・30代",
+          "date": "2026-09-16",
+          "title": "あまり進められなかった"
+        },
+        {
+          "name": "しょうた",
+          "attribute": "男性・20代",
+          "date": "2026-08-18",
+          "title": "100が限界"
+        },
+        {
+          "name": "羊たち",
+          "attribute": "男性・50代",
+          "date": "2026-07-19",
+          "title": "無課金でレベル500クリア"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 2,
+      "offerKey": "amefuri:140526",
+      "site": "amefuri",
+      "siteLabel": "アメフリ",
+      "offerId": "140526",
+      "url": "https://www.amefri.net/detail/id/140526",
+      "state": "readable",
+      "live": true,
+      "unavailableReason": null,
+      "title": "マイナーファイターズ！_マルチ3",
+      "gameName": "マイナーファイターズ！_マルチ3",
+      "os": "iOS",
+      "osSource": "page",
+      "kind": "stepup",
+      "pointUnit": "pt",
+      "yenPerPoint": 0.1,
+      "rateVerified": true,
+      "conditionText": "条件達成",
+      "deadlineDays": 30,
+      "deadlineBasis": "install",
+      "steps": [
+        {
+          "condition": "新規アプリインストール後、30日以内にLv50到達",
+          "rewardPt": 600,
+          "rewardYen": 60,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "新規アプリインストール後、30日以内にLv100到達",
+          "rewardPt": 1520,
+          "rewardYen": 152,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "新規アプリインストール後、30日以内にLv250到達",
+          "rewardPt": 4560,
+          "rewardYen": 456,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "新規アプリインストール後、30日以内にLv500到達",
+          "rewardPt": 15200,
+          "rewardYen": 1520,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "新規アプリインストール後、30日以内にLv1000到達",
+          "rewardPt": 31200,
+          "rewardYen": 3120,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "新規アプリインストール後、30日以内に初回課金完了",
+          "rewardPt": 1400,
+          "rewardYen": 140,
+          "deadlineDays": 30
+        }
+      ],
+      "totalPt": 54480,
+      "totalYen": 5448,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": {
+        "regularYen": 3405,
+        "increasedYen": 5448,
+        "until": null,
+        "endDateStated": false
+      },
+      "httpStatus": 200,
+      "retrievedAt": "2026-12-27T03:17:31+00:00",
+      "responseSha256": "d7996f39f4cddd20b5f4ae42f62d477ca25a57a46490fe0a875dc5ca6171bb68"
+    }
+  ]
+}

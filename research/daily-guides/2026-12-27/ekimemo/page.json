@@ -1,0 +1,37 @@
+{
+  "heroStats": [
+    {
+      "label": "期限（ワラウ・インストールから）",
+      "value": "60日"
+    },
+    {
+      "label": "表示合計（ワラウ・課金Step含む）",
+      "value": "3,170pt"
+    },
+    {
+      "label": "口コミで届いた最高ランク（日数）",
+      "value": "65（32日）"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（iOS・205971）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=205971"
+    }
+  ],
+  "contextLabel": "ワラウの現在の案件ページを見る →",
+  "related": [
+    {
+      "label": "Atlas Earth ポイ活攻略",
+      "href": "atlas-earth-guide.html"
+    },
+    {
+      "label": "Color Bus Trip ポイ活攻略",
+      "href": "color-bus-trip-guide.html"
+    }
+  ],
+  "registry": {
+    "label": "マスターランク65までの条件を読む →",
+    "description": "ワラウ5Stepの条件と課金Step、マスターランク65に32日・35に51日で届いた口コミ、チェックインの稼ぎ方と無料期間の使い方、撤退の目安をまとめています。"
+  }
+}

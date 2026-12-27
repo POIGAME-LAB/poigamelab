@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "slug": "super-lucky-casino",
+  "site": "warau",
+  "sites": [
+    "warau"
+  ],
+  "checkedAtJst": "2026-12-27T12:13:12+09:00",
+  "checks": [
+    {
+      "pointId": "188534",
+      "offerKey": "warau:188534",
+      "site": "warau",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=188534",
+      "retrievedAt": "2026-12-27T03:13:10+00:00",
+      "httpStatus": 200,
+      "responseSha256": "71f38dd09b427eea9f8f2745b22d7dce62c2dfed18d2d27b9e37eba7eff419cd",
+      "title": "スーパーラッキーカジノ（StepUp）でポイントを貯める",
+      "live": true,
+      "deadlineIfInstalledToday": "2027年1月25日",
+      "condition": "新規アプリインストール後、インストール日から起算して30日以内にStepUpミッションの各達成条件をクリア",
+      "steps": [
+        {
+          "condition": "プレイヤーレベル130到達",
+          "rewardPt": 300
+        },
+        {
+          "condition": "プレイヤーレベル200到達",
+          "rewardPt": 450
+        },
+        {
+          "condition": "プレイヤーレベル350到達",
+          "rewardPt": 1000
+        },
+        {
+          "condition": "プレイヤーレベル500到達",
+          "rewardPt": 4350
+        }
+      ],
+      "totalPt": 6100,
+      "stepSum": 6100,
+      "stepSumMatchesTotal": true,
+      "temporaryIncrease": null,
+      "os": "iOS",
+      "advertiser": "ARC PLAY LTD CO.",
+      "termNotes": [
+        "あんしん保証",
+        "あんしん保証",
+        "起動後、最短30分",
+        "判定期間",
+        "他到達地点の広告をご利用の場合、本広告のポイントは対象外となりますのでご注意ください。",
+        "※ポイント通帳の判定状態に「判定中」の記載がない場合は、ポイント対象外となります。必ず記載があることを確認した上で、アプリを進めてください。",
+        "※「ポイントを貯める」をタップした後、1時間以内にアプリを起動をしてください。また、他のアプリの起動やサイトの閲覧はしないでください。",
+        "※アプリを起動するまで、通信環境を変更しないでください。（モバイル回線やWi-Fiの切り替えも含む）",
+        "■獲得対象外",
+        "ポイント通帳の判定状態に「判定中」と表示されない場合",
+        "アプリを削除して再インストールしている",
+        "「ポイントを貯める」をタップしてから1時間以内にアプリを起動していない、またはその間に通信環境の変更、他のアプリ起動やサイト閲覧している",
+        "アプリ起動時に「Appにトラッキングしないように要求」をタップした",
+        "■あんしん保証制度",
+        "この広告は、ポイント通帳の判定状態に「判定中」の記載がある場合、",
+        "あんしん保証制度",
+        "判定期間保証",
+        "アプリを起動→ロビー画面",
+        "アプリを起動→ロビー画面左上のアイコンをタップ→アカウント情報画面"
+      ],
+      "reviewIndex": []
+    }
+  ],
+  "yenPerPoint": 1,
+  "yenPerPointSource": "https://www.warau.jp/help/qa/1475/"
+}

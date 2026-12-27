@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "game": "恋するコーデ「ペアリウム」アバター着せ替え・結婚できるゲーム",
+  "aliases": [
+    "ペアリウム",
+    "恋するコーデ ペアリウム",
+    "恋するコーデ「ペアリウム」（StepUp）"
+  ],
+  "slug": "pairarium",
+  "title": "ペアリウムのポイ活攻略｜ユーザーレベル200までの条件と10日・21日の実例",
+  "seoTitle": "ペアリウムのポイ活攻略｜ユーザーレベル200までの条件と10日・21日の実例",
+  "metaDescription": "ペアリウムのポイ活案件を攻略。ワラウ8Stepの条件と課金Step、ユーザーレベル100に10日・150に21日で届いた口コミ、クラフトの負担と撤退の目安をまとめます。",
+  "os": [
+    "iOS"
+  ],
+  "researchDate": "2026-12-27",
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "pairarium-guide.html",
+  "canonical": "https://poigamelab.com/pairarium-guide.html",
+  "identity": {
+    "advertiserOnOfferPage": "株式会社GOT（ワラウ案件ページの表示）",
+    "storeVerified": true,
+    "appStore": {
+      "appId": "1585633500",
+      "developer": "GOT, Inc.",
+      "seller": "GOT, Inc."
+    },
+    "googlePlay": null,
+    "note": "ワラウの広告主は「株式会社GOT」、App Storeの販売元は「GOT, Inc.」で表記が異なる。ゲーム情報サイトの報道で運営が株式会社GOTと書かれていることから同一会社とみなした（2026-12-27確認）。Google Playは今回確認していない"
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "offerKey": "warau:210077",
+      "kind": "stepup",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210077",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 7440,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "チュートリアルクリア",
+          "rewardPt": 10,
+          "requiresPayment": false,
+          "deadlineDays": 60
+        },
+        {
+          "condition": "ユーザーレベル10到達後、「メイン」クエストで報酬受取完了",
+          "rewardPt": 100,
+          "requiresPayment": false,
+          "deadlineDays": 60
+        },
+        {
+          "condition": "1回課金する（公式Webショップがお得）",
+          "rewardPt": 250,
+          "requiresPayment": true,
+          "deadlineDays": 60
+        },
+        {
+          "condition": "ユーザーレベル50到達後、「メイン」クエストで報酬受取完了",
+          "rewardPt": 300,
+          "requiresPayment": false,
+          "deadlineDays": 60
+        },
+        {
+          "condition": "累計30,000ステラ購入後、クエスト画面から報酬受取完了",
+          "rewardPt": 830,
+          "requiresPayment": true,
+          "deadlineDays": 60
+        },
+        {
+          "condition": "ユーザーレベル100到達後、「メイン」クエストで報酬受取完了",
+          "rewardPt": 750,
+          "requiresPayment": false,
+          "deadlineDays": 60
+        },
+        {
+          "condition": "ユーザーレベル150到達後、「メイン」クエストで報酬受取完了",
+          "rewardPt": 1200,
+          "requiresPayment": false,
+          "deadlineDays": 60
+        },
+        {
+          "condition": "ユーザーレベル200到達後、「メイン」クエストで報酬受取完了",
+          "rewardPt": 4000,
+          "requiresPayment": false,
+          "deadlineDays": 60
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 6360,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-27T03:13:00+00:00",
+      "sumIsNotPredictedEarnings": true,
+      "pointId": "210077"
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "ステラ購入の必要金額は案件ページに記載がなく、ストア表示のパック価格は参考情報",
+    "広告主の表記（株式会社GOT）とストア販売元（GOT, Inc.）は表記が異なる。報道記事から同一会社とみなした",
+    "ワラウの口コミ一覧は6人。到達日数が書かれていたのは2人で、課金の有無を書いた人はいない",
+    "ユーザーレベル200まで届いたと書いた口コミはない",
+    "Android案件、他サイト（モッピー・アメフリ・COINCOMEなど）は今回確認していない（掲載なしとは断定しない）",
+    "Google Playのページは今回確認していない"
+  ],
+  "previousOffers": [],
+  "recheckedAt": "2026-12-27"
+}

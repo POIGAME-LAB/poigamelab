@@ -1,0 +1,37 @@
+{
+  "heroStats": [
+    {
+      "label": "期限（ワラウ・インストールから）",
+      "value": "30日"
+    },
+    {
+      "label": "表示報酬（ワラウ・iOS）",
+      "value": "330pt"
+    },
+    {
+      "label": "口コミの到達日数",
+      "value": "7日・13日など（読めた記録3件）"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（iOS・204849）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204849"
+    }
+  ],
+  "contextLabel": "ワラウの現在の案件ページを見る →",
+  "related": [
+    {
+      "label": "Atlas Earth ポイ活攻略",
+      "href": "atlas-earth-guide.html"
+    },
+    {
+      "label": "Color Bus Trip ポイ活攻略",
+      "href": "color-bus-trip-guide.html"
+    }
+  ],
+  "registry": {
+    "label": "勝利400到達の攻略を読む →",
+    "description": "ワラウ330pt（iOS・期限30日）の勝利400到達（難易度：簡単）案件の条件を整理し、7日・13日などの口コミ実例、簡単モードの進め方、撤退の目安をまとめています。"
+  }
+}

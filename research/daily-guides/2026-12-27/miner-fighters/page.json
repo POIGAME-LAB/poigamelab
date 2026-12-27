@@ -1,0 +1,37 @@
+{
+  "heroStats": [
+    {
+      "label": "期限（ワラウ・インストールから）",
+      "value": "30日"
+    },
+    {
+      "label": "表示合計（ワラウAndroid・課金Step含む）",
+      "value": "5,550pt"
+    },
+    {
+      "label": "口コミで進んだ最大ステージ",
+      "value": "500（無課金）"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（Android・208060）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208060"
+    },
+    {
+      "label": "アメフリの案件ページ（iOS・140526）",
+      "url": "https://www.amefri.net/detail/id/140526"
+    }
+  ],
+  "contextLabel": "ポイントサイトの現在の案件ページを見る →",
+  "related": [
+    {
+      "label": "Color Bus Trip ポイ活攻略",
+      "href": "color-bus-trip-guide.html"
+    }
+  ],
+  "registry": {
+    "label": "Level 500までの条件を読む →",
+    "description": "ワラウAndroid・アメフリiOSの6Step条件と課金Step、ステージ90・240付近の壁、無課金で500まで進んだ口コミ、撤退の目安をまとめています。"
+  }
+}

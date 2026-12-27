@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-27",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "ワラウ Android案件208060（StepUp6Step・口コミ一覧）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208060",
+      "type": "point_site",
+      "checkedAt": "2026-12-27",
+      "bodyConfirmed": true,
+      "claims": [
+        "全6Step・表示合計5,550pt、課金Step1件（初回課金完了150pt）",
+        "インストール日から30日以内",
+        "口コミ一覧（実例の根拠）"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-27T03:16:27+00:00",
+      "responseSha256": "1e5ccd55f023b7c4212db6e329cd9e8dfc68aaf99c3dabd780631462921ee423"
+    },
+    {
+      "id": "M2",
+      "title": "アメフリ iOS案件140526（マイナーファイターズ！_マルチ3）",
+      "url": "https://www.amefri.net/detail/id/140526",
+      "type": "point_site",
+      "checkedAt": "2026-12-27",
+      "bodyConfirmed": true,
+      "claims": [
+        "10pt＝1円、全6Step・表示合計54,480pt（5,448円）",
+        "インストール日から30日以内、Ptアップ表示（通常3,405円→5,448円）"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-27T03:17:31+00:00",
+      "responseSha256": "d7996f39f4cddd20b5f4ae42f62d477ca25a57a46490fe0a875dc5ca6171bb68"
+    },
+    {
+      "id": "M3",
+      "title": "App Store マイナーファイターズ！（Miner Fighters）（UNICO STUDIO）",
+      "url": "https://apps.apple.com/jp/app/id6752961543",
+      "type": "official",
+      "checkedAt": "2026-12-27",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリID 6752961543、提供元 UNICO STUDIO、無料・アプリ内課金あり",
+        "採掘・ヒーロー強化・ウェーブ制バトル・強化カードの仕組み",
+        "アプリ内課金の価格帯、レベル240〜250付近で難しくなるというレビュー傾向"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-27T03:40:00+00:00"
+    }
+  ]
+}

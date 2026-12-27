@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-27",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "ワラウ iOS案件204849（勝利400到達・口コミ一覧）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204849",
+      "type": "point_site",
+      "checkedAt": "2026-12-27",
+      "bodyConfirmed": true,
+      "claims": [
+        "勝利400到達（難易度：簡単）の単一条件・330pt・インストールから30日以内",
+        "広告主 Guru Smart Holding Limited・判定と保証の案内",
+        "口コミ一覧（実例の根拠）"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-27T03:17:11+00:00",
+      "responseSha256": "9021c353c93b390c14393f4a8b4181db211a94606212f3cac052083ef248e3f9"
+    },
+    {
+      "id": "M2",
+      "title": "App Store 数学パズルゲーム - クロスマス（Guru Smart Holding Limited）",
+      "url": "https://apps.apple.com/jp/app/id1671991909",
+      "type": "official",
+      "checkedAt": "2026-12-27",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリID 1671991909、販売元 Guru Smart Holding Limited、無料・アプリ内課金あり",
+        "四則演算でマスを埋めるパズル、難易度は簡単・中級・難しい・エキスパート",
+        "デイリーチャレンジ・無限モード、ヒントなどのアイテム"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-27T03:30:00+00:00"
+    }
+  ]
+}

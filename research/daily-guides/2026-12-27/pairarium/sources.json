@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-27",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "ワラウ iOS案件210077（StepUp8Step・口コミ一覧）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210077",
+      "type": "point_site",
+      "checkedAt": "2026-12-27",
+      "bodyConfirmed": true,
+      "claims": [
+        "全8Step・表示合計7,440pt、課金Step2件（1回課金・累計30,000ステラ購入）",
+        "インストール日から60日以内",
+        "口コミ一覧（実例の根拠）"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-27T03:13:04+00:00",
+      "responseSha256": "c49ce8cd763c3482ad33896c147767ffb7ae91fd3012dd987581925a8031d98d"
+    },
+    {
+      "id": "M2",
+      "title": "App Store 恋するコーデ「ペアリウム」アバター着せ替え・結婚できるゲーム（GOT, Inc.）",
+      "url": "https://apps.apple.com/jp/app/id1585633500",
+      "type": "official",
+      "checkedAt": "2026-12-27",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリID 1585633500、販売元 GOT, Inc.、無料・アプリ内課金",
+        "着せ替え・ガチャ・素材の収穫とアイテム作成・フレンド交流・結婚の説明、ステラのパック価格"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-27T03:40:00+00:00"
+    },
+    {
+      "id": "M3",
+      "title": "gamebiz「恋するコーデ ぺアリウム」運営のGOT、株式投資型クラウドファンディングを開始",
+      "url": "https://gamebiz.jp/news/353275",
+      "type": "media",
+      "checkedAt": "2026-12-27",
+      "bodyConfirmed": false,
+      "claims": [
+        "見出しで、このゲームの運営が株式会社GOTと書かれている"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2026-12-27T03:40:00+00:00"
+    }
+  ]
+}

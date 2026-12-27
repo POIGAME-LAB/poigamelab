@@ -1,0 +1,33 @@
+{
+  "heroStats": [
+    {
+      "label": "期限（ワラウ・インストールから）",
+      "value": "60日"
+    },
+    {
+      "label": "表示合計（ワラウ・課金Step含む）",
+      "value": "7,440pt"
+    },
+    {
+      "label": "口コミで届いた最高レベル（日数）",
+      "value": "150（21日）"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（iOS・210077）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210077"
+    }
+  ],
+  "contextLabel": "ワラウの現在の案件ページを見る →",
+  "related": [
+    {
+      "label": "Atlas Earth ポイ活攻略",
+      "href": "atlas-earth-guide.html"
+    }
+  ],
+  "registry": {
+    "label": "ユーザーレベル200までの条件を読む →",
+    "description": "ワラウ8Stepの条件と課金Step2件、ユーザーレベル100に10日・150に21日で届いた口コミ、クラフトの負担と撤退の目安をまとめています。"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "game": "恋するコーデ「ペアリウム」アバター着せ替え・結婚できるゲーム",
+  "updatedAt": "2026-12-27",
+  "title": "実際の到達ペース",
+  "intro": "独立した公開記録の個別実例です。達成保証ではありません。",
+  "notice": "ワラウの口コミは案件ページに表示される一覧です。日数は本人の記載どおりで、日数の書かれていない投稿は日数を空にしています。課金の有無はどの投稿にも書かれていないため「不明」としています。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-27。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "retired",
+      "summary": "21日目にユーザーレベル150へ到達して撤退",
+      "milestones": [
+        {
+          "day": 21,
+          "label": "ユーザーレベル150到達（その後撤退）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210077"
+      ],
+      "sourceDetails": [
+        "リンリンさん（ワラウ口コミ・女性・30代）",
+        "2026-10-16",
+        "21日目でレベル150到達して撤退。"
+      ],
+      "postedOn": "2026-10-16",
+      "checkedAt": "2026-12-27",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "クラフトでレベルを上げ、パーツ不足のためフレンドの部屋巡りが中心と記載。流石に単調過ぎて飽きたことが撤退理由。課金の記載なし。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "retired",
+      "summary": "開始10日でユーザーレベル100を突破して断念",
+      "milestones": [
+        {
+          "day": 10,
+          "label": "ユーザーレベル100突破（開始10日）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210077"
+      ],
+      "sourceDetails": [
+        "巡回者さん（ワラウ口コミ・男性・20代）",
+        "2026-10-02",
+        "開始10日でユーザーレベル100突破してギブアップ。"
+      ],
+      "postedOn": "2026-10-02",
+      "checkedAt": "2026-12-27",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "画面切り替えのロードの時間と頻度が多すぎて断念。レベルが上がるほどクラフトに必要な数が増えると記載。課金の記載なし。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "retired",
+      "summary": "チュートリアルのみクリア",
+      "milestones": [
+        {
+          "day": null,
+          "label": "チュートリアルのみクリア"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210077"
+      ],
+      "sourceDetails": [
+        "ｐｐｍさん（ワラウ口コミ・女性・50代）",
+        "2026-10-24",
+        "チュートリアルのみクリアしました。指示通りに進めていってフレンド申請すれば完了しました。"
+      ],
+      "postedOn": "2026-10-24",
+      "checkedAt": "2026-12-27",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "チュートリアルでフレンド申請をすると完了と記載。日数・理由・課金の記載なし。"
+    }
+  ]
+}

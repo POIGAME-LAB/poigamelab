@@ -591,6 +591,35 @@
         "amefuri": ["https://www.amefri.net/detail/id/143197"],
         "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=210617", "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210658"]
       }
+    },
+    {
+      "game": "恋するコーデ「ペアリウム」アバター着せ替え・結婚できるゲーム",
+      "aliases": ["恋するコーデ「ペアリウム」アバター着せ替え・結婚できるゲーム", "ペアリウム", "恋するコーデ ペアリウム", "恋するコーデ「ペアリウム」（StepUp）"],
+      "known_urls_by_source": {
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=210077"]
+      }
+    },
+    {
+      "game": "駅メモ！- ステーションメモリーズ！",
+      "aliases": ["駅メモ！- ステーションメモリーズ！", "駅メモ！ - ステーションメモリーズ！-", "駅メモ！", "駅メモ！（StepUp）"],
+      "known_urls_by_source": {
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=205971"]
+      }
+    },
+    {
+      "game": "数学パズルゲーム - クロスマス",
+      "aliases": ["数学パズルゲーム - クロスマス", "クロスマス", "数学パズルゲーム - クロスマス（勝利400到達（難易度：簡単））", "数学パズルゲーム - クロスマス（Crossmath）"],
+      "known_urls_by_source": {
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=204849"]
+      }
+    },
+    {
+      "game": "マイナーファイターズ！（Miner Fighters）",
+      "aliases": ["マイナーファイターズ！（Miner Fighters）", "マイナーファイターズ！", "Miner Fighters", "マイナーファイターズ！（StepUp）", "マイナーファイターズ！_マルチ3"],
+      "known_urls_by_source": {
+        "amefuri": ["https://www.amefri.net/detail/id/140526"],
+        "warau": ["https://www.warau.jp/contents/point/pointEntrance.php?point_id=208060"]
+      }
     }
   ]
 }

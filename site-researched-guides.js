@@ -425,5 +425,33 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
     links: [
       { label: "3つの条件と口コミ27人の記録を読む →", href: "tiktok-lite-guide.html" }
     ]
+  },
+  "数学パズルゲーム - クロスマス": {
+    title: "数学パズルゲーム - クロスマス ポイ活攻略",
+    description: "ワラウ330pt（iOS・期限30日）の勝利400到達（難易度：簡単）案件の条件を整理し、7日・13日などの口コミ実例、簡単モードの進め方、撤退の目安をまとめています。",
+    links: [
+      { label: "勝利400到達の攻略を読む →", href: "crossmath-guide.html" }
+    ]
+  },
+  "駅メモ！- ステーションメモリーズ！": {
+    title: "駅メモ！- ステーションメモリーズ！ ポイ活攻略",
+    description: "ワラウ5Stepの条件と課金Step、マスターランク65に32日・35に51日で届いた口コミ、チェックインの稼ぎ方と無料期間の使い方、撤退の目安をまとめています。",
+    links: [
+      { label: "マスターランク65までの条件を読む →", href: "ekimemo-guide.html" }
+    ]
+  },
+  "マイナーファイターズ！（Miner Fighters）": {
+    title: "マイナーファイターズ！（Miner Fighters） ポイ活攻略",
+    description: "ワラウAndroid・アメフリiOSの6Step条件と課金Step、ステージ90・240付近の壁、無課金で500まで進んだ口コミ、撤退の目安をまとめています。",
+    links: [
+      { label: "Level 500までの条件を読む →", href: "miner-fighters-guide.html" }
+    ]
+  },
+  "恋するコーデ「ペアリウム」アバター着せ替え・結婚できるゲーム": {
+    title: "恋するコーデ「ペアリウム」アバター着せ替え・結婚できるゲーム ポイ活攻略",
+    description: "ワラウ8Stepの条件と課金Step2件、ユーザーレベル100に10日・150に21日で届いた口コミ、クラフトの負担と撤退の目安をまとめています。",
+    links: [
+      { label: "ユーザーレベル200までの条件を読む →", href: "pairarium-guide.html" }
+    ]
   }
 });

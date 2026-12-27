@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "game": "マイナーファイターズ！（Miner Fighters）",
+  "aliases": [
+    "マイナーファイターズ！",
+    "Miner Fighters",
+    "マイナーファイターズ！（StepUp）",
+    "マイナーファイターズ！_マルチ3"
+  ],
+  "slug": "miner-fighters",
+  "title": "マイナーファイターズ！ポイ活攻略｜Level 500までの条件と、3人の記録から見える壁",
+  "seoTitle": "マイナーファイターズ！ポイ活攻略｜Level 500までの条件と、3人の記録から見える壁",
+  "metaDescription": "マイナーファイターズ！のポイ活案件を攻略。ワラウAndroid5,550pt・アメフリiOS54,480ptの6Step条件と課金Step、ステージ90・240付近の壁、3人の口コミ、撤退の目安をまとめます。",
+  "os": [
+    "Android",
+    "iOS"
+  ],
+  "researchDate": "2026-12-27",
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "miner-fighters-guide.html",
+  "canonical": "https://poigamelab.com/miner-fighters-guide.html",
+  "identity": {
+    "advertiserOnOfferPage": "Unico Studio（ワラウ案件ページの表示）",
+    "storeVerified": true,
+    "appStore": {
+      "appId": "6752961543",
+      "developer": "UNICO STUDIO",
+      "seller": "UNICO STUDIO LLC"
+    },
+    "googlePlay": null,
+    "note": "App Storeの提供元UNICO STUDIOはワラウの広告主表示と同じ会社名（2026-12-27確認）。ワラウ案件はAndroidだが、Google Playのページは今回確認できていない"
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "offerKey": "warau:208060",
+      "kind": "stepup",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208060",
+      "os": "Android",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 5550,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "Level 50到達",
+          "rewardPt": 40,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "Level 100到達",
+          "rewardPt": 130,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "Level 250到達",
+          "rewardPt": 430,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "Level 500到達",
+          "rewardPt": 1600,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "【高難易度】Level 1000到達",
+          "rewardPt": 3200,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "初回課金完了",
+          "rewardPt": 150,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 5400,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-27T03:17:00+00:00",
+      "sumIsNotPredictedEarnings": true,
+      "pointId": "208060"
+    },
+    {
+      "site": "amefuri",
+      "offerKey": "amefuri:140526",
+      "kind": "stepup",
+      "url": "https://www.amefri.net/detail/id/140526",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 0.1,
+      "totalDisplayedPt": 54480,
+      "temporaryIncrease": {
+        "regularYen": 3405,
+        "increasedYen": 5448,
+        "until": null,
+        "endDateStated": false
+      },
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "新規アプリインストール後、30日以内にLv50到達",
+          "rewardPt": 600,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "新規アプリインストール後、30日以内にLv100到達",
+          "rewardPt": 1520,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "新規アプリインストール後、30日以内にLv250到達",
+          "rewardPt": 4560,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "新規アプリインストール後、30日以内にLv500到達",
+          "rewardPt": 15200,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "新規アプリインストール後、30日以内にLv1000到達",
+          "rewardPt": 31200,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "新規アプリインストール後、30日以内に初回課金完了",
+          "rewardPt": 1400,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 53080,
+      "guaranteeApplicationDays": null,
+      "verifiedAt": "2026-12-27T03:17:31+00:00",
+      "sumIsNotPredictedEarnings": true
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "案件の「Level」と口コミの「ステージ」「アーチャーLv」の対応は口コミに書かれておらず、同じ指標とは断定できない",
+    "口コミ3人はいずれも日数の記載がない",
+    "ワラウ案件はAndroidだが、Google Playのページは確認できていない（App Storeの提供元のみ確認）",
+    "モッピー161912（iOS StepUp）は公開ページに合計額しかなく各Stepは未確認、COINCOMEなどは今回確認していない（掲載なしとは断定しない）",
+    "アメフリのPtアップは終了日がページに記載されていない"
+  ],
+  "previousOffers": [],
+  "recheckedAt": "2026-12-27"
+}

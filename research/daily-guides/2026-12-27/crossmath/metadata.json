@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "game": "数学パズルゲーム - クロスマス",
+  "aliases": [
+    "クロスマス",
+    "数学パズルゲーム - クロスマス（勝利400到達（難易度：簡単））",
+    "数学パズルゲーム - クロスマス（Crossmath）"
+  ],
+  "slug": "crossmath",
+  "title": "クロスマス ポイ活攻略｜勝利400到達（簡単）の所要日数と進め方",
+  "seoTitle": "クロスマス ポイ活攻略｜勝利400到達（簡単）の所要日数と進め方",
+  "metaDescription": "数学パズルゲーム「クロスマス」の勝利400到達（難易度：簡単）案件を攻略。ワラウ330pt・期限30日の条件と、7日・13日などの口コミ実例、簡単モードの進め方と撤退の目安を紹介。",
+  "os": [
+    "iOS"
+  ],
+  "researchDate": "2026-12-27",
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "crossmath-guide.html",
+  "canonical": "https://poigamelab.com/crossmath-guide.html",
+  "identity": {
+    "advertiserOnOfferPage": "Guru Smart Holding Limited（ワラウ案件ページの表示）",
+    "storeVerified": true,
+    "appStore": {
+      "appId": "1671991909",
+      "developer": "Guru Smart Holding Limited",
+      "seller": "Guru Smart Holding Limited"
+    },
+    "googlePlay": null,
+    "note": "App Storeの販売元がワラウの広告主表示と同じ（日本時間2026-12-27に確認）。名前の近い「クロスマスゲーム - 数学パズル」（id6479285414）は別アプリで、案件の対象ではない"
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "offerKey": "warau:204849",
+      "pointId": "204849",
+      "kind": "single",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204849",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 330,
+      "temporaryIncrease": null,
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "勝利400到達（難易度：簡単）",
+          "rewardPt": 330,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 330,
+      "guaranteeApplicationDays": 50,
+      "verifiedAt": "2026-12-27T03:17:11+00:00",
+      "sumIsNotPredictedEarnings": true
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "ワラウのAndroid案件、他サイト（モッピー・アメフリ・COINCOMEなど）は今回確認していない（掲載なしとは断定しない）",
+    "難易度「簡単」以外の勝利が数えられるかは案件ページに記載がない",
+    "勝利数のアプリ内での確認方法は案件ページ・ストア説明に記載がない",
+    "口コミは8人。到達が読み取れたのは4人、日数が書かれていたのは3人",
+    "Google Playのページは今回確認していない（案件はiOSのみ）"
+  ],
+  "previousOffers": [],
+  "recheckedAt": "2026-12-27"
+}

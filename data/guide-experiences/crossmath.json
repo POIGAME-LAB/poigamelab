@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "game": "数学パズルゲーム - クロスマス",
+  "updatedAt": "2026-12-27",
+  "title": "実際の到達ペース",
+  "intro": "独立した公開記録の個別実例です。平均や達成保証ではありません。",
+  "notice": "ワラウの口コミは案件ページに表示される一覧です。日数は本人の記載どおりで、幅のある書き方の日数は日数として数えず原文のまま載せています。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2026-12-27。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "completed",
+      "summary": "7日で400勝に到達",
+      "milestones": [
+        {
+          "day": 7,
+          "label": "勝利400クリア（本人記載は「7日でクリアしました」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204849"
+      ],
+      "sourceDetails": [
+        "憂哉（ワラウ口コミ・女性・30代）",
+        "2026-02-12",
+        "7日でクリアしました。"
+      ],
+      "postedOn": "2026-02-12",
+      "checkedAt": "2026-12-27",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "簡単すぎて飽き、途中で離れることも多かったと記載。強制動画はなしと記載。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "completed",
+      "summary": "400勝に到達（「1週間位かかりました」）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "勝利400到達（本人記載は「1週間位かかりました」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204849"
+      ],
+      "sourceDetails": [
+        "あ！（ワラウ口コミ・女性・20代）",
+        "2026-11-18",
+        "1週間位かかりました。"
+      ],
+      "postedOn": "2026-11-18",
+      "checkedAt": "2026-12-27",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "幅のある書き方のため日数は数えない。難易度も簡単で時間があればクリアできると記載。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "completed",
+      "summary": "お盆休みに始めて13日で400勝に到達",
+      "milestones": [
+        {
+          "day": 13,
+          "label": "勝利400クリア（本人記載は「お盆休みに始めて13日でクリアしてました」）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204849"
+      ],
+      "sourceDetails": [
+        "かばち（ワラウ口コミ・男性・50代）",
+        "2026-09-18",
+        "お盆休みに始めて13日でクリアしてました。"
+      ],
+      "postedOn": "2026-09-18",
+      "checkedAt": "2026-12-27",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "そんな大変だったという印象はないと記載。"
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "completed",
+      "summary": "400まで行けた（日数の記載なし）",
+      "milestones": [
+        {
+          "day": null,
+          "label": "勝利400に到達（日数の記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=204849"
+      ],
+      "sourceDetails": [
+        "あいのん（ワラウ口コミ・女性・40代）",
+        "2026-08-05",
+        "400まで地味に長いですが、簡単なので何とか最後まで出来ました。"
+      ],
+      "postedOn": "2026-08-05",
+      "checkedAt": "2026-12-27",
+      "platform": null,
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "簡単な計算でパズルを埋めていくだけで、難しさは何もなかったと記載。"
+    }
+  ]
+}
