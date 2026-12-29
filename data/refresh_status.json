@@ -1,7 +1,7 @@
 {
   "phase": "DIRECT_COMPARISON_REFRESH_V1",
-  "startedAt": "2026-12-29T00:38:53+00:00",
-  "finishedAt": "2026-12-29T00:38:53+00:00",
+  "startedAt": "2026-12-29T22:15:27+00:00",
+  "finishedAt": "2026-12-29T22:15:27+00:00",
   "enabledGames": [
     "メメントモリ",
     "きのこ伝説",
@@ -479,7 +479,7 @@
     {
       "game": "杖と剣の伝説",
       "returncode": 0,
-      "publishableCount": 4,
+      "publishableCount": 6,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 2,
@@ -665,7 +665,7 @@
     {
       "game": "ザ・グランドマフィア",
       "returncode": 0,
-      "publishableCount": 3,
+      "publishableCount": 4,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 2,
@@ -686,11 +686,9 @@
       "game": "Heroes vs Crazy Wiggler",
       "returncode": 0,
       "publishableCount": 1,
-      "collectionComplete": false,
-      "degradedReasons": [
-        "comparison_sources_below_minimum"
-      ],
-      "standardConfirmed": 1,
+      "collectionComplete": true,
+      "degradedReasons": [],
+      "standardConfirmed": 2,
       "standardTotal": 10
     },
     {
@@ -925,7 +923,7 @@
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 0,
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
