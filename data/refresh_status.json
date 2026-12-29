@@ -1,7 +1,7 @@
 {
   "phase": "DIRECT_COMPARISON_REFRESH_V1",
-  "startedAt": "2026-12-27T20:43:59+00:00",
-  "finishedAt": "2026-12-27T20:43:59+00:00",
+  "startedAt": "2026-12-29T00:38:53+00:00",
+  "finishedAt": "2026-12-29T00:38:53+00:00",
   "enabledGames": [
     "メメントモリ",
     "きのこ伝説",
@@ -156,7 +156,7 @@
     {
       "game": "パズル＆サバイバル",
       "returncode": 0,
-      "publishableCount": 12,
+      "publishableCount": 11,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 5,
@@ -165,10 +165,10 @@
     {
       "game": "キングショット",
       "returncode": 0,
-      "publishableCount": 6,
+      "publishableCount": 4,
       "collectionComplete": true,
       "degradedReasons": [],
-      "standardConfirmed": 3,
+      "standardConfirmed": 2,
       "standardTotal": 10
     },
     {
@@ -470,10 +470,10 @@
     {
       "game": "ザ・アンツ",
       "returncode": 0,
-      "publishableCount": 4,
+      "publishableCount": 3,
       "collectionComplete": true,
       "degradedReasons": [],
-      "standardConfirmed": 3,
+      "standardConfirmed": 2,
       "standardTotal": 10
     },
     {
@@ -579,7 +579,7 @@
     {
       "game": "ハローキティ：マイドリームストア",
       "returncode": 0,
-      "publishableCount": 4,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
@@ -590,12 +590,12 @@
     {
       "game": "咲庭 ~ひとりの花商い~",
       "returncode": 0,
-      "publishableCount": 2,
+      "publishableCount": 0,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 1,
+      "standardConfirmed": 0,
       "standardTotal": 10
     },
     {
@@ -665,7 +665,7 @@
     {
       "game": "ザ・グランドマフィア",
       "returncode": 0,
-      "publishableCount": 6,
+      "publishableCount": 3,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 2,
@@ -685,10 +685,12 @@
     {
       "game": "Heroes vs Crazy Wiggler",
       "returncode": 0,
-      "publishableCount": 3,
-      "collectionComplete": true,
-      "degradedReasons": [],
-      "standardConfirmed": 2,
+      "publishableCount": 1,
+      "collectionComplete": false,
+      "degradedReasons": [
+        "comparison_sources_below_minimum"
+      ],
+      "standardConfirmed": 1,
       "standardTotal": 10
     },
     {
@@ -918,12 +920,12 @@
     {
       "game": "Color Bus Trip",
       "returncode": 0,
-      "publishableCount": 2,
+      "publishableCount": 0,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 1,
+      "standardConfirmed": 0,
       "standardTotal": 10
     },
     {
