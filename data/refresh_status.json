@@ -1,7 +1,7 @@
 {
   "phase": "DIRECT_COMPARISON_REFRESH_V1",
-  "startedAt": "2026-12-29T22:15:27+00:00",
-  "finishedAt": "2026-12-29T22:15:27+00:00",
+  "startedAt": "2026-12-30T23:58:03+00:00",
+  "finishedAt": "2026-12-30T23:58:03+00:00",
   "enabledGames": [
     "メメントモリ",
     "きのこ伝説",
@@ -685,7 +685,7 @@
     {
       "game": "Heroes vs Crazy Wiggler",
       "returncode": 0,
-      "publishableCount": 1,
+      "publishableCount": 3,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 2,
@@ -918,7 +918,7 @@
     {
       "game": "Color Bus Trip",
       "returncode": 0,
-      "publishableCount": 0,
+      "publishableCount": 2,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
