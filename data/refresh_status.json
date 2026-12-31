@@ -1,7 +1,7 @@
 {
   "phase": "DIRECT_COMPARISON_REFRESH_V1",
-  "startedAt": "2026-12-30T23:58:03+00:00",
-  "finishedAt": "2026-12-30T23:58:03+00:00",
+  "startedAt": "2026-12-31T21:55:03+00:00",
+  "finishedAt": "2026-12-31T21:55:03+00:00",
   "enabledGames": [
     "メメントモリ",
     "きのこ伝説",
@@ -291,7 +291,7 @@
     {
       "game": "Sea Block 1010",
       "returncode": 0,
-      "publishableCount": 8,
+      "publishableCount": 7,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 5,
@@ -397,12 +397,12 @@
     {
       "game": "商人放浪記",
       "returncode": 0,
-      "publishableCount": 2,
+      "publishableCount": 0,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
       ],
-      "standardConfirmed": 1,
+      "standardConfirmed": 0,
       "standardTotal": 10
     },
     {
@@ -685,7 +685,7 @@
     {
       "game": "Heroes vs Crazy Wiggler",
       "returncode": 0,
-      "publishableCount": 3,
+      "publishableCount": 5,
       "collectionComplete": true,
       "degradedReasons": [],
       "standardConfirmed": 2,
@@ -918,7 +918,7 @@
     {
       "game": "Color Bus Trip",
       "returncode": 0,
-      "publishableCount": 2,
+      "publishableCount": 4,
       "collectionComplete": false,
       "degradedReasons": [
         "comparison_sources_below_minimum"
