@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "game": "ヴァイキングライズ",
+  "aliases": [
+    "ヴァイキングライズ",
+    "ヴァイライ",
+    "Viking Rise",
+    "ヴァイキングライズ × ヒックとドラゴン"
+  ],
+  "slug": "viking-rise",
+  "title": "ヴァイキングライズ ポイ活攻略｜ワラウ全10Step・英雄30人までの進め方と実例",
+  "seoTitle": "ヴァイキングライズ ポイ活攻略｜ワラウ全10Step・英雄30人までの進め方と実例",
+  "metaDescription": "ヴァイキングライズのワラウStepUp案件を攻略。全10Step・表示合計4,500pt（増額は2027年1月18日まで）、課金Stepの内訳、英雄30人までの進め方、無課金で届いた人を含む7人の実例を紹介。",
+  "os": [
+    "iOS"
+  ],
+  "researchDate": "2027-01-01",
+  "status": "manuscript_complete",
+  "publicationStatus": "draft_pr_not_published",
+  "proposedPage": "viking-rise-guide.html",
+  "canonical": "https://poigamelab.com/viking-rise-guide.html",
+  "identity": {
+    "advertiserOnOfferPage": "IGG.COM（ワラウ案件ページの表示）",
+    "storeVerified": true,
+    "appStore": {
+      "appId": "6443577184",
+      "developer": "IGG SINGAPORE PTE. LTD.",
+      "bundleId": "com.igg.ios.vikingriseglobal",
+      "name": "ヴァイキングライズ"
+    },
+    "googlePlay": null,
+    "note": "App Storeページ・iTunes lookupを日本時間2027-01-01に取得。Google Playは今回未確認"
+  },
+  "offers": [
+    {
+      "site": "warau",
+      "pointId": "210461",
+      "offerKey": "warau:210461",
+      "kind": "stepup",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210461",
+      "os": "iOS",
+      "currency": "pt",
+      "yenPerPoint": 1,
+      "totalDisplayedPt": 4500,
+      "temporaryIncrease": {
+        "regularPt": 4100,
+        "increasedPt": 4500,
+        "until": "2027年01月18日"
+      },
+      "deadlineBase": "install_day",
+      "steps": [
+        {
+          "condition": "3日以内に5人のヒーローを入手する",
+          "rewardPt": 20,
+          "requiresPayment": false,
+          "deadlineDays": 3
+        },
+        {
+          "condition": "5日以内に10人のヒーローを入手する",
+          "rewardPt": 40,
+          "requiresPayment": false,
+          "deadlineDays": 5
+        },
+        {
+          "condition": "30日以内に繁栄度レベル0の上級宝箱購入",
+          "rewardPt": 50,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "7日以内に14人のヒーローを入手する",
+          "rewardPt": 160,
+          "requiresPayment": false,
+          "deadlineDays": 7
+        },
+        {
+          "condition": "15日以内に20人のヒーローを入手する",
+          "rewardPt": 240,
+          "requiresPayment": false,
+          "deadlineDays": 15
+        },
+        {
+          "condition": "30日以内に繁栄度レベル2の上級宝箱購入",
+          "rewardPt": 330,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に25人のヒーローを入手する",
+          "rewardPt": 580,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に繁栄度レベル3の上級宝箱購入",
+          "rewardPt": 580,
+          "requiresPayment": true,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に27人のヒーローを入手する",
+          "rewardPt": 1000,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        },
+        {
+          "condition": "30日以内に30人のヒーローを入手する",
+          "rewardPt": 1500,
+          "requiresPayment": false,
+          "deadlineDays": 30
+        }
+      ],
+      "sumWithoutPurchaseStepsPt": 3540,
+      "guaranteeApplicationDays": 50,
+      "verifiedAt": "2027-01-01T03:17:02+00:00",
+      "sumIsNotPredictedEarnings": true
+    }
+  ],
+  "limitations": [
+    "当サイトは実機プレイ・ポイント付与・ログイン後の表示を追試していない",
+    "Android版・モッピー・アメフリ・COINCOME等の同ゲーム案件、および同ゲームの別のワラウ案件は条件を読めていない（掲載なしとは断定しない）",
+    "ワラウの口コミは匿名のニックネームで、異なるニックネームを別人として数えている",
+    "案件ページに表示された口コミ65件のうち、取得できた範囲の口コミ本文から7人を採用した",
+    "攻略サイトの解説は2023年・2025年の更新で、現在の仕様と異なる可能性がある"
+  ],
+  "previousOffers": [],
+  "recheckedAt": "2027-01-01"
+}

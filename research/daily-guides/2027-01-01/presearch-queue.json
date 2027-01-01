@@ -1,0 +1,427 @@
+{
+  "schemaVersion": 1,
+  "productionDate": "2027-01-01",
+  "status": "ok",
+  "cooldownDays": 14,
+  "skippedWithinCooldown": 286,
+  "games": [
+    {
+      "game": "暇つぶしゲーム Panic Run.（ステージ8‐4クリア）",
+      "score": 6.39,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "花札 -花鳥風月-（称号対局の花鳥風月杯をクリア（500ステージクリア））",
+      "score": 6.39,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Cottage Haven: Merge & Restore",
+      "score": 6.39,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "3D Toys Match: Brain Out Ultra",
+      "score": 6.38,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Tile Triple Match:",
+      "score": 6.38,
+      "sources": [
+        "moppy"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": {
+        "date": "2026-11-22",
+        "reason": "Web検索で独立2人以上・実例3件以上・365日以内の到達記録を確認できず（見つかったのはポイントサイトの案件ページ・攻略記事のみ）。基準は緩めず保留"
+      }
+    },
+    {
+      "game": "Serpent Chain Defense ヘルのレベル30をクリアする",
+      "score": 6.38,
+      "sources": [
+        "moppy"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Sort N Loop: Flow Puzzle",
+      "score": 6.37,
+      "sources": [
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Bulldozer Master",
+      "score": 6.36,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "パクパクフィッシュ-Fish Eat Fish.io（魚を18種類アンロック）",
+      "score": 6.36,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "パラノイズ",
+      "score": 6.36,
+      "sources": [
+        "mikoshi",
+        "moppy",
+        "trima"
+      ],
+      "kindHints": [
+        "unknown"
+      ],
+      "previouslyHeld": {
+        "date": "2026-12-03",
+        "reason": "モッピー161472の条件は読めたが、実プレイヤーの記録が検索で確認できない（口コミの断片的な「3日目で達成」は出典未確認のため使わない）。"
+      }
+    },
+    {
+      "game": "わんこ日和 - 犬の図鑑と間違い探し",
+      "score": 6.36,
+      "sources": [
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Suzy's フードレストランゲーム",
+      "score": 6.35,
+      "sources": [
+        "kurashiru_reward",
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "FX初心者ガイド-かんたん投資ゲーム",
+      "score": 6.35,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Ruler Match: タイルパズル",
+      "score": 6.34,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Rocket Hit",
+      "score": 6.34,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Hamdoku：ハムスターのナンプレ・ロジックパズル",
+      "score": 6.34,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Pandoku: Color Logic Puzzle",
+      "score": 6.32,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "里山さがし",
+      "score": 6.32,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "星ふるダイス - DiceCrew",
+      "score": 6.31,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "黄金の冒険（Golden Voyage）_マルチ",
+      "score": 6.31,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "IDARE（イデア）【iOS】",
+      "score": 6.3,
+      "sources": [
+        "moppy",
+        "trima"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "キング・オブ・ソリティア：ワードパズル",
+      "score": 6.3,
+      "sources": [
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Farm Block Escape",
+      "score": 6.3,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Farm Craze: Traffic Jam Puzzle_マルチ",
+      "score": 6.3,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Coin Master - ボードアドベンチャー",
+      "score": 6.29,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Tiles Journey: World traveller",
+      "score": 6.29,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "カメレオンかくれ",
+      "score": 6.29,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "絵解き探偵",
+      "score": 6.29,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "バスラッシュ - パーク＆マッチクエスト",
+      "score": 6.28,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "ビンゴ パーティー・人気のカジノゲーム プレイヤーレベル100に到達",
+      "score": 6.28,
+      "sources": [
+        "moppy"
+      ],
+      "kindHints": [
+        "single"
+      ],
+      "previouslyHeld": null
+    },
+    {
+      "game": "マージペコ：ペコちゃん、ガチかわ〜！",
+      "score": 6.25,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "違和感学園｜校内の違和感を見つけよう",
+      "score": 6.24,
+      "sources": [
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Cute Kitty Meow:ネコ育成パズル",
+      "score": 6.24,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "ふわっち",
+      "score": 6.24,
+      "sources": [
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Bus Craze-交通渋滞",
+      "score": 6.23,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "どうぶつかくれ！隠れた動物を探そう",
+      "score": 6.23,
+      "sources": [
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "借金あるからギャンブルしてくる",
+      "score": 6.21,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "どうぶつかくれ",
+      "score": 6.21,
+      "sources": [
+        "amefuri",
+        "kurashiru_reward"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "Block King - Brain Puzzle Game",
+      "score": 6.18,
+      "sources": [
+        "mikoshi",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    },
+    {
+      "game": "ソリティアランド｜簡単だけど機能充実",
+      "score": 6.18,
+      "sources": [
+        "amefuri",
+        "warau"
+      ],
+      "kindHints": [],
+      "previouslyHeld": null
+    }
+  ]
+}
