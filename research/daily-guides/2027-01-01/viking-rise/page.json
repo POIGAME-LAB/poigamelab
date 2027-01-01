@@ -1,0 +1,28 @@
+{
+  "heroStats": [
+    {
+      "label": "Step数",
+      "value": "全10Step"
+    },
+    {
+      "label": "表示合計（pt＝円）",
+      "value": "4,500円"
+    },
+    {
+      "label": "実例に採用した人数",
+      "value": "7人"
+    }
+  ],
+  "offerLinks": [
+    {
+      "label": "ワラウの案件ページ（iOS・210461）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210461"
+    }
+  ],
+  "contextLabel": "ワラウの現在の案件ページを見る →",
+  "related": [],
+  "registry": {
+    "label": "全10Stepと7人の記録を読む →",
+    "description": "ワラウのStepUp案件の全10Step・表示合計4,500pt（増額は2027年1月18日まで）、課金Stepの内訳、英雄30人までの進め方と、無課金で届いた人を含む7人の実例をまとめています。"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2027-01-01",
+  "sources": [
+    {
+      "id": "M1",
+      "title": "ワラウ iOS案件210461（ヴァイキングライズ × ヒックとドラゴン StepUp・口コミ一覧）",
+      "url": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210461",
+      "type": "point_site",
+      "checkedAt": "2027-01-01",
+      "bodyConfirmed": true,
+      "claims": [
+        "iOS・広告主IGG.COM・全10Step・表示合計4,500pt（合計一致）、通常4,100pt→最大4,500pt（2027年01月18日まで）、期限はインストール日から起算",
+        "課金Step3つの合計は960pt（編集部計算）",
+        "口コミ65件（評価4.4）、あんしん保証（申請期限50日以内）・判定中の記載・1時間以内の起動などの注意"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2027-01-01T03:17:02+00:00",
+      "responseSha256": "ed507a80d15a8ef59aed3aac025428ad2334193a6b4e93fcf353dd47e7009056"
+    },
+    {
+      "id": "S1",
+      "title": "App Store ヴァイキングライズ（IGG SINGAPORE PTE. LTD.）",
+      "url": "https://apps.apple.com/jp/app/%E3%83%B4%E3%82%A1%E3%82%A4%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%A9%E3%82%A4%E3%82%BA/id6443577184",
+      "type": "official",
+      "checkedAt": "2027-01-01",
+      "bodyConfirmed": true,
+      "claims": [
+        "アプリID 6443577184、販売元IGG SINGAPORE PTE. LTD.、バンドルID com.igg.ios.vikingriseglobal、無料",
+        "ヴァイキングのリーダーとして探検・略奪・開発・狩猟・戦闘を行うリアルタイムバトル戦略ゲーム"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2027-01-01T03:18:27+00:00",
+      "responseSha256": "aec7c96f063d19a2d1c4f41b3c18f3f5cf8a8117701422de9a6473bd585aae17"
+    },
+    {
+      "id": "G1",
+      "title": "攻略大百科 ヴァイキングライズの序盤攻略のコツ＆本音レビュー（2023年5月25日更新）",
+      "url": "https://gamepedia.jp/archives/92680",
+      "type": "guide",
+      "checkedAt": "2027-01-01",
+      "bodyConfirmed": true,
+      "claims": [
+        "チャプタークエストを優先、解放された施設はすべて建設",
+        "チャプター内のクエスト全クリアでジェム・召喚石を獲得"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2027-01-01T03:20:00+00:00",
+      "responseSha256": "980ed7b544b53359f75c3b2a103988d3c4348245c8cc3a59c14940a09d2df490"
+    },
+    {
+      "id": "G2",
+      "title": "Gamerch ヴァイキングライズ攻略Wiki 優先して建造・強化すべき施設（2025年9月29日更新）",
+      "url": "https://gamerch.com/vikingrise/758800",
+      "type": "guide",
+      "checkedAt": "2027-01-01",
+      "bodyConfirmed": true,
+      "claims": [
+        "首領本部の強化が最優先",
+        "首領本部レベル4で英霊祭壇を建て、無料召喚を引ける"
+      ],
+      "retrieval": "direct_http_200",
+      "retrievedAt": "2027-01-01T03:20:30+00:00",
+      "responseSha256": "d9b493335c138963b8ab6f87da6239b25dbe495aa2a4bdaa421c241183986a7a"
+    }
+  ]
+}

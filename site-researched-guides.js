@@ -425,5 +425,12 @@ window.POIGAME_RESEARCHED_GUIDES = Object.freeze({
     links: [
       { label: "3つの条件と口コミ27人の記録を読む →", href: "tiktok-lite-guide.html" }
     ]
+  },
+  "ヴァイキングライズ": {
+    title: "ヴァイキングライズ ポイ活攻略",
+    description: "ワラウのStepUp案件の全10Step・表示合計4,500pt（増額は2027年1月18日まで）、課金Stepの内訳、英雄30人までの進め方と、無課金で届いた人を含む7人の実例をまとめています。",
+    links: [
+      { label: "全10Stepと7人の記録を読む →", href: "viking-rise-guide.html" }
+    ]
   }
 });

@@ -1,0 +1,333 @@
+{
+ "schemaVersion": 1,
+ "productionDate": "2027-01-01",
+ "timezone": "Asia/Tokyo",
+ "inputs": {
+  "checkedDateJst": "2027-01-01",
+  "candidatesFile": "research/daily-guides/2027-01-01/candidates.json",
+  "triageFile": "research/daily-guides/2027-01-01/triage.json"
+ },
+ "dedupe": {
+  "openPullRequestsChecked": [
+   "#411",
+   "#410",
+   "#398",
+   "#394",
+   "#393"
+  ],
+  "remoteBranchGuidePagesScanned": true,
+  "notionControlRoomChecked": false,
+  "overlapNote": "open PR #411はレイドラッシュ、#410はXP Heroで重複なし。"
+ },
+ "targetMax": 5,
+ "completedCount": 1,
+ "publicationAuthorized": false,
+ "decisions": [
+  {
+   "game": "ヴァイキングライズ",
+   "decision": "completed",
+   "slug": "viking-rise",
+   "reason": "ワラウ210461（iOS・全10Step・合計4,500pt・合計一致）を当日取得で確認（readable）。口コミ65件のうち、2026年11月〜12月の1年以内7人（課金なし3人・160円課金1人・記載なし3人）を採用。ストアはIGG SINGAPORE PTE. LTD.（App ID 6443577184）で同定。増額（通常4,100pt→4,500pt、2027-01-18まで）を記事に明記。",
+   "playerSearch": {
+    "queries": [
+     "ヴァイキングライズ ポイ活 案件 達成 日 首領本部",
+     "ヴァイキングライズ 攻略 ポイ活 ブログ 達成 日数",
+     "ワラウ口コミ欄（案件210461）"
+    ],
+    "recordsFound": 17,
+    "independentPlayers": 17
+   }
+  },
+  {
+   "game": "アークナイツ：エンドフィールド",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない。ワラウの口コミ4人は行動レベル18前後までで、課金Stepと最終Step（行動レベル45＋20日連続ログイン）に届いた記録がない。全5Step・合計3,800ptは当日取得で確認済み（readable）",
+   "playerSearch": {
+    "queries": [
+     "アークナイツ エンドフィールド ポイ活 案件 達成 日 ブログ",
+     "エンドフィールド ポイ活 ワラウ 3800 達成 日数 体験"
+    ],
+    "recordsFound": 4,
+    "independentPlayers": 4
+   }
+  },
+  {
+   "game": "原人兄弟(Primitive Brothers)",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（日数つきの記録は1人、目標未達）",
+   "playerSearch": {
+    "queries": [
+     "原人兄弟 Primitive Brothers ポイ活 案件 達成"
+    ],
+    "recordsFound": 2,
+    "independentPlayers": 2
+   }
+  },
+  {
+   "game": "3D Toys Match: Brain Out Ultra",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（口コミに到達日数の記載なし）",
+   "playerSearch": {
+    "queries": [
+     "3D Toys Match: Brain Out Ultra ポイ活 案件 達成",
+     "3D Toys Match Brain Out Ultra ポイ活 レベル 日数 達成しました"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "ネコティア 癒し系ねこソリティアゲーム",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立0人）。前回の保留理由から変化なし",
+   "playerSearch": {
+    "queries": [
+     "ネコティア ポイ活 案件 達成 日",
+     "ネコティア 癒し系ねこソリティア モッピー 案件 クリア"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "ソリティアランド",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（日数つきは1人）",
+   "playerSearch": {
+    "queries": [
+     "ソリティアランド ポイ活 達成 日",
+     "ソリティアランド 案件 ポイ活 ブログ 達成しました"
+    ],
+    "recordsFound": 1,
+    "independentPlayers": 1
+   }
+  },
+  {
+   "game": "Pococha",
+   "decision": "held",
+   "reason": "3日の記録はあるが、すべて初心者ミッション段階で、高額のStepの達成記録がない",
+   "playerSearch": {
+    "queries": [
+     "Pococha ポイ活 案件 達成 日",
+     "Pococha ポイ活 攻略 ブログ ライバー ステップアップ 達成しました"
+    ],
+    "recordsFound": 3,
+    "independentPlayers": 3
+   }
+  },
+  {
+   "game": "ヴァイキングライズ 首領本部レベル21に到達",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立0人）。モッピー162423は条件が読めるが、首領本部レベル21到達の記録がない",
+   "playerSearch": {
+    "queries": [
+     "ヴァイキングライズ ポイ活 案件 達成 日 首領本部",
+     "ヴァイキングライズ 攻略 ポイ活 ブログ 達成 日数"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "ソリティア無限にやれる「そるティア」",
+   "decision": "held",
+   "reason": "35ptの10勝案件で、口コミは当日達成のみ。攻略の内容（序盤・中盤・終盤）を書くだけの実例と出典がなく、記事にする価値が低いと判断して保留。前回の保留理由（記録不足）は口コミ4人で解消したが、案件の規模が小さい",
+   "playerSearch": {
+    "queries": [
+     "そるティア ポイ活 ソリティア 案件"
+    ],
+    "recordsFound": 4,
+    "independentPlayers": 4
+   }
+  },
+  {
+   "game": "Brain Test 2: Tricky Stories",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（日数と条件が明記された記録は1人）",
+   "playerSearch": {
+    "queries": [
+     "Brain Test 2 ポイ活 案件 達成 日"
+    ],
+    "recordsFound": 2,
+    "independentPlayers": 1
+   }
+  },
+  {
+   "game": "Block Joy（Journeyモードでレベル50クリア）",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立0人）",
+   "playerSearch": {
+    "queries": [
+     "Block Joy ポイ活 レベル50 達成 日",
+     "Block Joy ブロックジョイ ポイ活 Journey レベル50 クリア 日 口コミ"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "フルハウスカジノ",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立2人だが、ブログ記録は1件とレベル40の編集記事のみ。実例3件に届かない）。前回の保留理由から大きな変化なし",
+   "playerSearch": {
+    "queries": [
+     "フルハウスカジノ ポイ活 案件 達成 日 ブログ",
+     "フルハウスカジノ レベル40 ポイ活 クリア 日で ブログ"
+    ],
+    "recordsFound": 2,
+    "independentPlayers": 2
+   }
+  },
+  {
+   "game": "スーパーラッキーカジノ",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立1人）",
+   "playerSearch": {
+    "queries": [
+     "スーパーラッキーカジノ ポイ活 案件 達成 日",
+     "スーパーラッキーカジノ ポイ活 レベル500 日で達成 ブログ"
+    ],
+    "recordsFound": 1,
+    "independentPlayers": 1
+   }
+  },
+  {
+   "game": "All in Hole",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立1人）",
+   "playerSearch": {
+    "queries": [
+     "All in Hole ポイ活 案件 達成 日",
+     "オール・イン・ホール レベル2000 ポイ活 日で達成 ブログ"
+    ],
+    "recordsFound": 1,
+    "independentPlayers": 1
+   }
+  },
+  {
+   "game": "Travel Town - マージアドベンチャー",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立0人）",
+   "playerSearch": {
+    "queries": [
+     "Travel Town ポイ活 案件 達成 日"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "パラノイズ",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立0人）。前回の保留理由から変化なし",
+   "playerSearch": {
+    "queries": [
+     "パラノイズ ポイ活 案件 達成"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "黄金の冒険（Golden Voyage）_マルチ",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立1人、日付不明の匿名口コミ）",
+   "playerSearch": {
+    "queries": [
+     "黄金の冒険 Golden Voyage ポイ活 案件 達成 日",
+     "黄金の冒険 ポイ活 チャプター 達成 日目 ブログ"
+    ],
+    "recordsFound": 1,
+    "independentPlayers": 1
+   }
+  },
+  {
+   "game": "Goods Triple",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立0人）",
+   "playerSearch": {
+    "queries": [
+     "Goods Triple ポイ活 案件 達成"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "MONOPOLY GO!",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立0人）。モッピーは合計のみで全Step不明（前回と変化なし）",
+   "playerSearch": {
+    "queries": [
+     "モノポリーGO ポイ活 達成 日",
+     "モノポリーGO ポイ活 ブログ 案件 ステップアップ 攻略",
+     "モノポリーGO モッピー アメフリ ボード 達成 日目 ポイ活 note"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Merge: Dream Home",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立0人）",
+   "playerSearch": {
+    "queries": [
+     "Merge Dream Home ポイ活 案件 達成",
+     "マージドリームホーム ポイ活 攻略 ブログ"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "イケメンヴィラン",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立0人）",
+   "playerSearch": {
+    "queries": [
+     "イケメンヴィラン ポイ活 案件 達成 日",
+     "イケメンヴィラン ポイ活 攻略 ブログ 達成しました"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "イケメン戦国 時をかける恋-永縁-",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立0人）",
+   "playerSearch": {
+    "queries": [
+     "イケメン戦国 永縁 ポイ活 案件 達成",
+     "イケメン戦国 時をかける恋 永縁 ポイ活 ブログ 日で達成"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "game": "Snake Clash",
+   "decision": "held",
+   "reason": "独立2人・実例3件の基準を満たす本人の達成記録が見つからない（独立0人）",
+   "playerSearch": {
+    "queries": [
+     "Snake Clash ポイ活 案件 達成",
+     "スネーククラッシュ Snake Clash ポイ活 攻略 ブログ"
+    ],
+    "recordsFound": 0,
+    "independentPlayers": 0
+   }
+  },
+  {
+   "decision": "excluded",
+   "games": [
+    "※最短3日即P※Pococha",
+    "ヴァイキングライズ × ヒックとドラゴン",
+    "ソリティアランド｜簡単だけど機能充実"
+   ],
+   "reason": "同一ゲームの別名（Pococha／ヴァイキングライズ／ソリティアランド）で、上で扱い済み"
+  }
+ ],
+ "notResearchedGames": []
+}

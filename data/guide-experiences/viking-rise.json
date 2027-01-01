@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "game": "ヴァイキングライズ",
+  "updatedAt": "2027-01-01",
+  "title": "実際の達成ペース",
+  "intro": "独立した公開記録の個別実例です。達成保証ではありません。",
+  "notice": "ワラウの口コミ7人の記録です。匿名のニックネームで投稿されるため、ニックネームが異なる投稿を別人として数えています。日数は本人の記載どおりで、記載がない場合は不明（null）としています。",
+  "footnote": "投稿者の自己申告。削除・変更される可能性があります。確認日2027-01-01。",
+  "players": [
+    {
+      "id": "A",
+      "label": "プレイヤーA",
+      "status": "completed",
+      "summary": "無課金8日で英雄30人",
+      "milestones": [
+        {
+          "day": 1,
+          "label": "18人"
+        },
+        {
+          "day": 2,
+          "label": "23人"
+        },
+        {
+          "day": 3,
+          "label": "25人"
+        },
+        {
+          "day": 5,
+          "label": "28人"
+        },
+        {
+          "day": 8,
+          "label": "30人クリア"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210461"
+      ],
+      "sourceDetails": [
+        "鯉素（ワラウ口コミ・女性・20代）",
+        "2026-12-10",
+        "無課金8日で英雄30人"
+      ],
+      "postedOn": "2026-12-10",
+      "checkedAt": "2027-01-01",
+      "platform": "不明",
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "200サーバーのクランに所属。14人まではポイント反映、20・25・27・30人目はあんしん保証で2日後に付与と記載。"
+    },
+    {
+      "id": "B",
+      "label": "プレイヤーB",
+      "status": "completed",
+      "summary": "無課金で1日目25人・2日目30人",
+      "milestones": [
+        {
+          "day": 1,
+          "label": "英雄25人"
+        },
+        {
+          "day": 2,
+          "label": "英雄30人クリア"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210461"
+      ],
+      "sourceDetails": [
+        "きなこもち（ワラウ口コミ・女性・20代）",
+        "2026-12-22",
+        "無課金で1日目25人・2日目30人"
+      ],
+      "postedOn": "2026-12-22",
+      "checkedAt": "2027-01-01",
+      "platform": "不明",
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "200番台のサーバー。20人からポイントが自動付与されず申請が必要と記載。"
+    },
+    {
+      "id": "C",
+      "label": "プレイヤーC",
+      "status": "completed",
+      "summary": "200サーバーで断念→201サーバーで3日目に30人（160円課金あり）",
+      "milestones": [
+        {
+          "day": 3,
+          "label": "英雄30人クリア（201サーバーで作り直し後）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210461"
+      ],
+      "sourceDetails": [
+        "たか（ワラウ口コミ・男性・30代）",
+        "2026-12-12",
+        "200サーバーで断念→201サーバーで3日目に30人（160円課金あり）"
+      ],
+      "postedOn": "2026-12-12",
+      "checkedAt": "2027-01-01",
+      "platform": "不明",
+      "paymentStatus": "paid",
+      "paidYen": 160,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "最初の200サーバーは4日で22体のため作り直し。27体まで集め、160円の課金で1体獲得してクリアと記載。"
+    },
+    {
+      "id": "D",
+      "label": "プレイヤーD",
+      "status": "completed",
+      "summary": "6日で英雄30人",
+      "milestones": [
+        {
+          "day": 6,
+          "label": "英雄30人クリア"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210461"
+      ],
+      "sourceDetails": [
+        "りお（ワラウ口コミ・女性・50代）",
+        "2026-12-01",
+        "6日で英雄30人"
+      ],
+      "postedOn": "2026-12-01",
+      "checkedAt": "2027-01-01",
+      "platform": "不明",
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "290番台のサーバー。25・27・30人目は自動付与されず、あんしん保証で約10日後に承認と記載。"
+    },
+    {
+      "id": "E",
+      "label": "プレイヤーE",
+      "status": "completed",
+      "summary": "9日で英雄30人",
+      "milestones": [
+        {
+          "day": 9,
+          "label": "英雄30人クリア"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210461"
+      ],
+      "sourceDetails": [
+        "こぶし（ワラウ口コミ・男性・50代）",
+        "2026-12-23",
+        "9日で英雄30人"
+      ],
+      "postedOn": "2026-12-23",
+      "checkedAt": "2027-01-01",
+      "platform": "不明",
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "サーバー218で一番強いクランに所属。攻略を見れば1週間くらいでできると記載。"
+    },
+    {
+      "id": "F",
+      "label": "プレイヤーF",
+      "status": "completed",
+      "summary": "無課金23日目に英雄30人",
+      "milestones": [
+        {
+          "day": 23,
+          "label": "英雄30人クリア"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210461"
+      ],
+      "sourceDetails": [
+        "チヒロン（ワラウ口コミ・男性・30代）",
+        "2026-11-24",
+        "無課金23日目に英雄30人"
+      ],
+      "postedOn": "2026-11-24",
+      "checkedAt": "2027-01-01",
+      "platform": "不明",
+      "paymentStatus": "free",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "200代のサーバー。運に左右されると記載。高額の課金は利益率が悪いと記載。"
+    },
+    {
+      "id": "G",
+      "label": "プレイヤーG",
+      "status": "completed",
+      "summary": "「20日近く」かかって英雄30人",
+      "milestones": [
+        {
+          "day": null,
+          "label": "英雄30人クリア（「20日近く」、日数の正確な記載なし）"
+        }
+      ],
+      "sources": [
+        "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210461"
+      ],
+      "sourceDetails": [
+        "あんこもん（ワラウ口コミ・男性・10代）",
+        "2026-12-03",
+        "「20日近く」かかって英雄30人"
+      ],
+      "postedOn": "2026-12-03",
+      "checkedAt": "2027-01-01",
+      "platform": "不明",
+      "paymentStatus": "unknown",
+      "paidYen": null,
+      "totalPlayMinutes": null,
+      "dailyPlayMinutes": null,
+      "note": "課金系ミッションは行わず、英雄30人を集め続けた。運が悪く時間がかかったと記載。"
+    }
+  ]
+}
