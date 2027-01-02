@@ -1,6 +1,26 @@
 {
   "schemaVersion": 1,
   "games": {
+    "10puzzle": {
+      "game": "10Puzzle.",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "10Puzzle ポイ活",
+        "10Puzzle 案件 達成 日数"
+      ]
+    },
+    "30000スコア達成blocktravel": {
+      "game": "【30000スコア達成】Block Travel",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "【30000スコア達成】Block Travel ポイ活",
+        "Block Travel ポイ活 日 達成 体験談"
+      ]
+    },
     "3darrowescape": {
       "game": "3D Arrow Escape",
       "lastSearchedAt": "2026-12-24",
@@ -132,6 +152,16 @@
         "Arrow GO! Arrow Flow Puzzle ポイ活"
       ]
     },
+    "arrowjunctionlogicpuzzle": {
+      "game": "Arrow Junction: Logic Puzzle",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Arrow Junction: Logic Puzzle ポイ活",
+        "Arrow Junction: Logic Puzzle 案件 達成 日数"
+      ]
+    },
     "arrowodysseyescapepuzzle": {
       "game": "Arrow Odyssey: Escape Puzzle",
       "lastSearchedAt": "2026-12-29",
@@ -223,6 +253,16 @@
         "Berry Factory Tycoon ポイ活 革新的な工場"
       ]
     },
+    "bingoparty": {
+      "game": "Bingo Party",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Bingo Party ポイ活",
+        "Bingo Party 案件 達成 日数"
+      ]
+    },
     "blockcheerブロックパズル": {
       "game": "Block Cheer - ブロックパズル",
       "lastSearchedAt": "2026-12-26",
@@ -294,6 +334,16 @@
       "independentPlayers": 0,
       "queries": [
         "Block Travel ポイ活"
+      ]
+    },
+    "bloopburstsaga": {
+      "game": "BloopBurst Saga",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "BloopBurst Saga ポイ活",
+        "BloopBurst Saga 案件 達成 日数"
       ]
     },
     "blossommatch": {
@@ -533,6 +583,16 @@
         "Cozy Tiles Match & Journey ポイ活 案件 達成"
       ]
     },
+    "crystalixmatchclash": {
+      "game": "Crystalix Match Clash",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Crystalix Match Clash ポイ活",
+        "Crystalix Match Clash 案件 達成 日数"
+      ]
+    },
     "cubbyほっこり3d仕分けパズル": {
       "game": "Cubby：ほっこり3D仕分けパズル",
       "lastSearchedAt": "2026-12-24",
@@ -558,6 +618,16 @@
       "independentPlayers": 0,
       "queries": [
         "Cute Kitty Meow ネコ育成パズル ポイ活"
+      ]
+    },
+    "dailymahjongslide禅パズル": {
+      "game": "Daily Mahjong Slide - 禅パズル",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Daily Mahjong Slide 禅パズル ポイ活",
+        "Daily Mahjong Slide 案件 達成 日数"
       ]
     },
     "dinosauruniverse": {
@@ -643,6 +713,16 @@
         "Egg Sort: Color Drop ポイ活"
       ]
     },
+    "fallingmatch3dtidymaster": {
+      "game": "Falling Match -3D Tidy Master",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Falling Match -3D Tidy Master ポイ活",
+        "Falling Match 3D Tidy Master 案件 達成 日数"
+      ]
+    },
     "farmblockescape": {
       "game": "Farm Block Escape",
       "lastSearchedAt": "2027-01-01",
@@ -689,6 +769,16 @@
         "Free My Cat ポイ活 案件"
       ]
     },
+    "fruitbubblepop": {
+      "game": "FruitBubblePop",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "FruitBubblePop ポイ活",
+        "FruitBubblePop 案件 達成 日数"
+      ]
+    },
     "fruitdroppuzzle": {
       "game": "Fruit Drop Puzzle",
       "lastSearchedAt": "2026-12-29",
@@ -723,6 +813,16 @@
       "independentPlayers": 0,
       "queries": [
         "GameTalkTalk ポイ活 案件 達成"
+      ]
+    },
+    "gearfight": {
+      "game": "Gear Fight!",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Gear Fight! ポイ活",
+        "Gear Fight! 案件 達成 日数"
       ]
     },
     "geckocolorgetaway": {
@@ -818,6 +918,16 @@
         "Heroes Adventure ポイ活 案件 達成"
       ]
     },
+    "heroesadventureステジ50クリア": {
+      "game": "Heroes Adventure（ステージ50クリア）",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Heroes Adventure ポイ活",
+        "Heroes Adventure 案件 達成 日数"
+      ]
+    },
     "heroesofhistory": {
       "game": "Heroes of History",
       "lastSearchedAt": "2026-12-22",
@@ -829,11 +939,12 @@
     },
     "heroessurvivalbattle": {
       "game": "Heroes Survival Battle",
-      "lastSearchedAt": "2026-12-11",
+      "lastSearchedAt": "2027-01-02",
       "recordsFound": 0,
       "independentPlayers": 0,
       "queries": [
-        "Heroes Survival Battle ポイ活 達成"
+        "Heroes Survival Battle ポイ活",
+        "Heroes Survival Battle 案件 達成 日数"
       ]
     },
     "hexaescapetapcolorslide": {
@@ -861,6 +972,25 @@
       "independentPlayers": 0,
       "queries": [
         "Hide My Test! ポイ活 案件 達成"
+      ]
+    },
+    "holepoolallpeople": {
+      "game": "Hole Pool:All People",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Hole Pool All People ポイ活",
+        "Hole Pool All People 案件 達成 日数"
+      ]
+    },
+    "holepoolallpeopleマルチ": {
+      "game": "Hole Pool:All People_マルチ",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Hole Pool All People マルチ ポイ活"
       ]
     },
     "hollowmarchundeaddefense": {
@@ -1076,6 +1206,16 @@
         "Number Match Fun Puzzle Game ポイ活 案件"
       ]
     },
+    "numbermatchmasterbraingame": {
+      "game": "Number Match Master：Brain Game",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Number Match Master Brain Game ポイ活",
+        "Number Match Master ポイ活 案件 達成 日数"
+      ]
+    },
     "numbermatchtencrushpuzzl": {
       "game": "Number Match: Ten Crush Puzzl",
       "lastSearchedAt": "2026-12-30",
@@ -1105,6 +1245,16 @@
         "Nut Sort Blast Color Puzzle ポイ活"
       ]
     },
+    "onetmasterpuzzleart": {
+      "game": "Onet Master: Puzzle & Art",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Onet Master: Puzzle & Art ポイ活",
+        "Onet Master: Puzzle & Art 案件 達成 日数"
+      ]
+    },
     "onetmastertilematchpuzzle": {
       "game": "Onet Master: Tile Match Puzzle",
       "lastSearchedAt": "2026-12-30",
@@ -1112,6 +1262,16 @@
       "independentPlayers": 0,
       "queries": [
         "Onet Master Tile Match Puzzle ポイ活"
+      ]
+    },
+    "onetmatchconnectpuzzle": {
+      "game": "Onet Match - Connect Puzzle",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Onet Match - Connect Puzzle ポイ活",
+        "Onet Match - Connect Puzzle 案件 達成 日数"
       ]
     },
     "otakuonetanimemanga": {
@@ -1217,6 +1377,16 @@
         "Police Rush ポイ活 案件 達成"
       ]
     },
+    "popcrushblockpuzzleblast": {
+      "game": "Pop Crush: Block Puzzle Blast",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Pop Crush: Block Puzzle Blast ポイ活",
+        "Pop Crush Block Puzzle Blast 案件 達成 日数"
+      ]
+    },
     "purifytheworld": {
       "game": "Purify the World",
       "lastSearchedAt": "2026-12-25",
@@ -1243,6 +1413,36 @@
       "independentPlayers": 0,
       "queries": [
         "Quack Bag Duck Mafia ポイ活 第50章 クリア"
+      ]
+    },
+    "rdポカアカウント連携ログイン後累計50000払出チップ達成": {
+      "game": "RD:ポーカー アカウント連携ログイン後、累計50000払出チップ達成",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "RD ポーカー 累計50000払出チップ ポイ活",
+        "RD ポーカー 案件 達成 日数 体験"
+      ]
+    },
+    "rd七並べアカウント連携ログイン後累計50000払出チップ達成": {
+      "game": "RD:七並べ アカウント連携ログイン後、累計50000払出チップ達成",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "RD 七並べ 累計50000払出チップ ポイ活",
+        "RD 七並べ 案件 達成 日数 体験"
+      ]
+    },
+    "rd大富豪アカウント連携ログインし累計50000払出チップ達成": {
+      "game": "RD:大富豪 アカウント連携ログインし累計50000払出チップ達成",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "RD 大富豪 累計50000払出チップ ポイ活",
+        "RD 大富豪 案件 達成 日数 体験"
       ]
     },
     "realwarnotfake": {
@@ -1344,6 +1544,16 @@
       "independentPlayers": 0,
       "queries": [
         "Save the Pets 深さ2000メートル ポイ活 達成"
+      ]
+    },
+    "screwout": {
+      "game": "Screw Out",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Screw Out ポイ活",
+        "Screw Out 案件 達成 日数"
       ]
     },
     "screwout3d": {
@@ -1815,6 +2025,16 @@
         "Tile Triple Match ポイ活 案件 達成"
       ]
     },
+    "tiletriplematch3dpuzzle": {
+      "game": "Tile Triple Match: 3D puzzle",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Tile Triple Match: 3D puzzle ポイ活",
+        "Tile Triple Match: 3D puzzle 案件 達成 日数"
+      ]
+    },
     "toppleislescannonknockdown": {
       "game": "Topple Isles: Cannon Knockdown",
       "lastSearchedAt": "2026-12-21",
@@ -1906,6 +2126,16 @@
         "Unblock Jam Car Parking Game ポイ活"
       ]
     },
+    "vitamahjong": {
+      "game": "Vita Mahjong",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Vita Mahjong ポイ活",
+        "Vita Mahjong 案件 達成 日数"
+      ]
+    },
     "voxelblastjam": {
       "game": "Voxel Blast Jam",
       "lastSearchedAt": "2026-12-28",
@@ -1940,6 +2170,16 @@
       "independentPlayers": 0,
       "queries": [
         "Water Sort Puzzle - ソートパズルゲーム ポイ活 案件 達成"
+      ]
+    },
+    "waveholdlaststand": {
+      "game": "Wavehold: Last Stand",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Wavehold: Last Stand ポイ活",
+        "Wavehold: Last Stand 案件 達成 日数"
       ]
     },
     "woolysortunravelyarn": {
@@ -2014,6 +2254,16 @@
       "independentPlayers": 0,
       "queries": [
         "Yarn Out 3D_マルチ ポイ活 案件 達成"
+      ]
+    },
+    "zルトリデンプション": {
+      "game": "Z ルート：リデンプション",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "Z ルート：リデンプション ポイ活",
+        "Z ルート：リデンプション 案件 達成 日数"
       ]
     },
     "※最短3日即p※pococha": {
@@ -2363,6 +2613,16 @@
         "キャットポップンマッチ ポイ活 案件 達成"
       ]
     },
+    "キャンディクラッシュ": {
+      "game": "キャンディークラッシュ",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "キャンディークラッシュ ポイ活",
+        "キャンディークラッシュ 案件 達成 日数"
+      ]
+    },
     "キングオブソリティアワドパズル": {
       "game": "キング・オブ・ソリティア：ワードパズル",
       "lastSearchedAt": "2027-01-01",
@@ -2463,6 +2723,16 @@
         "ジム タイクーン（レストラン）（氷雪ジム‐レストランをアンロック） ポイ活 案件 達成"
       ]
     },
+    "スイツドロップマッチ": {
+      "game": "スイーツドロップマッチ",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "スイーツドロップマッチ ポイ活",
+        "スイーツドロップマッチ 案件 達成 日数"
+      ]
+    },
     "スネククラッシュsnakeclash": {
       "game": "スネーククラッシュ (Snake Clash)",
       "lastSearchedAt": "2026-12-26",
@@ -2499,6 +2769,16 @@
       "queries": [
         "ソウルシフト RE:BORN ポイ活 達成",
         "ソウルシフト リボーン ポイ活 やってみた ステージ 日で達成"
+      ]
+    },
+    "ソリティアsolitaire定番ゲム": {
+      "game": "ソリティア(Solitaire)定番ゲーム",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "ソリティア(Solitaire)定番ゲーム ポイ活",
+        "ソリティア 定番ゲーム ポイ活 案件 達成 日数"
       ]
     },
     "ソリティアランド": {
@@ -2728,6 +3008,16 @@
         "ハトジャンプ ポイ活 案件 達成"
       ]
     },
+    "ハムデパトまじかるクラフト": {
+      "game": "ハムデパート まじかるクラフト",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "ハムデパート まじかるクラフト ポイ活",
+        "ハムデパート まじかるクラフト 案件 達成 日数"
+      ]
+    },
     "ハロタウンhellotown": {
       "game": "ハロータウン（Hello Town）",
       "lastSearchedAt": "2026-12-24",
@@ -2763,6 +3053,26 @@
       "independentPlayers": 0,
       "queries": [
         "バスラッシュ パーク＆マッチクエスト ポイ活"
+      ]
+    },
+    "バブルポップスプラッシュ": {
+      "game": "バブルポップスプラッシュ",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "バブルポップスプラッシュ ポイ活",
+        "バブルポップスプラッシュ 案件 達成 日数"
+      ]
+    },
+    "バブルポップスプラッシュマルチ": {
+      "game": "バブルポップスプラッシュ_マルチ",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "バブルポップスプラッシュ ポイ活 案件 達成 日数",
+        "バブルポップスプラッシュ 攻略 ブログ 日でレベル"
       ]
     },
     "パクパクフィッシュfisheatfishio": {
@@ -2886,12 +3196,12 @@
     },
     "ベガスクレイズカジノ": {
       "game": "ベガス クレイズ カジノ",
-      "lastSearchedAt": "2026-12-13",
+      "lastSearchedAt": "2027-01-02",
       "recordsFound": 0,
       "independentPlayers": 0,
       "queries": [
         "ベガス クレイズ カジノ ポイ活",
-        "ベガスクレイズカジノ 案件 達成 ブログ 日数"
+        "ベガス クレイズ カジノ 案件 達成 日数"
       ]
     },
     "ペタペタペンギン団": {
@@ -3183,6 +3493,16 @@
         "ロイヤルマッチ ポイ活 案件 達成"
       ]
     },
+    "ロドママ夢の屋台韓国料理タイクン": {
+      "game": "ロードママ 夢の屋台：韓国料理タイクーン",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "ロードママ 夢の屋台：韓国料理タイクーン ポイ活",
+        "ロードママ 夢の屋台 案件 達成 日数"
+      ]
+    },
     "ロドママ夢の屋台韓国料理タイクン口コミ300達成": {
       "game": "ロードママ 夢の屋台：韓国料理タイクーン（口コミ300達成）",
       "lastSearchedAt": "2026-12-30",
@@ -3414,6 +3734,16 @@
         "実りの地 ポイ活 案件 達成"
       ]
     },
+    "実りの地レベル30到達成果": {
+      "game": "実りの地_レベル30到達成果",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "実りの地 レベル30 到達 成果 ポイ活",
+        "実りの地 案件 達成 日数 レベル30 体験"
+      ]
+    },
     "彼氏の違和感": {
       "game": "彼氏の違和感",
       "lastSearchedAt": "2026-12-22",
@@ -3595,6 +3925,16 @@
         "海の生き物 間違い探し ポイ活 案件 達成"
       ]
     },
+    "片づけの女王sortingqueen": {
+      "game": "片づけの女王(Sorting Queen)",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "片づけの女王(Sorting Queen) ポイ活",
+        "片づけの女王 Sorting Queen 案件 達成 日数"
+      ]
+    },
     "異世界派遣の係長": {
       "game": "異世界派遣の係長",
       "lastSearchedAt": "2026-12-28",
@@ -3603,6 +3943,16 @@
       "queries": [
         "異世界派遣の係長 ポイ活 達成",
         "異世界派遣の係長 ワールド9-3 クリア 日数 ポイ活 体験"
+      ]
+    },
+    "異世界派遣の係長ワルド93クリア": {
+      "game": "異世界派遣の係長（ワールド9-3クリア）",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "異世界派遣の係長 ワールド9-3 ポイ活",
+        "異世界派遣の係長 案件 達成 日数 ワールド9"
       ]
     },
     "病み彼女これくしょん": {
@@ -3717,6 +4067,16 @@
         "辞書乱闘 案件 達成"
       ]
     },
+    "違和感学園": {
+      "game": "違和感学園",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "違和感学園 ポイ活",
+        "違和感学園 案件 達成 日数"
+      ]
+    },
     "違和感学園|校内の違和感を見つけよう": {
       "game": "違和感学園｜校内の違和感を見つけよう",
       "lastSearchedAt": "2027-01-01",
@@ -3752,6 +4112,16 @@
       "queries": [
         "金魚みっけ ポイ活 案件 達成",
         "金魚みっけ 魚 18種類 アンロック 何日"
+      ]
+    },
+    "間違い探し学校みっけ": {
+      "game": "間違い探し - 学校みっけ",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "間違い探し 学校みっけ ポイ活",
+        "学校みっけ 間違い探し 案件 達成 日数"
       ]
     },
     "間違い探し江戸時代の文化": {
@@ -3827,6 +4197,16 @@
       "queries": [
         "魔王「世界の半分あげるって言っちゃった」 ポイ活",
         "魔王 世界の半分あげるって言っちゃった 案件 達成 ワラウ"
+      ]
+    },
+    "黄金の冒険": {
+      "game": "黄金の冒険",
+      "lastSearchedAt": "2027-01-02",
+      "recordsFound": 0,
+      "independentPlayers": 0,
+      "queries": [
+        "黄金の冒険 ポイ活",
+        "黄金の冒険 案件 達成 日数"
       ]
     },
     "黄金の冒険goldenvoyageマルチ": {
